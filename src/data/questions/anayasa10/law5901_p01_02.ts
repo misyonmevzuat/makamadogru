@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('5901', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_5901_P01_02: AnayasaTestPack[] = [
+  {
+    id: 'kanun-5901-test-01',
+    testNumber: 1,
+    title: 'Test 01 · Türk Vatandaşlığının Doğumla Kazanılması ve Soybağı Esasları',
+    articleRange: '5901 s. K. m. 6–8',
+    focusSummary: 'Doğumla kazanma, soybağı (ana veya baba Türk olması), evlilik içi/dışı soybağı kurulması, doğum yeri ve bulunmuş çocuk.',
+    durationMinutes: 25,
+    questions: [
+      q(1, 1, 'Temel',
+        '5901 sayılı Türk Vatandaşlığı Kanunu m.6 uyarınca doğumla Türk vatandaşlığını kazanmada asıl ilke nedir?',
+        [
+          'Yalnızca Türkiye sınırları içinde doğmuş olmak',
+          'Soybağı esası (türklük bağı); Türkiye içinde veya dışında Türk vatandaşı ana veya babadan evlilik birliği içinde doğan çocuk doğrudan Türk vatandaşı olur',
+          'Anne veya babanın doğum yerinin Türkiye olması',
+          'Çocuğun 18 yaşını bitirmesi',
+          'Cumhurbaşkanının onayı',
+        ],
+        1,
+        '5901 m.6 gereğince Türk vatandaşlığı soybağı esasına dayanır; Türk vatandaşı ana veya babadan olan çocuk doğumla Türk vatandaşlığını kazanır.',
+        '5901 s. Kanun m.6'
+      ),
+      q(1, 2, 'Orta',
+        '5901 sayılı Kanun m.6/2 uyarınca Türk vatandaşı baba ile yabancı uyruklu annenin evlilik birliği dışında doğan çocuğu Türk vatandaşlığını nasıl kazanır?',
+        [
+          'Doğrudan kazanamaz, sonradan başvurmalıdır',
+          'Tanıma veya babalık hükmüyle soybağı kurulduğu takdirde Türk vatandaşlığını doğumla kazanır',
+          'Sadece 18 yaşından sonra seçme hakkıyla kazanabilir',
+          'İçişleri Bakanlığı kararıyla kazanır',
+          'Mahkeme kararıyla 5 yıl sonra kazanır',
+        ],
+        1,
+        '5901 m.6/2 uyarınca evlilik dışı doğan çocuklarda babanın Türk olması halinde tanıma veya babalık hükmü ile soybağı kurulursa çocuk doğumla Türk vatandaşlığını kazanır.',
+        '5901 s. Kanun m.6/2'
+      ),
+      q(1, 3, 'Temel',
+        '5901 sayılı Kanun m.7 uyarınca Türkiye’de dünyaya gelen ve yabancı ana-babasından dolayı hiçbir devletin vatandaşlığını kazanamayan çocuk Türk vatandaşı olabilir mi?',
+        [
+          'Hayır, vatansız kalır',
+          'Evet; Türkiye’de doğan ve başka bir devlet vatandaşlığını doğumla kazanamayan çocuk, doğumdan itibaren Türk vatandaşı olur (vatansızlığı önleme ilkesi)',
+          'Sadece 18 yaşında Türk vatandaşı olur',
+          'Valilik kararıyla 5 yıl sonra kazanır',
+          'Sadece anne Türkse kazanır',
+        ],
+        1,
+        '5901 m.7 gereğince Türkiye’de doğan ve ana-babasından dolayı başka bir devlet vatandaşlığını kazanamayan çocuk doğumla Türk vatandaşı olur.',
+        '5901 s. Kanun m.7'
+      ),
+      q(1, 4, 'İleri',
+        '5901 sayılı Kanun m.8 uyarınca Türkiye’de bulunmuş (terk edilmiş) olan yeni doğmuş çocuk hakkında hukuki karine ve statü nasıldır?',
+        [
+          'Yabancı kabul edilir ve koruma altına alınır',
+          'Aksi sabit oluncaya kadar Türkiye’de doğduğu ve ana-babasının Türk vatandaşı olduğu kabul edilerek Türk vatandaşlığını kazanır',
+          '10 yaşına kadar vatansız kalır',
+          'Sadece Cumhurbaşkanı kararıyla vatandaşlığa alınır',
+          'Nüfus müdürlüğünce sınır dışı edilir',
+        ],
+        1,
+        '5901 m.8 uyarınca Türkiye’de bulunan bulunmuş çocuk, aksi sabit olmasa Türkiye’de doğmuş ve Türk ana-babadan olma sayılır.',
+        '5901 s. Kanun m.8'
+      ),
+      q(1, 5, 'Orta',
+        '5901 sayılı Kanun m.6 uyarınca Türk vatandaşı anne ile yabancı babadan evlilik birliği içinde doğan çocuk vatandaşlığı nasıl kazanır?',
+        [
+          'Doğumla doğrudan Türk vatandaşı olur',
+          'Sadece babasının vatandaşlığını alır',
+          '18 yaşına gelince seçer',
+          'İçişleri bakanı izin verirse alır',
+          'Babanın iznine bağlıdır',
+        ],
+        0,
+        'Soybağı esası ana yönünden de geçerlidir; Türk vatandaşı anneden doğan çocuk doğumla Türk vatandaşı olur.',
+        '5901 s. Kanun m.6'
+      ),
+      q(1, 6, 'Temel',
+        '5901 sayılı Kanun uyarınca "doğumla kazanılan" Türk vatandaşlığı ne zaman hüküm ifade eder?',
+        [
+          '18 yaşından sonra',
+          'Doğum anından itibaren (doğumla birlikte)',
+          'Nüfusa kayıt yapıldığı tarihten itibaren',
+          'İlköğretim bitince',
+          'Askerlik çağında',
+        ],
+        1,
+        'Doğumla kazanılan vatandaşlık doğum anından itibaren hüküm doğurur.',
+        '5901 s. Kanun m.6–8'
+      ),
+      q(1, 7, 'İleri',
+        '5901 sayılı Kanun ve uluslararası hukuk ilkeleri göz önüne alındığında, "kan esprisi (jus sanguinis)" ile "doğum yeri esprisi (jus soli)" bakımından Türk vatandaşlık hukuku hangisini benimsemiştir?',
+        [
+          'Esas olarak kan esprisini (jus sanguinis); doğum yeri esprisini ise sadece vatansızlığı önlemek amacıyla istisnai olarak benimsemiştir',
+          'Yalnızca doğum yeri esprisini benimser',
+          'İkisini tamamen eşit uygular',
+          'Hiçbirini benimsemez',
+          'Sadece mülki amir kararına bırakır',
+        ],
+        0,
+        'Türk hukuku soybağına (kan esprisine) dayalı sistemi benimsemiş, doğum yerini ikincil/istisnai tutmuştur.',
+        '5901 s. Kanun m.6–8'
+      ),
+      q(1, 8, 'Orta',
+        '5901 sayılı Kanun m.7 uyarınca Türkiye’de doğan yabancı ana-babanın çocuğunun vatansız sayılması için hangi şart aranır?',
+        [
+          'Çocuğun anne ve babasının milli hukuku gereğince onlardan da vatandaşlık alamamış olması ve başka hiçbir devletin vatandaşlığını kazanamamış olması',
+          'Türkiye’de 5 yıl ikamet etmesi',
+          'Türkçe bilmesi',
+          'Babasının dilekçe vermesi',
+          'Cumhurbaşkanının onayı',
+        ],
+        0,
+        'Vatansızlığı önlemek için çocuğun ana-babasının kanunlarından da vatandaşlık alamayacağının kanıtlanması gerekir.',
+        '5901 s. Kanun m.7'
+      ),
+      q(1, 9, 'Temel',
+        '5901 sayılı Kanun m.8 uyarınca Türkiye’de bulunan çocuğun sonradan ana veya babasının yabancı olduğu ortaya çıkarsa Türk vatandaşlığı düşer mi?',
+        [
+          'Aksi sabit oluncaya kadar Türk vatandaşı kalır; ancak ana ve babası belirlenip yabancı uyruklukları kesinleşirse durum yeniden değerlendirilir',
+          'Anında vatandaşlıktan çıkarılır',
+          'Müebbet hapis cezası verilir',
+          'Hiçbir değişiklik olmaz',
+          'Sınır dışı edilir',
+        ],
+        0,
+        'Bulunmuş çocuklarda aksi sabit olana kadar Türk vatandaşı sayılma karinesi vardır.',
+        '5901 s. Kanun m.8'
+      ),
+      q(1, 10, 'İleri',
+        '5901 sayılı Kanun m.6 uyarınca yurtdışında doğan ve ana veya babası Türk vatandaşı olan bir çocuğun Türkiye’deki nüfus sicillerine tescil edilmesi vatandaşlığı kazanma anını değiştirir mi?',
+        [
+          'Hayır, tescil kurucu değil açıklayıcıdır; çocuk doğumla birlikte Türk vatandaşlığını kazanmıştır',
+          'Evet, sadece tescil gününden itibaren Türk vatandaşı olur',
+          '18 yaşına kadar askıda kalır',
+          'Büyükelçi onaylarsa kazanır',
+          'Mahkeme kararı şarttır',
+        ],
+        0,
+        'Tescil (kayıt) işlemi kurucu değil, doğumlu kazanılan vatandaşlığı açıklayıcı niteliktedir.',
+        '5901 s. Kanun m.6'
+      )
+    ]
+  },
+  {
+    id: 'kanun-5901-test-02',
+    testNumber: 2,
+    title: 'Test 02 · Türk Vatandaşlığının Sonradan Kazanılması: Genel Yolla Başvuru',
+    articleRange: '5901 s. K. m. 11',
+    focusSummary: 'Yetkili makam kararıyla (genel yolla) Türk vatandaşlığının kazanılması: 5 yıl kesintisiz ikamet, iyi ahlak, meslek/gelir ve Türkçe şartı.',
+    durationMinutes: 25,
+    questions: [
+      q(2, 1, 'Temel',
+        '5901 sayılı Kanun m.11 uyarınca yetkili makam kararıyla (genel yolla) Türk vatandaşlığını kazanmak isteyen yabancıda aranan kesintisiz ikamet süresi ne kadardır?',
+        [
+          'Kesintisiz en az 5 yıl',
+          'Kesintisiz 10 yıl',
+          '3 yıl',
+          '20 yıl',
+          'İkamet şartı aranmaz',
+        ],
+        0,
+        '5901 m.11 gereğince genel yolla vatandaşlık başvurusu için başvuru tarihinden geriye doğru Türkiye’de kesintisiz 5 yıl ikamet etmek gerekir.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 2, 'Orta',
+        '5901 sayılı Kanun m.11/1-b uyarınca 5 yıllık ikamet süresi içinde yurt dışında geçirilecek toplam süre en çok ne kadar olabilir?',
+        [
+          'Toplam 12 ayı (1 yılı) geçmemek üzere',
+          'En fazla 3 yıl',
+          'Hiçbir şekilde yurtdışına çıkamaz',
+          '5 yılın tamamı yurtdışında geçebilir',
+          '6 ayı geçemez',
+        ],
+        0,
+        '5 yıllık ikamet süresi içinde toplam 12 ayı aşmayan yurtdışında kalışlar ikamet kesintisi sayılmaz.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 3, 'İleri',
+        '5901 sayılı Kanun m.11/1-c uyarınca yabancının Türkiye’de yerleşmeye karar verdiğini gösteren davranışları arasında hangisi yer almaz?',
+        [
+          'Türkiye’de taşınmaz edinme',
+          'İş kurma veya yatırım yapma',
+          'Türkiye’de sürekli yaşama niyetini resmi makamlara beyan etme',
+          'Yurtdışında suç örgütü kurma',
+          'Mesleğini Türkiye’de icra etme',
+        ],
+        3,
+        'Suç örgütü kurmak yerleşme niyetini değil, milli güvenlik engeli teşkil edeceğini gösterir.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 4, 'Temel',
+        '5901 sayılı Kanun m.11 uyarınca genel yolla vatandaşlık başvurularında karar mercii / yetkili makam hangisidir?',
+        [
+          'İçişleri Bakanlığı',
+          'Cumhurbaşkanı',
+          'Anayasa Mahkemesi',
+          'İdare Mahkemesi',
+          'TBMM',
+        ],
+        0,
+        '5901 m.11 ve 39 uyarınca genel yolla vatandaşlığa alınma kararı İçişleri Bakanlığı tarafından verilir.',
+        '5901 s. Kanun m.11, 39'
+      ),
+      q(2, 5, 'Orta',
+        '5901 sayılı Kanun m.11/1-ç uyarınca genel yolla başvuruda aranan sağlık şartı nedir?',
+        [
+          'Genel sağlığı bakımından tehlike teşkil eden bir hastalığı bulunmamak',
+          'Hiçbir ameliyat geçirmemiş olmak',
+          'Olimpiyat sporcusu olmak',
+          'Hiçbir ilaç kullanmamak',
+          'Sağlık şartı aranmaz',
+        ],
+        0,
+        'Genel sağlığı tehlikeye düşürecek (örn. bulaşık ağır hastalıklar) rahatsızlığı bulunmamak şarttır.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 6, 'İleri',
+        '5901 sayılı Kanun m.11/1-d uyarınca başvuru sahibinde aranan "iyi ahlak sahibi olma" şartının tespiti nasıl yapılır?',
+        [
+          'Toplumdaki davranışları, çevre araştırması ve adli sicil kaydı değerlendirilerek',
+          'Sadece kilise veya cami imamının yazısıyla',
+          'Komşuların ortak imzalı dilekçesiyle',
+          'Yalnızca banka hesap dökümüyle',
+          'Tespit yapılamaz, herkes iyi ahlaklı sayılır',
+        ],
+        0,
+        'İyi ahlak sahibi olma şartı adli sicil kaydı ve sosyal çevre araştırmasıyla incelenir.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 7, 'Temel',
+        '5901 sayılı Kanun m.11/1-e uyarınca genel yolla vatandaşlık için aranan dil şartı nedir?',
+        [
+          'Yeterince Türkçe konuşabilmek',
+          'Türk dili profesörü olmak',
+          'Hiç Türkçe bilmemek',
+          'İngilizce bilmek',
+          'Dil şartı yoktur',
+        ],
+        0,
+        'Genel yolla vatandaşlıkta yeterince Türkçe konuşabilme şartı aranır.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 8, 'Orta',
+        '5901 sayılı Kanun m.11/1-f uyarınca başvuran kişinin gelir veya meslek sahibi olması konusunda aranan kriter nedir?',
+        [
+          'Türkiye’de kendisinin ve bakmakla yükümlü olduğu kişilerin geçimini sağlayacak gelir veya mesleğe sahip olmak',
+          'En az 10 milyon dolar servete sahip olmak',
+          'Devletten maaş almak',
+          'İşsiz olmak',
+          'Sadece emekli olmak',
+        ],
+        0,
+        'Kendisi ve ailesinin geçimini sağlayacak yasal gelir veya meslek sahibi olması şarttır.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 9, 'Temel',
+        '5901 sayılı Kanun m.11/1-g uyarınca milli güvenlik ve kamu düzeni bakımından engel durumu bulunan bir yabancı genel yolla Türk vatandaşlığını kazanabilir mi?',
+        [
+          'Hayır, milli güvenlik ve kamu düzeni bakımından engel teşkil edenler Türk vatandaşlığına alınamaz',
+          'Evet, para öderse alınır',
+          'Sadece 1 yıl sonra alınır',
+          'Cumhurbaşkanı isterse alınır',
+          'Engeller dikkate alınmaz',
+        ],
+        0,
+        'Milli güvenlik ve kamu düzeni bakımından engel teşkil eden kişiler vatandaşlığa alınmaz.',
+        '5901 s. Kanun m.11'
+      ),
+      q(2, 10, 'İleri',
+        '5901 sayılı Kanun m.11 uyarınca tüm bu şartları (5 yıl ikamet, iyi ahlak, Türkçe vb.) taşıyan bir yabancının Türk vatandaşlığına alınması konusunda İçişleri Bakanlığının takdir yetkisi var mıdır?',
+        [
+          'Evet, şartları taşımak vatandaşlığın kazanılmasında mutlak bir hak sağlamaz; idarenin (Bakanlığın) takdir yetkisi mevcuttur',
+          'Hayır, şartları taşıyan herkes kesinlikle vatandaş olmak zorundadır',
+          'Kararı doğrudan mahkeme verir',
+          'Valilik onaylarsa bakanlık reddedemez',
+          'TBMM kararı zorunludur',
+        ],
+        0,
+        'Vatandaşlığa alınma talebi bir hak değil, idarenin takdir yetkisine bağlı bir statü kazanma yoludur.',
+        '5901 s. Kanun m.11, 39'
+      )
+    ]
+  }
+];

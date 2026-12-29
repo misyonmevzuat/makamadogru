@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('7062', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_7062_P17_18: AnayasaTestPack[] = [
+  {
+    id: 'kanun-7062-test-17',
+    testNumber: 17,
+    title: 'Test 17 · YSK Teşkilat ve Seçim Yargısı Uzmanlaşma',
+    articleRange: '7062 s. K. m. 1–20',
+    focusSummary: 'YSK bütçe yönetimi, personel rejimi, seçim takvimi ve denetim yetkileri.',
+    durationMinutes: 25,
+    questions: [
+      q(17, 1, 'Temel',
+        '7062 sayılı Kanun m.8 gereğince YSK bütçesinin kesin hesabı hangi kuruma verilir?',
+        [
+          'Sayıştay ve TBMM’ye',
+          'İçişleri Bakanlığına',
+          'Anayasa Mahkemesine',
+          'Maliye Bakanlığına',
+          'Merkez Bankasına',
+        ],
+        0,
+        'Kesin hesap ve bütçe uygulamaları Sayıştay denetimi sonrasında TBMM’ye sunulur.',
+        '7062 s. Kanun m.8'
+      ),
+      q(17, 2, 'Orta',
+        '7062 sayılı Kanun m.10 uyarınca YSK personelinin atanmasında aranan liyakat ve kariyer ilkeleri nasıldır?',
+        [
+          'Kura ile rastgele atanırlar',
+          '657 sayılı Kanun hükümlerine göre sınav, liyakat ve başarı esasına göre atanırlar',
+          'Sadece bakanlık tavsiyesiyle atanır',
+          'Belediye encümeni karar verir',
+          'Muhtar önerir',
+        ],
+        1,
+        'YSK personeli kamu personel rejimindeki liyakat ve sınav esaslarına göre atanır.',
+        '7062 s. Kanun m.10'
+      ),
+      q(17, 3, 'İleri',
+        '7062 sayılı Kanun m.6 uyarınca YSK’nın karar verirken izlediği usulde üyelerin oy kullanma yeter sayısı ve nisabı nasıldır?',
+        [
+          'En az 5 üye',
+          'En az 9 üye ile toplanır ve katılanların salt çoğunluğuyla karar verir',
+          'Tam üye katılımı şarttır',
+          'Sadece Başkan karar verir',
+          '3 üye yeterlidir',
+        ],
+        1,
+        'YSK toplantı nisabı 9, karar nisabı katılanların salt çoğunluğudur (en az 6 oy).',
+        '7062 s. Kanun m.5'
+      ),
+      q(17, 4, 'Temel',
+        '7062 sayılı Kanun m.15 uyarınca YSK üyelerine ödenen huzur hakkı veya ödeneklerin statüsü nedir?',
+        [
+          'Asgari ücrettir',
+          'Yargıtay ve Danıştay yüksek mahkeme başkan ve üyelerinin mali haklarıyla aynıdır',
+          'Özel şirket maaşıdır',
+          'Vali maaşının yarısıdır',
+          'Ödenek verilmez, fahri çalışırlar',
+        ],
+        1,
+        'YSK başkan ve üyeleri yüksek mahkeme mensubu mali haklarından yararlanır.',
+        '7062 s. Kanun m.15'
+      ),
+      q(17, 5, 'Orta',
+        '7062 sayılı Kanun m.14 uyarınca SEÇSİS bilişim sisteminin denetimi ve güvenliği hangi esaslara göre yürütülür?',
+        [
+          'Uluslararası siber güvenlik standartları ve bağımsız bilişim uzmanlarının raporlarıyla',
+          'Sadece kağıt üzerinde yapılır',
+          'Belediye bilgi işlem birimi denetler',
+          'Denetim yapılmaz',
+          'Sosyal medya anketleriyle',
+        ],
+        0,
+        'SEÇSİS altyapısı sıkı güvenlik ve teknik denetim standartlarına göre işletilir.',
+        '7062 s. Kanun m.14'
+      ),
+      q(17, 6, 'İleri',
+        '7062 sayılı Kanun m.6 ve 298 s. K. uyarınca YSK’nın seçim dönemi dışında yürüttüğü faaliyetler arasında hangisi önceliklidir?',
+        [
+          'Seçmen kütüklerinin sürekli güncel tutulması ve kurumsal hazırlıklar',
+          'Milletvekili duruşmaları yapmak',
+          'Parti kurultaylarını yönetmek',
+          'Belediye binalarını denetlemek',
+          'Kaymakamlık sınavı hazırlamak',
+        ],
+        0,
+        'YSK seçim dönemi dışında da seçmen kütüğü güncelleme ve idari hazırlık çalışmalarına kesintisiz devam eder.',
+        '7062 s. Kanun m.11–13'
+      ),
+      q(17, 7, 'Temel',
+        '7062 sayılı Kanun m.9 uyarınca Genel Sekreterin çalışma usulü ve sorumluluğu kime karşıdır?',
+        [
+          'Cumhurbaşkanına',
+          'Yüksek Seçim Kurulu Başkanlığına ve Kurula',
+          'Adalet Bakanına',
+          'İçişleri Bakanına',
+          'TBMM Başkanına',
+        ],
+        1,
+        'Genel Sekreter, YSK Başkanı ve Kurula karşı sorumludur.',
+        '7062 s. Kanun m.9'
+      ),
+      q(17, 8, 'Orta',
+        '7062 sayılı Kanun m.7 gereğince ilçe seçim kurulunda görev yapacak memur üyeler kimler arasından seçilir?',
+        [
+          'Adliye teşkilatındaki kamu görevlileri arasından',
+          'Belediye işçileri arasından',
+          'Mahalle muhtarlarından',
+          'Polis memurlarından',
+          'Öğretmenler arasından kura ile',
+        ],
+        0,
+        'İlçe seçim kurulu memur üyeleri adliye personeli arasından belirlenir.',
+        '298 s. Kanun m.15; 7062 s. K.'
+      ),
+      q(17, 9, 'İleri',
+        '7062 sayılı Kanun uyarınca YSK’nın çıkardığı genelgelerin hukuki niteliği ve bağlayıcılığı nasıldır?',
+        [
+          'Tavsiye niteliğindedir',
+          'Tüm seçim kurulları ve idari merciler için bağlayıcıdır',
+          'Sadece il seçim kurullarını bağlar',
+          'Mahkemeler genelgelere uymak zorunda değildir',
+          'Partiler genelgeye itiraz edebilir',
+        ],
+        1,
+        'YSK genelgeleri ülke genelinde bağlayıcı idari düzenleyici işlemlerdir.',
+        '7062 s. Kanun m.6–7'
+      ),
+      q(17, 10, 'Temel',
+        '7062 sayılı Kanun m.1 uyarınca YSK’nın temel misyonu nedir?',
+        [
+          'Seçimlerin serbest, adil, dürüst ve güvenli bir şekilde gerçekleştirilmesini sağlamak',
+          'Partilere hazine yardımı dağıtmak',
+          'Milletvekili maaşlarını belirlemek',
+          'Valilikleri denetlemek',
+          'Kanun teklifi hazırlamak',
+        ],
+        0,
+        'YSK’nın misyonu seçimlerin anayasal ilkeler doğrultusunda dürüstçe yönetimidir.',
+        'Anayasa m.79; 7062 s. Kanun m.1'
+      )
+    ]
+  },
+  {
+    id: 'kanun-7062-test-18',
+    testNumber: 18,
+    title: 'Test 18 · YSK Pratik ve Kapsamlı Sentez',
+    articleRange: '7062 s. K. Tamamı',
+    focusSummary: 'Seçim yargısı uygulamaları, tam kanunsuzluk ve örnek olay çözümleri.',
+    durationMinutes: 25,
+    questions: [
+      q(18, 1, 'Temel',
+        '7062 sayılı Kanun m.6 uyarınca YSK kararlarının kesinliği ilkesi hangi anayasal maddede yer alır?',
+        [
+          'Anayasa m.79',
+          'Anayasa m.104',
+          'Anayasa m.88',
+          'Anayasa m.125',
+          'Anayasa m.153',
+        ],
+        0,
+        'Anayasa m.79/2 gereğince YSK kararları kesindir.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(18, 2, 'Orta',
+        'Örnek Olay: Bir ilçe seçim kurulu başkanı hakimin mazereti nedeniyle kurula katılamaması durumunda kurulun toplanma usulü 7062 ve 298 s. K. uyarınca nasıldır?',
+        [
+          'Kurul toplanamaz',
+          'Yedek hakim üye kurula dahil edilerek eksiklik giderilir ve toplantı yapılır',
+          'Kaymakam başkanlık eder',
+          'Seçim ertelenir',
+          'Belediye başkanı oy kullanır',
+        ],
+        1,
+        'Asıl üyenin bulunmadığı hallerde yedek üyeler kurula katılarak eksikliği tamamlar.',
+        '298 s. Kanun m.15; 7062 s. K.'
+      ),
+      q(18, 3, 'İleri',
+        '7062 sayılı Kanun m.6 uyarınca YSK, bir seçim bölgesinde oyların tamamının yeniden sayılmasına karar verebilir mi?',
+        [
+          'Hayır, sandık oyları asla tekrar sayılmaz',
+          'Evet, seçim sonucuna etkili maddi hata, hile veya ciddi usulsüzlük iddiaları karşısında oyların yeniden sayılmasına karar verebilir',
+          'Sadece vali talep ederse sayılır',
+          'Bunu sadece mahkemeler yapar',
+          'Siyasi partiler ortak karar vermelidir',
+        ],
+        1,
+        'YSK, seçimlerin dürüstlüğünü sağlamak için gerektiğinde oyların yeniden sayılmasına karar verme yetkisine haizdir.',
+        '7062 s. Kanun m.6; 298 s. K.'
+      ),
+      q(18, 4, 'Temel',
+        '7062 sayılı Kanun m.3 uyarınca YSK asıl ve yedek üyeleri toplam kaç kişiden oluşur?',
+        [
+          '7 asıl, 4 yedek',
+          '11 asıl, 7 yedek (toplam 18 üye)',
+          '15 asıl, 5 yedek',
+          '5 asıl, 2 yedek',
+          '20 asıl, 10 yedek',
+        ],
+        1,
+        'YSK 11 asıl, 7 yedek üyeden oluşur.',
+        '7062 s. Kanun m.3'
+      ),
+      q(18, 5, 'Orta',
+        '7062 sayılı Kanun m.17 uyarınca YSK’nın denetimi ve hesap verme sorumluluğu çerçevesinde hazırladığı raporlar kime sunulur?',
+        [
+          'TBMM ve Cumhurbaşkanlığına',
+          'Uluslararası Adalet Divanına',
+          'Avrupa Konseyine',
+          'Sadece İçişleri Bakanlığına',
+          'Anayasa Mahkemesine',
+        ],
+        0,
+        'Yıllık raporlar TBMM ve Cumhurbaşkanlığına sunulur.',
+        '7062 s. Kanun m.17'
+      ),
+      q(18, 6, 'İleri',
+        '7062 sayılı Kanun ve ilgili mevzuat uyarınca, sandık kurullarının oluşturulmasında usulsüzlük yapıldığı iddiasıyla yapılan itirazların adli yargıda dava konusu yapılması mümkün müdür?',
+        [
+          'Evet, Asliye Ceza Mahkemesinde dava açılır',
+          'Hayır, seçim işlemlerine ve sandık kurullarına ilişkin uyuşmazlıklar adli veya idari yargıda dava konusu yapılamaz; münhasıran seçim kurulları ve YSK tarafından çözülür',
+          'Sadece Danıştay bakar',
+          'Yargıtay başsavcılığı iptal edebilir',
+          'Kaymakamlık karar verir',
+        ],
+        1,
+        'Seçim yargısı tam bir tekel oluşturur; adli veya idari genel yargı mercileri seçim uyuşmazlıklarına bakamaz.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(18, 7, 'Temel',
+        '7062 sayılı Kanun m.9 uyarınca Genel Sekreterlik bünyesinde yer alan birimlerin çalışma usulleri neyle düzenlenir?',
+        [
+          'Yüksek Seçim Kurulu iç yönetmeliği ve kararlarıyla',
+          'Cumhurbaşkanlığı kararnamesiyle',
+          'Belediye meclis kararıyla',
+          'Valilik genelgesiyle',
+          'Maliye Bakanlığı tebliğiyle',
+        ],
+        0,
+        'YSK iç teşkilat ve çalışma usullerini kendi çıkardığı yönetmelik ve kararlarla düzenler.',
+        '7062 s. Kanun m.9'
+      ),
+      q(18, 8, 'Orta',
+        '7062 sayılı Kanun m.7 gereğince il seçim kurulu başkanlığına seçilme şartı nedir?',
+        [
+          'O ildeki birinci sınıf hakim olmak',
+          'En az 5 yıl avukatlık yapmak',
+          'Valilik yapmış olmak',
+          'Milletvekili olmak',
+          'Üniversitede profesör olmak',
+        ],
+        0,
+        'İl seçim kurulu başkanı o ildeki birinci sınıf hakimler arasından kurayla seçilir.',
+        '298 s. Kanun m.16; 7062 s. K.'
+      ),
+      q(18, 9, 'İleri',
+        '7062 sayılı Kanun ve 298 sayılı Kanun hükümleri birlikte değerlendirildiğinde, bir seçimde seçmen listelerine yapılacak itirazların süresi ve mercii nasıldır?',
+        [
+          'Seçim takviminde belirtilen süreler içinde ilgili ilçe seçim kurulu başkanlığına yapılır',
+          'Sadece seçim bittikten sonra Valiye yapılır',
+          'Anayasa Mahkemesine doğrudan başvurulur',
+          'Süre sınırsızdır',
+          'Muhtarlıkta askı süresince mahalli polise bildirilir',
+        ],
+        0,
+        'Seçmen listelerine askı süreleri içinde ilçe seçim kurulu başkanlığına itiraz edilir.',
+        '298 s. Kanun m.28–35; 7062 s. K.'
+      ),
+      q(18, 10, 'Temel',
+        '7062 sayılı Kanun m.1 uyarınca YSK’nın kurulmasındaki temel anayasal amaç aşağıdakilerden hangisidir?',
+        [
+          'Seçimlerin tarafsız, adil ve dürüst yönetimini güvence altına almak',
+          'Partilerin reklam giderlerini karşılamak',
+          'Bürokratik kadro oluşturmak',
+          'Belediye gelirlerini artırmak',
+          'Yerel seçimleri ertelemek',
+        ],
+        0,
+        'YSK anayasal güvence olarak seçimlerin dürüstlüğünü sağlar.',
+        'Anayasa m.79; 7062 s. Kanun m.1'
+      )
+    ]
+  }
+];

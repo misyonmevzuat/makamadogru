@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('7062', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_7062_P19_20: AnayasaTestPack[] = [
+  {
+    id: 'kanun-7062-test-19',
+    testNumber: 19,
+    title: 'Test 19 · YSK Kapanış ve Derinlemesine Analiz',
+    articleRange: '7062 s. K. m. 1–20',
+    focusSummary: 'Seçim hukuku ilkeleri, YSK yetkileri ve yargısal içtihatlar.',
+    durationMinutes: 25,
+    questions: [
+      q(19, 1, 'Temel',
+        '7062 sayılı Kanun m.6 uyarınca YSK’nın kararlarında oy eşitliği halinde hangi tarafın oyu üstün sayılır?',
+        [
+          'Genel Sekreterin oyu',
+          'Başkanın bulunduğu tarafın oyu',
+          'En genç üyenin oyu',
+          'Kura ile belirlenir',
+          'Karar alınamaz, düşer',
+        ],
+        1,
+        'Kurullarda eşitlik halinde başkanın bulunduğu taraf üstün sayılır.',
+        '7062 s. Kanun m.5–6'
+      ),
+      q(19, 2, 'Orta',
+        '7062 sayılı Kanun m.3 uyarınca YSK yedek üyelerinin asıl üyelerin yerine geçme usulü nasıldır?',
+        [
+          'Kura ile her toplantıda yenilenir',
+          'Asıl üyenin katılamadığı veya üyeliğin boşaldığı hallerde sırasıyla yedek üyeler asıl üyeliğe geçer',
+          'Sadece Cumhurbaşkanı kararıyla geçerler',
+          'Seçimle yeniden belirlenirler',
+          'Yedekler oy kullanamaz',
+        ],
+        1,
+        'Yedek üyeler, asıl üyelerin yokluğunda veya boşalmada sırasıyla asıl üye görevi üstlenirler.',
+        '7062 s. Kanun m.3'
+      ),
+      q(19, 3, 'İleri',
+        '7062 sayılı Kanun m.18 uyarınca YSK bütçesinin hazırlanmasında yetkili organ hangisidir?',
+        [
+          'Yüksek Seçim Kurulu Başkanlığı ve ilgili birimler',
+          'Maliye Bakanlığı Bütçe Genel Müdürlüğü doğrudan hazırlar',
+          'TBMM Plan ve Bütçe Komisyonu',
+          'Sayıştay Başkanlığı',
+          'Danıştay Genel Kurulu',
+        ],
+        0,
+        'YSK bütçesi kendi idari bünyesinde hazırlanarak kanuni usulle sunulur.',
+        '7062 s. Kanun m.8, 18'
+      ),
+      q(19, 4, 'Temel',
+        '7062 sayılı Kanun m.1 uyarınca YSK’nın statüsü hukuk sistemimizde nasıl tanımlanır?',
+        [
+          'Bağımsız bir Anayasal Yüksek Mahkeme / Kuruluş',
+          'İçişleri Bakanlığına bağlı bir genel müdürlük',
+          'Adalet Bakanlığına bağlı daire başkanlığı',
+          'Başbakanlığa bağlı kurul',
+          'Belediyeler birliği',
+        ],
+        0,
+        'Anayasa m.79 ve 7062 m.1 uyarınca YSK anayasal statüye sahip bağımsız bir kuruldur.',
+        'Anayasa m.79; 7062 s. Kanun m.1'
+      ),
+      q(19, 5, 'Orta',
+        '7062 sayılı Kanun m.7 uyarınca il ve ilçe seçim kurullarında görev alan hakimlerin tarafsızlığı ne şekilde teminat altına alınmıştır?',
+        [
+          'Hakimlik teminatı ve Anayasa m.139 güvenceleriyle',
+          'Siyasi partilerin denetimiyle',
+          'Valinin gözetimiyle',
+          'Özel sözleşmeyle',
+          'Polis korumasıyla',
+        ],
+        0,
+        'Seçim kurullarında görev yapan yargıçlar hakimlik teminatına sahiptir.',
+        'Anayasa m.139; 7062 s. Kanun m.7'
+      ),
+      q(19, 6, 'İleri',
+        '7062 sayılı Kanun m.6 uyarınca YSK kararlarının kesinliği ilkesine karşı herhangi bir istisna öngörülmüş müdür?',
+        [
+          'Evet, Yargıtay her kararı bozar',
+          'Hayır, YSK kararları kesindir; hiçbir yargı merciinde iptal davası veya temyiz yolu bulunmaz',
+          'Sadece Cumhurbaşkanı affedebilir',
+          'Avrupa İnsan Hakları Mahkemesi kararı doğrudan iptal eder',
+          'TBMM oylamasıyla bozula bilir',
+        ],
+        1,
+        'Anayasa m.79 ve 7062 m.6 gereğince YSK kararları aleyhine başka mercilere başvurulamaz.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(19, 7, 'Temel',
+        '7062 sayılı Kanun m.10 uyarınca YSK merkez teşkilatında görev yapan memurların özlük işlerinde hangi kanun uygulanır?',
+        [
+          '657 sayılı Devlet Memurları Kanunu',
+          'İş Kanunu',
+          'Askeri Personel Kanunu',
+          'Dernekler Kanunu',
+          'Özel Sözleşme Kanunu',
+        ],
+        0,
+        'YSK memurları 657 sayılı Kanuna tabidir.',
+        '7062 s. Kanun m.10'
+      ),
+      q(19, 8, 'Orta',
+        '7062 sayılı Kanun m.12 uyarınca Yurtdışı Seçmen Kütüğünün yönetimi hangi merkezden koordine edilir?',
+        [
+          'Ankara merkezli YSK ve Seçmen Kütüğü Genel Müdürlüğü',
+          'İstanbul Valiliği',
+          'Edirne Kapıkule Sınır Kapısı',
+          'Fransa Konsolosluğu',
+          'Brüksel Temsilciliği',
+        ],
+        0,
+        'Yurtdışı seçmen kütüğü merkezi olarak Ankara’da YSK bünyesinde tutulur ve yönetilir.',
+        '7062 s. Kanun m.12'
+      ),
+      q(19, 9, 'İleri',
+        '7062 sayılı Kanun ve 298 sayılı Kanun hükümleri uyarınca seçimlerin dürüstlüğü ilkesinin ihlal edildiği iddiasıyla açılacak davalar hakkında ne söylenebilir?',
+        [
+          'Genel adliye mahkemelerinde dava açılabilir',
+          'Adliye veya idari mahkemelerin bu konuda yetkisi yoktur; tüm itiraz ve şikayetler seçim kurulları ve YSK tarafından çözülür',
+          'Sadece Asliye Hukuk Mahkemesi bakar',
+          'Uyuşmazlık Mahkemesi görevlidir',
+          'Danıştay ilk derece mahkemesidir',
+        ],
+        1,
+        'Seçim yargısı alanına giren konularda genel mahkemelerin yargı yetkisi bulunmamaktadır.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(19, 10, 'Temel',
+        '7062 sayılı Kanun m.1 uyarınca bu kanunun yürürlüğe girmesiyle birlikte önceki hangi düzenlemeler ilga edilmiştir veya YSK’nın teşkilat yapısı güncellenmiştir?',
+        [
+          'Önceki dağınık teşkilat kanunları kaldırılarak YSK tek ve güncel bir kanuna kavuşturulmuştur',
+          'Siyasi partiler kanunu ilga edilmiştir',
+          'Anayasa m.79 yürürlükten kalkmıştır',
+          'Seçim kanunları tamamen kaldırılmıştır',
+          'Hiçbir değişiklik olmamıştır',
+        ],
+        0,
+        '7062 sayılı Kanun, YSK’nın teşkilat ve çalışma esaslarını derli toplu ve modern bir hukuki çerçevede birleştirmiştir.',
+        '7062 s. Kanun m.1–20'
+      )
+    ]
+  },
+  {
+    id: 'kanun-7062-test-20',
+    testNumber: 20,
+    title: 'Test 20 · 7062 Sayılı YSK Kanunu Büyük Final Sentezi',
+    articleRange: '7062 s. K. Tamamı (1–20)',
+    focusSummary: 'Kaymakamlık sınavı düzeyinde 7062 sayılı Kanun final provası ve karma vakalar.',
+    durationMinutes: 25,
+    questions: [
+      q(20, 1, 'Temel',
+        '7062 sayılı Kanun m.3 uyarınca Yüksek Seçim Kurulu üyelerinin seçildiği yüksek mahkemeler hangileridir?',
+        [
+          'Yargıtay ve Danıştay',
+          'Anayasa Mahkemesi ve Sayıştay',
+          'Yargıtay ve Anayasa Mahkemesi',
+          'Danıştay ve Askeri Yargıtay',
+          'Yargıtay ve Uyuşmazlık Mahkemesi',
+        ],
+        0,
+        'YSK üyeleri Yargıtay ve Danıştay genel kurullarınca seçilir.',
+        'Anayasa m.79; 7062 s. Kanun m.3'
+      ),
+      q(20, 2, 'Orta',
+        '7062 sayılı Kanun m.6 uyarınca YSK kararlarının kesinliği kuralı karşısında, bu kararların denetlenemez olması hangi temel değere hizmet eder?',
+        [
+          'Seçim sonuçlarının hızla, güvenle ve istikrarla kesinleşmesine',
+          'Bürokratik engellerin artmasına',
+          'Yargının denetim dışı kalmasına',
+          'Siyasi partilerin yetkisinin kısıtlanmasına',
+          'Hükümetin seçimleri yönetmesine',
+        ],
+        0,
+        'Kesinlik ilkesi seçim sürecinin çabuk, güvenli ve kuşkudan uzak tamamlanmasını sağlar.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(20, 3, 'İleri',
+        '7062 sayılı Kanun m.7 uyarınca il ve ilçe seçim kurullarının kararları aleyhine yapılan itirazlarda YSK’nın vereceği kararların hukuki niteliği nedir?',
+        [
+          'Tavsiye niteliğinde görüş',
+          'Kesin, nihai ve tüm merciler için bağlayıcı karar',
+          'Yeniden incelenmek üzere alt kurula iade',
+          'Danıştay onayına sunulan taslak karar',
+          'Siyasi parti onayına tabi karar',
+        ],
+        1,
+        'YSK kararları kesin ve nihai olup doğrudan uygulanır.',
+        'Anayasa m.79; 7062 s. Kanun m.6–7'
+      ),
+      q(20, 4, 'Temel',
+        '7062 sayılı Kanun m.4 uyarınca YSK Başkanının seçimi nasıl yapılır?',
+        [
+          'Asıl üyeler aralarından gizli oyla seçer',
+          'Cumhurbaşkanı doğrudan atar',
+          'Adalet Bakanı görevlendirir',
+          'TBMM Genel Kurulu seçer',
+          'En kıdemli üye otomatik olur',
+        ],
+        0,
+        'YSK başkanı asıl üyeler arasından gizli oyla seçilir.',
+        '7062 s. Kanun m.4'
+      ),
+      q(20, 5, 'Orta',
+        '7062 sayılı Kanun m.8 uyarınca YSK’nın bütçe hazırlama ve uygulama yetkisi ne tür bir özerklik sağlar?',
+        [
+          'İdari ve mali özerklik',
+          'Sınırsız harcama yetkisi (denetimsiz)',
+          'Hazine müsteşarlığına bağlılık',
+          'Belediyelerden bütçe alma yetkisi',
+          'Vergi toplama yetkisi',
+        ],
+        0,
+        'YSK genel bütçe içinde idari ve mali özerkliğe sahiptir ve bütçesi Sayıştay denetimine tabidir.',
+        '7062 s. Kanun m.8'
+      ),
+      q(20, 6, 'İleri',
+        '7062 sayılı Kanun ve ilgili seçim mevzuatı göz önüne alındığında, bir kaymakamın seçim döneminde ilçe seçim kurulu başkanı veya üyesi olamayacağı kuralı neden getirilmiştir?',
+        [
+          'İlçe seçim kurulu başkanlığının mülki idare amirine değil, bağımsız bir 1. sınıf hakime (yargı organına) verilmesi suretiyle seçimlerin tam tarafsızlıkla yürütülmesi amacıyla',
+          'Kaymakamların çok meşgul olması nedeniyle',
+          'Belediye başkanlarının talebiyle',
+          'Polis güçlerinin yetersiz kalmasıyla',
+          'Maliye bütçesini korumak için',
+        ],
+        0,
+        'Seçimlerin yürütülmesi tamamen yargı organlarına (hakimlere) bırakılmıştır; mülki amirler (kaymakam/vali) seçim kurulu başkanı olamaz.',
+        'Anayasa m.79; 7062 s. Kanun m.7'
+      ),
+      q(20, 7, 'Temel',
+        '7062 sayılı Kanun m.9 uyarınca YSK Genel Sekreteri hangi kurulun kararlarını ve yazı işlerini koordine eder?',
+        [
+          'Yüksek Seçim Kurulu (YSK) Genel Kurulu ve Başkanlığı',
+          'Sayıştay Temyiz Kurulu',
+          'Danıştay İdari Dava Daireleri',
+          'Yargıtay Cumhuriyet Başsavcılığı',
+          'Anayasa Mahkemesi Genel Kurulu',
+        ],
+        0,
+        'Genel Sekreter YSK Genel Kurulu ve Başkanlığının idari işlerini yürütür.',
+        '7062 s. Kanun m.9'
+      ),
+      q(20, 8, 'Orta',
+        '7062 sayılı Kanun m.14 uyarınca SEÇSİS bilişim altyapısının yönetimi ve işletilmesi hangi birim tarafından sağlanır?',
+        [
+          'Bilgi İşlem Dairesi Başkanlığı',
+          'Ulaştırma ve Altyapı Bakanlığı',
+          'TÜBİTAK Bilişim Enstitüsü',
+          'Özel bir telekomünikasyon şirketi',
+          'Emniyet Genel Müdürlüğü Siber Suçlar',
+        ],
+        0,
+        'SEÇSİS altyapısı YSK Bilgi İşlem Dairesi Başkanlığınca yönetilir.',
+        '7062 s. Kanun m.14'
+      ),
+      q(20, 9, 'İleri',
+        '7062 sayılı Kanun m.6 uyarınca YSK kararlarına karşı "hakim kararına itiraz" veya "olağanüstü kanun yolları" (Yargıtay başsavcılığı itirazı vb.) işletilebilir mi?',
+        [
+          'Hayır, YSK kararları aleyhine hiçbir adli, idari veya olağanüstü kanun yoluna (kanun yararına bozma dahil) başvurulamaz',
+          'Evet, Yargıtay başsavcılığı her zaman kararı bozabilir',
+          'Danıştay başsavcısı itiraz edebilir',
+          'Anayasa Mahkemesi olağanüstü kanun yoluyla inceler',
+          'Adalet Bakanı talep edebilir',
+        ],
+        0,
+        'YSK kararlarının kesinliği mutlak olup hiçbir kanun yolu veya başvuru merciine tabi değildir.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(20, 10, 'Temel',
+        '7062 sayılı Kanun m.1–20 hükümleri bir bütün olarak değerlendirildiğinde, bu kanunun Türk demokrasi tarihindeki ve seçim hukukundaki temel işlevi nedir?',
+        [
+          'Yüksek Seçim Kurulunun kurumsal yapısını, görevlerini, idari ve mali özerkliğini güvence altına alarak seçimlerin güvenliğini ve dürüstlüğünü sağlamak',
+          'Seçim masraflarını azaltmak',
+          'Parti sayısını sınırlamak',
+          'Kaymakamların yetkilerini artırmak',
+          'Belediye seçimlerini kaldırmak',
+        ],
+        0,
+        '7062 sayılı Kanun YSK’nın kurumsal teminatı ve seçim hukukunun temel dayanağıdır.',
+        '7062 s. Kanun m.1–20'
+      )
+    ]
+  }
+];

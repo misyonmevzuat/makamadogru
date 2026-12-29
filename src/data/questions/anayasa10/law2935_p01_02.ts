@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2935', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2935_P01_02: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2935-test-01',
+    testNumber: 1,
+    title: 'Test 01 · Olağanüstü Hal İlan Sebepleri ve Yetkili Makam',
+    articleRange: 'Anayasa m. 119 & 2935 s. K. m. 1–4',
+    focusSummary: 'OHAL ilan etme yetkisi (Cumhurbaşkanı), ilan sebepleri (tabii afet, şiddet olayları, ağır ekonomik bunalım) ve 6 ay süre sınırı.',
+    durationMinutes: 25,
+    questions: [
+      q(1, 1, 'Temel',
+        '2935 sayılı Olağanüstü Hal Kanunu ve Anayasa m.119 uyarınca olağanüstü hal ilan etme yetkisi hangi makama aittir?',
+        [
+          'Türkiye Büyük Millet Meclisine',
+          'Cumhurbaşkanına',
+          'Milli Güvenlik Kuruluna',
+          'İçişleri Bakanına',
+          'Genelkurmay Başkanlığına',
+        ],
+        1,
+        '2017 Anayasa değişikliği sonrasında Anayasa m.119 ve 2935 sayılı Kanun uyarınca yurtta olağanüstü hal ilan etme yetkisi Cumhurbaşkanına aittir.',
+        'Anayasa m.119; 2935 s. Kanun m.1–3'
+      ),
+      q(1, 2, 'Orta',
+        '2935 sayılı Kanun m.2 ve Anayasa m.119 çerçevesinde aşağıdakilerden hangisi olağanüstü hal ilan sebeplerinden biri değildir?',
+        [
+          'Savaş, seferberlik veya savaşı gerektirecek durumlar',
+          'Ayaklanma, vatan veya Cumhuriyete karşı kuvvetli ve eylemli kalkışma',
+          'Ülkenin genel ekonomik kalkınma hızının yıllık hedefin altında kalması',
+          'Kamu düzeninin ciddi şekilde bozulması ve yaygın şiddet hareketleri',
+          'Tabii afet, tehlikeli salgın hastalık veya ağır ekonomik bunalım',
+        ],
+        2,
+        'Ekonomik kalkınma hızının hedefin altında kalması OHAL sebebi değildir; ancak ağır ekonomik bunalım bir OHAL sebebidir.',
+        'Anayasa m.119; 2935 s. Kanun m.2'
+      ),
+      q(1, 3, 'Temel',
+        '2935 sayılı Kanun m.3 uyarınca Cumhurbaşkanı tarafından ilan edilen olağanüstü hal süresi en çok ne kadar olabilir?',
+        [
+          '1 ay',
+          '6 ayı geçmemek üzere',
+          '1 yıl',
+          '3 yıl',
+          'Sınırsız',
+        ],
+        1,
+        'Anayasa m.119 ve 2935 m.3 gereğince OHAL en çok altı (6) ayı geçmemek üzere ilan edilebilir.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(1, 4, 'İleri',
+        '2935 sayılı Kanun m.3 ve Anayasa m.119 uyarınca Cumhurbaşkanının ilan ettiği OHAL kararı aynı gün nerede yayımlanır ve nereye sunulur?',
+        [
+          'Resmi Gazete’de yayımlanır ve derhal TBMM’nin onayına sunulur',
+          'Sadece İçişleri Bakanlığına bildirilir',
+          'Avrupa Konseyine bildirilir',
+          'Danıştay onayından geçer',
+          'Yargıtay genel kuruluna sunulur',
+        ],
+        0,
+        'OHAL ilan kararı aynı gün Resmi Gazete’de yayımlanır ve aynı gün TBMM onayına sunulur.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(1, 5, 'Orta',
+        '2935 sayılı Kanun m.4 uyarınca TBMM, Cumhurbaşkanının ilan ettiği OHAL süresini ne yapabilir?',
+        [
+          'Süreyi değiştiremez, sadece onaylar veya reddeder',
+          'Süreyi kısaltabilir, uzatabilir (her seferinde 4 ayı geçmemek üzere) veya kaldırabilir',
+          'Yalnızca 1 yıl uzatabilir',
+          'Süreyi tamamen iptal eder ve yenisini seçer',
+          'Mahkemeye havale eder',
+        ],
+        1,
+        'TBMM OHAL süresini kısaltabilir, her defasında 4 ayı geçmemek üzere uzatabilir veya OHAL’i kaldırabilir.',
+        'Anayasa m.119; 2935 s. Kanun m.4'
+      ),
+      q(1, 6, 'Temel',
+        '2935 sayılı Kanun m.3 uyarınca Milli Güvenlik Kurulunun (MGK) OHAL ilanındaki hukuki rolü nedir?',
+        [
+          'MGK kararı olmadan OHAL ilan edilemez',
+          'MGK sadece tavsiye niteliğinde görüş bildirir, karar yetkisi Cumhurbaşkanına aittir',
+          'MGK doğrudan OHAL ilan eder',
+          'MGK onayı zorunludur',
+          'MGK’nın OHAL ile hiçbir ilgisi yoktur',
+        ],
+        1,
+        '2017 değişiklikleriyle MGK görüşü alma zorunluluğu kaldırılmış olup Cumhurbaşkanı doğrudan OHAL ilan edebilir (MGK tavsiye görüşü verebilir).',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(1, 7, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.119 gereğince savaş hallerinde TBMM’nin OHAL süresini uzatması durumunda 4 aylık süre sınırı uygulanır mı?',
+        [
+          'Evet, savaş halinde de en çok 4 ay uzatılabilir',
+          'Hayır, savaş hallerinde 4 aylık uzatım süresi sınırı aranmaz',
+          'Savaş halinde OHAL ilan edilemez',
+          'Sadece 10 yıllık uzatma yapılır',
+          'Savaş halinde yetki Genelkurmay başkanına geçer',
+        ],
+        1,
+        'Anayasa m.119 ve 2935 m.4 uyarınca savaş hallerinde 4 ay uzatma sınırı aranmaz, TBMM dilediği kadar uzatabilir.',
+        'Anayasa m.119; 2935 s. Kanun m.4'
+      ),
+      q(1, 8, 'Orta',
+        '2935 sayılı Kanun m.1 uyarınca çıkarılan bu kanunun temel amacı nedir?',
+        [
+          'Vatandaşların seyahat özgürlüğünü tamamen kaldırmak',
+          'Olağanüstü hallerde devletin ve toplumun güvenliğini korumak, hak ve hürriyetlerin rejimini düzenlemek',
+          'Askeri darbeleri meşrulaştırmak',
+          'Belediyeleri kapatmak',
+          'Vergileri iki katına çıkarmak',
+        ],
+        1,
+        '2935 sayılı Kanun OHAL dönemlerindeki idari tedbirleri ve hak rejimini düzenler.',
+        '2935 s. Kanun m.1'
+      ),
+      q(1, 9, 'Temel',
+        '2935 sayılı Kanun uyarınca yurdun tamamında veya belirli bir bölgesinde ilan edilen OHAL’in coğrafi kapsamı ne olabilir?',
+        [
+          'Sadece başkentte ilan edilebilir',
+          'Yurdun tamamında veya bir veya birden fazla bölgesinde ilan edilebilir',
+          'Sadece sınır illerinde olabilir',
+          'Sadece büyükşehirlerde olabilir',
+          'İlçelerde ilan edilemez',
+        ],
+        1,
+        'OHAL yurdun tamamında veya belirli bölgelerinde ilan edilebilir.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(1, 10, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.15 uyarınca OHAL döneminde çıkarılan Cumhurbaşkanlığı Kararnameleriyle "çekirdek haklar" (maddi ve manevi varlığın bütünlüğü, suç ve cezaların geriye yürümezliği, masumiyet karinesi, din ve vicdan hürriyeti) ihlal edilebilir mi?',
+        [
+          'Evet, OHAL’de tüm haklar askıya alınabilir',
+          'Kesinlikle ihlal edilemez; çekirdek haklara dokunulamaz (savaş hali hariç, o da savaş hukukuna tabidir)',
+          'Sadece yabancıların çekirdek hakları ihlal edilir',
+          'Meclis onaylarsa ihlal edilebilir',
+          'Anayasa Mahkemesi izin verirse ihlal edilir',
+        ],
+        1,
+        'Anayasa m.15 uyarınca savaş kuralı hariç OHAL’de dahi çekirdek haklara (dokunulmaz haklar) dokunulamaz.',
+        'Anayasa m.15; 2935 s. Kanun'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2935-test-02',
+    testNumber: 2,
+    title: 'Test 02 · OHAL Tedbirleri ve Yükümlülükler (Tabii Afet ve Salgın)',
+    articleRange: '2935 s. K. m. 5–8',
+    focusSummary: 'Para, mal ve çalışma yükümlülüğü; tabii afet ve tehlikeli salgın hastalıklarda uygulanacak tedbirler.',
+    durationMinutes: 25,
+    questions: [
+      q(2, 1, 'Temel',
+        '2935 sayılı Kanun m.6 uyarınca tabii afet ve tehlikeli salgın hastalık hallerinde getirilebilecek yükümlülükler arasında hangisi yer alır?',
+        [
+          'Milletvekili maaşlarının artırılması',
+          'Para, mal ve çalışma yükümlülüğü',
+          'Yurtdışına çıkışın tamamen yasaklanması ve vatandaşlıktan çıkarma',
+          'Tüm fabrikaların özelleştirilmesi',
+          'Siyasi partilerin kapatılması',
+        ],
+        1,
+        '2935 m.6 gereğince tabii afet ve salgın hallerinde vatandaşlara para, mal ve çalışma yükümlülüğü getirilebilir.',
+        '2935 s. Kanun m.6'
+      ),
+      q(2, 2, 'Orta',
+        '2935 sayılı Kanun m.7 uyarınca "çalışma yükümlülüğü" hangi yaş aralığındaki vatandaşlar için öngörülebilir?',
+        [
+          '15–65 yaş arası',
+          '18–60 yaş arası bütün vatandaşlar',
+          '20–50 yaş arası erkekler',
+          'Sadece memurlar',
+          'Emekliler',
+        ],
+        1,
+        '2935 m.7 uyarınca çalışma yükümlülüğü 18–60 yaş arasındaki vatandaşları kapsar.',
+        '2935 s. Kanun m.7'
+      ),
+      q(2, 3, 'İleri',
+        '2935 sayılı Kanun m.7 ve m.8 uyarınca çalışma yükümlülüğü getirilen kişilere karşılık bir ücret ödenir mi ve bu yükümlülüğün kapsamı nedir?',
+        [
+          'Ücret ödenmez, zorunlu amme hizmetidir',
+          'Yapılan işin niteliğine göre adil bir ücret ödenir; hastalar, gebeler ve küçük çocuklu anneler bu yükümlülükten muaftır',
+          'Sadece asgari ücretin yarısı ödenir',
+          'Ücretler belediyeler tarafından karşılanır',
+          'Çalışma yükümlülüğü sadece askeri personeli kapsar',
+        ],
+        1,
+        'Çalışma yükümlülüğü karşılığında ücret ödenir; sağlık durumu elverişli olmayanlar ve özel mazeretliler muaftır.',
+        '2935 s. Kanun m.7–8'
+      ),
+      q(2, 4, 'Temel',
+        '2935 sayılı Kanun m.6 uyarınca tabii afet durumlarında vatandaşların mallarına el konulması (mal yükümlülüğü) halinde tazminat ödenir mi?',
+        [
+          'Hayır, devlet el koyduğu malların parasını ödemez',
+          'Evet, el konulan malların bedeli ödenir veya iş bitiminde iade edilerek zararları tazmin edilir',
+          'Sadece yabancıların malları tazmin edilir',
+          'Tazminat ödemesi 10 yıl sonra yapılır',
+          'Mallar bağışlanmış sayılır',
+        ],
+        1,
+        'Mal yükümlülüğü çerçevesinde el konulan taşınır/taşınmaz malların bedeli ödenir veya iade edilerek tazmin edilir.',
+        '2935 s. Kanun m.6'
+      ),
+      q(2, 5, 'Orta',
+        '2935 sayılı Kanun m.6 kapsamında para yükümlülüğü hangi amaçla ve kimlere getirilebilir?',
+        [
+          'Vatandaşların banka hesaplarına el koymak için',
+          'Tabii afet ve salgınlarda kurtarma ve yardım faaliyetlerini finanse etmek amacıyla mal varlığı oranına göre maddi katkı yükümlülüğü',
+          'Siyasi partilere bağış toplamak için',
+          'Yurtdışı seyahat harcı almak için',
+          'Milletvekili seçim masrafları için',
+        ],
+        1,
+        'Para yükümlülüğü afet ve kriz durumlarında yardım ve kurtarma maliyetlerini karşılamak üzere getirilir.',
+        '2935 s. Kanun m.6'
+      ),
+      q(2, 6, 'İleri',
+        '2935 sayılı Kanun uyarınca tabii afet bölgesinde çalışma yükümlülüğüne mazeretsiz olarak uymayan kişiler hakkında hangi yaptırım uygulanır?',
+        [
+          'Hiçbir yaptırımı yoktur',
+          'Kanundaki ceza hükümleri uyarınca hapis veya adli para cezası uygulanır',
+          'Doğrudan vatandaşlıktan çıkarılırlar',
+          'Sınırdışı edilirler',
+          'Milletvekilliği düşer',
+        ],
+        1,
+        'OHAL kanunundaki yükümlülüklere aykırılık suç teşkil eder ve cezai yaptırıma tabidir.',
+        '2935 s. Kanun m.25–27'
+      ),
+      q(2, 7, 'Temel',
+        '2935 sayılı Kanun m.5 uyarınca tabii afet durumlarında valilikler hangi yetkilerle donatılmıştır?',
+        [
+          'İl sınırlarını başka bir ile bağlama',
+          'Kurtarma, yardım ve iaşe (beslenme) faaliyetlerini koordine etme ve gerekli araç-gereçe el koyma',
+          'Yerel mahkemeleri kapatma',
+          'Vergi oranlarını iki katına çıkarma',
+          'Belediye başkanını ihraç etme',
+        ],
+        1,
+        'Valiler tabii afet durumlarında acil yardım, kurtarma ve lojistik koordinasyon yetkisine sahiptir.',
+        '2935 s. Kanun m.5'
+      ),
+      q(2, 8, 'Orta',
+        '2935 sayılı Kanun m.6 uyarınca mal yükümlülüğü kapsamında el konulan araç ve makinelerin yakıt ve bakım masrafları kime aittir?',
+        [
+          'Aracın sahibine',
+          'İlgili kamu idaresine (devlete)',
+          'Şoföre',
+          'Belediyeye',
+          'Muhtarlığa',
+        ],
+        1,
+        'Mal yükümlülüğü çerçevesinde hizmete alınan araçların yakıt, bakım ve amortisman giderleri idare tarafından karşılanır.',
+        '2935 s. Kanun m.6'
+      ),
+      q(2, 9, 'Temel',
+        '2935 sayılı Kanun m.7 uyarınca çalışma yükümlülüğünün süresi OHAL süresini aşabilir mi?',
+        [
+          'Evet, ömür boyu sürebilir',
+          'Hayır, çalışma yükümlülüğü olağanüstü hal süresini ve acil ihtiyacı aşamaz',
+          'Sadece 5 yıl sürer',
+          'Bakanlar kurulu kararıyla sınırsız uzatılır',
+          'Kişinin isteğine bağlıdır',
+        ],
+        1,
+        'Çalışma yükümlülüğü OHAL’in süresi ve acil durumun gerektirdiği zamanla sınırlıdır.',
+        '2935 s. Kanun m.7'
+      ),
+      q(2, 10, 'İleri',
+        '2935 sayılı Kanun m.6–8 hükümleri uyarınca getirilen yükümlülüklerin uygulanmasında insan haklarına ve uluslararası sözleşmelere uyulması zorunluluğu nasıldır?',
+        [
+          'Uluslararası sözleşmeler OHAL’de tamamen geçersizdir',
+          'Türkiye’nin taraf olduğu milletlerarası antlaşmalardan doğan yükümlülükler saklı kalmak kaydıyla Anayasa m.15 sınırları içinde uygulanır',
+          'Sadece iç hukuk kuralları geçerlidir',
+          'Avrupa Birliği yasaları doğrudan uygulanır',
+          'Kurallar tamamen valinin takdirindedir',
+        ],
+        1,
+        'Uygulamalarda Anayasa m.15 ve Türkiye’nin taraf olduğu uluslararası insan hakları sözleşmelerindeki çekirdek hak güvenceleri gözetilir.',
+        'Anayasa m.15; 2935 s. Kanun'
+      )
+    ]
+  }
+];

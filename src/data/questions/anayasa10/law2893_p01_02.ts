@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2893', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2893_P01_02: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2893-test-01',
+    testNumber: 1,
+    title: 'Test 01 · Türk Bayrağının Şekli, Ölçüleri ve Nitelikleri',
+    articleRange: '2893 s. K. m. 1–2 & Tüzük',
+    focusSummary: 'Beyaz ay yıldızlı al bayrak, en/boy oranı (1:1,5 veya 2:3), uçkurluk ölçüleri ve genel nitelikleri.',
+    durationMinutes: 25,
+    questions: [
+      q(1, 1, 'Temel',
+        '2893 sayılı Türk Bayrağı Kanunu m.2 uyarınca Türk Bayrağının şekli ve rengi nasıldır?',
+        [
+          'Kırmızı zemin üzerine beyaz ay ve yıldız',
+          'Beyaz zemin üzerine kırmızı ay ve yıldız',
+          'Mavi zemin üzerine altın sarısı ay ve yıldız',
+          'Yeşil zemin üzerine beyaz ay',
+          'Siyah zemin üzerine kırmızı ay',
+        ],
+        0,
+        '2893 m.2 gereğince Türk Bayrağı, al (kırmızı) renkli ay ve beyaz ay yıldızdan oluşur.',
+        '2893 s. Kanun m.2'
+      ),
+      q(1, 2, 'Orta',
+        '2893 sayılı Kanun ve ilgili Türk Bayrağı Tüzüğü uyarınca Türk Bayrağının en ve boy oranları (ölçüleri) standart olarak nedir?',
+        [
+          '1 : 1,5 (veya 2:3 oranı)',
+          '1 : 2 oranında tam kare',
+          '3 : 5 oranı',
+          '4 : 4 oranında kare',
+          'Ölçü şartı yoktur',
+        ],
+        0,
+        'Türk Bayrağının eninin boyuna oranı standart olarak 1 : 1,5 (veya 2:3) olarak kanun ve tüzükte belirlenmiştir.',
+        '2893 s. Kanun m.2; Türk Bayrağı Tüzüğü'
+      ),
+      q(1, 3, 'İleri',
+        '2893 sayılı Kanun ve Tüzük hükümleri uyarınca bayrağın uçkurluk genişliği (bayrağın direğe bağlanan beyaz şerit kısmı) bayrağın enine göre hangi orandadır?',
+        [
+          'Enin otuzda biri (1/30 oranında)',
+          'Enin yarısı kadar',
+          'Boyun onda biri',
+          'Sabit 10 cm',
+          'Ölçü aranmaz',
+        ],
+        0,
+        'Tüzük cetvellerine göre uçkurluk genişliği enin 1/30’u olarak hesaplanır.',
+        '2893 s. Kanun m.2; Tüzük'
+      ),
+      q(1, 4, 'Temel',
+        '2893 sayılı Kanun m.1 uyarınca Türk Bayrağı Kanununun temel amacı nedir?',
+        [
+          'Türk Bayrağının şeklini, özelliklerini, çekilmesini, indirilmesini, örtülmesini ve korunmasını düzenlemek',
+          'Bayrak imalatçılarını vergilendirmek',
+          'Okullarda bayrak törenlerini kaldırmak',
+          'Askeri birliklerin renklerini değiştirmek',
+          'Ticari markalarda bayrak kullanımını teşvik etmek',
+        ],
+        0,
+        'Kanunun amacı Bayrağın saygınlığını korumak ve kullanım usullerini düzenlemektir.',
+        '2893 s. Kanun m.1'
+      ),
+      q(1, 5, 'Orta',
+        '2893 sayılı Kanun m.2 uyarınca Bayrağın üzerindeki ay ve yıldızın konumlandırılması ve oranları nasıl tespit edilir?',
+        [
+          'Kanuna ekli cetveldeki çizim ve oranlara göre hassas olarak yapılır',
+          'Her üretici dilediği gibi çizebilir',
+          'Sadece göz kararıyla yapılır',
+          'Belediye başkanı belirler',
+          'Boyutlar tamamen serbesttir',
+        ],
+        0,
+        'Ay ve yıldızın ölçüleri, merkezleri ve daire çapları kanun ekindeki cetvelde kesin olarak gösterilmiştir.',
+        '2893 s. Kanun m.2'
+      ),
+      q(1, 6, 'İleri',
+        '2893 sayılı Kanun ve Tüzük uyarınca bayrak yapımında kullanılan kumaşın niteliği ve renk tonu hangi standartlara uygun olmalıdır?',
+        [
+          'Türk Standardları Enstitüsü (TSE) tarafından belirlenen standartlara ve al bayrak kırmızı tonuna',
+          'İthal ipek kumaş standartlarına',
+          'Her türlü pamuklu kumaş yeterlidir',
+          'Sadece plastik malzemelerden yapılır',
+          'Standart aranmaz',
+        ],
+        0,
+        'Bayrak kumaşları ve kırmızı renk tonu TSE standartlarına uygun olmak zorundadır.',
+        '2893 s. Kanun m.2; TSE'
+      ),
+      q(1, 7, 'Temel',
+        '2893 sayılı Kanun m.2 uyarınca Türk Bayrağının renginin tonu (al renk) kim tarafından onaylanan renk skalasına dayanır?',
+        [
+          'Türk Standardları Enstitüsü (TSE) renk kodu standartlarına',
+          'Uluslararası futbol federasyonuna',
+          'Avrupa Birliği standartlarına',
+          'Turizm Bakanlığı onayına',
+          'Valilik kararına',
+        ],
+        0,
+        'Al bayrağın renk tonu TSE tarafından standartlaştırılmıştır.',
+        '2893 s. Kanun m.2'
+      ),
+      q(1, 8, 'Orta',
+        '2893 sayılı Kanun m.1–2 kapsamında Türk Bayrağı milletimizin neyi ifade eder?',
+        [
+          'Türkiye Devletinin egemenlik alametini ve ulusal varlığının simgesini',
+          'Sadece turistik bir amblemi',
+          'Belediye logosunu',
+          'Ticari bir markayı',
+          'Spor kulübü flamasını',
+        ],
+        0,
+        'Türk Bayrağı devletin egemenlik alameti ve milletin ortak onur simgesidir.',
+        '2893 s. Kanun m.1'
+      ),
+      q(1, 9, 'Temel',
+        '2893 sayılı Kanun m.2 uyarınca bayrağın üzerindeki ayın hilal ağzı hangi yöne bakar?',
+        [
+          'Uçkurluk tarafına (direk yönüne) bakar',
+          'Sağ tarafa bakar',
+          'Yukarı bakar',
+          'Aşağı bakar',
+          'Yönü belirsizdir',
+        ],
+        0,
+        'Türk Bayrağındaki ayın hilal ağzı uçkurluk tarafına (direğe) bakar.',
+        '2893 s. Kanun m.2; Tüzük'
+      ),
+      q(1, 10, 'İleri',
+        '2893 sayılı Kanun ve Tüzük hükümlerine göre bayrak ölçülerinde sapma toleransı ne kadardır?',
+        [
+          'TSE standartlarında belirtilen küçük teknik toleranslar dışında oranlar kesin kurallara bağlıdır',
+          'İstendiği kadar büyük yapılabilir',
+          'Ölçü sapması serbesttir',
+          'Sadece kare olabilir',
+          'Tolerans yoktur',
+        ],
+        0,
+        'Ölçüler ve oranlar TSE standartlarındaki teknik toleranslar içinde kalmak zorundadır.',
+        '2893 s. Kanun m.2'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2893-test-02',
+    testNumber: 2,
+    title: 'Test 02 · Türk Bayrağının Çekilmesi, İndirilmesi ve Gece Aydınlatılması',
+    articleRange: '2893 s. K. m. 3–4',
+    focusSummary: 'Kamu kurumlarında bayrak çekme/indirme saatleri, sürekli çekili kalacak yerler ve gece aydınlatma zorunluluğu.',
+    durationMinutes: 25,
+    questions: [
+      q(2, 1, 'Temel',
+        '2893 sayılı Kanun m.3 uyarınca kamu kurum ve kuruluşlarında bayrak çekme ve indirme zamanı nasıldır?',
+        [
+          'Güneş doğuşunda çekilir, batışında indirilir',
+          'Sadece pazartesi günleri çekilir',
+          '24 saat kesintisiz direkte kalır',
+          'Hava kararınca çekilir, sabah indirilir',
+          'Sadece yaz aylarında çekilir',
+        ],
+        0,
+        '2893 m.3 gereğince kamu binalarında bayrak günesin doğuşunda çekilir, batışında indirilir.',
+        '2893 s. Kanun m.3'
+      ),
+      q(2, 2, 'Orta',
+        '2893 sayılı Kanun m.3 uyarınca gece de direkte kalmaya devam edecek olan bayraklar için hangi zorunluluk getirilmiştir?',
+        [
+          'Gece süresince bayrağın iyice aydınlatılması zorunludur',
+          'Gece lambası şart değildir',
+          'Sadece kış gecelerinde aydınlatılır',
+          'Gece bayrak direğe sarılır',
+          'Gece bayrak ters çevrilir',
+        ],
+        0,
+        '2893 m.3 uyarınca gece boyunca gönderde kalacak bayrakların uygun şekilde aydınlatılması şarttır.',
+        '2893 s. Kanun m.3'
+      ),
+      q(2, 3, 'İleri',
+        '2893 sayılı Kanun m.3 ve Tüzük uyarınca Türkiye Büyük Millet Meclisi, Cumhurbaşkanlığı, Anıtkabir ve hudut karakollarında bayrak çekme kuralı nasıldır?',
+        [
+          'Bu kurumlarda bayrak gece gündüz 24 saat sürekli olarak gönderde çekili kalır',
+          'Sadece resmi tatillerde çekilir',
+          'Hava kararınca indirilir',
+          'Sadece yazın çekilir',
+          'Vali izin verirse gece indirilir',
+        ],
+        0,
+        'Cumhurbaşkanlığı, TBMM, Anıtkabir ve sınır karakollarında bayrak hiç indirilmeden 24 saat çekili kalır.',
+        '2893 s. Kanun m.3; Tüzük'
+      ),
+      q(2, 4, 'Temel',
+        '2893 sayılı Kanun m.3 uyarınca bayrağın çekilmesi ve indirilmesi sırasında gösterilmesi gereken saygı duruşu nasıldır?',
+        [
+          'Törenle ve selam durularak saygı gösterilir',
+          'Koşarak çekilir ve indirilir',
+          'Müziksiz ve sessizce atılır',
+          'Saygı duruşu zorunlu değildir',
+          'Sadece çocuklar selamlar',
+        ],
+        0,
+        'Bayrağın çekiliş ve indiriliş merasimlerinde saygı duruşunda bulunulur ve selamlanır.',
+        '2893 s. Kanun m.3'
+      ),
+      q(2, 5, 'Orta',
+        '2893 sayılı Kanun m.3 uyarınca bayrağın direğe çekilirken veya indirilirken yere değdirilmesi durumunda ne yapılır?',
+        [
+          'Yere değdirilmesi kesinlikle yasaktır; özenle tutulur',
+          'Yere değmesinde sakınca yoktur',
+          'Yere değince yıkanıp tekrar çekilir',
+          'Toprağa gömülür',
+          'YAKILIR',
+        ],
+        0,
+        'Bayrağın yere değdirilmesi saygısızlık ve kanuna aykırıdır; özenle muhafaza edilir.',
+        '2893 s. Kanun m.3; Tüzük'
+      ),
+      q(2, 6, 'İleri',
+        '2893 sayılı Kanun m.3 uyarınca resmi kurumlarda bayrak direklerinin özellikleri ve yerleşimi nasıl standartlaştırılmıştır?',
+        [
+          'Binaların en şeref yerine ve binanın yüksekliğine uygun sağlam direklere dikilir',
+          'Bahçenin en arka köşesine dikilir',
+          'İsteyen dilediği yere bayrak direği diker',
+          'Sadece ahşap direk kullanılır',
+          'Direk yüksekliği en çok 1 metredir',
+        ],
+        0,
+        'Bayrak direkleri binanın en şeref yerinde ve uygun yükseklikte tesis edilir.',
+        '2893 s. Kanun m.3; Tüzük'
+      ),
+      q(2, 7, 'Temel',
+        '2893 sayılı Kanun m.3 uyarınca okullarda bayrak törenleri ne zaman yapılır?',
+        [
+          'Derslerin başlangıcında ve sonunda (hafta başında ve sonunda) törenle çekilir ve indirilir',
+          'Yılda sadece 1 kez',
+          'Sadece yaz tatilinde',
+          'Öğrenciler dilerse yapar',
+          'Tören zorunlu değildir',
+        ],
+        0,
+        'Okullarda eğitim-öğretim haftasının başında ve sonunda bayrak törenleri düzenlenir.',
+        '2893 s. Kanun m.3; MEB Yönetmeliği'
+      ),
+      q(2, 8, 'Orta',
+        '2893 sayılı Kanun m.3 gereğince gece aydınlatılması yapılmayan bir kamu kurumunda bayrağın gece gönderde bırakılması hukuka uygun mudur?',
+        [
+          'Hayır, aydınlatma imkanı yoksa gece gönderde bırakılamaz, gün batımında indirilir',
+          'Evet, aydınlatma şart değildir',
+          'Hava karanlık olsa da sabaha kadar kalır',
+          'Bekçi el feneriyle aydınlatırsa yeterlidir',
+          'Ceza verilmez',
+        ],
+        0,
+        'Aydınlatma olmayan yerlerde gece bayrak direkte bırakılamaz, batışta indirilir.',
+        '2893 s. Kanun m.3'
+      ),
+      q(2, 9, 'Temel',
+        '2893 sayılı Kanun m.3 uyarınca bayrağın hava koşulları (fırtına, şiddetli yağmur vb.) nedeniyle zarar göreceği durumlarda ne yapılır?',
+        [
+          'Zarar görmemesi için zamanında indirilir',
+          'Fırtınada yırtılsa bile bırakılır',
+          'Üzerine naylon sarılır',
+          'Direk devrilene kadar beklenir',
+          'Önlem alınmaz',
+        ],
+        0,
+        'Hava muhalefetinden bayrağın yıpranmasını önlemek için gerekli tedbirler alınır.',
+        '2893 s. Kanun m.3'
+      ),
+      q(2, 10, 'İleri',
+        '2893 sayılı Kanun m.3 ve Tüzük uyarınca bayrak direğine çekilen bayrağın buruşuk, kirli veya sarılı kalması durumunda ne yapılır?',
+        [
+          'Düzeltilir; buruşuk, kirli veya sarılı bayrak direkte tutulmaz',
+          'Olduğu gibi bırakılır',
+          'Rüzgar açarsa düzelir',
+          'Kimse karışmaz',
+          'Boyanır',
+        ],
+        0,
+        'Bayrağın temiz, düzgün ve serbestçe dalgalanır durumda olması zorunludur.',
+        '2893 s. Kanun m.3; Tüzük'
+      )
+    ]
+  }
+];

@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_19: AnayasaTestPack = {
+  id: 'anayasa-karma-19',
+  testNumber: 19,
+  title: 'Karma Test 19 · Anayasa Mahkemesi: Kuruluş, Norm Denetimi, Bireysel Başvuru ve Yüce Divan',
+  articleRange: '2709 m.146–153 · 6216 · 584',
+  focusSummary:
+    'AYM 15 üyeli yapı (3 TBMM, 12 CB kontenjanları ve seçim turları), Bölümler ve Genel Kurul toplantı/karar nisapları, soyut ve somut norm denetiminde süre ve 10 yıl yasağı, iptal kararlarının ertelenmesi, bireysel başvuru sınırları ve Yüce Divan yargılamasında 3+3 ay süresi.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      19,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 146. maddesi ile 6216 sayılı Kanun uyarınca Anayasa Mahkemesinin 15 üyelik oluşumunda Türkiye Büyük Millet Meclisinin seçtiği üç üyenin kaynak kontenjanları ve seçim turları hangi seçenekte doğru verilmiştir?',
+      [
+        'TBMM üç üyenin ikisini Sayıştay Genel Kurulunun kendi başkan ve üyeleri arasından göstereceği üçer aday içinden, birini ise baro başkanlarının serbest avukatlar arasından göstereceği üç aday içinden seçer; ilk turda 2/3, ikinci turda salt çoğunluk aranır, üçüncü turda en çok oy alan iki aday arasından en fazla oy alan seçilir.',
+        'TBMM üç üyenin tamamını Yargıtay ve Danıştay üyeleri arasından 3/5 çoğunlukla seçer.',
+        'TBMM seçeceği üç üyeyi yalnız serbest avukatlar arasından basit çoğunlukla seçer; baro başkanlarının aday göstermesi söz konusu değildir.',
+        'TBMM tarafından seçilen üç üye için birinci turda salt çoğunluk, ikinci turda ad çekme (kura) usulü uygulanır.',
+        'TBMM her üç üyeyi de YÖK’ün göstereceği hukuk profesörleri arasından seçer.',
+      ],
+      0,
+      'Anayasanın 146/2. maddesi uyarınca TBMM’nin seçtiği 3 üyeden ikisi Sayıştay Genel Kurulunun göstereceği 3’er aday arasından, biri baro başkanlarının serbest avukatlar arasından göstereceği 3 aday arasından gizli oyla seçilir. 1. oylamada 2/3 (400), 2. oylamada üye tamsayısının salt çoğunluğu (301) aranır; salt çoğunluk sağlanamazsa 2. oylamada en çok oy alan iki aday için 3. oylama yapılır ve bu turda en fazla oy alan aday seçilir (HSK’daki ad çekmeden farklıdır).',
+      '2709 m.146/2 · 6216 m.6, 7'
+    ),
+    qKarma(
+      19,
+      2,
+      'İleri',
+      'Cumhurbaşkanının Anayasa Mahkemesine seçeceği on iki üyenin aday gösterme mekanizması ve kaynak kontenjanları incelendiğinde aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Üç üye Yargıtay, iki üye Danıştay Genel Kurullarınca kendi başkan ve üyeleri arasından her boş yer için gösterilecek üçer aday içinden seçilir.',
+        'Üç üye en az ikisi hukukçu olmak üzere Yükseköğretim Kurulunun kendi üyesi olmayan yükseköğretim kurumlarının hukuk, iktisat ve siyasal bilimler dallarında görev yapan öğretim üyeleri arasından göstereceği üçer aday içinden seçilir.',
+        'Dört üye üst kademe yöneticileri, serbest avukatlar, birinci sınıf hâkim ve savcılar ile en az beş yıl raportörlük yapmış Anayasa Mahkemesi raportörleri arasından doğrudan Cumhurbaşkanınca seçilir.',
+        'Cumhurbaşkanının doğrudan seçeceği dört üyenin ikisi için mutlaka TBMM Karma Komisyonundan ön onay alınması zorunludur.',
+        '2017 Anayasa değişikliği ile Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi kaldırıldığından bu kurumlardan gelen iki üyelik kaldırılarak üye sayısı 17’den 15’e indirilmiştir.',
+      ],
+      3,
+      'Anayasanın 146/3. maddesine göre Cumhurbaşkanının seçtiği 12 üyenin dağılımı 3 Yargıtay + 2 Danıştay + 3 YÖK (kendi üyesi olmayan öğretim üyelerinden, en az 2’si hukukçu) + 4 doğrudan seçim şeklindedir. Doğrudan seçilen 4 üye (üst kademe yöneticisi, serbest avukat, 1. sınıf hâkim/savcı, en az 5 yıl görev yapmış AYM raportörü) için TBMM Karma Komisyonu veya başka bir kurumdan ön onay alınmaz.',
+      '2709 m.146/3 · 6216 m.6'
+    ),
+    qKarma(
+      19,
+      3,
+      'Orta',
+      '2709 sayılı Anayasanın 146. ve 147. maddeleri ile 6216 sayılı Kanun uyarınca Anayasa Mahkemesi üyelerinin nitelikleri, görev süreleri ve Başkan/Başkanvekili seçimi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Üyelerin görev süresi 15 yıldır ve yaş haddi yetmiştir.',
+        'Üyeliğe seçilebilmek için kırk beş yaşını doldurmuş olmak gerekir; üyeler on iki yıl için seçilir, bir kimse iki defa üye seçilemez ve altmış beş yaşını doldurunca emekliye ayrılır; Başkan ve iki başkanvekili dört yıl için üyeler arasından gizli oyla seçilir.',
+        'Anayasa Mahkemesi Başkanı doğrudan Cumhurbaşkanı tarafından üyeler arasından atanır.',
+        'Bir üye görev süresi olan on iki yıl dolduktan sonra TBMM kararıyla altı yıl daha aynı görevde kalabilir.',
+        'Anayasa Mahkemesinin yalnız bir başkanvekili vardır ve görev süresi iki yıldır.',
+      ],
+      1,
+      'Anayasanın 146/4-5 ve 147. maddeleri uyarınca AYM üyeleri 45 yaşını doldurmuş kişiler arasından 12 yıl için seçilir; bir kimse iki defa seçilemez ve her hâlde 65 yaşında emekliye ayrılır. Başkan ve iki başkanvekili ise kendi üyeleri arasından gizli oyla ve üye tamsayısının salt çoğunluğu ile 4 yıl için seçilir (süresi biten Başkan ve başkanvekilleri tekrar seçilebilir).',
+      '2709 m.146/4-5, 147 · 6216 m.8, 12'
+    ),
+    qKarma(
+      19,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 149. maddesi ve 6216 sayılı Kanuna göre Anayasa Mahkemesi Genel Kurulunun ve Bölümlerinin çalışma düzeni ile nitelikli karar yeter sayıları (2/3) hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Bölümler yalnızca soyut norm denetimi davalarına bakar; Genel Kurul ise yalnızca bireysel başvuruları karara bağlar.',
+        'Genel Kurul Başkanın veya belirleyeceği başkanvekilinin başkanlığında en az sekiz üyeyle toplanır ve her konuda basit çoğunlukla karar alır.',
+        'Bölümler bireysel başvurulara bakar; Genel Kurul ise siyasi partilere ilişkin dava ve başvurulara, iptal ve itiraz davaları ile Yüce Divan yargılamalarına bakar; Genel Kurul toplantıya katılanların en az üçte iki oy çokluğuyla yalnız Anayasa değişikliğinde iptale, siyasi partilerin kapatılmasına ya da Devlet yardımından yoksun bırakılmasına karar verebilir.',
+        'Siyasi partilerin kapatılmasına ilişkin davalar beş kişilik Bölüm toplantısında karara bağlanır.',
+        'Anayasa değişikliklerinin şekil bakımından iptaline salt çoğunlukla karar verilebilir.',
+      ],
+      2,
+      'Anayasanın 149/1-3 maddeleri gereğince AYM iki Bölüm ve Genel Kurul hâlinde çalışır: Bölümler bir başkanvekili + 6 üyeden (7 kişi; 1+4=5 ile toplanır) oluşup bireysel başvurulara bakar. Genel Kurul Başkan (veya belirlediği başkanvekili) başkanlığında en az 10 üye ile toplanır; siyasi parti davaları, iptal/itiraz davaları ve Yüce Divan yargılamalarını yürütür. Toplantıya katılanların salt çoğunluğuyla karar verilir; ancak Anayasa değişikliklerinde iptale, siyasi partilerin kapatılmasına ya da Devlet yardımından yoksun bırakılmasına karar verilebilmesi için toplantıya katılan üyelerin 2/3 oy çokluğu şarttır.',
+      '2709 m.149 · 6216 m.21, 22, 65'
+    ),
+    qKarma(
+      19,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 148, 150 ve 151. maddeleri birlikte incelendiğinde, kanunların "şekil bakımından" Anayasaya aykırılığı iddiasıyla açılacak soyut norm denetimi (iptal davası) hakkında aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Kanunların şekil bakımından denetlenmesi yalnız son oylamanın öngörülen çoğunlukla yapılıp yapılmadığı hususu ile sınırlıdır.',
+        'Kanunların şekil bozukluğuna dayalı iptal davası, kanunun yayımlandığı tarihten başlayarak on gün geçtikten sonra açılamaz.',
+        'Şekil bakımından iptal davası açmaya Cumhurbaşkanı ile Türkiye Büyük Millet Meclisi üyelerinin en az beşte biri (120 milletvekili) yetkilidir.',
+        'Anayasanın 150. maddesi gereğince TBMM’de en fazla üyeye sahip iki siyasi parti grubu da kanunların yayımlanmasından itibaren on gün içinde şekil bakımından iptal davası açabilir.',
+        'Şekil bozukluğuna dayalı iptal davası mahkemeler tarafından itiraz yoluyla (somut norm denetimi olarak) ileri sürülemez.',
+      ],
+      3,
+      'Anayasanın 148/2 ve 150. maddelerindeki çok sık sorulan ayrım: Esas bakımından iptal davasını (60 gün) Cumhurbaşkanı, TBMM’de en fazla üyeye sahip iki siyasi parti grubu ve üye tamsayısının en az 1/5’i (120 MV) açabilir. Oysa "şekil bozukluğuna" dayalı iptal davasını (10 gün) yalnız Cumhurbaşkanı veya TBMM üyelerinin beşte biri (120 MV) açabilir; siyasi parti gruplarının şekil bozukluğundan iptal davası açma yetkisi yoktur! Ayrıca şekil bozukluğu defi/itiraz yoluyla ileri sürülemez (m.148/2).',
+      '2709 m.148/2, 150, 151 · 6216 m.35–37'
+    ),
+    qKarma(
+      19,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 152. maddesi ve 6216 sayılı Kanunun 40–41. maddeleri birlikte değerlendirildiğinde, "somut norm denetimi" (Anayasaya aykırılığın mahkemelerde ileri sürülmesi / itiraz yolu) sürecinde aşağıdaki kurallardan hangisi yanlıştır?',
+      [
+        'Bir davaya bakmakta olan mahkeme, uygulanacak bir kanun veya Cumhurbaşkanlığı kararnamesi hükümlerini Anayasaya aykırı görürse ya da taraflardan birinin ileri sürdüğü aykırılık iddiasının ciddi olduğu kanısına varırsa Anayasa Mahkemesinin bu konuda vereceği karara kadar davayı geri bırakır.',
+        'Anayasa Mahkemesi, işin kendisine gelişinden başlamak üzere beş ay içinde kararını verir ve açıklar; bu süre içinde karar verilmezse davaya bakan mahkeme yürürlükteki kanun hükümlerine göre davayı sonuçlandırır.',
+        'Ancak Anayasa Mahkemesinin kararı esas hakkındaki karar kesinleşinceye kadar gelirse mahkeme buna uymak zorundadır.',
+        'Anayasa Mahkemesinin işin esasına girerek verdiği ret kararının Resmî Gazete’de yayımlanmasından sonra on yıl geçmedikçe aynı kanun hükmünün Anayasaya aykırılığı iddiasıyla tekrar itiraz başvurusu yapılamaz.',
+        'Somut norm denetimi yoluyla hem olağan Cumhurbaşkanlığı kararnameleri hem de olağanüstü hâl Cumhurbaşkanlığı kararnameleri ile TBMM İçtüzüğü hükümleri mahkemelerce AYM’ye taşınabilir.',
+      ],
+      4,
+      'Somut norm denetiminin (m.152) konusu yalnızca "uygulanacak kanun veya (olağan) Cumhurbaşkanlığı kararnamesi hükümleri"dir. TBMM İçtüzüğü hükümleri ile milletlerarası antlaşmalar (m.90/5) ve olağanüstü hâl CBK’ları (m.148/1) somut norm denetimine konu edilemez! (TBMM İçtüzüğü yalnız soyut norm denetimine tabidir.) 5 ay bekleme süresi ve esastan ret sonrası 10 yıllık tekrar itiraz yasağı m.152’de doğru belirtilmiştir.',
+      '2709 m.148/1, 152 · 6216 m.40, 41'
+    ),
+    qKarma(
+      19,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 153. maddesi uyarınca Anayasa Mahkemesinin verdiği iptal kararlarının niteliği, yürürlük tarihi ve geriye yürümezliği hakkında aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Anayasa Mahkemesi kararları kesindir ve iptal kararları gerekçesi yazılmadan açıklanamaz.',
+        'Anayasa Mahkemesi, bir kanunun iptal edilmesi hâlinde meydana gelecek hukuk boşluğunu doldurmak üzere kendi eliyle yeni kanun maddesi ihdas edebilir.',
+        'İptal kararları kural olarak Resmî Gazete’de yayımlandığı tarihte yürürlüğe girer; ancak Mahkeme, iptal hükmünün yürürlüğe gireceği tarihi ayrıca kararlaştırabilir ve bu tarih kararın Resmî Gazete’de yayımlandığı günden başlayarak iki yılı geçemez.',
+        'İptal kararları daima geçmişe yürüyerek önceki bütün kesinleşmiş hukuki işlemleri hükümsüz kılar.',
+        'Anayasa Mahkemesi kararları yalnız davanın taraflarını bağlar; idare ve yargı organları açısından genel bağlayıcılığı yoktur.',
+      ],
+      0,
+      'Anayasanın 153. maddesi uyarınca: (1) AYM kararları kesindir; iptal kararları gerekçesi yazılmadan açıklanamaz; (2) AYM kanun koyucu gibi hareketle yeni bir uygulamaya yol açacak biçimde hüküm tesis edemez; (3) İptal hükmünün yürürlüğü gerektiğinde RG’de yayımlandığı günden başlayarak en fazla "bir yıl" (iki yıl değil!) ertelenebilir; (4) İptal kararları geriye yürümez (m.153/5); (5) Kararlar yasama, yürütme, yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar (erga omnes etki).',
+      '2709 m.153 · 6216 m.66'
+    ),
+    qKarma(
+      19,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 148. maddesinin 3. ve 4. fıkraları ile 6216 sayılı Kanunun 45–51. maddeleri birlikte incelendiğinde, Anayasa Mahkemesine "bireysel başvuru" hakkının kapsamı ve kabul edilebilirlik şartları hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Bireysel başvuruda bulunabilmek için ihlale neden olduğu ileri sürülen işlem, eylem ya da ihmal için kanunda öngörülmüş idari ve yargısal başvuru yollarının tamamının tüketilmiş olması gerekir; ancak yasama işlemleri ile düzenleyici idari işlemler aleyhine doğrudan bireysel başvuru yapılamaz.',
+        'Bireysel başvuru süresi, olağan kanun yollarının tüketildiği tarihten itibaren altmış gündür.',
+        'Vatandaşlar, Türkiye Büyük Millet Meclisinin çıkardığı bir kanuna karşı doğrudan iptal talebiyle bireysel başvuru yapabilir.',
+        'Anayasa Mahkemesinin bireysel başvuruda kanunilik incelemesi yapabilmesi için kanun yolunda gözetilmesi gereken hususları (temyiz mercii gibi) yeniden incelemesi asıldır.',
+        'Kamu tüzelkişileri tüm anayasal hak ve özgürlüklerin ihlali iddiasıyla serbestçe bireysel başvuruda bulunabilir.',
+      ],
+      0,
+      '2010 Anayasa değişikliği ve 6216 m.45–47 uyarınca: (1) Herkes Anayasada güvence altına alınmış temel hak ve özgürlüklerden AİHS kapsamındaki (ek protokoller dahil ortak koruma alanındaki) herhangi birinin kamu gücü tarafından ihlal edildiği iddiasıyla başvurabilir; (2) Başvuru için olağan idari/yargısal kanun yollarının tüketilmesi şarttır; (3) Yasama işlemleri ile düzenleyici idari işlemler aleyhine doğrudan bireysel başvuru yapılamaz (m.45/3) — ayrıca yargı denetimi dışındaki işlemler de konu olmaz; (4) Süre 30 gündür (6216 m.47/5); (5) Kanun yolunda gözetilmesi gereken hususlarda inceleme yapılamaz (dördüncü derece mahkemesi yasağı, m.148/4); (6) Kamu tüzelkişileri bireysel başvuru yapamaz (m.46/2).',
+      '2709 m.148/3-4 · 6216 m.45–49'
+    ),
+    qKarma(
+      19,
+      9,
+      'İleri',
+      '2709 sayılı Anayasanın 148. maddesinin 6. fıkrası ile 6216 sayılı Kanun uyarınca, Anayasa Mahkemesinin "Yüce Divan" sıfatıyla yargılayacağı kişiler listesi (2017 değişikliği sonrası güncel liste) incelendiğinde aşağıdakilerden hangisi Yüce Divan yargılamasına tabi değildir?',
+      [
+        'Cumhurbaşkanı, Türkiye Büyük Millet Meclisi Başkanı, Cumhurbaşkanı yardımcıları ve bakanlar',
+        'Anayasa Mahkemesi, Yargıtay ve Danıştay Başkan ve üyeleri ile Başsavcıları ve Yargıtay Cumhuriyet Başsavcıvekili',
+        'Hâkimler ve Savcılar Kurulu Başkan ve üyeleri ile Sayıştay Başkan ve üyeleri',
+        'Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları',
+        'Jandarma Genel Komutanı, Sahil Güvenlik Komutanı ve Merkez Bankası Başkanı',
+      ],
+      4,
+      '2709 m.148/6’da Yüce Divanda yargılanacak kişiler tahdidi (sınırlı sayı) olarak sayılmıştır: Cumhurbaşkanı, TBMM Başkanı, CB yardımcıları, bakanlar, AYM/Yargıtay/Danıştay Başkan ve üyeleri, Başsavcıları, Cumhuriyet Başsavcıvekili, HSK ve Sayıştay Başkan ve üyeleri — ve 2017 değişikliği ile eklenen Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları! Jandarma Genel Komutanı (2017’de listeden çıkarılmış/bulunmamaktadır), Sahil Güvenlik Komutanı ve TCMB Başkanı m.148/6 listesinde yer almaz.',
+      '2709 m.148/6 · 6216 m.57'
+    ),
+    qKarma(
+      19,
+      10,
+      'İleri',
+      '6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanunun 57. maddesi (7551 sayılı Kanunun 2025 yılı değişikliği dahil) ve 2709 sayılı Anayasanın 148/7. maddesi uyarınca Yüce Divan yargılaması ile ilgili aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Yüce Divanda savcılık görevini Yargıtay Cumhuriyet Başsavcısı veya Cumhuriyet Başsavcıvekili yapar.',
+        'Yüce Divan kararlarına karşı yeniden inceleme başvurusu yapılabilir; Genel Kurulun yeniden inceleme sonucunda verdiği kararlar kesindir.',
+        'Cumhurbaşkanı, Cumhurbaşkanı yardımcıları ve bakanlar hakkında yapılan Yüce Divan yargılaması 6216 m.57 uyarınca üç ay içinde tamamlanır; bu sürede tamamlanamadığı takdirde ilave üç aylık ek süre içinde kesin olarak sonuçlandırılır.',
+        'Yüce Divan tarafından verilen mahkûmiyet kararları ceza hukuku açısından istinaf ve temyiz incelemesi için Yargıtay Ceza Genel Kuruluna gönderilir.',
+        'Yüce Divan duruşmaları kural olarak Ceza Muhakemesi Kanunu hükümlerine göre yürütülür.',
+      ],
+      3,
+      '2709 m.148/7 ve m.153/1 gereğince Anayasa Mahkemesinin (Yüce Divan sıfatıyla verdiği kararlar dahil) kararları kesindir; Yargıtay Ceza Genel Kuruluna veya başka bir yargı merciine temyiz/istinaf başvurusu yapılamaz! Yalnızca 2010 değişikliği ile getirilen "yeniden inceleme" başvurusu yine AYM Genel Kuruluna yapılır ve Genel Kurulun yeniden inceleme sonucu verdiği karar kesindir. 7551 sayılı Kanunla (2025) 6216 m.57’ye de Yüce Divan yargılamasının 3 ay + ilave 3 ay içinde kesin olarak sonuçlandırılacağı işlenmiştir.',
+      '2709 m.105/6, 106/8, 148/7 · 6216 m.57 (7551 sy. K.)'
+    ),
+    qKarma(
+      19,
+      11,
+      'İleri',
+      '2709 sayılı Anayasanın 150–153. maddeleri ile 6216 sayılı Kanuna göre, TBMM’nin kabul ettiği bir kanunun yayımlanmasından sonraki 60. günde Anayasa Mahkemesinde açılan esas bakımından iptal davasında "sonradan eklenen ek dilekçeyle" başlangıçta dava konusu yapılmamış başka bir maddenin iptali istenebilir mi ve AYM "taleple bağlılık" kuralı dışında re’sen iptal yapabilir mi?',
+      [
+        '60 günlük hak düşürücü süre geçtikten sonra ek dilekçeyle yeni maddeler iptal davası kapsamına alınamaz; ancak 6216 m.43 gereğince Anayasa Mahkemesi, başvuru talebiyle bağlı olmakla birlikte, kanunun belirli madde veya hükümlerinin iptali diğer bazı hükümlerinin uygulanmaması sonucunu doğuruyorsa bu diğer hükümlerin de iptaline karar verebilir.',
+        'AYM her durumda tüm kanunu talep olmasa da re’sen tümden iptal etmek zorundadır.',
+        '60 günlük süre dolduktan sonra da 1 yıl içinde ek dilekçeyle yeni maddeler eklenebilir.',
+        'AYM hiçbir koşulda dava edilmeyen bağlantılı hükümlerin iptaline karar veremez.',
+        'Esas bakımından iptal davasında AYMalnızca m.1–3 hükümlerine uygunluğu denetler.',
+      ],
+      0,
+      '6216 sayılı Kanunun 43. maddesi uyarınca AYM talep dışı inceleme yapamaz; fakat belirli madde/hükümlerin iptali, diğer bazı hükümlerinin veya tümünün uygulanmaması sonucunu doğuruyorsa, Mahkeme gerekçesini belirtmek kaydıyla uygulama kabiliyeti kalmayan bu hükümlerin de iptaline karar verebilir (6216 m.43/4). Süre ise 60 günlük hak düşürücü süre olduğundan süreden sonra yeni madde eklenemez.',
+      '2709 m.151 · 6216 m.38, 43'
+    ),
+    qKarma(
+      19,
+      12,
+      'İleri',
+      'Bir adliye mahkemesi, önündeki davada uygulanacak bir kanun hükmünü Anayasaya aykırı görerek 1 Mart tarihinde Anayasa Mahkemesine itiraz (somut norm denetimi) yoluyla başvurmuştur. Anayasa Mahkemesi dosyayı esas açısından 5 ay içinde karara bağlayıp açıklamamış ve aradan 6 ay geçmiştir. 15 Eylül itibarıyla yerel mahkemenin hukuki durumu nedir?',
+      [
+        'Anayasanın 152/3. maddesi uyarınca beş aylık bekleme süresi dolduğu için yerel mahkeme davayı yürürlükteki kanun hükümlerine göre sonuçlandırır; ancak yerel mahkemenin verdiği esas hakkındaki karar kesinleşinceye kadar Anayasa Mahkemesi kararı gelirse mahkeme buna uymak zorundadır.',
+        'Yerel mahkeme 5 ay geçse de AYM karar verene kadar davayı süresiz olarak bekletmek zorundadır.',
+        '5 aylık süre dolduğunda ilgili kanun hükmü kendiliğinden iptal edilmiş sayılır.',
+        'Yerel mahkeme AYM kararı gelmediği için Anayasayı doğrudan uygulayarak kanun hükmünü kendi kararıyla iptal eder.',
+        'Dosya 5 ay sonunda Danıştay İdari Dava Daireleri Kuruluna devredilir.',
+      ],
+      0,
+      'Anayasanın 152/3. maddesi çok net bir zaman sınırı koyar: AYM işin kendisine gelişinden başlamak üzere 5 ay içinde kararını verir ve açıklar; bu süre içinde karar verilmezse davaya bakan mahkeme davayı yürürlükteki kanun hükümlerine göre sonuçlandırır. Fakat AYM kararı esas hakkındaki karar kesinleşinceye kadar (örneğin istinaf/temyiz sürecinde) gelirse, mahkeme Anayasa Mahkemesi kararına uymak zorundadır.',
+      '2709 m.152/3 · 6216 m.40'
+    ),
+    qKarma(
+      19,
+      13,
+      'Orta',
+      '2709 sayılı Anayasanın 148. maddesi kapsamında Anayasa Mahkemesinin yargısal denetim yetkisi DİŞINDA bırakılan (AYM’ye iptal davası açılamayan) işlemler arasında aşağıdakilerden hangisi yer almaz?',
+      [
+        'Usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar',
+        'Olağanüstü hâllerde ve savaş hâllerinde çıkarılan Cumhurbaşkanlığı kararnameleri',
+        'İnkılâp kanunları (m.174)',
+        'Olağan (normal dönem) Cumhurbaşkanlığı kararnameleri',
+        'Parlamento kararlarının Anayasada açıkça denetime açılan üç istisnası dışında kalanları (örneğin seçimlerin yenilenmesi kararı)',
+      ],
+      3,
+      '2709 m.148/1 açıkça olağan Cumhurbaşkanlığı kararnamelerini hem şekil hem esas bakımından Anayasa Mahkemesinin denetimine tabi tutar! Buna karşılık milletlerarası antlaşmalar (m.90/5), olağanüstü hâl CBK’ları (m.148/1), inkılap kanunları (m.174) ve üç istisna dışındaki parlamento kararları AYM norm denetiminin dışındadır.',
+      '2709 m.90/5, 148/1, 174'
+    ),
+    qKarma(
+      19,
+      14,
+      'İleri',
+      '6216 sayılı Kanunun 50. maddesi ve Anayasa Mahkemesi uygulaması ışığında, bireysel başvuru incelemesi sonucunda temel hak ve hürriyet ihlali tespit edildiğinde Anayasa Mahkemesinin verebileceği karar ve "pilot karar usulü" hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'İhlal kararı hâlinde Mahkeme ihlalin ve sonuçlarının ortadan kaldırılması için yapılması gerekenlere hükmeder, ancak yerindelik denetimi yapamaz, idari eylem ve işlem niteliğinde karar veremez; tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa yeniden yargılama yapmak üzere dosyayı ilgili mahkemeye gönderir.',
+        'AYM bireysel başvuru incelemesinde ihlale neden olan idari işlemi bizzat iptal edip yerine yeni imar ruhsatı veya atama kararı tesis eder.',
+        'İhlalin bir kanun hükmünden kaynaklandığı görülürse AYM o bireysel başvuru kararında doğrudan kanun maddesini iptal edebilir.',
+        'AYM’nin bireysel başvuru sonucunda hükmettiği tazminat kararları idare açısından tavsiye niteliğindedir.',
+        'Pilot karar usulü yalnızca Yüce Divan yargılamalarında uygulanır.',
+      ],
+      0,
+      '6216 m.50/1-2 ve İçtüzük m.75 uyarınca AYM bireysel başvuruda ihlal tespit ederse ihlalin ve sonuçlarının ortadan kaldırılması için yapılması gerekenlere hükmeder (mahkeme kararından doğan ihlallerde yeniden yargılama için dosyayı ilgili mahkemeye gönderir; yeniden yargılamada hukuki yarar yoksa tazminata hükmeder), fakat yerindelik denetimi ve idari işlem niteliğinde karar veremez; doğrudan kanun da iptal edemez. Yapısal bir sorundan kaynaklanan çok sayıda benzer başvuru varsa pilot karar usulü (İçtüzük m.75) uygulanır.',
+      '2709 m.148/3 · 6216 m.50 · AYM İçtüzüğü m.75'
+    ),
+    qKarma(
+      19,
+      15,
+      'İleri',
+      '2709 sayılı Anayasanın 148. maddesi gereğince "Anayasa değişikliklerini" Anayasa Mahkemesinin denetleme yetkisinin sınırı ve kapsamı hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Anayasa Mahkemesi, Anayasa değişikliklerini yalnız şekil bakımından (teklif ve oylama çoğunluğuna ve ivedilikle görüşülemeyeceği şartına uyulup uyulmadığı hususları ile sınırlı olarak) inceler ve denetler.',
+        'Anayasa Mahkemesi, Anayasa değişikliklerini hem şekil hem esas bakımından denetleyebilir.',
+        'Anayasa değişikliklerinin şekil bakımından iptal davası, değişikliğin yayımlandığı tarihten itibaren 60 gün içinde açılabilir.',
+        'TBMM’de en fazla üyeye sahip iki siyasi parti grubu da Anayasa değişikliğine karşı iptal davası açabilir.',
+        'Anayasa değişikliğinin şekil bakımından iptali için toplantıya katılan üyelerin salt çoğunluğu yeterlidir.',
+      ],
+      0,
+      '2709 m.148/2 ve m.149/3 gereğince Anayasa değişiklikleri yalnız şekil bakımından denetlenir; şekil denetimi de teklif (en az 1/3 = 200 MV), oylama çoğunluğu (en az 3/5 = 360 veya 2/3 = 400 gizli oyla) ve ivedilikle görüşülemeyeceği (iki kez görüşme + 48 saat serinleme süresi) şartlarıyla sınırlıdır. Süre 10 gün, dava açabilenler yalnız CB veya 120 MV, karar yeter sayısı ise toplantıya katılan AYM üyelerinin 2/3’üdür.',
+      '2709 m.148/2, 149/3, 151, 175'
+    ),
+    qKarma(
+      19,
+      16,
+      'İleri',
+      '2709 sayılı Anayasanın 150. maddesi kapsamında 2017 yılında yapılan değişiklik sonrasında "esas bakımından iptal davası" açabilecek aktörler incelendiğinde aşağıdaki değişikliklerden hangisi gerçekleşmiştir?',
+      [
+        'İktidar ve ana muhalefet meclis parti grupları kavramları yerine "TBMM’de en fazla üyeye sahip iki siyasi parti grubu" ibaresi getirilmiştir.',
+        'Cumhurbaşkanının iptal davası açma yetkisi tamamen kaldırılmıştır.',
+        'Milletvekili imza eşiği üye tamsayısının 1/5’inden 1/3’üne yükseltilmiştir.',
+        'Cumhuriyet Başsavcısına da kanunlar aleyhine iptal davası açma yetkisi tanınmıştır.',
+        'İptal davası açma süresi altmış günden doksan güne çıkarılmıştır.',
+      ],
+      0,
+      '2017 Anayasa değişikliği ile yürütme-yasama ayrımı gereğince hükümet/iktidar grubu ve ana muhalefet grubu ayrımları m.150’den çıkarılarak bunun yerine "Türkiye Büyük Millet Meclisinde en fazla üyeye sahip iki siyasi parti grubu" ibaresi getirilmiştir. Cumhurbaşkanı ve 1/5 milletvekili (120 MV) yetkisi ile 60 günlük süre ise korunmuştur.',
+      '2709 m.150, 151'
+    ),
+    qKarma(
+      19,
+      17,
+      'İleri',
+      '6216 sayılı Kanunun 45. maddesi ve Anayasa Mahkemesi içtihadı kapsamında, bireysel başvuruda konu yönünden yetki ("ortak koruma alanı") kriterini karşılamayan hak iddiası aşağıdakilerden hangisidir?',
+      [
+        'Adil yargılanma hakkı kapsamında makul sürede yargılanma hakkının ihlali',
+        'Kişi hürriyeti ve güvenliği hakkı kapsamında haksız tutuklama iddiası',
+        'İfade özgürlüğü ile toplantı ve gösteri yürüyüşü düzenleme hakkının ihlali',
+        'AİHS ve Türkiye’nin taraf olduğu ek protokollerde güvence altına alınmayan saf sosyal hak niteliğindeki (örneğin genel çalışma hakkı veya konut hakkı gibi yalnız Anayasanın 3. bölümünde yer alan) hak talepleri',
+        'Mülkiyet hakkının kamulaştırmasız el atma suretiyle ihlali',
+      ],
+      3,
+      '2709 m.148/3 ve 6216 m.45/1 uyarınca bireysel başvurunun kabul edilebilmesi için ileri sürülen hakkın hem 2709 Anayasasında hem de Türkiye’nin taraf olduğu Avrupa İnsan Hakları Sözleşmesi ve ek protokollerinde yer alması ("ortak koruma alanı") şarttır. Örneğin mülkiyet hakkı AİHS Ek 1 No’lu Protokol kapsamında ortak alanda olduğu halde, AİHS ve protokollerinde yer almayan saf sosyal haklar (çalışma hakkı, sağlık hakkı, konut hakkı vb. doğrudan talep olarak) ortak koruma alanı dışında kalır.',
+      '2709 m.148/3 · 6216 m.45/1'
+    ),
+    qKarma(
+      19,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 149. maddesi ve 6216 sayılı Kanun m.68–69 çerçevesinde siyasi parti kapatma veya Devlet yardımından yoksun bırakma davalarının Anayasa Mahkemesindeki yargılama usulüne ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Siyasi partilerin kapatılmasına ilişkin davalar Yargıtay Cumhuriyet Başsavcısının açacağı iddianame üzerine Anayasa Mahkemesi Genel Kurulunca karara bağlanır.',
+        'Yargıtay Cumhuriyet Başsavcısının sözlü açıklamalarından sonra kapatılması istenen siyasi partinin genel başkanlığının savunması dinlenir ve dosya üzerinden de inceleme yapılır.',
+        'Kapatmaya veya Devlet yardımından yoksun bırakmaya karar verilebilmesi için toplantıya katılan üyelerin üçte iki oy çokluğu şarttır.',
+        'Bir siyasi partinin kapatılmasına veya Devlet yardımından yoksun bırakılmasına karar verildikten sonra, siyasi parti beş gün içinde Danıştay İdari Dava Daireleri Kuruluna temyiz başvurusu yapabilir.',
+        'AYM, temelli kapatma yerine dava konusu fiillerin ağırlığına göre ilgili siyasi partinin Devlet yardımından kısmen veya tamamen yoksun bırakılmasına da karar verebilir (m.69/7).',
+      ],
+      3,
+      'Anayasanın 153/1. maddesi gereğince Anayasa Mahkemesinin bütün kararları (siyasi parti kapatma kararları dahil) kesindir; Danıştay veya başka hiçbir yargı merciine temyiz ya da itiraz başvurusu yapılamaz (yalnızca AİHM’ye bireysel başvuru gündeme gelebilir). Diğer seçeneklerdeki Yargıtay Cumhuriyet Başsavcısının dava açması, Genel Kurul yargılaması, 2/3 nitelikli çoğunluk ve Devlet yardımı kesintisi alternatifi doğrudur.',
+      '2709 m.69, 149, 153 · 2820 m.98–103'
+    ),
+    qKarma(
+      19,
+      19,
+      'Orta',
+      '6216 sayılı Kanunun 10. ve 11. maddeleri ile 2709 sayılı Anayasanın 147. maddesi uyarınca Anayasa Mahkemesi üyeliğinin kendiliğinden sona ermesi veya üyelikten çekilmeye davet kararı hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Bir üye hâkimlik mesleğinden çıkarılmayı gerektiren bir suçtan dolayı hüküm giyerse üyeliği kendiliğinden sona erer; görevini sağlık bakımından yerine getiremeyeceği kesin olarak anlaşılırsa Anayasa Mahkemesi üye tamsayısının salt çoğunluğunun kararı ile üyeliği sona erer.',
+        'Cumhurbaşkanı uygun gördüğü herhangi bir AYM üyesini görev süresi dolmadan tek taraflı kararla görevden alabilir.',
+        'AYM üyeleri TBMM Genel Kurulunun basit çoğunluk kararıyla her zaman azledilebilir.',
+        'Hâkimlik mesleğinden çıkarılmayı gerektiren suçtan hüküm giyen üyenin üyeliğinin düşmesi için Adalet Bakanının onayı aranır.',
+        'Sağlık sebebiyle göreve devam edemeyeceği anlaşılan üye hakkında yalnızca HSK karar verebilir.',
+      ],
+      0,
+      'Anayasanın 147/2. maddesi yüksek yargı bağımsızlığı gereği AYM üyelerinin görevden alınamayacağını güvenceye alır; üyelik yalnız iki istisnai durumda sona erer: (1) Hâkimlik mesleğinden çıkarılmayı gerektiren bir suçtan dolayı hüküm giyme hâlinde kendiliğinden sona erer; (2) Görevin sağlık bakımından yerine getirilemeyeceğinin kesin olarak anlaşılması hâlinde ise Anayasa Mahkemesi üye tamsayısının salt çoğunluğunun (en az 8 üye) kararıyla sona erer.',
+      '2709 m.147/2 · 6216 m.11'
+    ),
+    qKarma(
+      19,
+      20,
+      'İleri',
+      '2709 sayılı Anayasanın 152. maddesi uyarınca Anayasa Mahkemesinin somut norm denetiminde verdiği iptal kararının etkisi ile aynı maddenin 153/5 hükmündeki "İptal kararları geriye yürümez" kuralı birlikte düşünüldüğünde, görülmekte olan ve itiraz başvurusuna konu edilen ana davanın tarafları açısından sonuç nedir?',
+      [
+        'İptal kararı kural olarak geriye yürümemekle birlikte, somut norm denetiminde itirazı AYM’ye taşıyan ve bekleyen o somut davada iptal edilen kanun hükmü uygulanmaz; mahkeme uyuşmazlığı AYM’nin iptal kararı doğrultusunda oluşan yeni hukuki duruma göre çözer.',
+        'İptal kararları geriye yürümediği için itirazı AYM’ye gönderen mahkeme dahi iptal edilen kanun hükmünü o davada uygulamak zorundadır.',
+        'Somut norm denetimi kararları tüm geçmişte kesinleşmiş diğer mahkeme hükümlerini de yargılamanın yenilenmesiyle otomatik olarak ortadan kaldırır.',
+        'Somut norm denetiminde verilen iptal kararı yalnızca 1 yıl sonra uygulanır, bekleyen davayı etkilemez.',
+        'Anayasa Mahkemesinin somut norm denetimi kararı sadece dava açan avukat için hüküm doğurur.',
+      ],
+      0,
+      'Anayasa hukukunda "iptal kararının geriye yürümemesi" ilkesi, geçmişte kesinleşmiş ve sonuçlarını doğurmuş hukuki durumların korunmasını ifade eder (m.153/5). Ancak Anayasaya aykırılık itirazının (somut norm denetiminin) bizzat çıkış noktası olan ve AYM kararını bekleyen derdest davada, iptal edilen norm artık uygulanamaz; AYM kararı bu bekleyen somut uyuşmazlıkta uygulanarak davacının Anayasanın üstünlüğünden fiilen yararlanması sağlanır.',
+      '2709 m.152, 153/5 · 6216 m.66'
+    ),
+  ],
+};
+
+export const KARMA_PACK_20: AnayasaTestPack = {
+  id: 'anayasa-karma-20',
+  testNumber: 20,
+  title: 'Karma Test 20 · Büyük Kaymakamlık Genel Karma Anayasa Simülasyonu',
+  articleRange: '2709 Tümü · 584 · 6216 · 2820 · 2839 · 6271 · 3/5 CBK · 5442 · 4483',
+  focusSummary:
+    'Kaymakamlık sınavı standartlarında çoklu öncüllü, örnek olaylı ve çapraz kanun çıkarımlı kapsamlı final simülasyonu: temel haklar, seçimler, parlamento hukuku, yürütme/CBK, OHAL, mülki idare, yerel yönetimler, HSK, AYM ve mali anayasa.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      20,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 13, 14 ve 15. maddeleri ile 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu birlikte değerlendirildiğinde, temel hak ve hürriyetlerin sınırlandırılması rejimine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\nI. Olağan dönemde temel hak ve hürriyetler yalnızca kanunla ve Anayasanın ilgili maddelerinde belirtilen özel sebeplere bağlı olarak sınırlanabilir.\nII. Olağan dönemde dahi kanunla yapılan sınırlamalar hakkın özüne dokunamaz; demokratik toplum düzeninin gereklerine ve ölçülülük ilkesine aykırı olamaz.\nIII. Olağanüstü hâllerde 15. maddedeki çekirdek haklar dahil tüm anayasal güvenceler süresiz biçimde tamamen ortadan kaldırılabilir.',
+      [
+        'Yalnız I',
+        'I ve II',
+        'I ve III',
+        'II ve III',
+        'I, II ve III',
+      ],
+      1,
+      'I ve II numaralı öncüller 2709 m.13’ün temel kurallarıdır (kanunilik, özel sınırlama sebepleri, öze dokunma yasağı, demokratik toplum düzeninin gerekleri, laik Cumhuriyet ve ölçülülük). III numaralı öncül yanlıştır çünkü olağanüstü hâllerde (m.15/2) dahi yaşama hakkı, maddi/manevi varlığın bütünlüğü, din/vicdan/düşünce açıklamaya zorlanamama, suçların/cezaların geriye yürümezliği ve masumiyet karinesi şeklindeki çekirdek haklara dokunulamaz.',
+      '2709 m.13, 15, 34 · 2911'
+    ),
+    qKarma(
+      20,
+      2,
+      'İleri',
+      'Bir ilçede görev yapan Kaymakam K ile o ilçenin seçilmiş Belediye Başkanı B arasında ortaya çıkan üç ayrı hukuki olayda yetki paylaşımı şu şekildedir:\nI. İlçedeki bir kamu görevlisinin görevi sebebiyle işlediği iddia edilen görevi kötüye kullanma suçu için soruşturma izni.\nII. Belediye meclisinin kesinleşen bir imar kararının hukuka aykırı görülmesi hâlinde idari yargıya taşınması.\nIII. Belediye başkanının göreviyle ilgili bir suç kovuşturması nedeniyle kesin hükme kadar geçici olarak görevden uzaklaştırılması.\n2709 sayılı Anayasa, 5442, 5393 ve 4483 sayılı Kanunlara göre bu üç olaydaki yetkili merciler aşağıdakilerden hangisinde doğru sırayla verilmiştir?',
+      [
+        'I: Vali — II: Belediye Encümeni — III: Kaymakam',
+        'I: Kaymakam — II: Kaymakam — III: İçişleri Bakanı',
+        'I: Cumhuriyet Başsavcısı — II: Vali — III: Danıştay',
+        'I: İçişleri Bakanı — II: Kaymakam — III: Vali',
+        'I: Kaymakam — II: Vali — III: Cumhurbaşkanı',
+      ],
+      1,
+      '(I) 4483 m.3/a gereğince ilçede görevli memurlar hakkında soruşturma izni Kaymakama aittir. (II) 5393 m.23 uyarınca kesinleşen belediye meclisi kararları en büyük mülki idare amirine (ilçede Kaymakam) gönderilir ve hukuka aykırı görürse idari yargıda iptal davası açabilir. (III) 2709 m.127/4 ve 5393 m.47 uyarınca belediye başkanını görevle ilgili suç soruşturması/kovuşturması sebebiyle geçici olarak görevden uzaklaştırma yetkisi İçişleri Bakanına aittir.',
+      '2709 m.127/4 · 4483 m.3/a · 5393 m.23, 47 · 5442 m.27'
+    ),
+    qKarma(
+      20,
+      3,
+      'İleri',
+      '2709 sayılı Anayasa, 2820 sayılı Siyasi Partiler Kanunu ve 6216 sayılı Kanun çerçevesinde siyasi partilerin mali denetimi ve kapatılma davalarına ilişkin aşağıdaki öncüllerden hangileri doğrudur?\nI. Siyasi partilerin mali denetimini Anayasa Mahkemesi yapar ve bu görevini yerine getirirken Sayıştaydan yardım sağlar.\nII. Siyasi partilerin temelli kapatılması davalarında karar verebilmek için Anayasa Mahkemesi Genel Kurulunda toplantıya katılan üyelerin üçte iki oy çokluğu gerekir.\nIII. Siyasi partilere Devlet tarafından yapılacak malî yardımın (Hazine yardımı) son milletvekili genel seçiminde ülke genelinde en az %3 oy almış partilere sağlanması esastır.',
+      [
+        'Yalnız I',
+        'I ve II',
+        'I, II ve III',
+        'II ve III',
+        'I ve III',
+      ],
+      2,
+      'Üç öncülün tamamı doğrudur: (I) 2709 m.69/3 uyarınca siyasi partilerin mali denetimi AYM tarafından Sayıştaydan yardım sağlanarak yapılır; (II) m.149/3 gereğince parti kapatma ve Devlet yardımından yoksun bırakma kararları toplantıya katılan AYM üyelerinin 2/3 oy çokluğuyla alınır; (III) 2820 sayılı Siyasi Partiler Kanunu Ek m.1 uyarınca Hazine yardımından yararlanabilmek için son milletvekili genel seçimlerinde toplam geçerli oyların %3’ünden fazlasını almış olmak gerekir.',
+      '2709 m.69/3, 149/3 · 2820 m.74, 101, Ek m.1'
+    ),
+    qKarma(
+      20,
+      4,
+      'İleri',
+      'TBMM’nin yasama faaliyetleri ile ilgili 2709 sayılı Anayasa ve 584 sayılı TBMM İçtüzüğü hükümleri dikkate alındığında, aşağıdaki çoğunluk eşleştirmelerinden hangisi yanlıştır?',
+      [
+        'TBMM’nin kendi seçimlerinin yenilenmesine karar vermesi: Üye tamsayısının 3/5 çoğunluğu (360)',
+        'Genel ve özel af ilanı kanununun kabulü: Üye tamsayısının 3/5 çoğunluğu (360)',
+        'Cumhurbaşkanınca geri gönderilen kanunun TBMM’de aynen kabul edilmesi: Üye tamsayısının salt çoğunluğu (301)',
+        'Anayasa değişikliğinin Cumhurbaşkanınca halkoyuna sunulmadan doğrudan onaylanabilmesi (veya veto üzerine tekrar aynen kabulünde doğrudan onaylanabilmesi) için gereken Meclis oyu: Üye tamsayısının 2/3 çoğunluğu (400)',
+        'TBMM Başkanı seçiminde dördüncü turda seçilmek için gereken çoğunluk: Üye tamsayısının salt çoğunluğu (301)',
+      ],
+      4,
+      '2709 m.94 uyarınca TBMM Başkanı seçiminde 1. ve 2. turlarda 2/3 (400), 3. turda üye tamsayısının salt çoğunluğu (301) aranır; 3. turda salt çoğunluk sağlanamazsa bu turda en çok oy alan iki aday için 4. oylama yapılır ve 4. oylamada "en fazla oy alan üye" Başkan seçilir (301 şartı artık aranmaz!). Diğer 4 seçenekteki 360, 360, 301 ve 400 nisapları tamamen doğrudur.',
+      '2709 m.87, 89, 94, 116, 175 · 584 m.10'
+    ),
+    qKarma(
+      20,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 161, 162 ve 163. maddeleri ile 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu birlikte incelendiğinde, merkezî yönetim bütçe kanunu ve kesin hesap kanununa ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanı bütçe kanun teklifini malî yılbaşından en az yetmiş beş gün önce Türkiye Büyük Millet Meclisine sunar.',
+        'Bütçe teklifi Plan ve Bütçe Komisyonunda elli beş gün içinde incelenir ve kabul edilen metin Genel Kurulda görüşülerek malî yılbaşına kadar karara bağlanır.',
+        'TBMM’nin bütçe kanununu süresinde yürürlüğe koyamaması hâlinde geçici bütçe kanunu çıkarılır; geçici bütçe kanunu da çıkarılamazsa yeni bütçe kanunu kabul edilinceye kadar bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır.',
+        'Cumhurbaşkanı, bütçe kanunu teklifinde TBMM üyeleri tarafından Genel Kurulda verilen gider artırıcı veya gelir azaltıcı önergeleri veto edebilir.',
+        'Kesin hesap kanun teklifi malî yılın bitiminden başlayarak en geç altı ay içinde Cumhurbaşkanı tarafından TBMM’ye sunulur ve Sayıştay genel uygunluk bildirimini bu sunumdan itibaren en geç yetmiş beş gün içinde Meclise verir.',
+      ],
+      3,
+      '2709 m.161/7 açıkça TBMM üyelerinin Genel Kurulda gider artırıcı veya gelir azaltıcı önerilerde bulunmasını zaten anayasal olarak yasaklamıştır ("Bütçe görüşmelerinde gider artırıcı veya gelirleri azaltıcı önerilerde bulunulamaz", ayrıca bütçe kanununa bütçeyle ilgili hükümler dışında hiçbir hüküm konulamaz; ve bütçe kanunlarını Cumhurbaşkanı veto edip geri gönderemez m.89/1!). Diğer tüm süreler (75 gün, 55 gün komisyon, 6 ay kesin hesap, 75 gün Sayıştay uygunluk bildirimi ve önceki yıl bütçesinin yeniden değerleme oranıyla uygulanması) m.161’de doğrudur.',
+      '2709 m.89/1, 161, 163 · 5018 m.18–20, 42'
+    ),
+    qKarma(
+      20,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 74. maddesi çerçevesinde vatandaşların bilgi edinme, dilekçe ve kamu denetçisine başvurma hakları ile ilgili 3071, 4982, 6328 ve 6701 sayılı Kanunlar birlikte incelendiğinde aşağıdaki kurumlardan hangisinin üye/başkan seçimi ve bağlılık yapısı doğrudur?',
+      [
+        'Kamu Başdenetçisi Türkiye Büyük Millet Meclisi tarafından gizli oyla dört yıl için seçilir ve Kamu Denetçiliği Kurumu (KDK) TBMM Başkanlığına bağlı kamu tüzelkişiliğini haiz anayasal bir kurumdur.',
+        'Kamu Başdenetçisi 3 sayılı CBK kapsamında Cumhurbaşkanı tarafından atanır ve Devlet Denetleme Kuruluna bağlıdır.',
+        'Türkiye İnsan Hakları ve Eşitlik Kurumu (TİHEK) üyelerinin tamamı TBMM Genel Kurulu tarafından seçilir.',
+        'Kamu Denetçiliği Kurumunun verdiği kararlar idari yargı kararları gibi idare için hukuken kesin ve icrai bağlayıcıdır.',
+        'Bilgi Edinme Değerlendirme Kurulu (BEDK) TBMM Başkanlığı bünyesinde çalışır ve seçimleri TBMM yapar.',
+      ],
+      0,
+      '2709 m.74/4-6 ve 6328 sayılı Kanun uyarınca TBMM Başkanlığına bağlı olarak kurulan Kamu Denetçiliği Kurumunun başında bulunan Kamu Başdenetçisi, TBMM Genel Kurulu tarafından gizli oyla (1. ve 2. turlarda 2/3, 3. turda salt çoğunluk, 4. turda en çok oy alan iki adaydan en çok oy alan) 4 yıl için seçilir; KDK kararları tavsiye niteliğindedir. Buna karşılık TİHEK (6701) Başkanı ve üyeleri Cumhurbaşkanınca atanır; BEDK (4982) üyeleri de Cumhurbaşkanınca (yargı/akademi/bakanlık/baro kontenjanlarından) seçilir.',
+      '2709 m.74 · 6328 m.4, 11 · 6701 · 4982 m.14'
+    ),
+    qKarma(
+      20,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 76, 84 ve 85. maddeleri ile 2839 sayılı Milletvekili Seçimi Kanunu ve 584 sayılı TBMM İçtüzüğü birlikte değerlendirildiğinde, milletvekilliğinin düşmesi nedenlerinden hangisi için TBMM Genel Kurulunun oylaması (kararı) aranmaz?',
+      [
+        'Milletvekilliğinden istifa',
+        'TBMM çalışmalarına özürsüz veya izinsiz olarak bir ay içerisinde toplam beş birleşim günü katılmama',
+        'Milletvekilliği ile bağdaşmayan bir görev veya hizmeti sürdürmekte ısrar etme',
+        'Kesin hüküm giyme veya kısıtlanma hâlinde bu husustaki kesin mahkeme kararının Genel Kurula bildirilmesi',
+        'İstifa, devamsızlık ve bağdaşmazlığın tümünde düşme için mutlaka nitelikli 2/3 oylama şarttır.',
+      ],
+      3,
+      '2709 m.84 ve 584 m.135–138 ayrımı: (1) İstifada istifanın geçerli olduğu Başkanlık Divanınca tespit edildikten sonra TBMM Genel Kurulunca (basit çoğunluk) karar verilir; (2) Bağdaşmayan görevde ısrarda Genel Kurul gizli oyla karar verir; (3) Devamsızlıkta (1 ayda toplam 5 birleşim) üye tamsayısının salt çoğunluğu (301) ile Genel Kurul karar verir. Buna karşılık m.84/2 gereğince "milletvekilliğinin kesin hüküm giyme veya kısıtlanma hâlinde düşmesi, bu husustaki kesin mahkeme kararının Genel Kurula bildirilmesiyle olur" — Genel Kurulda oylama yapılmaz! (İptal davası da yalnız TBMM kararıyla düşen ilk 3 hâlde m.85 gereği 7 gün içinde AYM’ye açılır.)',
+      '2709 m.84, 85 · 584 m.135–138'
+    ),
+    qKarma(
+      20,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 104, 119 ve 148. maddeleri ışığında bir hukuk öğrencisi üç farklı yürütme düzenlemesini yargısal denetim merciine göre sınıflandırmak istemektedir:\n1. Olağan (normal dönem) Cumhurbaşkanlığı Kararnamesi\n2. Olağanüstü hâl Cumhurbaşkanlığı Kararnamesi\n3. Ülke çapında uygulanacak bir Cumhurbaşkanı Yönetmeliği\nBu üç düzenlemenin iptal davası açılabilecek yargı mercileri hangi seçenekte doğru eşleştirilmiştir?',
+      [
+        '1: Anayasa Mahkemesi — 2: Danıştay — 3: İdare Mahkemesi',
+        '1: Danıştay — 2: Anayasa Mahkemesi — 3: Anayasa Mahkemesi',
+        '1: Anayasa Mahkemesi — 2: Yargı denetimine kapalı — 3: Danıştay',
+        '1: Yargı denetimine kapalı — 2: Anayasa Mahkemesi — 3: Danıştay',
+        '1: Uyuşmazlık Mahkemesi — 2: Danıştay — 3: Sayıştay',
+      ],
+      2,
+      '(1) Olağan CBK’ların şekil ve esas bakımından yargısal denetimi m.148/1 uyarınca Anayasa Mahkemesine aittir; (2) OHAL CBK’larının şekil ve esas bakımından yargısal denetimi m.148/1 son cümle gereği Anayasa Mahkemesi dahil yargı denetimine kapalıdır (TBMM’ye onay için sunulur); (3) Cumhurbaşkanı yönetmeliği ise 2575 sayılı Danıştay Kanunu m.24/1-a ve c çerçevesinde ülke çapında uygulanacak idari düzenleyici işlem olarak ilk derece mahkemesi sıfatıyla Danıştayda denetlenir.',
+      '2709 m.104, 119, 124, 148/1 · 2575 m.24'
+    ),
+    qKarma(
+      20,
+      9,
+      'İleri',
+      '2709 sayılı Anayasanın 79, 80, 127 ve 159. maddeleri ile 7062 sayılı Yüksek Seçim Kurulunun Teşkilat ve Görevleri Hakkında Kanun birlikte incelendiğinde, Yüksek Seçim Kurulunun (YSK) yapısı ve kararlarının niteliği hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'YSK yedi asıl ve dört yedek üyeden oluşur; altı üye Yargıtay, beş üye Danıştay Genel Kurullarınca kendi üyeleri arasından seçilir; YSK’nın seçim konularıyla ilgili şikâyet ve itirazları kesin olarak inceleme ve karara bağlama yetkisi vardır ve kararları aleyhine başka bir mercie başvurulamaz.',
+        'YSK on bir asıl ve beş yedek üyeden oluşur; üyelerin yarısını TBMM, yarısını Cumhurbaşkanı seçer.',
+        'YSK kararlarına karşı Anayasa Mahkemesine bireysel başvuru yapılabilir.',
+        'YSK üyelerinin görev süresi 12 yıl olup yalnız bir kez seçilebilirler.',
+        'YSK yalnızca genel milletvekili seçimlerini yönetir; mahalli idare seçimleri İçişleri Bakanlığı tarafından yönetilir.',
+      ],
+      0,
+      '2709 m.79 ve 7062 sayılı Kanun m.4–5 uyarınca YSK 7 asıl + 4 yedek olmak üzere toplam 11 üyeden oluşur; üyelerin 6’sı Yargıtay, 5’i Danıştay Genel Kurullarınca kendi üyeleri arasından gizli oyla 6 yıl için seçilir (yeniden seçilebilirler). YSK Anayasanın Yasama bölümünde yer alır ve seçimlerle (MV, CB, Mahalli İdareler, Halkoylaması) ilgili kesin karar verir; kararları aleyhine Anayasa Mahkemesine veya başka bir mercie başvurulamaz (m.79/2).',
+      '2709 m.79 · 7062 m.4, 5, 6 · 298'
+    ),
+    qKarma(
+      20,
+      10,
+      'Orta',
+      '2709 sayılı Anayasanın 66. maddesi ile 5901 sayılı Türk Vatandaşlığı Kanunu birlikte incelendiğinde, Türk vatandaşlığının kaybı ve vatandaşlıktan çıkarma işlemlerine karşı yargısal güvence hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Vatandaşlıktan çıkarma kararları Cumhurbaşkanı kararı ile alınsa dahi bu kararlara karşı yargı yolu hiçbir şekilde kapatılamaz; işlemin iptali istemiyle ilk derece mahkemesi olarak Danıştayda dava açılabilir.',
+        'Vatandaşlıktan çıkarma kararları devletin yüksek egemenlik işlemi sayıldığı için yargı denetimine kapalıdır.',
+        'Türk anası veya Türk babasının yabancı uyruklu eşinden yurt dışında doğan çocuk Türk vatandaşı sayılmaz.',
+        'Vatandaşlıktan çıkarma işlemlerine karşı itiraz mercii Yargıtay Hukuk Genel Kuruludur.',
+        'Anayasaya göre çifte vatandaşlık kesin olarak yasaklanmıştır.',
+      ],
+      0,
+      '2709 m.66/4 açık hükmü uyarınca "Vatandaşlıktan çıkarmaya ilişkin karar ve işlemlere karşı yargı yolu kapatılamaz." 5901 sayılı Türk Vatandaşlığı Kanunu çerçevesinde vatandaşlıktan çıkarma veya kaybettirme işlemlerine (Cumhurbaşkanı kararıyla yapıldığında 2575 m.24/1-a gereğince Danıştayda, Bakanlık kararı olan hallerde İdare Mahkemesinde) karşı idari yargı yolu açıktır. Türk anası veya babasının çocuğu doğumla Türk vatandaşıdır (m.66/2).',
+      '2709 m.66 · 5901 m.7, 29–33 · 2575 m.24'
+    ),
+    qKarma(
+      20,
+      11,
+      'İleri',
+      '2709 sayılı Anayasanın 104. ve 175. maddeleri ile 3376 sayılı Anayasa Değişikliklerinin Halkoyuna Sunulması Hakkında Kanun birlikte incelendiğinde, bir Anayasa değişikliği kanununun halkoylamasına (referanduma) sunulma süreci hakkında aşağıdakilerden hangisi yanlıştır?',
+      [
+        'TBMM üye tamsayısının 3/5’i ile (360) 2/3’ü (400) arasında oyla kabul edilen Anayasa değişikliği kanunu, Cumhurbaşkanınca TBMM’ye geri gönderilmezse halkoyuna sunulmak üzere Resmî Gazete’de yayımlanır (zorunlu referandum).',
+        'TBMM üye tamsayısının en az 2/3’ü (400) oyla kabul edilen Anayasa değişikliği kanununu Cumhurbaşkanı dilerse doğrudan onaylayıp yayımlayabileceği gibi, halkoyuna sunmak üzere Resmî Gazete’de yayımlayabilir (ihtiyari referandum).',
+        'Cumhurbaşkanı tarafından bir daha görüşülmek üzere TBMM’ye geri gönderilen bir Anayasa değişikliği kanunu üzerinde Meclis üye tamsayısının 2/3’ü (400) ile aynen kabul kararı alırsa Cumhurbaşkanı bunu yine halkoyuna sunabilir.',
+        '3376 sayılı Kanun uyarınca halkoylaması, ilgili Anayasa değişikliği kanununun Resmî Gazete’de yayımlanmasını takip eden altmışıncı günden sonraki ilk pazar günü yapılır.',
+        'Halkoylamasında Anayasa değişikliğinin kabul edilmiş sayılması için kullanılan oyların yanı sıra tüm kayıtlı seçmenlerin en az 2/3’ünün katılımı ve "evet" oyu şarttır.',
+      ],
+      4,
+      '2709 m.175 ve 3376 sayılı Kanun m.2–3 uyarınca halkoylamasında herhangi bir katılım oranı (2/3 katılım gibi) veya kayıtlı seçmen nisabı şartı yoktur; "kullanılan geçerli oyların yarısından çoğunun (basit çoğunluk)" kabul oyu vermesi yeterlidir! Diğer dört seçenekteki zorunlu (360–399) / ihtiyari (400+) referandum ayrımları ve 60. günden sonraki ilk pazar kuralı doğrudur.',
+      '2709 m.175 · 3376 m.2, 3, 7'
+    ),
+    qKarma(
+      20,
+      12,
+      'İleri',
+      '2709 sayılı Anayasanın 90. maddesi (2004 değişikliği dahil) ile 244 sayılı Kanun ve 9 sayılı Cumhurbaşkanlığı Kararnamesi birlikte değerlendirildiğinde, milletlerarası antlaşmaların onaylanması ve normlar hiyerarşisindeki yeri hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Milletlerarası antlaşmaların onaylanması kural olarak TBMM’nin onaylamayı bir kanunla uygun bulmasına bağlıdır; usulüne göre yürürlüğe konulmuş temel hak ve özgürlüklere ilişkin antlaşmalarla kanunların aynı konuda farklı hükümler içermesi nedeniyle çıkabilecek uyuşmazlıklarda milletlerarası antlaşma hükümleri esas alınır.',
+        'Ekonomik, ticari veya teknik ilişkileri düzenleyen ve süresi iki yılı aşmayan bütün antlaşmalar hiçbir şarta bakılmaksızın TBMM uygun bulma kanununa gerek olmadan doğrudan yürürlüğe girer.',
+        'Usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar aleyhine Anayasa Mahkemesinde altmış gün içinde esas bakımından iptal davası açılabilir.',
+        'Cumhurbaşkanı milletlerarası antlaşmaları hiçbir zaman onaylayamaz; antlaşmaları yalnızca TBMM Başkanı onaylar.',
+        'Usulüne göre yürürlüğe konulmuş bütün milletlerarası antlaşmalar Anayasa hükümlerinin dahi üstündedir.',
+      ],
+      0,
+      'Anayasanın 90. maddesi uyarınca: (1) Antlaşmaların onaylanması kural olarak TBMM’nin uygun bulma kanunuyla olur; ekonomik/ticari/teknik nitelikte süresi "bir yılı" (iki yılı değil!) aşmayan, Devlet maliyesine yük getirmeyen, kişi hallerine/mülkiyet haklarına dokunmayan antlaşmalar yayımlanma ile yürürlüğe girer ve 2 ay içinde TBMM bilgisine sunulur; (2) Antlaşmalar hakkında Anayasaya aykırılık iddiasıyla AYM’ye başvurulamaz (m.90/5); (3) 2004 ek cümlesiyle temel hak ve özgürlüklere ilişkin usulüne göre yürürlüğe konulan antlaşmalarla kanunların çatışması hâlinde antlaşma hükümleri esas alınır (kanunun üstünde, Anayasanın altındadır).',
+      '2709 m.90, 104 · 9 CBK · 244'
+    ),
+    qKarma(
+      20,
+      13,
+      'İleri',
+      '2709 sayılı Anayasanın 93, 96 ve 98. maddeleri ile 584 sayılı TBMM İçtüzüğü birlikte incelendiğinde, TBMM’nin toplanma düzeni ile bilgi edinme ve denetim yollarına ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'TBMM her yıl Ekim ayının ilk günü kendiliğinden toplanır ve bir yasama yılında en çok üç ay tatil yapabilir.',
+        'TBMM tatildeyken Cumhurbaşkanı doğrudan doğruya veya TBMM Başkanı kendi doğrudan kararıyla yahut üyelerin beşte birinin (120 MV) yazılı istemi üzerine Meclisi toplantıya çağırır.',
+        'TBMM’nin bilgi edinme ve denetim yolları: Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı sorudur.',
+        'Cumhurbaşkanı yardımcıları ve bakanlar yazılı soruları en geç on beş gün içinde yanıtlamak zorundadır.',
+        '2017 Anayasa değişikliğinden sonra dahi TBMM’de "gensoru" ve "sözlü soru" denetim yolları varlığını sürdürmektedir.',
+      ],
+      4,
+      '2017 Anayasa değişikliği ile 2709 m.98’de yer alan "gensoru" ve "sözlü soru" mekanizmaları tamamen kaldırılmıştır; güncel denetim yolları yalnızca Meclis araştırması, genel görüşme, Meclis soruşturması (Cumhurbaşkanı, yardımcıları ve bakanlar hakkında) ve yazılı sorudur (m.98). Yazılı sorular Cumhurbaşkanı yardımcıları ve bakanlara yöneltilir ve en geç 15 gün içinde cevaplanır.',
+      '2709 m.93, 98, 99(mülga) · 584 m.96–113'
+    ),
+    qKarma(
+      20,
+      14,
+      'İleri',
+      '2709 sayılı Anayasanın 130, 131 ve 160. maddeleri ile 3 ve 5 sayılı CBK’lar arasında bağlantı kurulduğunda, aşağıdaki kurumsal denetim veya atama eşleştirmelerinden hangisi yanlıştır?',
+      [
+        'Devlet Denetleme Kurulu (5 CBK) — Yargı organları üzerinde inceleme ve idari soruşturma yetkisi yoktur.',
+        'Sayıştay (m.160) — Mahalli idarelerin hesap ve işlemlerinin denetimi ve kesin hükme bağlanması yetkisine sahiptir.',
+        'Yükseköğretim Kurulu (2547 ve 3 CBK) — Devlet üniversiteleri rektörleri Cumhurbaşkanı tarafından atanır.',
+        'Hâkimler ve Savcılar Kurulu (m.159) — Adalet Bakanı Kurulun başkanı, Adalet Bakan Yardımcısı tabii üyesidir.',
+        'Devlet Denetleme Kurulu (5 CBK) — AYM’nin 2024 yılı iptal kararına rağmen kooperatifler ve özel vakıflar üzerindeki denetim yetkisini sınırsız biçimde kullanmaya devam etmektedir.',
+      ],
+      4,
+      'AYM’nin E.2021/113 K.2024/29 sayılı kararı ile 5 sayılı CBK’nın 1. maddesinde yer alan "vakıflar, kooperatifler, birlikler" ibareleri iptal edilmiştir; dolayısıyla DDK kooperatifler ve birlikler üzerinde denetim yetkisi kullanmaya devam edemez (kamuya yararlı dernekler, meslek kuruluşları, işçi-işveren kuruluşları ve TSK ise kapsam dahilindedir). Diğer dört eşleştirme tümüyle doğrudur.',
+      '2709 m.108, 130, 159, 160 · 3 CBK · 5 CBK · AYM 2024/29'
+    ),
+    qKarma(
+      20,
+      15,
+      'İleri',
+      '2709 sayılı Anayasanın 46. maddesi ile 2942 sayılı Kamulaştırma Kanunu birlikte değerlendirildiğinde, "kamulaştırma" işleminin anayasal şartları hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Devlet ve kamu tüzelkişileri, kamu yararının gerektirdiği hâllerde, gerçek karşılıklarını peşin ödemek şartıyla, özel mülkiyette bulunan taşınmaz malların tamamını veya bir kısmını kanunla gösterilen esas ve usullere göre kamulaştırabilir veya bunlar üzerinde idari irtifaklar kurabilir; tarım reformu, büyük enerji ve sulama projeleri ile yeni orman yetiştirilmesi gibi anayasal istisnalarda bedelin taksitlendirilme süresi beş yılı aşamaz.',
+        'Kamulaştırma işlemi Cumhurbaşkanlığı kararnamesiyle özel kişilerin taşınır malları için de uygulanabilir.',
+        'Taksitlendirilen kamulaştırma bedellerine herhangi bir faiz yürütülmez.',
+        'Kamulaştırma bedeli peşin ödenemediğinde en fazla yirmi yıllık takside bağlanabilir.',
+        'Kamulaştırma işlemine karşı malikin idari yargıda iptal davası açma hakkı Anayasa ile kapatılmıştır.',
+      ],
+      0,
+      '2709 m.46 uyarınca kamulaştırma yalnızca "taşınmaz mallar" üzerinde ve "Devlet ve kamu tüzelkişileri" tarafından "kamu yararı" amacıyla "gerçek karşılığı peşin" ödenerek kanuna uygun yapılır. İstisnai taksitlendirme alanlarında (tarım reformu, büyük enerji/sulama projeleri, iskan, yeni orman, kıyıların korunması, turizm) taksitlendirme süresi 5 yılı aşamaz; taksitlere Devlet borçları için öngörülen en yüksek faiz haddi uygulanır ve küçük çiftçinin bedeli her hâlde peşin ödenir.',
+      '2709 m.46 · 2942 m.1, 3, 14'
+    ),
+    qKarma(
+      20,
+      16,
+      'İleri',
+      '2709 sayılı Anayasanın 105, 106, 116 ve 119. maddeleri birlikte incelendiğinde, Cumhurbaşkanının seçimlerin yenilenmesine karar verme yetkisi ile bu yetkinin anayasal kısıtları hakkında aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı TBMM seçimlerinin yenilenmesine karar verebilir ve bu hâlde TBMM genel seçimi ile Cumhurbaşkanı seçimi birlikte yapılır; ancak hakkında m.105 uyarınca Meclis soruşturması açılmasına karar verilen Cumhurbaşkanı seçimlerin yenilenmesine karar veremez.',
+        'Cumhurbaşkanı seçimlerin yenilenmesine karar verdiğinde yalnızca TBMM seçimleri yenilenir; kendi görev süresi kesintisiz devam eder.',
+        'Cumhurbaşkanı dilediği her zaman, hakkında Yüce Divan soruşturması açılsa dahi, seçimleri yenileyerek soruşturmayı düşürebilir.',
+        'TBMM’nin seçimlerin yenilenmesine karar verebilmesi için üye tamsayısının salt çoğunluğu (301) yeterlidir.',
+        'Cumhurbaşkanının ikinci döneminde bizzat kendi kararıyla seçimleri yenilemesi hâlinde Cumhurbaşkanı üçüncü kez aday olabilir.',
+      ],
+      0,
+      '2709 m.116 çok ince ayrımlar barındırır: (1) Hem TBMM’nin (360 oyla) hem de Cumhurbaşkanının seçimleri yenileme kararı vermesi hâlinde iki seçim birlikte yenilenir; (2) m.105/5 gereğince hakkında Meclis soruşturması açılmasına karar verilen (360 gizli oyla!) Cumhurbaşkanı seçimlerin yenilenmesine karar veremez; (3) İkinci dönemindeki Cumhurbaşkanının üçüncü kez aday olabilmesi yalnız "Meclisin seçimlerin yenilenmesine karar vermesi" (m.116/3) durumunda mümkündür; Cumhurbaşkanı kendi seçimleri yenilerse üçüncü kez aday olamaz!',
+      '2709 m.101/2, 105/5, 116'
+    ),
+    qKarma(
+      20,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 77. ve 78. maddeleri ile 2839 sayılı Kanunun 6–9. maddeleri birlikte değerlendirildiğinde, Türkiye Büyük Millet Meclisi seçimlerinin ertelenmesi ve ara seçime gidilme şartları hakkında aşağıdakilerden hangisi yanlıştır?',
+      [
+        'TBMM seçimleri yalnız savaş sebebiyle seçimlerin yapılmasına imkân görülmezse TBMM tarafından bir yıl geriye bırakılabilir; geri bırakma sebebi ortadan kalkmamışsa erteleme kararındaki usule göre bu işlem tekrarlanabilir.',
+        'Boşalan üyeliklerin sayısı üye tamsayısının yüzde beşini (30 milletvekili) bulduğu hâllerde ara seçime üç ay içinde karar verilir.',
+        'Bir ilin veya seçim çevresinin TBMM’de üyesinin kalmaması hâlinde, boşalmayı takip eden doksan günden sonraki ilk pazar günü ara seçim yapılır.',
+        'Genel seçimlere bir yıl kala ara seçim yapılamaz kuralı, boşalmaların üye tamsayısının yüzde beşini bulduğu durumlar için mutlak yasaktır.',
+        'Cumhurbaşkanı, ekonomik kriz nedeniyle TBMM’ye danışmaksızın genel seçimleri tek taraflı olarak altı ay erteleyebilir.',
+      ],
+      4,
+      '2709 m.78/1 açıkça "Savaş sebebiyle yeni seçimlerin yapılmasına imkân görülmezse, Türkiye Büyük Millet Meclisi, seçimlerin bir yıl geriye bırakılmasına karar verebilir" hükmünü koyar. Savaş dışında hiçbir sebeple ve TBMM kararı olmaksızın Cumhurbaşkanı dahil hiçbir organ seçimleri erteleyemez! 2839 ve m.78’e göre ara seçim her seçim döneminde bir defa yapılır, genel seçimden 30 ay geçmedikçe ve genel seçime 1 yıl kala yapılmaz (%5 boşalmada 3 ay içinde yapılır ama genel seçime 1 yıl kalmışsa yapılamaz; bir ilin hiç MV kalmamışsa 90 günden sonraki ilk pazar günü ara seçim yapılır).',
+      '2709 m.77, 78 · 2839 m.6–9'
+    ),
+    qKarma(
+      20,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 135. maddesi ve 5 sayılı Devlet Denetleme Kurulu Hakkında CBK birlikte değerlendirildiğinde, "kamu kurumu niteliğindeki bir meslek kuruluşunun (örneğin bir il barosu veya ticaret odası)" hem yargısal hem de idari/mali denetimi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Devletin idari ve mali denetimine tabidir ve Devlet Denetleme Kurulunun da denetim alanına girer; organ seçimleri yargı gözetimi altında gizli oyla yapılır ve üyelerine verdiği bütün disiplin cezalarına karşı yargı yolu açıktır.',
+        'Meslek kuruluşlarının organ seçimleri noter huzurunda açık oyla yapılır.',
+        'DDK meslek kuruluşları üzerinde hiçbir inceleme ve araştırma yetkisine sahip değildir.',
+        'Meslek kuruluşlarının yönetmelikleri ve düzenleyici işlemleri Anayasa Mahkemesinde denetlenir.',
+        'Bir meslek kuruluşu yönetim kurulu üyesi amaç dışı faaliyet yaptığında il valisi mahkeme kararı almaksızın yönetim kurulunu kesin olarak fesheder.',
+      ],
+      0,
+      'Anayasanın 108, 129 ve 135. maddelerinin kusursuz kesişimi: (1) Meslek kuruluşları m.135 gereği kanunla kurulur, organları yargı gözetiminde gizli oyla seçilir ve Devletin idari/mali denetimine tabidir; (2) m.108 ve 5 CBK kapsamında DDK denetim alanına dahildirler; (3) m.129/2-3 gereğince üyelerine savunma alınmadan disiplin cezası verilemez ve bütün disiplin cezaları yargı denetimine açıktır; (4) Görevden alma mahkeme kararıyla olur (gecikmesinde sakınca bulunan hâllerde geçici faaliyetten men 24 saatte hâkim onayına ve 48 saat karara tabidir).',
+      '2709 m.108, 129, 135 · 5 CBK m.1'
+    ),
+    qKarma(
+      20,
+      19,
+      'İleri',
+      '2709 sayılı Anayasanın 154, 155, 158, 159 ve 160. maddeleri kapsamında yüksek yargı organları ve HSK arasındaki kurumsal kesişmeler incelendiğinde, aşağıdaki sayısal/oransal bilgilerden hangisi yanlıştır?',
+      [
+        'Danıştay üyelerinin dörtte üçünü Hâkimler ve Savcılar Kurulu, dörtte birini Cumhurbaşkanı seçer.',
+        'Yargıtay üyelerinin tamamını Hâkimler ve Savcılar Kurulu seçer.',
+        'Hâkimler ve Savcılar Kurulunun 13 üyesinden 7’sini Türkiye Büyük Millet Meclisi, 4’ünü Cumhurbaşkanı seçer (2’si Başkan ve tabii üyedir).',
+        'Anayasa Mahkemesinin 15 üyesinden 12’sini Cumhurbaşkanı, 3’ünü Türkiye Büyük Millet Meclisi seçer.',
+        'Sayıştay üyelerinin dörtte üçünü Türkiye Büyük Millet Meclisi, dörtte birini ise Cumhurbaşkanı seçer.',
+      ],
+      4,
+      '6085 sayılı Sayıştay Kanunu m.13–14 uyarınca Sayıştay Başkan ve üyelerinin tamamı (4/4) Türkiye Büyük Millet Meclisi Genel Kurulunca seçilir; Cumhurbaşkanının Sayıştaya üye veya başkan seçme kontenjanı yoktur! A–D seçeneklerindeki Danıştay (3/4 HSK, 1/4 CB), Yargıtay (tamamı HSK), HSK (13 üye: 2 tabii + 4 CB + 7 TBMM) ve AYM (15 üye: 12 CB + 3 TBMM) oranları tümüyle doğrudur.',
+      '2709 m.146, 154, 155, 159, 160 · 6085 m.13, 14'
+    ),
+    qKarma(
+      20,
+      20,
+      'İleri',
+      '2709 sayılı Anayasanın 1, 2, 3 ve 4. maddeleri ile 175. maddesi ve 2893 sayılı Türk Bayrağı Kanunu birlikte değerlendirildiğinde, Devletin temel nitelikleri ve "değiştirilemez hükümler" hakkında aşağıdaki çıkarımlardan hangisi doğrudur?',
+      [
+        'Türkiye Devletinin şeklinin Cumhuriyet olduğu (m.1), Cumhuriyetin temel nitelikleri (m.2) ile Devletin bütünlüğü, resmî dili, bayrağı, millî marşı ve başkenti (m.3) hakkındaki hükümler değiştirilemez ve değiştirilmesi teklif dahi edilemez (m.4); ayrıca başkent Ankara ve resmî dil Türkçe Anayasanın 3. maddesinde koruma altına alınmış olup Türk Bayrağının şekli kanunla (2893 sayılı Kanun) belirlenir.',
+        'Yalnızca Anayasanın 1. maddesi değiştirilemez niteliktedir; 2. ve 3. maddeler 400 milletvekilinin oyuyla değiştirilebilir.',
+        'İstiklâl Marşı ve Başkent Ankara Anayasanın 4. maddesinin koruma kapsamı dışında tutulmuştur.',
+        'Türk Bayrağının biçimi ve ölçüleri Anayasanın 3. maddesi gereği yalnız Cumhurbaşkanlığı kararnamesiyle düzenlenir.',
+        'Anayasanın 4. maddesinin bizzat kendisi de değiştirilme yasağı kapsamına hiç girmeksizin her zaman basit çoğunlukla ilga edilebilir.',
+      ],
+      0,
+      '2709 Anayasasının ilk 4 maddesi anayasal düzenin değiştirilemez çekirdek temelini oluşturur: m.1 Cumhuriyet, m.2 Cumhuriyetin nitelikleri (insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, demokratik, laik, sosyal hukuk Devleti), m.3 Devletin ülkesi ve milletiyle bölünmez bütünlüğü, dili Türkçe, bayrağı şekli kanunla (2893 sy. Kanun) belirtilen beyaz ay yıldızlı al bayrak, millî marşı İstiklâl Marşı ve başkenti Ankara; m.4 ise bu üç maddenin değiştirilemeyeceğini ve değiştirilmesinin teklif dahi edilemeyeceğini güvenceye alır.',
+      '2709 m.1, 2, 3, 4 · 2893 m.2'
+    ),
+  ],
+};

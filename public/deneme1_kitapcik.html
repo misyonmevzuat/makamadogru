@@ -1,0 +1,2362 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Kaymakamlık Sınavı - Özgün Genel Deneme 1 (Soru Kitapçığı ve Cevap Anahtarı)</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif, Arial, sans-serif;
+      color: #111;
+      line-height: 1.5;
+      margin: 0;
+      padding: 20px;
+      background: #fff;
+    }
+    .header {
+      text-align: center;
+      border-bottom: 2px solid #333;
+      padding-bottom: 15px;
+      margin-bottom: 25px;
+    }
+    .header h1 {
+      font-size: 22px;
+      margin: 0 0 5px 0;
+      text-transform: uppercase;
+    }
+    .header h2 {
+      font-size: 16px;
+      margin: 0 0 10px 0;
+      font-weight: normal;
+    }
+    .header p {
+      font-size: 13px;
+      margin: 2px 0;
+    }
+    .info-box {
+      border: 1px solid #333;
+      padding: 10px 15px;
+      margin-bottom: 25px;
+      font-size: 13px;
+      background: #fdfdfd;
+    }
+    .section-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      border-bottom: 1px solid #666;
+      padding-bottom: 5px;
+      text-transform: uppercase;
+      background: #f0f0f0;
+      padding-left: 10px;
+    }
+    .question {
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .question-stem {
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 8px;
+      white-space: pre-line;
+    }
+    .options {
+      margin-left: 15px;
+      font-size: 12px;
+    }
+    .option {
+      margin-bottom: 4px;
+    }
+    .answer-key-page {
+      page-break-before: always;
+    }
+    .answer-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      font-size: 12px;
+    }
+    .answer-table th, .answer-table td {
+      border: 1px solid #444;
+      padding: 6px 10px;
+      text-align: left;
+    }
+    .answer-table th {
+      background-color: #eee;
+    }
+    .print-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .print-btn:hover {
+      background: #1d4ed8;
+    }
+    @media print {
+      .print-btn { display: none; }
+      body { padding: 0; }
+    }
+      .question { page-break-inside: avoid; break-inside: avoid; margin-bottom: 25px; }
+    .section-title { page-break-after: avoid; break-after: avoid; }
+    @media print {
+      body { margin: 15mm; padding: 0; background: #fff; }
+      .print-btn { display: none !important; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="print-btn" onclick="window.print()">🖨️ PDF / Yazdır</button>
+
+  <div class="header">
+    <h1>İçişleri Bakanlığı Kaymakamlık Adaylığı Giriş Sınavı</h1>
+    <h2>Özgün Genel Deneme Sınavı - 1</h2>
+    <p>Akademik Düzey & Mevzuat Sentezi (120 Soru)</p>
+  </div>
+
+  <div class="info-box">
+    <strong>Adayın Adı Soyadı:</strong> ....................................................................... &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>T.C. Kimlik No:</strong> ....................................<br><br>
+    <strong>Test Kapsamı:</strong> Türkçe (20), İnsan Hakları (10), Atatürk İlkeleri ve İnkılap Tarihi (10), Türkiye Sosyo-Ekonomik Yapısı (20), İdare Hukuku & Mahalli İdareler (60)
+  </div>
+
+  <div id="questions-container"></div>
+
+  <div class="answer-key-page">
+    <div class="section-title">Deneme 1 - Cevap Anahtarı ve Açıklamalar</div>
+    <table class="answer-table" id="answer-table">
+      <thead>
+        <tr>
+          <th>Soru No</th>
+          <th>Ders</th>
+          <th>Doğru Cevap</th>
+          <th>Açıklama / Dayanak</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script>
+    // Full 120 questions of Deneme 1 embedded directly for robust standalone HTML rendering
+    const allQuestions = [
+  {
+    "id": "gd01-turkce-q01",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "Bürokratik aygıtın yalnızca güncel krizlere odaklanarak kurumsal hafızayı ihmal etmesi, kısa vadede karar alma hızını artırır gibi görünse de uzun vadede uygulamaların sürekliliğini ---- ve geçmişteki yapısal hataların yeni kavramlar kisvesi altında ---- yol açar.\n\nBu parçada boş bırakılan yerlere anlam akışına göre sırasıyla aşağıdakilerden hangileri getirilmelidir?",
+    "options": [
+      "aşındırır — yinelenmesine",
+      "belirginleştirir — tasfiyesine",
+      "sınırlandırır — denetlenmesine",
+      "dengeler — meşrulaşmasına",
+      "pekiştirir — kurumsallaşmasına"
+    ],
+    "correctIndex": 0,
+    "explanation": "İlk boşlukta uzun vadede kurumsal hafızayı ihmal etmenin getireceği olumsuz sonuç (\"aşındırır\"), ikinci boşlukta ise geçmişteki yapısal hataların yeni adlarla tekrarlanması (\"yinelenmesine\") cümlenin \"kısa vadede hız ama uzun vadede maliyet\" karşıtlığını eksiksiz tamamlar.",
+    "legalBasis": "Türkçe — Parçada Anlam (Çift Boşluk Tamamlama)"
+  },
+  {
+    "id": "gd01-turkce-q02",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "Tarihî belgeler, geçmişte yaşamış toplulukların yalnızca siyasal tasarruflarını değil, aynı zamanda gündelik kaygılarını da görünür kılar; bu bakımdan mütevazı bir kadı sicili ya da tereke defteri, kimi zaman görkemli bir fetihnameden daha katmanlı bir tanıklık sunar.\n\nBu cümledeki \"daha katmanlı bir tanıklık sunar\" sözüyle anlatılmak istenen aşağıdakilerden hangisidir?",
+    "options": [
+      "Sözlü aktarımların yazılı belgelerdeki eksiklikleri kendiliğinden giderdiği",
+      "Resmî yazışmaların siyasal olayların kronolojisini saptamada tek geçerli ölçüt olduğu",
+      "Gösterişten uzak günlük kayıtların toplumsal yaşamın çok yönlü ve örtük gerçekliklerini aydınlatmada daha elverişli olduğu",
+      "Anıtsal nitelikteki metinlerin edebî değer bakımından arşiv belgelerinden her zaman üstün sayıldığı",
+      "İktisadi verilerin siyasal tarih anlatısından tamamen bağımsız değerlendirilmesi gerektiği"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cümlede fetihnamelerin (resmî ve görkemli siyasal anlatı) karşısına kadı sicili/tereke defteri gibi gündelik yaşam kayıtları konularak bunların toplumun çok boyutlu, gizli kalmış gerçeklerini yansıtmada daha derinlikli olduğu vurgulanmaktadır.",
+    "legalBasis": "Türkçe — Söz Öbeğinde Anlam"
+  },
+  {
+    "id": "gd01-turkce-q03",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "(I) Kamu kurumlarında dijital dönüşüm, yalnızca fiziksel evrakın taranarak elektronik arşivlere aktarılmasından ibaret bir teknik yenileme süreci değildir. (II) İş akışlarının ve yetki basamaklarının baştan sona yeniden tasarlanmadığı yapılarda teknoloji, eski bürokratik hantallığı farklı bir arayüze taşımaktan öteye gidemez. (III) Nitekim farklı bakanlıkların kullandığı veri tabanlarının birbirinden kopuk kalması, aynı belgenin yurttaştan mükerrer biçimde talep edilmesini sürdürmektedir. (IV) Son yıllarda yapılan yerel yönetim araştırmaları, kırsal mahallelerdeki ulaşım taleplerinin mevsimsel tarım takvimine göre keskin biçimde değiştiğini ortaya koymaktadır. (V) Dolayısıyla gerçek dönüşüm, yazılım yatırımlarından önce kurumlar arası veri paylaşım standartlarının ve hukuki sorumluluk zincirinin sadeleştirilmesini zorunlu kılar.\n\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+    "options": [
+      "III",
+      "IV",
+      "V",
+      "I",
+      "II"
+    ],
+    "correctIndex": 1,
+    "explanation": "I, II, III ve V. cümleler kamu kurumlarında dijital dönüşümün süreç ve veri entegrasyonu boyutunu irdelerken, IV. cümle yerel yönetimlerde kırsal ulaşım taleplerinin mevsimsel değişimine geçerek düşünce akışını bozar.",
+    "legalBasis": "Türkçe — Paragrafta Akışı Bozan Cümle"
+  },
+  {
+    "id": "gd01-turkce-q04",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "(I) Bir metni başka bir dile aktarmak, diller arasında salt sözcük düzeyinde kurulan mekanik bir eşdeğerlik işlemi değildir. (II) Her dil kendi tarihsel deneyiminin ve toplumsal hafızasının biçimlendirdiği kavram alanları ile çağrışım katmanları taşır. (III) Bu nedenle çevirmen, sözlük karşılıklarının dar sınırına sıkışmak yerine metnin doğduğu kültürel bağlamı hedef dilde yeniden kurmak durumundadır. (IV) Buna karşılık günümüzde akademik yayıncılıkta yaygınlaşan makine çevirisi araçları, standart terminolojiye dayalı teknik metinlerde maliyetleri hızla aşağı çekmektedir. (V) Özellikle çok uluslu hukuk ve mühendislik raporlarının ön taslaklarında bu yazılımlar çeviri sürelerini yarıya indirmektedir. (VI) Ancak deyimsel yoğunluğu yüksek metinlerde aynı yazılımların bağlam kaymalarına yol açması, insan editörlüğünü hâlâ vazgeçilmez kılmaktadır.\n\nBu parça iki paragrafa ayrılmak istense ikinci paragraf numaralanmış cümlelerin hangisiyle başlar?",
+    "options": [
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI"
+    ],
+    "correctIndex": 2,
+    "explanation": "İlk üç cümle çevirinin dilsel-kültürel bağlam kurma niteliğini kuramsal olarak açıklarken IV. cümleden itibaren (\"Buna karşılık günümüzde...\") akademik/teknik alanda makine çevirisi araçlarının işlevi ve sınırları konusuna geçilmektedir.",
+    "legalBasis": "Türkçe — Paragrafı İkiye Bölme"
+  },
+  {
+    "id": "gd01-turkce-q05",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "I. Bireysel okuma deneyimi zenginleştikçe okurun metne yönelttiği sorular da niteliksel bir derinlik kazanır.\nII. Ancak eleştirel süzgeçten geçirilmeyen yoğun bir okuma temposu, zihni yeni düşünceler üretmek yerine hazır yargıları tekrarlamaya alıştırabilir.\nIII. Bu yüzden nitelikli okuma, sayfaları hızlıca tüketmekten değil, metinle mesafeli bir tartışma yürütebilmekten geçer.\nIV. Öte yandan basılı yayınların azaldığı dönemlerde bile okuma alışkanlığının dijital araçlarla sürdüğü gözlemlenmektedir.\nV. Okur, yazarın sunduğu gerekçeleri kendi bilgi birikimiyle sınadığında gerçek anlamda düşünsel bir kazanım elde eder.\n\nYukarıdaki cümlelerden hangileri anlamca birbirine en yakındır?",
+    "options": [
+      "I ve IV",
+      "II ve IV",
+      "III ve V",
+      "I ve II",
+      "II ve III"
+    ],
+    "correctIndex": 2,
+    "explanation": "III. cümle nitelikli okumanın metinle tartışma yürütmeye dayandığını, V. cümle ise okurun yazarın gerekçelerini kendi birikimiyle sınayarak düşünsel kazanım elde ettiğini belirterek aynı düşünceyi ifade etmektedir.",
+    "legalBasis": "Türkçe — Cümlede Anlam Yakınlığı"
+  },
+  {
+    "id": "gd01-turkce-q06",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 6,
+    "difficulty": "İleri",
+    "stem": "Anadolu taşrasında son kırk yılda gerçekleşen mekânsal dönüşüm, yalnızca yeni konut tiplerinin ortaya çıkmasıyla açıklanamaz. Geleneksel avlu düzeninin yerini çok katlı yapılara bırakması, komşuluk ilişkilerindeki görünmez denetim ve dayanışma ağlarını da zayıflatmıştır. Eskiden aynı sokağı paylaşan haneler arasında gündelik ihtiyaçların imeceyle karşılanması olağan bir durumken, günümüzde aynı apartman içinde dahi bireylerin birbirinin yaşam ritminden habersiz kaldığı gözlenmektedir. Dolayısıyla mimari değişimi, toplumsal bağların gevşemesinden bağımsız, salt teknik bir imar meselesi saymak eksik kalır.\n\nBu parçadan aşağıdakilerden hangisi kesin olarak çıkarılabilir?",
+    "options": [
+      "Mimari tercihlerdeki değişim, toplumsal etkileşim biçimlerini doğrudan etkilemiştir.",
+      "Geleneksel imar düzenlemeleri tüm Anadolu kentlerinde yasal olarak yasaklanmıştır.",
+      "Apartman yaşamı bireyler arasındaki ekonomik gelir eşitsizliğini tamamen ortadan kaldırmıştır.",
+      "Taşra kentlerinde komşuluk ilişkileri eskiye kıyasla daha sıkı bir denetim altındadır.",
+      "Taşrada çok katlı binaların artması konut fiyatlarını düşürmüştür."
+    ],
+    "correctIndex": 0,
+    "explanation": "Parça, avlu düzeninden çok katlı yapılara geçişin komşuluk ve dayanışma ağlarını zayıflattığını belirterek mimari değişimle toplumsal etkileşim arasındaki doğrudan bağı vurgulamaktadır.",
+    "legalBasis": "Türkçe — Paragrafta Kesin Yargı / Çıkarım"
+  },
+  {
+    "id": "gd01-turkce-q07",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 7,
+    "difficulty": "İleri",
+    "stem": "Bilimsel araştırmalarda kullanılan kavramların sınırları net biçimde çizilmediğinde aynı terim farklı disiplinlerde birbirinden oldukça uzak olgulara gönderme yapabilir. Söz gelimi \"denge\" kavramı neoklasik iktisatta göreli fiyatların uyumuyla gerçekleşen piyasa temizlenmesini anlatırken, sistem ekolojisinde türlerin kaynak rekabeti içindeki dinamik ve kırılgan sürekliliğini ifade eder. Ne var ki disiplinlerarası ekipler çoğu zaman ortak bir sözlük oluşturma aşamasını formalite sayıp doğrudan veri toplamaya yönelir. Oysa terimlerin içerikleri üzerinde baştan uzlaşılmadığında, toplanan bulguların ortak bir politika tasarımına dönüştürülmesi metodolojik bir kördüğüme dönüşür.\n\nBu parçada asıl vurgulanmak istenen düşünce aşağıdakilerden hangisidir?",
+    "options": [
+      "Veri toplama aşamasındaki teknik eksiklikler kavramsal belirsizliklerden daha büyük sorunlara yol açar.",
+      "İktisat ve ekoloji disiplinlerinin aynı nicel analiz tekniklerini benimsemesi zorunludur.",
+      "Bilimsel terimlerin etimolojik kökeni incelenmeden özgün kuram geliştirilmesi olanaksızdır.",
+      "Disiplinlerarası araştırmaların ortak çıktı üretebilmesi, kavramların anlam sınırlarında baştan uzlaşılmasına bağlıdır.",
+      "Ortak politika önerileri geliştirebilmek için her bilim dalının günlük dilden bütünüyle kopması gerekir."
+    ],
+    "correctIndex": 3,
+    "explanation": "Parça, disiplinlerarası çalışmalarda aynı terimin farklı anlamlar taşıyabileceğini vurgulayarak veri toplamadan önce kavramsal anlam sınırlarında uzlaşılmasının zorunlu olduğunu savunmaktadır.",
+    "legalBasis": "Türkçe — Paragrafta Ana Düşünce"
+  },
+  {
+    "id": "gd01-turkce-q08",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 8,
+    "difficulty": "İleri",
+    "stem": "Hızlı bilgi akışının belirleyici olduğu çağımızda dikkatin süresi kısalırken derinlemesine analiz gerektiren metinlere ayrılan zaman da daralmaktadır. Sosyal medya platformlarının kısa ve çarpıcı yargıları ödüllendiren algoritmaları, karmaşık toplumsal sorunların birkaç cümlelik sloganlara indirgenmesine zemin hazırlamaktadır. Oysa kamu politikası gibi çok boyutlu alanlarda sağlıklı karar üretebilmek, karşıt görüşlerin dayandığı verileri sabırla incelemeyi ve aceleci genellemelerden kaçınmayı gerektirir. Yüzeysel özetlerle yetinen bir okuma kültürü, uzun vadede yurttaşların kamusal meseleleri tartışma niteliğini aşındırır.\n\nBu parçada aşağıdakilerden hangisine değinilmemiştir?",
+    "options": [
+      "Kamu politikası kararlarının karşıt verilerin dikkatli biçimde irdelenmesini gerektirdiğine",
+      "Yüzeysel okuma alışkanlığının kamusal tartışma kültürünü zayıflatabileceğine",
+      "Okuma hızındaki artışın eleştirel sorgulama ve analiz derinliğini otomatik olarak beslediğine",
+      "Dijital mecraların kısa ve keskin ifadeleri öne çıkardığına",
+      "Karmaşık toplumsal sorunların basitleştirilerek sunulma eğilimi taşıdığına"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parçada A, B, C ve D seçeneklerindeki hususlara doğrudan yer verilmiş; buna karşın okuma hızının artmasının eleştirel sorgulama ve analiz derinliğini otomatik olarak beslediğine değinilmemiştir.",
+    "legalBasis": "Türkçe — Yardımcı Düşünce (Değinilmemiştir)"
+  },
+  {
+    "id": "gd01-turkce-q09",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 9,
+    "difficulty": "İleri",
+    "stem": "I. Tarihî kent dokularının korunması, yalnızca fiziksel yapıların özgün malzemeyle onarılmasını değil, o mekânı çevreleyen toplumsal yaşamın da sürdürülmesini gerektirir.\nII. Bu kopuşun ardından semtler, akşam saatlerinde tümüyle boşalan yapay birer açık hava müzesine dönüşme tehlikesiyle karşılaşır.\nIII. Oysa uygulamada restorasyon projeleri çoğu kez mekânın yerel zanaatkârlarını ve eski sakinlerini bölgeden uzaklaştıran bir soylulaştırma sürecini tetiklemektedir.\nIV. Dolayısıyla koruma politikaları, mimari mirası gündelik ekonomik ve kültürel ilişkilerden yalıtan salt teknik bir estetik müdahaleye indirgenmemelidir.\nV. Ancak yerel üreticinin ve mahalle ölçeğindeki gündelik etkileşimin desteklendiği yaklaşımlar tarihî merkezleri yaşayan birer kamusal alana dönüştürebilir.\n\nNumaralanmış cümlelerin anlamlı bir bütün oluşturması için aşağıdakilerden hangilerinin yer değiştirmesi gerekir?",
+    "options": [
+      "I ile II",
+      "II ile III",
+      "III ile IV",
+      "IV ile V",
+      "I ile V"
+    ],
+    "correctIndex": 1,
+    "explanation": "II. cümle \"Bu kopuşun ardından...\" ifadesiyle önceki bir kopuş sürecine gönderme yapmaktadır; söz konusu kopuş III. cümledeki (\"...yerel zanaatkârlarını ve eski sakinlerini bölgeden uzaklaştıran bir soylulaştırma sürecini tetiklemektedir\") ifadesidir. II ile III yer değiştirdiğinde I – III – II – IV – V biçiminde kusursuz bir akış oluşur.",
+    "legalBasis": "Türkçe — Paragraf Yapısı / Yer Değiştirme"
+  },
+  {
+    "id": "gd01-turkce-q10",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 10,
+    "difficulty": "İleri",
+    "stem": "Bölgesel kalkınma planları hazırlanırken yalnızca büyük ölçekli sanayi yatırımlarına odaklanılması, kırsal yerleşimlerin kendine özgü potansiyelini gölgede bırakabilir. Her ilçenin iklim yapısı, tarımsal ürün çeşitliliği, zanaat birikimi ve ulaşım ağındaki konumu farklıdır. Yerel aktörlerin katılımı olmadan merkezden gönderilen tek tip şablonlar, sahadaki gerçek darboğazları çözmekte yetersiz kalır. Buna karşılık yerelin bilgisini teknik planlama yöntemleriyle buluşturan esnek modeller, hem göç baskısını azaltmakta hem de yerel istihdamı kalıcı biçimde güçlendirmektedir.\n\nBu parçaya göre bölgesel kalkınmada kalıcı başarıyı sağlayan temel yaklaşım aşağıdakilerden hangisidir?",
+    "options": [
+      "Kalkınma stratejilerini saha aktörlerinin taleplerinden bağımsız biçimde tek merkezden tasarlamak",
+      "Altyapı ve ulaşım yatırımlarını yalnızca yüksek nüfus yoğunluklu kıyı illerinde toplamak",
+      "Tüm ilçelerde sektörel farklılıklara bakılmaksızın aynı sanayi teşvik oranlarını uygulamak",
+      "Her yörenin özgün koşullarını gözeterek yerel katılımı teknik planlamayla bütünleştirmek",
+      "Kırsal yerleşimlerdeki istihdam olanaklarını merkezî kentlere aktararak ölçek ekonomisi kurmak"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parça, merkezden gönderilen tek tip şablonlar yerine her ilçenin iklim, ürün ve zanaat birikimini gözeten; yerel aktör katılımını teknik planlama ile birleştiren esnek modellerin kalıcı başarı sağladığını vurgulamaktadır.",
+    "legalBasis": "Türkçe — Paragrafta Çıkarım"
+  },
+  {
+    "id": "gd01-turkce-q11",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 11,
+    "difficulty": "İleri",
+    "stem": "Bir edebî anlatının zamana direnebilmesi, okurun dikkatini ilk sayfalardan itibaren sürükleyen beklenmedik olay örgüleri kurmasından çok, karakterlerin iç çelişkilerini ve seçimleriyle örülen ahlaki gerilimi inandırıcı bir psikolojik tutarlılıkla işleyebilmesine bağlıdır. Dışsal gerilimi yüksek kurgular ilk okumanın merak duygusunu doyursa da karakterin dönüşümüne yaslanmadığında okurun zihninde kalıcı bir tortu bırakmaz.\n\nBu parçada anlatılmak istenen temel düşünce aşağıdakilerden hangisidir?",
+    "options": [
+      "Anlatıların kalıcılığı, olay örgüsünün çarpıcılığından ziyade karakterlerin ruhsal derinliğini ve iç tutarlılığını yansıtabilmelerine dayanır.",
+      "Toplumsal olayları nesnel gözlemle aktaran eserler psikolojik çözümlemelerden daha uzun ömürlüdür.",
+      "Dış olay örgüsü güçlü olan eserlerde karakter gelişimine ayrıca odaklanılması gerekmez.",
+      "Kısa ve yalın cümle yapısı kurgusal metinlerin zamana direnmesini garanti eder.",
+      "Okurun merakını canlı tutmak için her bölümde şaşırtıcı yan olaylara yer verilmelidir."
+    ],
+    "correctIndex": 0,
+    "explanation": "Parça, dışsal kurgu ne kadar sürükleyici olursa olsun kalıcı etki (\"zihinde tortu bırakma\" ve \"zamana direnme\") yaratan şeyin karakterlerin iç çelişkileri ile psikolojik tutarlılığı olduğunu belirtmektedir.",
+    "legalBasis": "Türkçe — Paragrafta Ana Fikir"
+  },
+  {
+    "id": "gd01-turkce-q12",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 12,
+    "difficulty": "İleri",
+    "stem": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+    "options": [
+      "İçişleri Bakanlığının yayımladığı genelge doğrultusunda valiliklerde yeni bir izleme birimi kuruldu.",
+      "Bölgesel kalkınma planlarının hazırlanmasında yerel verilerin de dikkate alınması gerektiği vurgulandı.",
+      "Mademki hazırlanan taslak üzerinde mutabakata varılamadı, komisyon çalışmaları bir hafta uzatılacaktır.",
+      "Cumhuriyetin ilanından sonra Türkçenin bilim ve yönetim dili olarak geliştirilmesine özel önem verildi.",
+      "Geçen yıl ki denetim raporunda belirtilen eksikliklerin çoğu yeni dönemde giderilmiş görünüyor."
+    ],
+    "correctIndex": 4,
+    "explanation": "\"Geçen yıl ki\" ifadesindeki \"-ki\" bağlaç değil, zaman bildiren sıfat yapan \"-ki\" ekidir; bu nedenle \"Geçen yılki\" biçiminde bitişik yazılmalıydı. (\"Mademki\" kalıplaşmış bitişik bağlaçtır; \"Türkçenin\" yapım eki sonrası çekim eki aldığı için kesmesiz yazılır; kurum adına gelen \"Bakanlığının\" eki kesmesiz doğrudur; \"verilerin de\" bağlaçtır ve ayrıdır.)",
+    "legalBasis": "Türkçe — Yazım Kuralları (ki / de / Kesme)"
+  },
+  {
+    "id": "gd01-turkce-q13",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 13,
+    "difficulty": "İleri",
+    "stem": "Aşağıdaki cümlelerin hangisinde birleşik sözcüklerin veya ifadelerin yazımıyla ilgili bir yanlışlık yapılmıştır?",
+    "options": [
+      "Büyükşehirlerin altyapı sorunlarını çözmeye yönelik projeler bu yılki yatırım programına dâhil edildi.",
+      "Yöneticilerin bire bir görüşmelerle sahadaki aksaklıkları tespit etmesi kararların isabetini artırdı.",
+      "Ardışık yıllarda yaşanan kuraklık, bölgedeki tarımsal sulama planlamasını baştan sona değiştirdi.",
+      "Kamuoyunun uzun süredir beklediği düzenleme, komisyonun öngörüsü doğrultusunda yeniden şekillendirildi.",
+      "Kurumlar arası iletişimde önyargılardan arınmış, veriye dayalı bir değerlendirme dili benimsenmelidir."
+    ],
+    "correctIndex": 4,
+    "explanation": "TDK Yazım Kılavuzu’na göre \"ön yargı\" sözü ayrı yazılır (\"önyargılardan\" bitişik yazımı yanlıştır). Buna karşılık \"öngörü\", \"altyapı\" ve \"ardışık\" bitişik; \"bire bir\" ise ayrı yazılır.",
+    "legalBasis": "Türkçe — Yazım Kuralları (Birleşik Sözcükler)"
+  },
+  {
+    "id": "gd01-turkce-q14",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 14,
+    "difficulty": "İleri",
+    "stem": "Kamu yönetiminde başarının ölçütü yalnızca mevzuata harfiyen uymak değil ( ) toplumsal beklentileri zamanında okuyabilmek ( ) yerel kaynakları verimli kullanabilmek ve hesap verebilirliği kurum kültürüne dönüştürebilmektir ( ) bu nedenle yönetici ( ) hem hukuki bilgiye hem de güçlü bir saha sezgisini besleyen iletişim becerisine sahip olmalıdır ( )\n\nBu cümlede ayraçlarla belirtilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangileri getirilmelidir?",
+    "options": [
+      "(,) (,) (;) (,) (.)",
+      "(;) (,) (,) (,) (.)",
+      "(,) (;) (:) (,) (.)",
+      "(:) (,) (;) (,) (.)",
+      "(,) (,) (;) (;) (.)"
+    ],
+    "correctIndex": 0,
+    "explanation": "İlk iki boşluğa sıralanan eş görevli yüklem/söz öbeklerini ayırmak için virgül konur. Üçüncü boşlukta ögeleri arasında virgül bulunan sıralı cümleleri ayırmak üzere noktalı virgül (;) kullanılır. Dördüncü boşlukta uzun cümlede özneden (\"yönetici\") sonra virgül, sonda ise nokta (.) bulunur.",
+    "legalBasis": "Türkçe — Noktalama İşaretleri"
+  },
+  {
+    "id": "gd01-turkce-q15",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 15,
+    "difficulty": "İleri",
+    "stem": "Aşağıdaki cümlelerin hangisinde öge dizilişi \"Özne – Dolaylı Tümleç (Yer Tamlayıcısı) – Belirtili Nesne – Zarf Tümleci – Yüklem\" biçimindedir?",
+    "options": [
+      "Merkezî yönetim temsilcileri, bölge toplantısında kalkınma planlarını titizlikle değerlendirdi.",
+      "İl planlama uzmanları, yayımlanan yönergedeki hükümleri dün akşam tekrar okudu.",
+      "Deneyimli idareciler, taşra teşkilatındaki aksaklıkları yerel yöneticilerle yapılan toplantılarda ayrıntılı biçimde tartıştı.",
+      "Yeni göreve başlayan kaymakam, ilçedeki altyapı projelerini uzman mühendislerin eşliğinde dikkatle inceledi.",
+      "İnceleme komisyonu, hazırlanan bütçe taslağında yer alan kalemleri geçen hafta yeniden gözden geçirdi."
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Merkezî yönetim temsilcileri\" (Özne) / \"bölge toplantısında\" (Dolaylı Tümleç) / \"kalkınma planlarını\" (Belirtili Nesne) / \"titizlikle\" (Zarf Tümleci) / \"değerlendirdi\" (Yüklem).",
+    "legalBasis": "Türkçe — Cümlenin Ögeleri"
+  },
+  {
+    "id": "gd01-turkce-q16",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 16,
+    "difficulty": "İleri",
+    "stem": "Aşağıdaki cümlelerin hangisinde yapısal veya anlamsal bir anlatım bozukluğu vardır?",
+    "options": [
+      "Uzun süren müzakerelerin ardından hazırlanan çerçeve metin, kurul üyelerinin oy birliğiyle kabul edildi.",
+      "Kamu görevlilerinin hizmet içi eğitimlere düzenli biçimde katılması ve mesleki donanımını sürekli güncellemesi beklenmektedir.",
+      "Başvuru sahiplerinin mevzuatta sayılan belgeleri eksiksiz hazırlaması ve ilgili birime süresi içinde teslim edilmesi zorunludur.",
+      "Yöneticilerin aldığı kararların sahadaki uygulayıcıların görüşleriyle sınanması, olası aksaklıkların önünü almaktadır.",
+      "Bölgedeki sulama kanallarının onarılması, hem tarımsal verimi artıracak hem de su kaybını önleyecektir."
+    ],
+    "correctIndex": 2,
+    "explanation": "\"hazırlaması\" etken çatıdayken devamındaki \"teslim edilmesi\" edilgen çatıya geçerek çatı uyuşmazlığına yol açmıştır. Doğrusu \"...süresi içinde teslim etmesi zorunludur.\" olmalıdır.",
+    "legalBasis": "Türkçe — Anlatım Bozuklukları (Çatı Uyuşmazlığı)"
+  },
+  {
+    "id": "gd01-turkce-q17",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 17,
+    "difficulty": "İleri",
+    "stem": "Aşağıdaki cümlelerin hangisiyle ilgili ayraç içinde verilen dil bilgisi açıklaması YANLIŞTIR?",
+    "options": [
+      "Komisyonun uzun müzakereler sonunda hazırladığı taslak metin, dün akşamki toplantıda ayrıntılı biçimde tartışıldı. (Çatısı bakımından etken, yapısı bakımından sıralı bir cümledir.)",
+      "İlçedeki tarihî köprünün restorasyonu, uzman ekiplerin titiz çalışmasıyla öngörülen tarihten önce tamamlandı. (Belirtili isim tamlaması ve sıfat-fiil yer almaktadır.)",
+      "Yeni düzenlemenin yürürlüğe girmesiyle birlikte yerel yönetimlerin mali özerkliği daha görünür bir hâle geldi. (İsim-fiil ve sıfat tamlaması kullanılmıştır.)",
+      "Denetim raporunu dikkatle inceleyen müfettişler, tespit ettikleri eksiklikleri yazılı tutanağa bağladı. (Birden fazla yan cümleciğe sahip girişik birleşik bir cümledir.)",
+      "Bölge kalkınma planı hazırlanırken sahadan gelen önerilerin tamamı kurul üyelerince tek tek değerlendirildi. (Hem zarf-fiil hem sıfat-fiil içeren edilgen çatılı bir cümledir.)"
+    ],
+    "correctIndex": 0,
+    "explanation": "E seçeneğindeki \"tartışıldı\" yüklemi başkası tarafından yapılma anlamı taşıdığı için etken değil edilgen çatılıdır; ayrıca tek yüklem ve yan cümlecik (\"hazırladığı\") barındırdığından sıralı değil girişik birleşik bir cümledir.",
+    "legalBasis": "Türkçe — Karma Dil Bilgisi (Yapı / Çatı / Fiilimsi / Tamlama)"
+  },
+  {
+    "id": "gd01-turkce-q18",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 18,
+    "difficulty": "İleri",
+    "stem": "Aşağıdaki cümlelerin hangisinde geçen sözcüklerden birinde **ünlü düşmesi, ünsüz benzeşmesi ve ünsüz yumuşaması** ses olaylarının üçü birden gerçekleşmiştir?",
+    "options": [
+      "Uzmanlar, bölgesel göç dalgasının son beş yılda belirgin biçimde yükseldiğini saptadı.",
+      "Müfettişler, arşiv kayıtlarının bir kısmının zamanla sarardığını ve yıprandığını tespit etti.",
+      "Yönetmelik değişikliğiyle birlikte birçok maddenin yürürlükten kaldırıldığı açıklandı.",
+      "Yetkililer, denetim yetkisini alt birimlere devrettiğini belirterek sorumluluk sınırlarını netleştirdi.",
+      "Kurul, olağanüstü hâl sürecinde hak kaybı hissedenlerin başvurularını öncelikle inceledi."
+    ],
+    "correctIndex": 3,
+    "explanation": "\"devrettiğini\" sözcüğünde \"devir\" kökünde ünlü düşmesi (i düşer -> devr), \"et-dik\" birleşiminde ünsüz benzeşmesi (d -> t) ve \"-tik-i\" ekinde ünsüz yumuşaması (k -> ğ) aynı sözcükte bir arada gerçekleşmiştir. Diğer seçeneklerde en fazla iki ses olayı bir sözcükte yer alır (\"yükseldiğini\": ünsüz düşmesi + yumuşama; \"sarardığını\": ünlü düşmesi + yumuşama).",
+    "legalBasis": "Türkçe — Ses Bilgisi (Karma Ses Olayları)"
+  },
+  {
+    "id": "gd01-turkce-q19",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 19,
+    "difficulty": "İleri",
+    "stem": "Bir valilik koordinasyon toplantısında Aslı, Burak, Can, Deniz ve Emre adlı beş birim amiri pazartesi, salı ve çarşamba günlerinden yalnızca birinde sunum yapacaktır. Sunum günlerine ilişkin bilinenler şunlardır:\n• Her gün en az bir, en fazla iki kişi sunum yapacaktır.\n• Aslı ile Can aynı gün sunum yapmayacaktır.\n• Burak salı günü sunum yapacaktır.\n• Deniz, Emre’den bir sonraki gün sunum yapacaktır.\n• Pazartesi günü yalnızca bir kişi sunum yapacaktır.\n\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "options": [
+      "Emre pazartesi günü sunum yapacaktır.",
+      "Aslı çarşamba günü sunum yapacaktır.",
+      "Can salı günü sunum yapacaktır.",
+      "Deniz salı günü sunum yapacaktır.",
+      "Çarşamba günü iki kişi sunum yapacaktır."
+    ],
+    "correctIndex": 4,
+    "explanation": "Pazartesi yalnızca 1 kişi sunum yapacağına ve Deniz, Emre’den bir sonraki gün çıkacağına göre (Emre, Deniz) çifti (Pazartesi, Salı) olursa Burak da Salı olduğundan Aslı ile Can aynı gün (Çarşamba) kalır; bu da kurala aykırıdır. Dolayısıyla Emre=Salı, Deniz=Çarşamba olur; Salı günü Burak ve Emre ile dolar. Pazartesi Aslı veya Can’dan biri tek çıkar, diğeri ise Çarşamba Deniz’in yanına gelir. Bu nedenle Çarşamba günü kesinlikle iki kişi sunum yapacaktır.",
+    "legalBasis": "Türkçe — Sözel Mantık ve Muhakeme"
+  },
+  {
+    "id": "gd01-turkce-q20",
+    "subjectId": "turkce",
+    "category": "GYGK",
+    "numberInSubject": 20,
+    "difficulty": "İleri",
+    "stem": "Bir ilçe arşivinde K, L, M, N ve P kodlu beş dosya 1’den 5’e kadar numaralandırılmış raflara (soldan sağa) yerleştirilmiştir:\n• M dosyası 3 numaralı raftadır.\n• K dosyası, N dosyasının hemen sağındaki raftadır.\n• P dosyası 1 numaralı rafta değildir.\n• L dosyası çift numaralı bir raftadır.\n\nBu bilgilere göre aşağıdakilerden hangisi kesinlikle yanlıştır?",
+    "options": [
+      "P dosyası 5 numaralı raftadır.",
+      "L dosyası 4 numaralı raftadır.",
+      "K dosyası 5 numaralı raftadır.",
+      "N dosyası 1 numaralı raftadır.",
+      "L dosyası 2 numaralı raftadır."
+    ],
+    "correctIndex": 2,
+    "explanation": "M=3 olduğuna göre (N, K) ikilisi ya (1, 2) ya da (4, 5) raflarına yerleşebilir. Eğer (N, K) = (4, 5) olursa L çift rafta olacağından L=2, P=1 kalır; ancak P 1 numaralı rafta olamaz. Bu nedenle tek geçerli dizilim N=1, K=2, M=3, L=4, P=5 şeklindedir. Dolayısıyla K dosyasının 5 numaralı rafta olması kesinlikle yanlıştır.",
+    "legalBasis": "Türkçe — Sözel Mantık (Sıralama)"
+  },
+  {
+    "id": "gd01-inkilap-q01",
+    "subjectId": "inkilap",
+    "category": "GYGK",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "Millî Mücadele’nin hazırlık dönemine yön veren metinlerle ilgili aşağıdaki eşleştirmelerden ve yargılardan hangileri doğrudur?\nI. Amasya Genelgesi’nde \"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır\" hükmüyle hem ulusal egemenlik ilkesine hem de mücadelenin yöntemine işaret edilmiştir.\nII. Erzurum Kongresi’nde \"Kuvayımilliye’yi etken ve millî iradeyi hâkim kılmak esastır\" kararı alınarak millî egemenlik vurgusu bölgesel toplantıdan ulusal ilkeye dönüştürülmüştür.\nIII. Sivas Kongresi’nde tüm bölgesel direniş cemiyetleri \"Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti\" adı altında birleştirilmiş, manda ve himaye kesin olarak reddedilmiştir.\nIV. Amasya Görüşmeleri ile İstanbul Hükûmeti, Temsil Heyeti’nin ve Anadolu hareketinin hukuki varlığını fiilen ve resmen tanımıştır.",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "correctIndex": 4,
+    "explanation": "Dört öncülün tamamı doğrudur: Amasya Genelgesi ihtilal bildirgesi niteliğinde amaç-gerekçe-yöntemi belirlemiş, Erzurum Kongresi millî iradeyi ve manda reddini karar altına almış, Sivas Kongresi cemiyetleri tek çatı altında toplamış ve Amasya Görüşmeleri’nde Salih Paşa protokolleriyle Temsil Heyeti İstanbul Hükûmetince tanınmıştır.",
+    "legalBasis": "İnkılap Tarihi — Millî Mücadele Hazırlık Dönemi"
+  },
+  {
+    "id": "gd01-inkilap-q02",
+    "subjectId": "inkilap",
+    "category": "GYGK",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "1921 Teşkilat-ı Esasiye Kanunu ile 1924 Teşkilat-ı Esasiye Kanunu’nun hükûmet sistemi ve anayasal düzen tercihleri karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "1921 Anayasası kuvvetler birliği ve meclis hükûmeti sistemini benimserken; 1924 Anayasası kuvvetler birliği ile görevler ayrılığını (karma sistem) esas almış ve kabine hükûmeti usulüne yaklaşmıştır.",
+      "1921 Anayasası çift meclisli parlamenter sistemi kurarken, 1924 Anayasası tek meclisli meclis hükûmetine geri dönmüştür.",
+      "1921 Anayasası yargı yetkisini ayrıntılı biçimde düzenleyerek Anayasa Mahkemesini kurmuştur.",
+      "Her iki anayasa da Cumhurbaşkanına yasama meclisini tek başına feshetme yetkisi tanımıştır.",
+      "1924 Anayasası saltanat ile cumhuriyeti eş zamanlı olarak yürürlükte tutmuştur."
+    ],
+    "correctIndex": 0,
+    "explanation": "1921 Anayasası olağanüstü savaş koşulları nedeniyle meclis hükûmeti ve güçler birliği sistemini uygulamış; 1924 Anayasası ise yasama ve yürütmenin Mecliste toplandığı ancak yürütme görevinin Cumhurbaşkanı ve Bakanlar Kurulu eliyle kullanıldığı \"kuvvetler birliği, görevler ayrılığı\" (karma) sistemini benimsemiştir.",
+    "legalBasis": "İnkılap Tarihi — 1921 ve 1924 Anayasaları"
+  },
+  {
+    "id": "gd01-inkilap-q03",
+    "subjectId": "inkilap",
+    "category": "GYGK",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "Lozan Barış Antlaşması ile sonuçlandırılan veya sonraya bırakılan sınır ve egemenlik konularıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Doğu Trakya’da Yunanistan ile Meriç Nehri sınır kabul edilmiş ve Karaağaç savaş tazminatı olarak Türkiye’ye verilmiştir.",
+      "Kapitülasyonlar tüm ekonomik ve adli sonuçlarıyla Lozan’da kaldırılmış, ancak Yabancı Okullar ve Patrikhane üzerindeki yargısal imtiyazlar 1945’e kadar uzatılmıştır.",
+      "Türkiye-Irak (Musul) sınırı Lozan’da çözümlenemeyip Türkiye ile İngiltere arasındaki ikili görüşmelere bırakılmış ve 1926 Ankara Antlaşması ile çizilmiştir.",
+      "Boğazların yönetimi ve güvenliği Lozan Boğazlar Sözleşmesi ile başkanı Türk olan uluslararası bir komisyona bırakılmış, bu komisyon 1936 Montrö Sözleşmesi ile kaldırılmıştır.",
+      "Hatay (İskenderun Sancağı) sorunu Lozan sonrasında 1921 Ankara Antlaşması esas alınarak çözümsüz kalmış, 1938’de bağımsız Hatay Devleti kurulup 1939’da anavatana katılmıştır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Lozan Antlaşması ile kapitülasyonlar kesin ve eksiksiz olarak kaldırılmış; Yabancı Okullar Türkiye’nin iç meselesi sayılarak Türk mevzuatına bağlanmış, Fener Rum Patrikhanesi’nin ise siyasal ve yargısal yetkileri tanınmamıştır.",
+    "legalBasis": "İnkılap Tarihi — Lozan Barış Antlaşması ve Sonrası"
+  },
+  {
+    "id": "gd01-inkilap-q04",
+    "subjectId": "inkilap",
+    "category": "GYGK",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "Cumhuriyet’in ilk yıllarındaki iktisat politikalarının dönüşüm süreci dikkate alındığında, 1923 İzmir İktisat Kongresi’nden 1930’lardaki \"Devletçilik\" uygulamasına geçişin temel nedenleri ve somut kurumsal adımlarıyla ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "options": [
+      "1929 Dünya Ekonomik Buhranı’nın etkileri ve yerli özel sermaye birikiminin yetersizliği üzerine devletin sanayi yatırımlarını doğrudan üstlendiği ılımlı devletçilik modeline geçilmiştir.",
+      "1933–1937 yıllarını kapsayan Birinci Beş Yıllık Sanayi Planı çerçevesinde Sümerbank ve Etibank öncülüğünde dokuma, maden ve kâğıt fabrikaları kurulmuştur.",
+      "Atatürk’ün devletçilik ilkesi özel mülkiyeti ve özel teşebbüsü tümüyle yasaklayarak bütün tarım arazilerinin kamulaştırılmasını esas almıştır.",
+      "1925 yılında aşar vergisinin kaldırılmasıyla köylü üzerindeki ağır mali yük hafifletilmiş ve tarımsal üretimin ticarileşmesi desteklenmiştir.",
+      "1923–1929 döneminde özel girişimi teşvik etmek amacıyla İş Bankası kurulmuş ve 1927 yılında Teşvik-i Sanayi Kanunu çıkarılmıştır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Cumhuriyet dönemi devletçiliği dogmatik/sosyalist bir kamulaştırma modeli değil; özel teşebbüsün sermaye ve teknik yetersizlik nedeniyle giremediği büyük sanayi ve altyapı alanlarını devlet eliyle kuran, özel teşebbüsü de koruyup tamamlayan karma ekonomik modeldir.",
+    "legalBasis": "İnkılap Tarihi — Atatürk Dönemi Ekonomi Politikaları"
+  },
+  {
+    "id": "gd01-inkilap-q05",
+    "subjectId": "inkilap",
+    "category": "GYGK",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "İki savaş arası dönemde (1932–1939) Türkiye’nin izlediği barışçı ve çok taraflı güvenlik diplomasisi hakkında aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Türkiye, 1936 Montrö Boğazlar Sözleşmesi’ni imzalayarak Boğazların statüsünü tek taraflı askerî harekâtla ve antlaşma dışı fiilî durum yaratarak değiştirmiştir.",
+      "Türkiye, 1932 yılında İspanya’nın önerisi ve Yunanistan’ın desteğiyle davet usulüyle Milletler Cemiyetine üye olmuştur.",
+      "1934 yılında Türkiye, Yunanistan, Yugoslavya ve Romanya arasında batı sınırlarını revizyonist tehditlere karşı güvenceye almak amacıyla Balkan Antantı imzalanmıştır.",
+      "1937 yılında Tahran’da imzalanan Sadabat Paktı’na Türkiye, İran, Irak ve Afganistan katılmış; Suriye ise Fransız mandası ve Hatay uyuşmazlığı nedeniyle pakta taraf olmamıştır.",
+      "1937 Nyon Konferansı’na katılan Türkiye, Akdeniz’deki denizaltı korsanlığına karşı ortak deniz güvenliği devriyesine destek vermiştir."
+    ],
+    "correctIndex": 0,
+    "explanation": "Türkiye Boğazlar statüsünü tek taraflı fiilî durumla değil, Milletler Cemiyeti ve Lozan taraflarının katılımıyla yürütülen hukuki diplomasi sonucunda 20 Temmuz 1936 tarihli Montrö Boğazlar Sözleşmesi ile değiştirmiştir.",
+    "legalBasis": "İnkılap Tarihi — Atatürk Dönemi Dış Politika"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q01",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "Türkiye’nin son kırk yıllık demografik dönüşüm süreci incelendiğinde toplam doğurganlık hızının nüfusun yenilenme eşiği olan 2,1’in altına gerilediği, ortanca yaşın 34 bandının üzerine çıktığı ve 65 yaş üzeri nüfus payının %10 eşiğini aştığı görülmektedir.\n\nBu demografik dönüşümün uzun vadede Türkiye’nin işgücü piyasası, sosyal güvenlik sistemi ve yerel kamu hizmetleri üzerindeki etkilerine ilişkin aşağıdaki değerlendirmelerden hangileri doğrudur?\nI. Demografik fırsat penceresinin kapanmaya yaklaşmasıyla yaşlı bağımlılık oranı yükselmekte ve emeklilik sisteminin aktüeryal dengesi üzerindeki baskı artmaktadır.\nII. Uzun dönemli sağlık, evde bakım ve erişilebilir kentsel altyapı harcamalarının kamu bütçesi içindeki payı artma eğilimine girmektedir.\nIII. Toplam doğurganlık hızındaki düşüş, ileri yıllarda yeni işgücüne katılım artış hızını yavaşlatacağından verimlilik artışı ve beşerî sermaye niteliği büyümenin ana belirleyicisi hâline gelmektedir.\nIV. Genç bağımlılık oranındaki artış nedeniyle ilköğretim çağındaki nüfus patlaması tüm illerde okul ihtiyacını katlamaktadır.",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I ve IV",
+      "I, II, III ve IV"
+    ],
+    "correctIndex": 1,
+    "explanation": "Doğurganlık hızının düşmesi ve yaşam beklentisinin yükselmesi yaşlı bağımlılık oranını artırır (I), sağlık/bakım harcamalarını büyütür (II) ve işgücü artışını yavaşlatarak verimlilik odaklı büyümeyi zorunlu kılar (III). Genç bağımlılık oranı ise aksine azalmaktadır (IV yanlıştır).",
+    "legalBasis": "Türkiye’nin Sosyo-Ekonomik Yapısı — Demografik Dönüşüm"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q02",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "6360 sayılı Kanun sonrası büyükşehir statüsüne kavuşan illerde kırsal mahallelere dönüşen eski köylerin nüfusunun da istatistiklerde il ve ilçe merkezi (kentsel) nüfusu içinde sınıflandırılması, Türkiye’de şehirleşme oranının resmî verilerde bir anda %90’ların üzerine çıkmasına yol açmıştır. Ancak TÜİK’in daha sonra yayımladığı \"Kent-Kır İstatistikleri\" yeni bir yerleşim sınıflandırması (yoğun kent, orta yoğun kent, kır) getirmiştir.\n\nBu yeni sınıflandırmanın geliştirilmesinin temel gerekçesi aşağıdakilerden hangisidir?",
+    "options": [
+      "İdari statü değişikliğinden kaynaklanan istatistiksel yanılsamayı gidererek mekânsal yoğunluğa dayalı gerçekçi politika üretmek",
+      "Köy muhtarlıklarının seçmen kütüklerini Yüksek Seçim Kurulu yetkisinden çıkarmak",
+      "Kalkınma ajanslarının bütçe paylarını yalnızca İstanbul ve Ankara’ya tahsis etmek",
+      "Nüfus sayımlarını Adrese Dayalı Nüfus Kayıt Sistemi dışına taşımak",
+      "Büyükşehir belediyelerinin il mülki sınırlarını tekrar merkez ilçelerle daraltmak"
+    ],
+    "correctIndex": 0,
+    "explanation": "6360 sayılı Kanun’un köyleri mahalleye çevirmesi idari açıdan tüm nüfusu kentli göstermişti; TÜİK’in mekânsal yoğunluk (grid) esaslı yeni kır-kent sınıflandırması kırsal destek ve altyapı planlamasında gerçekçi veri elde etmek için oluşturulmuştur.",
+    "legalBasis": "Türkiye’nin Sosyo-Ekonomik Yapısı — Kentleşme ve Nüfus İstatistikleri"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q03",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "Türkiye’de işgücü piyasasının yapısal göstergeleri incelendiğinde \"ne eğitimde ne istihdamda olan gençler (NEET)\" oranının yüksekliği, kadınların işgücüne katılım oranının OECD ortalamasının altında kalması ve yükseköğretim mezunları arasında beceri uyuşmazlığı (skill mismatch) dikkat çekmektedir.\n\nBu yapısal sorunların azaltılmasına yönelik aşağıdaki politika yaklaşımlarından hangisi neden-sonuç ilişkisi bakımından YANLIŞTIR?",
+    "options": [
+      "Esnek ve güvenceli çalışma modellerinin yaygınlaştırılması işgücü piyasasına giriş engellerini yumuşatabilir.",
+      "Okul-sanayi iş birliğine dayalı uygulamalı mesleki eğitim ve staj programlarının yaygınlaştırılması gençlerde işgücüne geçiş süresini kısaltır.",
+      "Erken çocukluk bakım merkezleri ile yaşlı bakım hizmetlerinin kurumsallaştırılması hane içi bakım yükünü hafifleterek kadın istihdamını artırır.",
+      "İşsizlik sigortası prim ödeme gün şartının aşırı ağırlaştırılıp meslek edindirme kurslarının kapatılması kayıtlı genç istihdamını kalıcı olarak yükseltir.",
+      "Bölgesel işgücü piyasası ihtiyaç analizlerine göre aktif işgücü programlarının tasarlanması beceri uyuşmazlığını azaltır."
+    ],
+    "correctIndex": 3,
+    "explanation": "İşsizlik sigortası koşullarını ağırlaştırıp aktif meslek edindirme programlarını kapatmak istihdamı artırmaz; aksine geçiş sürecindeki gençlerin işgücü piyasasından kopmasını ve kayıt dışılığa yönelmesini tetikler.",
+    "legalBasis": "Türkiye’nin Sosyo-Ekonomik Yapısı — İşgücü Piyasası"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q04",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "Türkiye’de bölgeler arası gelişmişlik farklarını azaltmak amacıyla faaliyet gösteren Bölge Kalkınma İdareleri (BKİ) ve kapsadıkları iller dikkate alındığında aşağıdaki eşleştirmelerden ve değerlendirmelerden hangisi YANLIŞTIR?",
+    "options": [
+      "KOP Bölge Kalkınma İdaresi (merkezi Konya): Konya, Karaman, Aksaray ve Niğde’nin yanı sıra Nevşehir, Yozgat, Kırıkkale ve Kırşehir illerini kapsar.",
+      "DOKAP Bölge Kalkınma İdaresi (merkezi Ordu): Karadeniz kıyı ve iç kesim illerini kapsayacak biçimde Çorum ve Amasya gibi illeri de içine alır.",
+      "Kahramanmaraş, Hatay ve Osmaniye illeri doğrudan GAP Bölge Kalkınma İdaresi’nin yetki ve görev alanı içindeki 9 il arasında yer alır.",
+      "GAP Bölge Kalkınma İdaresi (merkezi Şanlıurfa): Adıyaman, Batman, Diyarbakır, Gaziantep, Kilis, Mardin, Siirt, Şanlıurfa ve Şırnak olmak üzere 9 ili kapsar.",
+      "DAP Bölge Kalkınma İdaresi (merkezi Erzurum): Doğu Anadolu illerinin yanı sıra Sivas ilini de kapsama alanına dâhil eder."
+    ],
+    "correctIndex": 2,
+    "explanation": "GAP Bölge Kalkınma İdaresi kapsamındaki 9 il: Adıyaman, Batman, Diyarbakır, Gaziantep, Kilis, Mardin, Siirt, Şanlıurfa ve Şırnak’tır. Kahramanmaraş, Hatay ve Osmaniye GAP illeri arasında yer almaz.",
+    "legalBasis": "Türkiye’nin Sosyo-Ekonomik Yapısı — Bölgesel Kalkınma İdareleri"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q05",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "5449 sayılı Kanun ve 4 sayılı Cumhurbaşkanlığı Kararnamesi çerçevesinde kurulan Bölgesel Kalkınma Ajanslarının temel yönetim ve karar yapısı incelendiğinde, bölgesel aktörlerin katılımını sağlayan danışma organı ile karar organı birbirinden ayrılmıştır.\n\nBuna göre bir Kalkınma Ajansı’nın çalışma programını onaylayan, bütçesini kabul eden ve proje destek kararlarını veren asıl karar organı aşağıdakilerden hangisidir?",
+    "options": [
+      "Kalkınma Kurulu",
+      "Yönetim Kurulu",
+      "Genel Sekreterlik",
+      "Yatırım Destek Ofisi",
+      "İl Koordinasyon Kurulu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kalkınma Kurulu bölgesel aktörlerden oluşan danışma organıyken; valiler, büyükşehir/il belediye başkanları ve TSO başkanlarından (tek il ajanslarında ek temsilcilerle) oluşan Yönetim Kurulu ajansın asıl karar organıdır.",
+    "legalBasis": "5449 SK / 4 No’lu CBK — Kalkınma Ajansları"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q06",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 6,
+    "difficulty": "İleri",
+    "stem": "Türkiye dış ticaret yapısının kırılganlıklarını açıklayan \"ithalata bağımlı büyüme ve cari açık dinamiği\" değerlendirildiğinde aşağıdaki tespitlerden hangileri doğrudur?\nI. İhracat içinde imalat sanayi payı %90’ların üzerinde olmasına karşın ara malı ve enerji ithalatının toplam ithalattaki ağırlığı büyüme hızlandığında ticaret açığını genişletmektedir.\nII. Yüksek ve orta-yüksek teknolojili ürünlerin imalat sanayi ihracatındaki payının artırılması ihracatın birim değerini yükselterek dış açığı yapısal olarak daraltır.\nIII. Avrupa Birliği ile Gümrük Birliği’nin yeşil mutabakat ve dijital ticaret çerçevesinde güncellenmesi, Sınırda Karbon Düzenleme Mekanizması kaynaklı rekabet kaybı riskini yönetmede kritik önem taşır.\nIV. Türkiye’nin ihracat gelirlerinde yalnızca tarım ürünlerinin ham olarak satılması katma değeri maksimize eden temel araçtır.",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I ve IV",
+      "I, II, III ve IV"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ara malı/enerji ithalat bağımlılığı cari açık dinamiğinin merkezindedir (I); orta-yüksek/yüksek teknoloji ihracatı birim değeri artırır (II); AB Gümrük Birliği güncellemesi ve SKDM uyumu stratejik önemdedir (III). İşlenmemiş ham tarım ihracatı ise katma değeri düşük bırakan bir yapıdır (IV yanlıştır).",
+    "legalBasis": "Türkiye’nin Sosyo-Ekonomik Yapısı — Dış Ticaret ve Sanayi"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q07",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 7,
+    "difficulty": "İleri",
+    "stem": "Türkiye’nin enerji politikaları ve arz güvenliği stratejisi açısından 2020’li yıllardaki yapısal yönelimlere ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Karadeniz’de keşfedilen Sakarya Gaz Sahası üretimi ile yerli doğal gazın sistemdeki payının artırılması hedeflenmektedir.",
+      "Akkuyu Nükleer Güç Santrali gibi projelerle baz yük elektrik üretiminde kaynak çeşitlendirmesi amaçlanmaktadır.",
+      "LNG terminalleri, FSRU tesisleri ve yeraltı doğal gaz depolama kapasitesi artırımları arz güvenliği risklerini azaltmaya yöneliktir.",
+      "Elektrik üretiminde dışa bağımlılığı azaltmak amacıyla yerli yenilenebilir yatırımları durdurularak tüm santrallerin ithal fuel-oil tüketimine geçirilmesi kararlaştırılmıştır.",
+      "Yenilenebilir enerji kaynakları (güneş, rüzgâr, hidroelektrik ve jeotermal) elektrik kurulu gücü artışında başat rol oynamaktadır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Türkiye enerji stratejisi yerli ve yenilenebilir kaynakların payını artırmaya, doğal gaz depolama ve LNG esnekliğini geliştirmeye, yerli gaz ve nükleer baz yük kapasitesi oluşturmaya dayanır; ithal fuel-oil’e dönüş kesinlikle hedeflenmemektedir.",
+    "legalBasis": "Türkiye’nin Sosyo-Ekonomik Yapısı — Enerji Politikaları"
+  },
+  {
+    "id": "gd01-sosyo_ekonomik-q08",
+    "subjectId": "sosyo_ekonomik",
+    "category": "GYGK",
+    "numberInSubject": 8,
+    "difficulty": "İleri",
+    "stem": "Türkiye’de tarım sektörünün verimlilik artışı önündeki en köklü yapısal sorunlardan biri tarım arazilerinin miras yoluyla aşırı bölünerek küçük ve dağınık parsellere ayrılmasıdır.\n\n5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu’nda yapılan düzenlemelerle bu sorunun aşılması için getirilen temel iki mekanizma aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Sözleşmeli üretimin yasaklanması ve küçük işletmelere kredi verilmemesi",
+      "Tarım arazilerinin tamamen kamulaştırılması ve köy tüzel kişiliklerinin kaldırılması",
+      "Yeter gelirli tarımsal arazi büyüklüğünün altında bölünme yasağı ve arazi toplulaştırması",
+      "Tarımsal desteklemelerin yalnızca büyükşehir belediyelerine devredilmesi ve tapu harçlarının kaldırılması",
+      "Mera alanlarının sanayi bölgelerine dönüştürülmesi ve nadasın zorunlu tutulması"
+    ],
+    "correctIndex": 2,
+    "explanation": "5403 sayılı Kanun’da 6537 sayılı Kanun ile yapılan değişikliklerle asgari tarımsal ve yeter gelirli tarımsal arazi büyüklüğü esasları getirilmiş, miras yoluyla parçalanma sınırlandırılmış ve arazi toplulaştırması temel araç kabul edilmiştir.",
+    "legalBasis": "5403 SK — Tarım Arazilerinin Korunması"
+  },
+  {
+    "id": "gd01-demokratiklesme-q01",
+    "subjectId": "demokratiklesme",
+    "category": "GYGK",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın temel hak ve hürriyetlerin sınırlandırılmasını düzenleyen 13. maddesine göre, temel hak ve hürriyetler özlerine dokunulmaksızın yalnızca Anayasa’nın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir.\n\nAşağıdakilerden hangisi 13. maddede sayılan sınırlandırmanın sınırlarından (ölçütlerinden) biri DEĞİLDİR?",
+    "options": [
+      "Ekonomik kalkınma planlarının önceliklerine uygun olma",
+      "Anayasa’nın sözüne ve ruhuna uygun olma",
+      "Demokratik toplum düzeninin gereklerine aykırı olmama",
+      "Laik Cumhuriyetin gereklerine aykırı olmama",
+      "Ölçülülük ilkesine aykırı olmama"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anayasa m.13 sınırlandırmanın sınırlarını: özüne dokunamama, Anayasa’nın sözüne ve ruhuna, demokratik toplum düzeninin ve laik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamama olarak sayar. Ekonomik kalkınma planı ölçüt değildir.",
+    "legalBasis": "1982 Anayasası m.13"
+  },
+  {
+    "id": "gd01-demokratiklesme-q02",
+    "subjectId": "demokratiklesme",
+    "category": "GYGK",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "Avrupa İnsan Hakları Sözleşmesi (AİHS) sisteminde bireysel başvurunun kabul edilebilirlik koşulları ile Anayasa Mahkemesine bireysel başvuru usulü karşılaştırıldığında aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "15 No’lu Ek Protokol’ün yürürlüğe girmesiyle birlikte AİHM’e bireysel başvuru süresi, iç hukuktaki nihai karar tarihinden itibaren 6 aydan 4 aya indirilmiştir.",
+      "Anayasa Mahkemesine bireysel başvuruda genel başvuru süresi, başvuru yollarının tüketildiği (öngörülmemişse ihlalin öğrenildiği) tarihten itibaren 30 gündür.",
+      "15 No’lu Protokol değişikliği sonrası AİHM’de \"önemli bir zarar görmemiş olma\" kabul edilebilirlik ölçütü bakımından davanın ulusal bir mahkemece gereği gibi incelenmemiş olması güvence şartı kaldırılmıştır.",
+      "Hem AİHM hem de AYM bireysel başvurularında kural olarak olağan iç hukuk/kanun yollarının tüketilmiş olması şartı aranır.",
+      "AİHM’e bireysel başvuruda bulunabilmek için başvurucunun mutlak surette Anayasa Mahkemesi tarafından kendisine ücretsiz avukat atanması zorunludur."
+    ],
+    "correctIndex": 4,
+    "explanation": "AİHM’e bireysel başvuruda avukatla temsil zorunluluğu başvuru anında yoktur (usulün ileri aşamalarında ve adli yardım koşullarında düzenlenir); AYM tarafından AİHM başvurusu için zorunlu avukat atanması gibi bir koşul söz konusu değildir.",
+    "legalBasis": "AİHS m.35, 15 No’lu Ek Protokol ve 6216 SK m.45–47"
+  },
+  {
+    "id": "gd01-demokratiklesme-q03",
+    "subjectId": "demokratiklesme",
+    "category": "GYGK",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "Olay: Özel bir işletmenin hizmet alımında engellilik temelinde ayrımcılığa uğradığını ileri süren bir yurttaş, önce ilgili işletmeye başvurarak makul düzenleme ve düzeltme talep etmiştir. İşletme 20 gün sonra talebi yazılı olarak reddetmiştir.\n\n6701 sayılı Türkiye İnsan Hakları ve Eşitlik Kurumu (TİHEK) Kanunu m.17 uyarınca bu yurttaşın TİHEK başvuru sürecine ilişkin aşağıdaki yargılardan hangisi doğrudur?",
+    "options": [
+      "İlgili tarafa başvuru yapılmaksızın doğrudan TİHEK’e başvurulamayacağı gibi, ön başvurunun reddedilmesi hâlinde de yalnızca 7 gün içinde Kuruma başvurulabilir.",
+      "İlgili taraf düzeltme talebini reddettiğinde (veya 30 gün içinde cevap vermediğinde) TİHEK’e başvuru yolu açılır; ayrıca TİHEK’e yapılan başvuru, işlemeye başlamış olan dava açma süresini durdurur.",
+      "Ön başvuru şartı yalnızca kamu kurumlarına karşı yapılan şikâyetlerde geçerlidir; özel hukuk kişilerine karşı ön başvuru yapılamaz.",
+      "TİHEK ayrımcılık yasağının ihlal edildiğini tespit ettiğinde yalnızca tavsiye kararı verir; idari para cezası uygulama yetkisi yoktur.",
+      "Başvurucunun zararının giderilmesi imkânının ortadan kalkması ihtimali bulunan hâllerde dahi Kurul ön başvuru şartından istisna tanıyamaz."
+    ],
+    "correctIndex": 1,
+    "explanation": "6701 SK m.17 uyarınca başvurucunun önce ilgili tarafa başvurması (30 gün cevap süresi veya ret) kuraldır; ancak telafisi güç/imkânsız zarar hâllerinde Kurum bu şartı aramaksızın kabul edebilir. TİHEK’e başvuru dava açma süresini durdurur ve m.25 uyarınca ihlal hâlinde idari para cezası uygulanır.",
+    "legalBasis": "6701 SK m.17 ve m.25"
+  },
+  {
+    "id": "gd01-demokratiklesme-q04",
+    "subjectId": "demokratiklesme",
+    "category": "GYGK",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "6328 sayılı Kamu Denetçiliği Kurumu (Ombudsmanlık) Kanunu uyarınca Kurumun görev alanı, seçim usulü ve kararlarının niteliğine ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Kamu Denetçiliği Kurumunun verdiği tavsiye kararları idari yargı kararı hükmünde olup idareye karşı doğrudan icra takibiyle uygulanır ve iptal davası açma süresini tamamen ortadan kaldırır.",
+      "Kuruma yapılan başvuru, işlemeye başlamış olan dava açma süresini durdurur; Kurum inceleme ve araştırmasını kural olarak başvuru tarihinden itibaren en geç 6 ay içinde sonuçlandırır.",
+      "Kamu Başdenetçisi ve beş Kamu Denetçisi 4 yıllık görev süresi için seçilir ve bir kimse en fazla iki dönem görev yapabilir.",
+      "Yasama yetkisinin kullanılmasına ilişkin işlemler, yargı yetkisinin kullanılmasına ilişkin kararlar ve Türk Silahlı Kuvvetlerinin sırf askerî nitelikteki faaliyetleri Kurumun görev alanı dışındadır.",
+      "Kuruma başvuru yapılabilmesi için kural olarak 2577 sayılı İYUK’ta öngörülen idari başvuru yolları ile özel kanunlarda yer alan zorunlu idari başvuru yollarının tüketilmesi gerekir."
+    ],
+    "correctIndex": 0,
+    "explanation": "KDK kararları bağlayıcı yargı kararı değil, \"öneri/tavsiye kararı\" niteliğindedir; idare tavsiye doğrultusunda işlem tesis etmezse gerekçesini 30 gün içinde Kuruma bildirir. Başvuru dava açma süresini ortadan kaldırmaz, yalnızca durdurur.",
+    "legalBasis": "6328 SK m.5, m.14, m.17, m.20"
+  },
+  {
+    "id": "gd01-demokratiklesme-q05",
+    "subjectId": "demokratiklesme",
+    "category": "GYGK",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "4982 sayılı Bilgi Edinme Hakkı Kanunu uyarınca başvuru, cevap süreleri, itiraz yolu ve bilgi edinme hakkının sınırlarına ilişkin aşağıdaki yargılardan hangisi YANLIŞTIR?",
+    "options": [
+      "Bilgi edinme istemi reddedilen başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren 15 gün içinde Bilgi Edinme Değerlendirme Kuruluna (BEDK) itiraz edebilir; BEDK kararını 30 iş günü içinde verir.",
+      "Devlet sırrına ilişkin bilgi ve belgeler, ülkenin ekonomik çıkarlarına zarar verecek bilgiler ve özel hayatın gizliliğini ihlal edecek kayıtlar kural olarak bilgi edinme hakkının istisnaları arasındadır.",
+      "Yargı denetimi dışında kalan idari işlemlerden kişinin çalışma hayatını ve mesleki onurunu etkileyecek nitelikte olanlar hiçbir istisna tanınmaksızın bilgi edinme kapsamı dışındadır.",
+      "Bilgi edinme başvurusu yazılı olarak yapılabileceği gibi kişinin kimliğinin tespitine imkân veren elektronik ortam araçlarıyla da yapılabilir.",
+      "Kurum ve kuruluşlar, istenen bilgi veya belgeye erişimi kural olarak başvuru tarihinden itibaren 15 iş günü içinde sağlarlar; başka kurumdan görüş alınması veya içeriğin birden fazla kurumu ilgilendirmesi hâlinde bu süre 30 iş gününe çıkar."
+    ],
+    "correctIndex": 2,
+    "explanation": "4982 SK m.15 uyarınca yargı denetimi dışında kalan idari işlemlerden \"kişinin çalışma hayatını ve mesleki onurunu etkileyecek nitelikte olanlar\" bilgi edinme hakkı KAPSAMINDADIR (bu kapsama alma yargı denetimini açmaz ama bilgi edinme yolunu açar).",
+    "legalBasis": "4982 SK m.11, m.13, m.15, m.16–28"
+  },
+  {
+    "id": "gd01-anayasa-q01",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "Türk anayasacılık tarihi incelendiğinde, 1876 Kanun-i Esasi’de 1909 yılında yapılan değişiklikler parlamenter düzene geçiş açısından dönüm noktası sayılmaktadır.\n\nAşağıdakilerden hangisi 1909 Anayasa değişikliklerinin getirdiği yeniliklerden biri DEĞİLDİR?",
+    "options": [
+      "Hükûmetin Padişaha karşı değil Meclis-i Mebusan’a karşı sorumlu hâle getirilmesi",
+      "Padişahın Meclis-i Mebusan’ı tek başına ve koşulsuz feshetme yetkisinin kaldırılması",
+      "Sansür yasağının getirilmesi ve toplantı ile dernek kurma özgürlüklerinin anayasal güvenceye bağlanması",
+      "Padişahın sürgün yetkisini düzenleyen 113. madde hükmünün kaldırılması",
+      "Egemenliğin kayıtsız şartsız millete ait olduğunun ve saltanatın ilga edildiğinin hükme bağlanması"
+    ],
+    "correctIndex": 4,
+    "explanation": "1909 değişiklikleri Meşruti monarşiyi güçlendirmiş ancak saltanatı kaldırmamış ve egemenliğin kayıtsız şartsız millete ait olduğu ilkesini koymamıştır; bu ilke 1921 Teşkilat-ı Esasiye Kanunu ile gelmiştir.",
+    "legalBasis": "Türk Anayasa Tarihi — 1909 Değişiklikleri"
+  },
+  {
+    "id": "gd01-anayasa-q02",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 1–4. maddeleri ile Başlangıç metni ve m.175 arasındaki anayasal bütünlük dikkate alındığında aşağıdaki ifadelerden hangileri doğrudur?\nI. Anayasa m.4 yalnızca ilk üç maddedeki hükümleri değiştirilemez kılar; ancak 4. maddenin kendisinin de ilk üç maddeyi koruma işlevi nedeniyle doktrinde değiştirilemez nitelikte olduğu kabul edilir.\nII. Başlangıç metninde belirtilen temel ilkelere dayanan demokratik, laik ve sosyal hukuk devleti niteliği 2. maddenin koruması altındadır.\nIII. Devletin şekli, bayrağı, resmî dili ve başkenti dışında kalan yasama ve yürütme organı yapılarına ilişkin hükümler m.175 usulüne uyulmak kaydıyla anayasa değişikliğine konu edilebilir.\nIV. Seçimlerin serbestliği, tek derecelilik ve gizli oy açık sayım ilkeleri 3. madde içinde yer aldığından doğrudan 4. maddenin değiştirilmezlik kapsamı içinde sayılmıştır.",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I ve IV",
+      "I, II, III ve IV"
+    ],
+    "correctIndex": 1,
+    "explanation": "I, II ve III doğru; IV yanlıştır. Seçim ilkeleri (serbestlik, eşitlik, gizli oy, açık sayım) Anayasa m.67’de düzenlenmiştir, ilk üç maddede sayılan unsurlar arasında yer almaz.",
+    "legalBasis": "1982 Anayasası m.1–4, m.67, m.175"
+  },
+  {
+    "id": "gd01-anayasa-q03",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nda 2017 yılında yapılan değişiklikle Anayasa’nın 10. maddesine ve diğer maddelerine ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Devlet organları ve idare makamları bütün işlemlerinde kanun önünde eşitlik ilkesine uygun hareket etmek zorundadır.",
+      "Anayasa m.10 uyarınca çocuklar, yaşlılar, özürlüler, harp ve vazife şehitlerinin dul ve yetimleri için alınacak tedbirler eşitlik ilkesine aykırı sayılmaz.",
+      "Hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.",
+      "Kanun önünde eşitlik ilkesi yalnızca Türk vatandaşları için öngörülmüş olup yabancıların hiçbir temel haktan yararlanması mümkün değildir.",
+      "Kadınlar ve erkekler eşit haklara sahiptir ve Devlet bu eşitliğin yaşama geçmesini sağlamakla yükümlüdür."
+    ],
+    "correctIndex": 3,
+    "explanation": "Anayasa m.10 \"Herkes, dil, ırk, renk, cinsiyet...\" diyerek eşitliği herkes için tanır; m.16 uyarınca yabancıların temel hak ve hürriyetleri ise milletlerarası hukuka uygun olarak kanunla sınırlanabilir.",
+    "legalBasis": "1982 Anayasası m.10 ve m.16"
+  },
+  {
+    "id": "gd01-anayasa-q04",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’na göre TBMM seçimleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Milletvekili seçilme yaşı 2017 değişikliği ile 21’e indirilmiştir.",
+      "TBMM seçimleri dört yılda bir Cumhurbaşkanı seçimleri ile ayrı tarihlerde yapılır.",
+      "TBMM, üye tamsayısının salt çoğunluğu (301) ile seçimlerin yenilenmesine karar verebilir.",
+      "Savaş sebebiyle yeni seçimlerin yapılmasına imkân görülmezse TBMM seçimlerin bir yıl geriye bırakılmasına karar verebilir.",
+      "Cumhurbaşkanı ikinci döneminde TBMM seçimlerinin yenilenmesine karar verirse yalnızca TBMM seçimleri yenilenir, Cumhurbaşkanı seçimi yapılmaz."
+    ],
+    "correctIndex": 3,
+    "explanation": "Anayasa m.78 uyarınca savaş sebebiyle TBMM seçimleri 1 yıl geriye bırakılabilir. Diğerleri yanlıştır: seçimler 5 yılda bir aynı gün yapılır (m.77); Meclis yenileme kararı 3/5 çoğunlukla (360) alınır (m.116); CB feshederse her iki seçim birlikte yenilenir; seçilme yaşı 18’dir (m.76).",
+    "legalBasis": "1982 Anayasası m.76, m.77, m.78, m.116"
+  },
+  {
+    "id": "gd01-anayasa-q05",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "Anayasa’nın 84. maddesi uyarınca milletvekilliğinin düşmesi usulleri incelendiğinde, aşağıdaki durumların hangisinde milletvekilliğinin düşmesi için TBMM Genel Kurulunun oylama (karar) yapması gerekir?",
+    "options": [
+      "Milletvekilinin meclis çalışmalarına özürsüz veya izinsiz olarak bir ay içerisinde toplam beş birleşim günü katılmaması",
+      "Milletvekilinin Cumhurbaşkanı yardımcısı olarak atanması",
+      "Milletvekilinin başka bir siyasi partiye geçmesi",
+      "Milletvekilinin kesin hüküm giymesi ve kararın Genel Kurula bildirilmesi",
+      "Milletvekilinin kısıtlanması ve mahkeme kararının Genel Kurulun bilgisine sunulması"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kesin hüküm giyme veya kısıtlanmada Genel Kurula bildirimle üyelik kendiliğinden düşer; CB yardımcısı/bakan atanmada atama anında sona erer; istifa ve devamsızlıkta ise Genel Kurul kararı gerekir (devamsızlıkta üye tamsayısının salt çoğunluğu = 301). Parti değişikliği üyeliği düşürmez.",
+    "legalBasis": "1982 Anayasası m.84"
+  },
+  {
+    "id": "gd01-anayasa-q06",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 6,
+    "difficulty": "İleri",
+    "stem": "Olay: Milletvekili (X) hakkında seçimlerden önce işlediği iddia edilen basit dolandırıcılık suçu nedeniyle kovuşturma yürütülmekteyken, ayrıca Meclis kürsüsünde yaptığı konuşmadaki sert eleştiriler sebebiyle manevi tazminat davası açılmak istenmektedir. Bu sırada TBMM Genel Kurulu (X)’in dokunulmazlığının kaldırılmasına karar vermiştir.\n\n1982 Anayasası m.83 ve m.85 uyarınca bu olaya ilişkin aşağıdaki hukuki tespitlerden hangisi YANLIŞTIR?",
+    "options": [
+      "Meclis kürsüsündeki söz ve düşüncelerinden dolayı (X)’e ceza davası açılamadığı gibi kural olarak hukuk (tazminat) davası da açılamaz (ancak Meclis kararıyla dışarıda tekrarlanması hâli istisnadır).",
+      "Seçimlerden önce işlenen dolandırıcılık suçu dokunulmazlık (m.83/2) kapsamında olduğundan Meclis kararı olmadan sorguya çekilemez ve yargılanamaz.",
+      "TBMM’nin dokunulmazlığı kaldırma kararına karşı (X) veya bir başka milletvekili, karar tarihinden itibaren 7 gün içinde Anayasa Mahkemesine iptal başvurusunda bulunabilir; AYM bu başvuruyu 15 gün içinde kesin olarak karara bağlar.",
+      "Dokunulmazlığın kaldırılması kararıyla birlikte (X)’in milletvekilliği sıfatı da aynı anda kendiliğinden sona erer.",
+      "Ağır cezayı gerektiren suçüstü hâli ile seçimden önce soruşturmasına başlanılmış olmak kaydıyla Anayasa m.14’teki durumlar dokunulmazlık kapsamı dışındadır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Dokunulmazlığın kaldırılması (m.83/2) milletvekilliğini düşürmez; yalnızca ilgili suç isnadı bakımından yargılama engelini kaldırır. Üyeliğin düşmesi m.84 kapsamındaki sebeplerle ve kesin hüküm giyme vb. hâllerde olur.",
+    "legalBasis": "1982 Anayasası m.83, m.84, m.85"
+  },
+  {
+    "id": "gd01-anayasa-q07",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 7,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nda düzenlenen TBMM toplantı ve karar yeter sayıları (m.96 ve özel nisap maddeleri) karşılaştırıldığında aşağıdaki eşleştirmelerden hangisi YANLIŞTIR?",
+    "options": [
+      "TBMM’nin seçimlerin yenilenmesine karar verebilmesi için üye tamsayısının salt çoğunluğu (301) yeterlidir.",
+      "TBMM Başkanlık Divanı için bir yasama döneminde iki seçim yapılır; Meclis Başkanı seçiminde ilk iki oylamada 2/3 (400), üçüncü oylamada salt çoğunluk (301), dördüncü oylamada en çok oy alan aday seçilir.",
+      "Anayasa’da başkaca bir hüküm yoksa TBMM üye tamsayısının en az üçte biri (200) ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar verir; ancak karar yeter sayısı hiçbir şekilde üye tamsayısının dörtte birinin bir fazlasından (151) az olamaz.",
+      "Cumhurbaşkanı tarafından bir daha görüşülmek üzere geri gönderilen kanunun TBMM tarafından değiştirilmeden aynen kabul edilmesi için üye tamsayısının salt çoğunluğu (301) gerekir.",
+      "Genel ve özel af ilanına karar verebilmek için TBMM üye tamsayısının beşte üç (360) çoğunluğu gerekir."
+    ],
+    "correctIndex": 0,
+    "explanation": "Anayasa m.116/1 uyarınca TBMM’nin seçimlerin yenilenmesine karar verebilmesi için üye tamsayısının salt çoğunluğu (301) değil, \"beşte üç (3/5 = 360) çoğunluğu\" gerekir.",
+    "legalBasis": "1982 Anayasası m.87, m.89, m.94, m.96, m.116"
+  },
+  {
+    "id": "gd01-anayasa-q08",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 8,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 89. maddesine göre Cumhurbaşkanı yayımlanmasını kısmen veya tamamen uygun bulmadığı kanunları, bir daha görüşülmek üzere 15 gün içinde TBMM’ye geri gönderir.\n\nCumhurbaşkanı tarafından geri gönderilen bir kanunun TBMM tarafından değiştirilmeden aynen kabul edilebilmesi için aranan karar yeter sayısı aşağıdakilerden hangisidir?",
+    "options": [
+      "Üye tamsayısının üçte biri (200)",
+      "Üye tamsayısının salt çoğunluğu (301)",
+      "Üye tamsayısının beşte üçü (360)",
+      "Üye tamsayısının üçte ikisi (400)",
+      "Toplantıya katılanların salt çoğunluğu"
+    ],
+    "correctIndex": 1,
+    "explanation": "2017 Anayasa değişikliği ile Cumhurbaşkanının geri gönderdiği kanunu Meclisin aynen kabul etmesi için üye tamsayısının salt çoğunluğu (301) şartı getirilmiştir.",
+    "legalBasis": "1982 Anayasası m.89"
+  },
+  {
+    "id": "gd01-anayasa-q09",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 9,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 161. maddesinde (2017 Anayasa değişikliği sonrası) merkezi yönetim bütçe süreci yeniden düzenlenmiştir.\n\nBuna göre bütçe kanununun hazırlanması, görüşülmesi ve süresinde yürürlüğe girememesi hâllerine ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Cumhurbaşkanı bütçe kanununu da diğer kanunlar gibi bir kez daha görüşülmek üzere 15 gün içinde TBMM’ye geri gönderebilir.",
+      "Cumhurbaşkanı bütçe kanunu teklifini, mali yılbaşından en az 75 gün önce TBMM’ye sunar.",
+      "Bütçe teklifi Bütçe Komisyonunda 55 gün içinde görüşülüp kabul edildikten sonra Genel Kurulda görüşülür ve mali yılbaşına kadar karara bağlanır.",
+      "TBMM üyeleri Genel Kurulda kamu idare bütçeleri hakkında düşüncelerini her bütçenin tümü üzerindeki görüşmeler sırasında açıklarlar; gider artırıcı veya gelirleri azaltıcı önerilerde bulunamazlar.",
+      "Bütçe kanununun süresinde yürürlüğe konulamaması hâlinde geçici bütçe kanunu çıkarılır; geçici bütçe kanunu da çıkarılamazsa yeni bütçe kabul edilinceye kadar bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Anayasa m.89/1 açık hükmü uyarınca Cumhurbaşkanı \"bütçe kanunları hariç\" olmak üzere uygun bulmadığı kanunları TBMM’ye geri gönderir; yani bütçe kanunu geri gönderilemez!",
+    "legalBasis": "1982 Anayasası m.89 ve m.161"
+  },
+  {
+    "id": "gd01-anayasa-q10",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 10,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası m.101 uyarınca Cumhurbaşkanı aday gösterme usulüne ilişkin olarak aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "En az yüz bin seçmen tarafından Cumhurbaşkanı adayı gösterilebilir.",
+      "Cumhurbaşkanı adayı olabilmek için kırk yaşını doldurmuş ve yükseköğrenim yapmış olmak gerekir.",
+      "Bir kimse en fazla üç defa Cumhurbaşkanı seçilebilir ve Meclisin ikinci dönemde seçimleri yenilemesi hâlinde dahi üçüncü kez aday olamaz.",
+      "Siyasi parti grupları Cumhurbaşkanı adayı gösterebilir.",
+      "En son yapılan genel seçimlerde toplam geçerli oyların tek başına veya birlikte en az %5’ini almış olan siyasi partiler aday gösterebilir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Anayasa m.101’e göre bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir; ancak m.116/3 uyarınca Cumhurbaşkanının ikinci döneminde TBMM tarafından seçimlerin yenilenmesine karar verilmesi hâlinde Cumhurbaşkanı bir defa daha aday olabilir.",
+    "legalBasis": "1982 Anayasası m.101 ve m.116"
+  },
+  {
+    "id": "gd01-anayasa-q11",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 11,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 104/17. maddesine göre olağan dönem Cumhurbaşkanlığı kararnamelerinin (CBK) konu ve norm hiyerarşisi bakımından sınırlarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir.",
+      "Anayasa’nın ikinci kısmının birinci ve ikinci bölümlerinde yer alan temel haklar, kişi hakları ve ödevleri ile dördüncü bölümde yer alan siyasi haklar ve ödevler olağan CBK ile düzenlenemez.",
+      "Anayasa’da münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz.",
+      "Kanunda açıkça düzenlenen konularda dahi Cumhurbaşkanlığı kararnamesi kanuna aykırı hükümler koyarak kanunu ilga edebilir.",
+      "Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması hâlinde kanun hükümleri uygulanır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Anayasa m.104/17 gereği kanunda açıkça düzenlenen konularda CBK çıkarılamaz; CBK ile kanun çatışırsa kanun uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz hâle gelir.",
+    "legalBasis": "1982 Anayasası m.104/17"
+  },
+  {
+    "id": "gd01-anayasa-q12",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 12,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 119. maddesi uyarınca Cumhurbaşkanı tarafından ilan edilen olağanüstü hâl (OHAL) yönetimine ilişkin aşağıdaki süre ve onay kurallarından hangisi doğrudur?",
+    "options": [
+      "Cumhurbaşkanının talebiyle TBMM, OHAL süresini her defasında bir yılı geçmemek üzere uzatabilir.",
+      "Olağanüstü hâl sırasında çıkarılan Cumhurbaşkanlığı kararnameleri hiçbir surette TBMM’ye sunulmaz.",
+      "Cumhurbaşkanı en fazla bir yıl süreyle OHAL ilan edebilir ve TBMM’nin onayına sunması gerekmez.",
+      "OHAL ilan kararı verildiği gün Resmî Gazete’de yayımlanır ve aynı gün TBMM’nin onayına sunulur; süre altı ayı geçemez.",
+      "TBMM tatildeyse derhâl toplantıya çağrılmaz; ilk olağan birleşimde onay görüşülür."
+    ],
+    "correctIndex": 3,
+    "explanation": "Anayasa m.119’a göre OHAL en fazla 6 ay süreyle ilan edilir, aynı gün Resmî Gazete’de yayımlanıp TBMM onayına sunulur; TBMM tatildeyse derhâl toplantıya çağrılır; uzatma her defasında 4 ayı geçemez (savaş hâli hariç); OHAL CBK’ları Resmî Gazete’de yayımlanır ve aynı gün Meclis onayına sunulur (3 ay içinde görüşülmezse kendiliğinden yürürlükten kalkar).",
+    "legalBasis": "1982 Anayasası m.119"
+  },
+  {
+    "id": "gd01-anayasa-q13",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 13,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 105. ve 106. maddeleri uyarınca Cumhurbaşkanı ile Cumhurbaşkanı yardımcıları ve bakanların cezai sorumluluk usulüne ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Cumhurbaşkanı hakkında, bir suç işlediği iddiasıyla TBMM üye tamsayısının salt çoğunluğunun (301) vereceği önergeyle soruşturma açılması istenebilir; Meclis en geç bir ay içinde önergeyi görüşür ve üye tamsayısının 3/5’inin (360) gizli oyuyla soruşturma açılmasına karar verebilir.",
+      "Soruşturma açılmasına karar verilmesi hâlinde Meclisteki siyasi partilerin güçleri oranında komisyona verebilecekleri üye sayısının üç katı olarak gösterecekleri adaylar arasından ad çekme suretiyle kurulacak 15 kişilik bir komisyon tarafından soruşturma yapılır.",
+      "Raporun Genel Kurulda görüşülmesinin ardından üye tamsayısının 2/3’ünün (400) gizli oyuyla Yüce Divana sevk kararı alınabilir; Yüce Divan yargılaması 3 ay içinde tamamlanır ve gerekirse bir defaya mahsus 3 ay daha uzatılır.",
+      "Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı, seçimlerin yenilenmesine karar veremez.",
+      "15 kişilik soruşturma komisyonu raporunu en geç 6 ay içinde TBMM Başkanlığına sunar ve hakkında soruşturma açılan Cumhurbaşkanının görevi Yüce Divan kararı beklenmeksizin soruşturma komisyonu kurulduğu anda sona erer."
+    ],
+    "correctIndex": 4,
+    "explanation": "Anayasa m.105 uyarınca 15 kişilik komisyon raporunu 2 ay içinde Başkanlığa sunar (bitirilemezse en çok 1 ay kesin ek süre verilir). Ayrıca hakkında soruşturma açılan Cumhurbaşkanının görevi soruşturma açılınca değil, yalnızca Yüce Divanda seçilmeye engel bir suçtan mahkûm edilmesi hâlinde sona erer.",
+    "legalBasis": "1982 Anayasası m.105 ve m.106"
+  },
+  {
+    "id": "gd01-anayasa-q14",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 14,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 98. maddesinde düzenlenen Türkiye Büyük Millet Meclisinin bilgi edinme ve denetim yollarına ilişkin aşağıdaki yargılardan hangisi YANLIŞTIR?",
+    "options": [
+      "Meclis soruşturması, yalnızca yürütme organının siyasi yerindeliğini denetlemek amacıyla en az 20 milletvekilinin önergesiyle açılan ve bakanları güvensizlik oyuyla düşüren bir yöntemdir.",
+      "TBMM; Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru yollarıyla bilgi edinme ve denetleme yetkisini kullanır.",
+      "Yazılı soru, yazılı olarak en geç on beş gün içinde cevaplanmak üzere milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yazılı olarak soru sormalarından ibarettir.",
+      "Devlet sırları ile ticari sırlar Meclis araştırmasının kapsamı dışındadır.",
+      "2017 Anayasa değişikliği sonrasında yürütme üzerindeki parlamenter denetim araçları olan gensoru ve sözlü soru yolları anayasal sistemimizden kaldırılmıştır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Anayasa m.98 ve m.106 uyarınca 2017 değişikliğiyle gensoru ve sözlü soru kaldırılmıştır; Meclis soruşturması ise siyasi güven oylaması değil, Cumhurbaşkanı yardımcıları ve bakanların (ve m.105 kapsamında Cumhurbaşkanının) görevleriyle ilgili suçlardan dolayı cezai sorumluluğunu (Yüce Divana sevkini) işleten 301/360/400 nisaplı süreçtir.",
+    "legalBasis": "1982 Anayasası m.98 ve m.106"
+  },
+  {
+    "id": "gd01-anayasa-q15",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 15,
+    "difficulty": "İleri",
+    "stem": "Anayasa’nın 69. maddesi uyarınca siyasi partilerin kapatılmasına ilişkin davalarla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Anayasa Mahkemesi, temelli kapatma yerine dava konusu fiillerin ağırlığına göre ilgili siyasi partinin Devlet yardımından kısmen veya tamamen yoksun bırakılmasına karar verebilir.",
+      "Bir siyasi partinin kapatılmasına veya Devlet yardımından yoksun bırakılmasına karar verilebilmesi için toplantıya katılan Anayasa Mahkemesi üyelerinin üçte iki (2/3) oy çokluğu şarttır.",
+      "Temelli kapatılan bir partinin kapatılma gerekçesi olan beyan ve eylemleriyle sebep olan üyeleri on yıl süreyle başka bir partinin kurucusu veya üyesi olamazlar.",
+      "Siyasi partilerin kapatılması, Yargıtay Cumhuriyet Başsavcısının açacağı dava üzerine Anayasa Mahkemesince kesin olarak karara bağlanır.",
+      "Bir siyasi partinin tüzük ve programının Anayasa m.68/4’teki yasaklara aykırı bulunması kapatma sebebidir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Anayasa m.69/9’a göre temelli kapatmaya beyan veya eylemleriyle sebep olan kurucu ve üyeler Resmî Gazete’de yayımlanmasından başlayarak \"beş yıl\" süreyle başka bir partinin kurucusu, üyesi, yöneticisi ve deneticisi olamazlar (on yıl değil).",
+    "legalBasis": "1982 Anayasası m.69"
+  },
+  {
+    "id": "gd01-anayasa-q16",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 16,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 146. ve 147. maddeleri uyarınca 15 üyeden oluşan Anayasa Mahkemesinin kuruluşu, üyelerin seçim kaynağı ve görev sürelerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Türkiye Büyük Millet Meclisi; iki üyeyi Sayıştay Genel Kurulunun göstereceği adaylar arasından, bir üyeyi ise baro başkanlarının serbest avukatlar arasından göstereceği üç aday içinden olmak üzere toplam 3 üye seçer.",
+      "Cumhurbaşkanı; Yargıtay (3), Danıştay (2) ve Yükseköğretim Kurulunun (3) gösterdiği adaylar arasından 8 üye ile üst kademe yöneticileri, serbest avukatlar, birinci sınıf hâkim-savcılar veya en az beş yıl raportörlük yapmış Anayasa Mahkemesi raportörleri arasından doğrudan seçeceği 4 üye olmak üzere toplam 12 üye seçer.",
+      "Anayasa Mahkemesi üyeleri on iki yıl için seçilirler ve bir kimse iki defa Anayasa Mahkemesi üyesi seçilemez.",
+      "Anayasa Mahkemesi üyeleri altmış beş yaşını doldurunca emekliye ayrılırlar.",
+      "Anayasa Mahkemesi yalnızca tek kurul hâlinde toplanır; bireysel başvurular dâhil tüm dosyalar on beş üyenin katılımıyla karara bağlanır ve Mahkeme bünyesinde Bölüm yapılanması bulunmaz."
+    ],
+    "correctIndex": 4,
+    "explanation": "Anayasa m.149 uyarınca Anayasa Mahkemesi \"iki bölüm\" ve \"Genel Kurul\" hâlinde çalışır; bireysel başvuruların kabul edilebilirlik incelemesi komisyonlarca, esas incelemesi ise kural olarak Bölümlerce karara bağlanır.",
+    "legalBasis": "1982 Anayasası m.146, m.147 ve m.149"
+  },
+  {
+    "id": "gd01-anayasa-q17",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 17,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası m.148 ve m.150–152 uyarınca Anayasa Mahkemesinin norm denetimi yetkisi hakkında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Somut norm denetimi (itiraz yolu) yalnızca kanunların şekil bozuklukları hakkında mahkemeler tarafından işletilebilir.",
+      "Anayasa Mahkemesi somut norm denetiminde işin esasına girerek verdiği ret kararından itibaren aynı kanun hükmü hakkında 5 yıl geçmedikçe tekrar itiraz başvurusu yapılamaz.",
+      "Kanunların şekil bakımından anayasaya aykırılığı iddiasıyla iptal davasını yalnızca Cumhurbaşkanı ve en fazla üyeye sahip iki siyasi parti grubu açabilir.",
+      "Anayasa değişikliklerine karşı hem şekil hem de esas bakımından iptal davası açılabilir.",
+      "Kanunların esas bakımından iptal davası Resmî Gazete’de yayımlanmalarından başlayarak 60 gün içinde açılmalıdır; şekil bakımından bu süre 10 gündür."
+    ],
+    "correctIndex": 4,
+    "explanation": "Anayasa m.151 uyarınca esas bakımından iptal davası 60 gün, şekil bakımından ise m.148 gereği 10 gün içinde açılır. Şekil denetimini CB veya 1/5 milletvekili (120) ister (parti grupları şekil iptali açamaz); Anayasa değişikliği yalnızca şekilden denetlenir; somut norm denetiminde şekil iddiası yapılamaz ve ret sonrası yasak süresi 10 yıldır.",
+    "legalBasis": "1982 Anayasası m.148, m.150, m.151, m.152"
+  },
+  {
+    "id": "gd01-anayasa-q18",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 18,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 159. maddesi uyarınca 13 üyeden oluşan Hâkimler ve Savcılar Kurulunun (HSK) yapısı, üye seçim usulü ve kararlarının yargısal denetimi hakkında aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Kurulun 4 üyesi doğrudan Cumhurbaşkanı tarafından adli ve idari yargı hâkim ve savcıları arasından seçilir.",
+      "Kurulun 7 üyesi TBMM tarafından Yargıtay üyeleri (3), Danıştay üyeleri (1) ile hukuk fakültesi öğretim üyeleri ve avukatlar (3) arasından seçilir.",
+      "Üyeler dört yıl için seçilir ve süresi biten üyeler bir kez daha seçilebilir.",
+      "Kurulun meslekten çıkarma cezası dışındaki disiplin ve yer değiştirme kararlarına karşı da idare mahkemelerinde doğrudan iptal davası açılabilir.",
+      "Kurulun Başkanı Adalet Bakanı olup Adalet Bakanlığı Müsteşarı (703 sayılı KHK uyarlamasıyla ilgili Bakan Yardımcısı) Kurulun tabii üyesidir; Kurul iki daire hâlinde çalışır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Anayasa m.159/10 açık hükmüne göre \"Kurulun meslekten çıkarma cezasına ilişkin olanlar dışındaki kararlarına karşı yargı mercilerine başvurulamaz.\" Meslekten çıkarma cezalarına karşı ise yargı yolu açıktır (ilk derece olarak Danıştay).",
+    "legalBasis": "1982 Anayasası m.159"
+  },
+  {
+    "id": "gd01-anayasa-q19",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 19,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 175. maddesine göre Anayasa değişikliği sürecine ilişkin aşağıdaki durumların hangisinde Cumhurbaşkanı değiştirme kanununu TBMM’ye geri göndermezse halkoyuna (referanduma) sunmak ZORUNDADIR?",
+    "options": [
+      "Değişiklik teklifinin ikinci oylamada 355 oyla reddedilmesi hâlinde",
+      "Değişiklik teklifinin TBMM’de 410 milletvekilinin kabul oyuyla kabul edilmesi hâlinde",
+      "Değişiklik teklifinin TBMM’de 375 milletvekilinin kabul oyuyla kabul edilmesi hâlinde",
+      "Cumhurbaşkanı tarafından TBMM’ye geri gönderilen değişikliğin Meclisçe 420 oyla aynen kabul edilmesi hâlinde",
+      "Değişiklik teklifinin TBMM’de 450 oyla kabul edilip halkoyuna sunulmasının CB tarafından uygun görülmemesi hâlinde"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anayasa m.175’e göre 3/5 (360) ile 2/3 (400) arası bir çoğunlukla (ör. 375 oyla) kabul edilen Anayasa değişikliğini Cumhurbaşkanı Meclise iade etmezse halkoyuna sunmak zorundadır. 400 ve üzeri oyda onay veya isteğe bağlı referandum yetkisi vardır; iade edilip 400+ ile aynen dönerse de ihtiyari referandumdur.",
+    "legalBasis": "1982 Anayasası m.175"
+  },
+  {
+    "id": "gd01-anayasa-q20",
+    "subjectId": "anayasa",
+    "category": "ALAN",
+    "numberInSubject": 20,
+    "difficulty": "İleri",
+    "stem": "Anayasa’nın 148. maddesi çerçevesinde Anayasa Mahkemesinin Yüce Divan sıfatıyla yargılama yetkisi incelendiğinde, aşağıdaki görevlilerden hangisi görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanmaz?",
+    "options": [
+      "Genelkurmay Başkanı ve Kara, Deniz, Hava Kuvvetleri Komutanları",
+      "TBMM Başkanı ve Sayıştay Başkan ve üyeleri",
+      "Büyükşehir Belediye Başkanları ve İl Valileri",
+      "Cumhurbaşkanı yardımcıları ve bakanlar",
+      "Anayasa Mahkemesi, Yargıtay ve Danıştay başkan ve üyeleri"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anayasa m.148’e göre Cumhurbaşkanı, TBMM Başkanı, CB yardımcıları, bakanlar, yüksek yargı başkan/üyeleri, Başsavcılar, CBV, HSK, Sayıştay başkan ve üyeleri ile Genelkurmay Başkanı ve Kuvvet Komutanları görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanır. Büyükşehir belediye başkanları ve valiler Yüce Divana tabi değildir.",
+    "legalBasis": "1982 Anayasası m.148/6"
+  },
+  {
+    "id": "gd01-idare-q01",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "İdare hukukunda \"kanuni idare ilkesi\"nin iki temel görünümü olan \"idarenin kanuna dayanması\" ve \"idarenin kanuna aykırı davranamaması\" ilkeleri birlikte değerlendirildiğinde, aşağıdaki sonuçlardan hangisine ulaşılamaz?",
+    "options": [
+      "İdarenin düzenleyici işlemleri normlar hiyerarşisinde kanunlara aykırı hükümler içeremez.",
+      "İdareye tanınan takdir yetkisi, kanunun belirlediği amaç ve hukuki sınırlar dışında keyfî biçimde kullanılamaz.",
+      "İdarenin düzenleyici işlem yapabilmesi için her somut olayda mutlaka yürürlükte olan bir kanun hükmünün tüm ayrıntıları tüketmiş olması gerekir; hiçbir alanda takdir alanı bırakılamaz.",
+      "Kanunda öngörülmeyen bir idari yaptırım türü genelge veya yönetmelikle ihdas edilemez.",
+      "İdare, kanunun kendisine açıkça veya zımnen tanımadığı bir yetkiyi kullanarak bireylerin temel haklarına müdahale edemez."
+    ],
+    "correctIndex": 2,
+    "explanation": "Kanuni idare ilkesi idarenin kanuna dayanmasını ve aykırı olmamasını gerektirir; ancak kanunların her detayı tüketmesi şart değildir, idareye kanuni çerçeve içinde takdir yetkisi ve düzenleme alanı bırakılabilir.",
+    "legalBasis": "İdare Hukuku — İdareye Hâkim İlkeler"
+  },
+  {
+    "id": "gd01-idare-q02",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "İdari işlemin \"yetki unsuru\" bakımından ortaya çıkan sakatlık hâllerine ilişkin aşağıdaki eşleştirmelerden hangisi idare hukuku doktrini ve Danıştay içtihatları açısından \"yokluk (keenlemyekün)\" yaptırımına tabi tutulur?",
+    "options": [
+      "Süresi dolmuş bir komisyon üyesinin toplantıya katılarak oy kullanması",
+      "Bir belediye encümeni yerine belediye meclisinin karar alması",
+      "İçişleri Bakanının imzalaması gereken bir atama kararını Valinin imzalaması",
+      "Kişi yönünden yetkisizlik sonucu başka bir ilin sınırları içinde yer alan taşınmaz hakkında imar para cezası kesilmesi",
+      "Bir özel hukuk tüzel kişisi olan ticaret şirketinin belediye başkanı adına ruhsat iptal kararı düzenlemesi (yetki gaspı)"
+    ],
+    "correctIndex": 4,
+    "explanation": "Yetki gaspı (idare dışından bir kişinin veya organın idare adına işlem tesis etmesi) ile ağır ve açık fonksiyon gaspı yoklukla maluldür; idare içindeki yetki tecavüzleri ise kural olarak iptal edilebilirlik (sakatlık) doğurur.",
+    "legalBasis": "İdare Hukuku — İdari İşlemin Yetki Unsuru"
+  },
+  {
+    "id": "gd01-idare-q03",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "Yetki devri ile imza devri arasındaki farklara ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Yetki devrinde makam sahibi değiştiğinde devredilen yetki yeni makam sahibine karşı da geçerliliğini korur.",
+      "İmza devrinde devreden kişi görevden ayrıldığında imza devri kendiliğinden sona erer.",
+      "Yetki devrinden doğan hukuki ve mali sorumluluk bütünüyle devreden makamın üzerinde kalır, devralanın sorumluluğu doğmaz.",
+      "Yetki devrinde karar alma yetkisi devredilen makama geçer ve devreden makam o yetkiyi devri geri almadıkça kullanamaz.",
+      "İmza devrinde karar alma yetkisi yine asıl makamda kalır; imza yetkisi verilen görevli, asıl makam adına imza atar."
+    ],
+    "correctIndex": 2,
+    "explanation": "Yetki devrinde yetkiyle birlikte hukuki sorumluluk da devralan makama geçer (devredenin gözetim/denetim sorumluluğu saklı kalmak kaydıyla); imza devrinde ise sorumluluk devreden asıl makamda kalır.",
+    "legalBasis": "İdare Hukuku — Yetki ve İmza Devri"
+  },
+  {
+    "id": "gd01-idare-q04",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "İdari işlemlerin idare tarafından \"geri alınması\" ile \"kaldırılması\" arasındaki temel farka ilişkin olarak aşağıdaki yargılardan hangisi doğrudur?",
+    "options": [
+      "Geri alma geçmişe (makable şamil) etkilidir ve hukuka aykırı işlemler için uygulanır; kaldırma ise geleceğe etkilidir ve kural olarak hukuka uygun işlemlerin sona erdirilmesinde kullanılır.",
+      "Geri alma yalnızca geleceğe etkili sonuç doğurur; kaldırma ise işlemi yapıldığı andan itibaren ortadan kaldırır.",
+      "Hem geri alma hem de kaldırma yalnızca yargı yerlerince uygulanabilir; idare kendi işlemini sonlandıramaz.",
+      "Hukuka aykırı yararlandırıcı idari işlemler hiçbir süre sınırı olmaksızın her zaman idarece geri alınabilir.",
+      "Düzenleyici idari işlemler hiçbir şartta kaldırılamaz veya değiştirilemez."
+    ],
+    "correctIndex": 0,
+    "explanation": "Geri alma sakat (hukuka aykırı) işlemleri geçmişe etkili ortadan kaldırır (Danıştay İBK gereği dava açma süresi içinde mümkündür); kaldırma ise hukuka uygun işlemleri ileriye dönük olarak sona erdirir.",
+    "legalBasis": "İdare Hukuku — İdari İşlemlerin Sona Ermesi"
+  },
+  {
+    "id": "gd01-idare-q05",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "İdari sözleşme türlerinden \"kamu hizmeti imtiyaz sözleşmesi\" ile \"yap-işlet-devret (YİD)\" modeli arasındaki temel hukuki ilişkiye dair aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "İdare, kamu hizmeti imtiyaz sözleşmesinde hizmetin gerekleri değiştiğinde sözleşmede tek taraflı değişiklik yapma ve denetleme yetkisine sahiptir.",
+      "İdare imtiyaz sözleşmesinde tek taraflı değişiklik yaptığında imtiyazcının mali dengesi bozulsa bile tazminat isteme hakkı yoktur.",
+      "Kamu hizmeti imtiyaz sözleşmesinde imtiyazcı, hizmeti kendi kâr ve zararına yürütür ve karşılığını yararlananlardan aldığı ücretle sağlar.",
+      "Anayasa m.155 uyarınca kamu hizmeti imtiyaz şartlaşma ve sözleşmeleri hakkında Danıştayın iki ay içinde düşüncesini bildirmesi gerekir.",
+      "Yap-işlet-devret (3996 SK) kapsamındaki sözleşmeler kanunen özel hukuk hükümlerine tabi kılınmıştır."
+    ],
+    "correctIndex": 1,
+    "explanation": "İdare, kamu hizmetinin kesintisiz ve uyarlanabilir yürütülmesi adına tek taraflı değişiklik yapabilir (üstün yetki), ancak bunun karşı tarafın mali dengesini bozması hâlinde imtiyazcının \"mali dengenin korunması\" (fait du prince vb.) çerçevesinde tazminat isteme hakkı doğar.",
+    "legalBasis": "İdare Hukuku — İdari Sözleşmeler ve 3996 SK"
+  },
+  {
+    "id": "gd01-idare-q06",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 6,
+    "difficulty": "İleri",
+    "stem": "İdarenin mali sorumluluğunda kusurlu sorumluluk (hizmet kusuru) ile kusursuz sorumluluk ilkeleri (risk ilkesi, sosyal risk ve fedakârlığın denkleştirilmesi) birlikte değerlendirildiğinde aşağıdaki olay-sorumluluk türü eşleştirmelerinden hangisi YANLIŞTIR?",
+    "options": [
+      "Belediyenin hukuka uygun biçimde inşa ettiği köprülü kavşak nedeniyle kot farkı altında kalan dükkânın kalıcı biçimde erişimini ve değerini yitirmesi — Fedakârlığın denkleştirilmesi (kamu külfetleri karşısında eşitlik)",
+      "İdarenin barut ve mühimmat deposundaki beklenmedik patlama nedeniyle çevredeki konutların yıkılması — Tehlike (risk) esasına dayalı kusursuz sorumluluk",
+      "İdarenin hiçbir kusurunun bulunmadığı bir terör saldırısı sonucunda sivil bir yurttaşın uğradığı zararın ödenmesi — Sosyal risk ilkesi",
+      "Kaymakamın hukuka uygun olarak verdiği ruhsat iptali kararına karşı açılan davada, işlemin iptal edilmesi durumunda dahi kamu görevlisinin şahsi malvarlığından doğrudan tam yargı davasıyla tahsilat yapılması — Hizmet kusuru",
+      "Kamu hastanesinde yanlış kan grubunun verilmesi sonucu hastanın zarar görmesi — Hizmet kusuru (hizmetin kötü işlemesi)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anayasa m.129/5 uyarınca memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve kanunun gösterdiği şekil ve şartlara uygun olarak \"ancak idare aleyhine\" açılabilir; görev kusuru nedeniyle doğrudan kamu görevlisine karşı idari yargıda tam yargı davası açılamaz (kişisel/salt şahsi suç-haksız fiil hariç).",
+    "legalBasis": "İdare Hukuku — İdarenin Mali Sorumluluğu ve Anayasa m.129/5"
+  },
+  {
+    "id": "gd01-idare-q07",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 7,
+    "difficulty": "İleri",
+    "stem": "Kamu hizmetlerine hâkim olan temel ilkeler dikkate alındığında, bir belediyenin işlettiği halk otobüslerinde engelli, gazi ve yaşlı yurttaşlara indirimli veya ücretsiz tarife uygulanması aşağıdaki ilkelerden hangisiyle bağdaşır ve nasıl gerekçelendirilir?",
+    "options": [
+      "Laiklik ilkesi kapsamında yalnızca dinî bayramlarda uygulanabilir.",
+      "Bedelsizlik ilkesini mutlak biçimde ihlal ettiği için hukuka aykırıdır.",
+      "Eşitlik ilkesinin mutlak değil hukuki/nesnel durumlara göre uygulanması nedeniyle objektif eşitlik ilkesine uygundur.",
+      "Süreklilik ilkesinin bir sonucu olarak yalnızca hafta sonları uygulanabilir.",
+      "Değişkenlik ilkesi uyarınca yalnızca özel sektör işletmelerinde geçerlidir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Kamu hizmetlerinde eşitlik ilkesi, aynı hukuki ve fiili durumda bulunanlara aynı işlemin uygulanmasını gerektirir; objektif ve haklı gerekçelere dayanan farklılaştırmalar (engelli/yaşlı/gazi tarifeleri) eşitlik ilkesine aykırı değildir.",
+    "legalBasis": "İdare Hukuku — Kamu Hizmeti İlkeleri"
+  },
+  {
+    "id": "gd01-idare-q08",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 8,
+    "difficulty": "İleri",
+    "stem": "İdari kolluk faaliyetleri ile adli kolluk faaliyetleri arasındaki ayrım göz önüne alındığında, aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "İdari kolluk faaliyetleri kural olarak bireysel nitelikte olup düzenleyici işlem tesis edemez.",
+      "İdari kolluk kamu düzenini (güvenlik, dirlik-esenlik, genel sağlık, genel ahlak) bozulmadan önce korumayı amaçlayan önleyici nitelikte olup işlemleri idari yargı denetimine tabidir.",
+      "Genel idari kolluk makamları arasında Cumhurbaşkanı, İçişleri Bakanı, Vali, Kaymakam ve Belediye Başkanı eşit hiyerarşiyle yer alır.",
+      "İdari kolluk bir suç işlendikten sonra faili ve delilleri tespit etmek üzere harekete geçer; önleyici nitelikte değildir.",
+      "Adli kolluk işlemlerinden doğan uyuşmazlıklar yalnızca idare mahkemelerinde çözümlenir."
+    ],
+    "correctIndex": 1,
+    "explanation": "İdari kolluk önleyici (suç öncesi) niteliktedir ve işlemleri idari yargıda denetlenir. Adli kolluk bastırıcıdır (suç sonrası) ve Cumhuriyet savcısının emrindedir. Ayrıca Belediye Başkanı genel değil yerel/özel kolluk makamıdır.",
+    "legalBasis": "İdare Hukuku — Kolluk Faaliyeti"
+  },
+  {
+    "id": "gd01-idare-q09",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 9,
+    "difficulty": "İleri",
+    "stem": "657 sayılı Devlet Memurları Kanunu’nun istihdam şekilleri (m.4), istisnai memurluklar (m.59) ve sonraki kanuni düzenlemeler birlikte incelendiğinde aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "696 sayılı KHK sonrası 657 sayılı Kanun m.4’te düzenlenen güncel istihdam biçimleri yalnızca Memurlar (m.4/A), Sözleşmeli Personel (m.4/B) ve İşçiler (m.4/D) olarak üçe indirilmiş, geçici personel (m.4/C) statüsü kaldırılmıştır.",
+      "657 sayılı Kanun m.59 uyarınca Valilikler, Büyükelçilikler ve MİT memurlukları gibi istisnai memurluklara Kanun’un atanma, sınavlar, kademe ilerlemesi ve derece yükselmesine ilişkin hükümleriyle bağlı olmaksızın atama yapılabilir.",
+      "Kaymakamlık mesleği 657 sayılı Kanun m.59 kapsamındaki istisnai memurluklardan biri olmayıp yarışma sınavı ve kaymakam adaylığı stajına tabi kariyer (meslek) memuriyetidir.",
+      "7433 sayılı Kanun ile 657 sayılı Kanun’un Ek 41/Ek geçici düzenlemeleri çerçevesinde m.4/B kapsamındaki sözleşmeli personelin belirli hizmet süresini (3 yıl) tamamlaması hâlinde memur kadrolarına geçmesi ve 1 yıl daha nakil kısıtına tabi olması (3+1 modeli) düzenlenmiştir.",
+      "İstisnai memurluklara atananlar, atandıkları görevden ayrıldıklarında hiçbir şartla genel memuriyet statüsüne geçemez ve özlük hakları bakımından 657 sayılı Kanun’un diğer tüm hükümlerinden de muaf tutulurlar."
+    ],
+    "correctIndex": 4,
+    "explanation": "657 SK m.60–61 uyarınca istisnai memurluklara atananlar hakkında Kanun’un atanma, sınav, kademe/derece yükselmesi dışındaki diğer hükümleri (disiplin, özlük vb.) uygulanır ve gerekli şartları taşımaları hâlinde diğer memuriyetlere atanmaları da mümkündür.",
+    "legalBasis": "657 SK m.4, m.59–61 ve 7433 SK"
+  },
+  {
+    "id": "gd01-idare-q10",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 10,
+    "difficulty": "İleri",
+    "stem": "657 sayılı Devlet Memurları Kanunu’nun 125–136. maddeleri uyarınca disiplin cezalarına ve itiraz sürelerine ilişkin aşağıdaki kurallardan hangisi doğrudur?",
+    "options": [
+      "Disiplin soruşturmasına, fiilin öğrenildiği tarihten itibaren uyarma ve kınamada 6 ay içinde başlanmazsa zamanaşımı dolar.",
+      "İtiraz üzerine disiplin kurulları itirazı 60 gün içinde karara bağlamak zorundadır.",
+      "Uyarma, kınama ve aylıktan kesme cezalarına karşı, kararın tebliğinden itibaren 7 gün içinde disiplin kuruluna itiraz edilebilir.",
+      "Devlet memurluğundan çıkarma cezası kurumun disiplin amiri tarafından doğrudan verilir.",
+      "Kademe ilerlemesinin durdurulması cezasına karşı yalnızca idari yargı yolu kapalıdır."
+    ],
+    "correctIndex": 2,
+    "explanation": "657 SK m.135’e göre uyarma, kınama ve aylıktan kesme cezalarına karşı tebliğden itibaren 7 gün içinde disiplin kuruluna; kademe ilerlemesinin durdurulması cezasına karşı yüksek disiplin kuruluna itiraz edilir. Çıkarma cezasını atamaya yetkili amirin teklifi üzerine Yüksek Disiplin Kurulu verir. Uyarma/kınama/aylıktan kesme/kademede soruşturmaya başlama zamanaşımı öğrenmeden itibaren 1 aydır (çıkarma 6 ay); itiraz mercii 30 gün içinde karar verir.",
+    "legalBasis": "657 SK m.126, m.127, m.135"
+  },
+  {
+    "id": "gd01-idare-q11",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 11,
+    "difficulty": "İleri",
+    "stem": "657 sayılı Devlet Memurları Kanunu’na göre memurun görevinden çekilmiş (müstafi) sayılması ve yeniden memuriyete dönmesine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Usulüne uygun çekilenler (yerine atanan gelene veya 1 ay bekleyene kadar görevde kalanlar) 6 ay geçmeden Devlet memurluğuna alınamazlar.",
+      "Çekilmede devir ve teslim ile yükümlü olanlar bu işlemi tamamlamadan görevlerini bırakırlarsa 3 yıl geçmedikçe memurluğa dönemezler.",
+      "Olağanüstü hâl veya genel hayata müessir afetlere uğrayan yerlerdeki memurlar yerine atananlar gelip işe başlamadıkça görevlerini bırakamazlar; aksi hâlde hiçbir surette bir daha Devlet memurluğuna alınamazlar.",
+      "İki defadan fazla çekilmiş sayılanlar 6 ay bekledikten sonra tekrar memuriyete atanabilirler.",
+      "Mezuniyetsiz veya kurumlarınca kabul edilen mazereti olmaksızın görevin terk edilmesi ve bu terkin kesintisiz 10 gün devam etmesi hâlinde yazılı müracaat şartı aranmaksızın çekilme isteğinde bulunulmuş sayılır."
+    ],
+    "correctIndex": 3,
+    "explanation": "657 SK m.92’ye göre memurluktan kendi istekleriyle çekilenler iki defadan fazla olmamak üzere yeniden memurluğa atanabilirler; yani 2 defadan fazla çekilen/çekilmiş sayılanlar yeniden atanamazlar.",
+    "legalBasis": "657 SK m.92, m.94, m.95, m.96, m.97"
+  },
+  {
+    "id": "gd01-idare-q12",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 12,
+    "difficulty": "İleri",
+    "stem": "Olay: Bir belediye taşınmaz malikini 2942 sayılı Kamulaştırma Kanunu m.8 uyarınca satın alma usulü ile uzlaşmaya davet etmiş ancak bedel konusunda anlaşma sağlanamamıştır. Bunun üzerine malik, kamulaştırma işleminin kamu yararına aykırı olduğunu ileri sürerek iptalini istemekte; belediye ise taşınmazın kendi adına tescilini sağlamayı amaçlamaktadır.\n\n2942 sayılı Kanun m.10 ve m.14 uyarınca bu uyuşmazlığın yargısal yollarına ilişkin aşağıdaki tespitlerden hangisi doğrudur?",
+    "options": [
+      "Asliye Hukuk Mahkemesinin verdiği bedel tespiti ve tescil hükmünün tescil yönünden kesinleşmesiyle mülkiyetin idareye geçmesi ancak 5 yıl sonra gerçekleşir.",
+      "Belediye bedel tespiti ve tescil davasını taşınmazın bulunduğu yer İdare Mahkemesinde; malik ise kamulaştırmanın iptali davasını Asliye Hukuk Mahkemesinde açmalıdır.",
+      "Belediye taşınmazın bulunduğu yer Asliye Hukuk Mahkemesinde bedel tespiti ve tescil davası açar; malik ise mahkemece yapılan tebligat tarihinden itibaren 30 gün içinde kamulaştırma işlemine karşı idari yargıda iptal davası açabilir.",
+      "Malikin idari yargıda iptal davası açması, adli yargıda görülen bedel tespiti ve tescil davasını yürütmenin durdurulması kararı verilmese dahi otomatik olarak durdurur.",
+      "Kamulaştırma bedelinin tespiti davası Danıştayda ilk derece mahkemesi sıfatıyla görülür."
+    ],
+    "correctIndex": 2,
+    "explanation": "2942 SK m.10 uyarınca bedel tespiti ve tescil davası taşınmazın bulunduğu yer Asliye Hukuk Mahkemesinde açılır. m.14 uyarınca malik tebligat tarihinden itibaren 30 gün içinde idari yargıda iptal davası açabilir; ancak idari yargıdan yürütmenin durdurulması kararı alınmadıkça yalnızca iptal davası açılması tescil sürecini durdurmaz.",
+    "legalBasis": "2942 SK m.8, m.10, m.14"
+  },
+  {
+    "id": "gd01-idare-q13",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 13,
+    "difficulty": "İleri",
+    "stem": "2942 sayılı Kamulaştırma Kanunu’nun 23. maddesine göre mal sahibinin geri alma hakkı hangi koşullar altında ve hangi süre içinde kullanılabilir?",
+    "options": [
+      "Acele kamulaştırmalarda bedel ödendikten sonra 10 yıl geçmeden geri alma hakkı doğmaz.",
+      "Mal sahibinin geri alma hakkı yalnızca belediyelerin yaptığı kamulaştırmalarda geçerlidir.",
+      "Geri alma bedeli her zaman ilk ödenen kamulaştırma bedelinin yarısı olarak hesaplanır.",
+      "Kamulaştırma bedelinin kesinleşmesi tarihinden itibaren 5 yıl içinde kamulaştırmayı yapan idarece kamu yararına yönelik bir tesisat yapılmazsa, sonraki 1 yıl içinde geri alma hakkı kullanılabilir.",
+      "Kamulaştırma kararının alındığı tarihten itibaren 2 yıl içinde inşaat bitirilmezse hemen 6 ay içinde kullanılabilir."
+    ],
+    "correctIndex": 3,
+    "explanation": "2942 SK m.23 gereği kamulaştırma bedelinin kesinleşmesinden itibaren 5 yıl içinde amaca uygun hiçbir işlem/tesisat yapılmazsa, 5 yıllık sürenin dolmasından itibaren 1 yıl içinde mal sahibi bedeli (kanuni faiziyle) ödeyerek taşınmazı geri alabilir.",
+    "legalBasis": "2942 SK m.23"
+  },
+  {
+    "id": "gd01-idare-q14",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 14,
+    "difficulty": "İleri",
+    "stem": "4734 sayılı Kamu İhale Kanunu’na göre temel ihale usulleri ve doğrudan temin arasındaki ilişkiye dair aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Açık ihale usulü, belli istekliler arasında ihale usulü, pazarlık usulü ve doğrudan temin 4734 sayılı Kanun’un 18. maddesinde sayılan dört temel ihale usulüdür.",
+      "Doğrudan temin, ilan yapılmaksızın ve teminat alınmaksızın ihtiyaçların idarece davet edilen veya tespit edilen gerçek/tüzel kişilerle görüşülerek karşılandığı bir temin yöntemidir; temel ihale usullerinden biri değildir.",
+      "Pazarlık usulü hiçbir istisnası olmaksızın her türlü mal ve hizmet alımında serbestçe kullanılabilir.",
+      "Belli istekliler arasında ihale usulünde yeterlik değerlendirmesi yapılmadan tüm istekliler doğrudan teklif verir.",
+      "4734 sayılı Kanun’a göre ihalelere karşı yapılan şikâyet başvuruları doğrudan Danıştaya yapılır."
+    ],
+    "correctIndex": 1,
+    "explanation": "4964 sayılı Kanun değişikliğinden sonra 4734 SK m.18’de temel ihale usulleri: Açık ihale usulü, Belli istekliler arasında ihale usulü ve Pazarlık usulü olmak üzere üçtür; doğrudan temin (m.22) bir ihale usulü değil temin şeklidir.",
+    "legalBasis": "4734 SK m.18 ve m.22"
+  },
+  {
+    "id": "gd01-idare-q15",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 15,
+    "difficulty": "İleri",
+    "stem": "Olay: Bir ilçede yürütülen okul onarım ihalesinde ihaleye fesat karıştırıldığı iddiasıyla İlçe Millî Eğitim Müdürü, Kaymakam ve İlçe Belediye Başkanı hakkında suç duyurusunda bulunulmuştur.\n\n4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun m.3 uyarınca bu görevliler hakkında soruşturma izni vermeye yetkili merciler aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Üçü hakkında da ortak görev nedeniyle doğrudan Cumhuriyet Başsavcısı re’sen soruşturma yürütür.",
+      "Üçü hakkında da soruşturma iznini yalnızca Cumhurbaşkanı verir.",
+      "İlçe Millî Eğitim Müdürü ve İlçe Belediye Başkanı için Kaymakam — Kaymakam için Vali",
+      "İlçe Millî Eğitim Müdürü için Kaymakam — İlçe Belediye Başkanı için İçişleri Bakanı — Kaymakam için Vali (veya İçişleri Bakanı)",
+      "İlçe Millî Eğitim Müdürü için Vali — İlçe Belediye Başkanı için Belediye Meclisi — Kaymakam için Danıştay"
+    ],
+    "correctIndex": 2,
+    "explanation": "4483 SK m.3/a’ya göre ilçede görevli memurlar ve diğer kamu görevlileri ile m.3/h’deki büyükşehir belediye başkanları dışında kalan \"ilçe belediye başkanları\" (ve belde belediye başkanları) hakkında soruşturma izni yetkisi Kaymakama aittir. m.3/b uyarınca ilçe idare başkanı olan Kaymakamlar hakkında ise soruşturma izni yetkisi Valiye aittir (ancak iştirak hâlinde işlenen suçlarda alt memur üst memurun tabii olduğu mercie tabi olur — m.10).",
+    "legalBasis": "4483 SK m.3 ve m.10"
+  },
+  {
+    "id": "gd01-idare-q16",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 16,
+    "difficulty": "İleri",
+    "stem": "4483 sayılı Kanun kapsamında ön inceleme süreci ve verilen kararlara itiraz sürelerine ilişkin aşağıdaki kurallardan hangisi doğrudur?",
+    "options": [
+      "Yetkili merci 60 gün içinde karar verir ve itiraz süresi 7 gündür.",
+      "Soruşturma izni verilmesi kararına yalnızca Cumhuriyet başsavcısı itiraz edebilir; ilgili memur itiraz edemez.",
+      "Kaymakamın verdiği soruşturma izni kararına karşı itiraz mercii Danıştay İdari Dava Daireleri Kuruludur.",
+      "Ön inceleme raporu Cumhuriyet savcılığına değil doğrudan Anayasa Mahkemesine gönderilir.",
+      "Yetkili merci, suçun öğrenilmesinden itibaren ön inceleme dâhil en geç 30 gün (zorunlu hâllerde +15 gün) içinde soruşturma izni verilmesi veya verilmemesi kararı verir; itiraz süresi tebliğden itibaren 10 gündür."
+    ],
+    "correctIndex": 4,
+    "explanation": "4483 SK m.7 ve m.9’a göre karar süresi öğrenmeden itibaren en geç 30 gün (+15 gün ek süre); itiraz süresi kararın tebliğinden itibaren 10 gündür. İzin verilmesine memur, verilmemesine başsavcılık veya şikâyetçi itiraz eder; Kaymakam/Vali kararlarına itiraz Bölge İdare Mahkemesine yapılır.",
+    "legalBasis": "4483 SK m.7 ve m.9"
+  },
+  {
+    "id": "gd01-idare-q17",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 17,
+    "difficulty": "İleri",
+    "stem": "Olay: Bir memur hakkında verilen disiplin cezası kendisine 1 Mart günü tebliğ edilmiştir. İlgili memur, 60 günlük genel dava açma süresi içinde işlemeye başladıktan 10 gün sonra (11 Mart’ta) İYUK m.11 uyarınca üst makama başvurarak işlemin kaldırılmasını istemiştir. Üst makam bu başvuruya hiçbir cevap vermemiştir.\n\n2577 sayılı İYUK’ta 7331 sayılı Kanun ile yapılan değişiklikler dikkate alındığında, zımni ret süresinin dolması ve kalan dava açma süresinin yeniden işlemeye başlamasına ilişkin aşağıdaki tespitlerden hangisi doğrudur?",
+    "options": [
+      "Üst makam cevap vermedikçe zımni ret oluşmaz; ilgili süresiz olarak cevap beklemek zorundadır.",
+      "Üst makamın 60 gün cevap vermemesiyle 10 Mayıs’ta istek reddedilmiş sayılır ve bu tarihten itibaren yeniden tam 60 günlük dava açma süresi başlar.",
+      "7331 sayılı Kanun ile zımni ret süresi 30 güne indirildiğinden 11 Mart başvurusundan itibaren 30 gün sonunda (10 Nisan’da) istek reddedilmiş sayılır ve daha önce işlemiş olan 10 gün düşülerek kalan 50 gün 11 Nisan’dan itibaren işlemeye devam eder.",
+      "İYUK m.11 başvurusu dava açma süresini keser; idare 15 gün içinde cevap vermezse yeni baştan 60 gün süre doğar.",
+      "Zımni ret süresi 30 gün olmakla birlikte, İYUK m.11 başvurusu dava açma süresini durdurmadığı için 1 Mart’tan itibaren kesintisiz 60 günün sonunda dava hakkı düşer."
+    ],
+    "correctIndex": 2,
+    "explanation": "7331 sayılı Kanun ile İYUK m.10, m.11 ve m.13’teki zımni ret süresi 60 günden 30 güne indirilmiştir. m.11 uyarınca başvuru işlemeye başlamış olan dava açma süresini durdurur (kesmez!); 30 gün içinde cevap verilmezse istek reddedilmiş sayılır ve durmuş olan süre kaldığı yerden (60 - 10 = 50 gün) işlemeye devam eder.",
+    "legalBasis": "2577 SK (İYUK) m.11 ve 7331 SK"
+  },
+  {
+    "id": "gd01-idare-q18",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 18,
+    "difficulty": "İleri",
+    "stem": "2577 sayılı İYUK m.27’ye göre idari yargıda \"yürütmenin durdurulması\" (YD) kararı verilebilmesi için aşağıdaki iki şartın birlikte gerçekleşmesi zorunludur:",
+    "options": [
+      "Davacının kamu görevlisi olması VE işlemin düzenleyici nitelik taşıması",
+      "Davanın Danıştayda ilk derece olarak açılmış olması VE bilirkişi raporu alınmış olması",
+      "İdarenin 30 gün içinde savunma vermemiş olması VE davacının haklı görünmesi",
+      "Davalı idarenin muvafakati ve davacının teminat yatırması",
+      "İdari işlemin uygulanması hâlinde telafisi güç veya imkânsız zararların doğması VE idari işlemin açıkça hukuka aykırı olması"
+    ],
+    "correctIndex": 4,
+    "explanation": "İYUK m.27/2 uyarınca yürütmenin durdurulması için iki şartın kümülatif (birlikte) gerçekleşmesi gerekir: (1) Telafisi güç veya imkânsız zararların doğması, (2) İdari işlemin açıkça hukuka aykırı olması.",
+    "legalBasis": "2577 SK (İYUK) m.27/2"
+  },
+  {
+    "id": "gd01-idare-q19",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 19,
+    "difficulty": "İleri",
+    "stem": "2577 sayılı İYUK m.45 ve m.46 kapsamında istinaf ve temyiz kanun yollarına ilişkin olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "İdare ve vergi mahkemelerinin kararlarına karşı, başka kanunlarda farklı bir kanun yolu öngörülmüş olsa dahi, tebliğ tarihini izleyen günden itibaren 30 gün içinde istinaf yoluna başvurulabilir.",
+      "İstinaf incelemesi Bölge İdare Mahkemesi tarafından yapılır.",
+      "Danıştay dava dairelerinin nihai kararları ile Bölge İdare Mahkemelerinin m.46’da sayılan davalarda verdiği kararlar tebliğden itibaren 30 gün içinde temyiz edilebilir.",
+      "2577 sayılı Kanun m.45/1 uyarınca tek hâkimle çözülen ve konusu parasal sınırın altında kalan tüm davalar dahi zorunlu olarak Danıştay temyizine tabidir.",
+      "İvedi yargılama usulüne (m.20/A) tabi davalarda istinaf yolu uygulanmaz; kararın tebliğinden itibaren 15 gün içinde doğrudan Danıştaya temyiz yoluna başvurulur."
+    ],
+    "correctIndex": 3,
+    "explanation": "Parasal sınırın altında kalan kararlar BİM nezdinde kesinleşebildiği gibi, genel kural olarak BİM kararlarının da yalnızca İYUK m.46’da sayılanlar temyize (Danıştaya) gidebilir; m.46 dışındaki tüm uyuşmazlıklar BİM’de kesinleşir.",
+    "legalBasis": "2577 SK (İYUK) m.20/A, m.45, m.46"
+  },
+  {
+    "id": "gd01-idare-q20",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 20,
+    "difficulty": "İleri",
+    "stem": "2577 sayılı İYUK m.20/A (\"ivedi yargılama usulü\") ile m.20/B (\"merkezî ve ortak sınavlara ilişkin yargılama usulü\") arasındaki usul süreleri karşılaştırıldığında aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "İvedi yargılama usulünde temyiz süresi kararın tebliğinden itibaren 15 gün iken; merkezî/ortak sınavlarda temyiz süresi 5 gündür.",
+      "Her iki özel yargılama usulünde de verilen nihai kararlara karşı önce 30 gün içinde Bölge İdare Mahkemesinde istinaf yoluna başvurulması zorunludur.",
+      "İvedi yargılama usulünde (ihale, acele kamulaştırma, özelleştirme, ÇED vb.) dava açma süresi 30 gün; merkezî/ortak sınavlara ilişkin yargılama usulünde ise 10 gündür.",
+      "Her iki özel yargılama usulünde de yürütmenin durdurulması talebine ilişkin verilen kararlara itiraz yolu kapalıdır.",
+      "İvedi yargılama usulünde savunma süresi 15 gün (en fazla 15 gün uzatılabilir); merkezî/ortak sınavlarda ise savunma süresi 3 gün (en fazla 3 gün uzatılabilir) olarak belirlenmiştir."
+    ],
+    "correctIndex": 1,
+    "explanation": "İYUK m.20/A ve m.20/B kapsamında görülen davalarda İSTİNAF yolu uygulanmaz; verilen nihai kararlara karşı doğrudan Danıştaya temyiz yoluna başvurulur (m.20/A’da 15 gün, m.20/B’de 5 gün).",
+    "legalBasis": "2577 SK (İYUK) m.20/A ve m.20/B"
+  },
+  {
+    "id": "gd01-idare-q21",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 21,
+    "difficulty": "İleri",
+    "stem": "2886 sayılı Devlet İhale Kanunu ile 4734 sayılı Kamu İhale Kanunu arasındaki temel kapsam ayrımı düşünüldüğünde, belediyeye ait bir taşınmazın satılması veya kiraya verilmesi ile belediye için hizmet binası yapım işi ihalesi sırasıyla hangi kanunlara tabidir?",
+    "options": [
+      "Taşınmaz satışı/kiralanması 2886 sayılı Devlet İhale Kanunu’na; hizmet binası yapımı 4734 sayılı Kamu İhale Kanunu’na tabidir.",
+      "Taşınmaz satışı 4734 sayılı Kanun’a; hizmet binası yapımı 2886 sayılı Kanun’a tabidir.",
+      "Her ikisi de 2886 sayılı Devlet İhale Kanunu’na tabidir.",
+      "Her ikisi de yalnızca 5393 sayılı Belediye Kanunu’na tabi olup ihale kanunlarından muaftır.",
+      "Her ikisi de 4734 sayılı Kamu İhale Kanunu’na tabidir."
+    ],
+    "correctIndex": 0,
+    "explanation": "Devlete gelir getirici veya kamunun elinden mal/hizmet çıkışı sağlayan işler (satım, kiraya verme, trampa, sınırlı ayni hak tesisi) 2886 sayılı Devlet İhale Kanunu’na; kamu kaynağından harcama gerektiren mal, hizmet alımı ve yapım işleri 4734 sayılı Kamu İhale Kanunu’na tabidir.",
+    "legalBasis": "2886 SK m.1 ve 4734 SK m.2"
+  },
+  {
+    "id": "gd01-idare-q22",
+    "subjectId": "idare",
+    "category": "ALAN",
+    "numberInSubject": 22,
+    "difficulty": "İleri",
+    "stem": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu’na göre görevi devam eden kamu görevlilerinin genel mal bildirimini yenileme periyodu aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca göreve başlama ve görevden ayrılma tarihlerinde verilir; görev süresince yenilenmez.",
+      "Her yıl Ocak ayı sonuna kadar",
+      "İki yılda bir sonu (0) ve (5) ile biten yılların Şubat ayı sonuna kadar",
+      "Sonu (0) ve (5) ile biten yılların en geç Şubat ayı sonuna kadar (beş yılda bir)",
+      "Her seçim döneminden sonraki altı ay içinde"
+    ],
+    "correctIndex": 3,
+    "explanation": "3628 SK m.7 uyarınca göreve devam edenler sonu (0) ve (5) ile biten yılların en geç Şubat ayı sonuna kadar mal bildirimlerini yenilerler (mal varlığında önemli değişiklik varsa m.6 gereği 1 ay içinde ek bildirim yapılır).",
+    "legalBasis": "3628 SK m.6 ve m.7"
+  },
+  {
+    "id": "gd01-idari_yapi-q01",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası m.123 ve m.127 çerçevesinde \"idarenin bütünlüğü\" ilkesini sağlayan \"hiyerarşi\" ve \"idari vesayet\" yetkilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\nI. Hiyerarşi yetkisi aynı kamu tüzel kişisi içinde kendiliğinden var olan genel bir yetkidir; ayrıca kanunla verilmesine gerek yoktur.\nII. İdari vesayet ayrı kamu tüzel kişileri arasında (merkezî idare ile yerinden yönetimler arasında) uygulanır ve kanunda açıkça öngörülmedikçe kullanılamaz (istisnai yetkidir).\nIII. Hiyerarşik üstün astının yerine geçerek bizzat işlem tesis etmesi kural olarak mümkün olmamakla birlikte, idari vesayet makamının yerinden yönetim organının yerine geçerek işlem yapması (\"ikame\") da kanuni açık yetki bulunmadıkça yasaktır.\nIV. İdari vesayet denetimi kural olarak yalnızca hukukilik denetimiyle sınırlıdır; ancak kanunun açıkça öngördüğü durumlarda yerindelik denetimini de kapsayabilir.",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "correctIndex": 4,
+    "explanation": "Dört öncülün tamamı Türk idare hukuku doktrininin yerleşik ilkeleridir: Hiyerarşi aynı tüzel kişilik içinde genel/olağan yetkidir (I); vesayet ayrı tüzel kişilikler arasında kanuni ve istisnaidir (II); kural olarak her iki yetkide de doğrudan astın/organın yerine geçip işlem yapma yetkisi yoktur, kanuni açık istisna gerekir (III); vesayet kural olarak hukukilik denetimi olmakla birlikte kanuni dayanakla yerindeliği de içerebilir (IV).",
+    "legalBasis": "1982 Anayasası m.123, m.127 — İdarenin Bütünlüğü"
+  },
+  {
+    "id": "gd01-idari_yapi-q02",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 126. maddesi uyarınca illerin idaresi \"yetki genişliği\" esasına dayanır. Yetki genişliği ilkesinin temel amacı ve taşra idaresindeki somut karşılığı aşağıdakilerden hangisidir?",
+    "options": [
+      "Belediye başkanlarına merkezî idare bütçesinden bağımsız vergi koyma yetkisi verilmesi",
+      "İldeki en yüksek mülki amir olan valiye, merkeze danışmadan merkez adına karar alıp uygulayabilme yetkisi tanınarak kamu hizmetlerinde gecikmenin önlenmesi",
+      "İl genel meclisinin kararlarının hiçbir mercie sunulmaksızın Resmî Gazete’de yayımlanması",
+      "Kaymakamların doğrudan Cumhurbaşkanı tarafından yargısal denetim dışında kararname çıkarması",
+      "Köylerin merkezî idare hiyerarşisinden tamamen çıkarılarak özerk birim hâline getirilmesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yetki genişliği (tevsii mezuniyet), merkezî idarenin taşradaki başı olan valiye merkeze sormadan devlet tüzel kişiliği adına karar alma yetkisi verir; istisnai olarak kaymakama doğrudan tanınmış bir anayasal ilke değildir (Anayasa m.126 yalnızca iller için sayar).",
+    "legalBasis": "1982 Anayasası m.126"
+  },
+  {
+    "id": "gd01-idari_yapi-q03",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi uyarınca, Cumhurbaşkanlığı merkez teşkilatı içinde yer alan Cumhurbaşkanlığı Politika Kurullarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Bakanlıklar ile kurum ve kuruluşların politika önerileri hakkında görüş bildirmek kurulların görevleri arasındadır.",
+      "Kurullar çalışma alanlarıyla ilgili olarak bakanlıklardan, kamu kurum ve kuruluşlarından bilgi ve belge talep edebilir.",
+      "Politika kurulları doğrudan Cumhurbaşkanına bağlı olarak çalışır ve karar alma sürecinde politika önerileri geliştirir.",
+      "Kurul üyeleri Cumhurbaşkanı tarafından atanır ve kurul başkanlığını Cumhurbaşkanı yapar; Cumhurbaşkanı her kurul için üyelerden birini başkanvekili olarak görevlendirebilir.",
+      "Politika kurullarının kendilerine ait ayrı birer kamu tüzel kişiliği ve müstakil genel bütçe dışı harcama yetkisi vardır."
+    ],
+    "correctIndex": 4,
+    "explanation": "Cumhurbaşkanlığı Politika Kurulları 1 sayılı CBK gereği Cumhurbaşkanlığı teşkilatı içinde danışma/politika geliştirme birimleri olup ayrı kamu tüzel kişilikleri yoktur; icrai ve özerk bütçeli kuruluşlar değillerdir.",
+    "legalBasis": "1 No’lu CBK — Politika Kurulları"
+  },
+  {
+    "id": "gd01-idari_yapi-q04",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında CBK’ya göre bakanlıkların kurulması, kaldırılması, görev ve yetkileri ile teşkilat yapısı aşağıdaki normlardan hangisiyle düzenlenir?",
+    "options": [
+      "Cumhurbaşkanlığı kararnamesi ile",
+      "Bakanlar Kurulu yönetmeliği ile",
+      "İçişleri Bakanlığı genelgesi ile",
+      "Danıştay İdari İşler Kurulu kararı ile",
+      "Yalnızca Türkiye Büyük Millet Meclisinin çıkaracağı kanunla"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anayasa m.106/son ve 1 sayılı CBK uyarınca bakanlıkların kurulması, kaldırılması, görev ve yetkileri, teşkilat yapısı ile merkez ve taşra teşkilatlarının kurulması Cumhurbaşkanlığı kararnamesi ile düzenlenir.",
+    "legalBasis": "1982 Anayasası m.106 ve 1 No’lu CBK"
+  },
+  {
+    "id": "gd01-idari_yapi-q05",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "5442 sayılı İl İdaresi Kanunu m.2 ve m.5 uyarınca mülki idare birimlerinin kurulması, bağlanması, adlarının değiştirilmesi ve sınır uyuşmazlıklarının çözümüne ilişkin aşağıdaki işlemlerden hangisi YANLIŞTIR?",
+    "options": [
+      "İller arasında sınır uyuşmazlıklarında ilgili valiliklerin ve il genel meclislerinin (veya ilgililerin) mütalaası alınarak İçişleri Bakanlığınca hazırlanan dosya Cumhurbaşkanı onayı ile çözümlenir.",
+      "Yeni bir il veya ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması ancak kanunla yapılır.",
+      "Bir köyün veya kasabanın başka bir il ve ilçeye bağlanması, mühim mevki ve tabii engeller göz önünde tutularak İçişleri Bakanlığının hazırlayacağı işlem ve Cumhurbaşkanı onayı sürecine tabidir (kanun gerekmez).",
+      "Aynı il içindeki ilçeler arasında sınır uyuşmazlığı çıktığında, ilgili kaymakamların ve tarafların görüşleri alındıktan sonra il idare kurulu mütalaasıyla süreç yürütülüp İçişleri Bakanlığı onayı/kararı ile kesinleştirilir.",
+      "Yeni bir ilçe kurulması işlemi, ilgili il genel meclisi veya büyükşehir belediye meclisinin 3/4 çoğunluk kararı ve Danıştay görüşü alındıktan sonra yalnızca Cumhurbaşkanı kararı ile tamamlanır."
+    ],
+    "correctIndex": 4,
+    "explanation": "5442 SK m.2/A gereği il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması mutlaka KANUN ile yapılır; Cumhurbaşkanı kararı veya meclis kararıyla yeni ilçe kurulamaz.",
+    "legalBasis": "5442 SK m.2 ve m.5"
+  },
+  {
+    "id": "gd01-idari_yapi-q06",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 6,
+    "difficulty": "İleri",
+    "stem": "5442 sayılı İl İdaresi Kanunu uyarınca \"Vali\" ile \"Kaymakam\" arasındaki yetki farklarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Vali yabancı ülke konsoloslarıyla ve komşu devlet sınır makamlarıyla mevzuat çerçevesinde temas kurabilir; kaymakamın bu yönde yetkisi yoktur.",
+      "Kaymakamlar istisnai memuriyet statüsünde atanırken valiler yalnızca meslek memurluğundan yükselmeyle atanır.",
+      "Vali ildeki tüm adli ve askerî teşkilat dışında kalan genel ve özel kolluk kuvvetlerinin amiridir; kaymakam ilçedeki genel ve özel kolluğun amiridir.",
+      "Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır; kaymakam ise ilçede Cumhurbaşkanının idari yürütme vasıtasıdır (temsilcisi değildir).",
+      "Vali il sınırları içinde genel emir çıkarabilir; kaymakamın ise genel emir çıkarma yetkisi yoktur."
+    ],
+    "correctIndex": 1,
+    "explanation": "657 SK m.59 uyarınca \"Valilik\" istisnai memuriyettir (dışarıdan da atama yapılabilir); buna karşılık \"Kaymakamlık\" meslek memuriyeti (kariyer memuriyeti) statüsündedir. Seçenek D bu iki statüyü ters vermiştir.",
+    "legalBasis": "5442 SK m.9, m.11, m.27–32 ve 657 SK m.59"
+  },
+  {
+    "id": "gd01-idari_yapi-q07",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 7,
+    "difficulty": "İleri",
+    "stem": "Olay: Bir ilde kamu düzeni ve güvenliğinin olağan hayatı durduracak şekilde bozulacağına dair ciddi belirtilerin ortaya çıkması üzerine Vali, il sınırları içindeki bazı bölgelere giriş ve çıkışı sınırlandırmış, ayrıca il genelinde geçerli bir genel emir yayımlamıştır.\n\n5442 sayılı İl İdaresi Kanunu m.11/C ve m.66 (7145 sayılı Kanun eklemeleri dâhil) uyarınca Valinin bu yetkilerine ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak şekilde bozulması veya bozulacağına dair ciddi belirtilerin bulunması hâlinde ildeki belirli yerlere girişi ve çıkışı 15 günü geçmemek üzere sınırlandırabilir.",
+      "Vali aynı madde kapsamında belirli yerlerde veya saatlerde kişilerin dolaşmalarını, toplanmalarını, araçların seyirlerini yasaklayabilir ve ruhsatlı da olsa her çeşit silah ve merminin taşınmasını/naklini yasaklayabilir.",
+      "Valinin kanunların verdiği yetkiye dayanarak aldığı ve usulen ilan ettiği genel emirlere aykırı davrananlar hakkında 5326 sayılı Kabahatler Kanunu m.32 uyarınca \"emre aykırı davranış\"tan idari para cezası uygulanır.",
+      "İlçe kaymakamları da kendi ilçelerinde kamu düzeni bozulduğunda valiyle aynı şekilde 15 gün süreyle ilçe sınırlarına giriş-çıkışı yasaklama ve genel emir çıkarma yetkisine bizzat sahiptir.",
+      "Valinin genel emir çıkarma yetkisi il genelinde kamu düzenini korumaya yönelik olup kanunlara, Cumhurbaşkanlığı kararnamelerine ve yönetmeliklere aykırı hüküm içeremez."
+    ],
+    "correctIndex": 3,
+    "explanation": "5442 SK m.11/C’de düzenlenen genel emir çıkarma ve 15 güne kadar giriş-çıkışı sınırlandırma yetkisi münhasıran VALİ’ye tanınmıştır; Kaymakamların genel emir çıkarma veya m.11/C kapsamında giriş-çıkış yasaklama yetkisi yoktur.",
+    "legalBasis": "5442 SK m.11/C, m.66 ve 7145 SK"
+  },
+  {
+    "id": "gd01-idari_yapi-q08",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 8,
+    "difficulty": "İleri",
+    "stem": "5442 sayılı İl İdaresi Kanunu uyarınca ilçe idare şube başkanları ile kaymakam arasındaki hiyerarşik ilişkiye ve il idare kurulunun görevlerine dair aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Kaymakam, adli ve askerî daireler hariç ilçedeki bütün devlet daire ve müesseselerini teftiş eder, gerekenleri uyarır ve ilçe memurlarına 657 sayılı Kanun kapsamındaki uyarma ve kınama disiplin cezalarını verebilir.",
+      "İl İdare Kurulu tüm kararlarını Danıştayın onayından geçirdikten sonra yürürlüğe koyar.",
+      "Kaymakam, ilçedeki adliye hâkimleri ve askerî garnizon komutanlarının da doğrudan hiyerarşik amiridir.",
+      "İlçe idare kurulunda kaymakamın yanında yalnızca belediye başkanı ve jandarma komutanı yer alır; ilçe müdürleri kurula katılamaz.",
+      "Kaymakam, ilçe idare şube başkanlarına doğrudan uyarma, kınama ve aylıktan kesme cezası verme yetkisine sahip değildir."
+    ],
+    "correctIndex": 0,
+    "explanation": "5442 SK m.31 ve m.35 uyarınca kaymakam adli ve askerî teşkilat hariç ilçedeki tüm devlet teşkilatını denetler, uyarma ve kınama cezası verir (diğer cezalar için teklif sunar/uygulatır); adli ve askerî makamlar hiyerarşisine tabi değildir.",
+    "legalBasis": "5442 SK m.31 ve m.35"
+  },
+  {
+    "id": "gd01-idari_yapi-q09",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 9,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası m.108 ve 5 sayılı Devlet Denetleme Kurulu Hakkında Cumhurbaşkanlığı Kararnamesi çerçevesinde DDK’nın yetki alanı ve denetim araçlarına ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "DDK, kamu kurumu niteliğindeki meslek kuruluşlarında, her düzeydeki işçi ve işveren meslek kuruluşlarında ve kamuya yararlı dernekler ile vakıflarda da görev alanına giren denetimleri yürütebilir.",
+      "5 sayılı CBK uyarınca DDK denetim görevlileri, denetimin sıhhati bakımından gerekli gördüklerinde ilgili kamu görevlisi hakkında görevden uzaklaştırma tedbiri uygulanmasını yetkili makama önerebilir ve/veya gecikmesinde sakınca bulunan hâllerde doğrudan uygulayıp üst makama bildirebilir.",
+      "DDK’nın başkan ve üyeleri Cumhurbaşkanı tarafından atanır; Kurul kendiliğinden (re’sen) değil Cumhurbaşkanının isteği üzerine harekete geçer.",
+      "DDK inceleme ve idari soruşturma sonucunda adli suç tespiti yaparsa doğrudan ceza mahkemesi gibi hüküm kurarak kamu görevlilerine hapis veya adli para cezası verebilir.",
+      "2017 Anayasa değişikliği sonrasında Türk Silahlı Kuvvetleri DDK’nın inceleme, araştırma, denetleme ve idari soruşturma kapsamına dâhil edilmiş; yalnızca yargı organları kapsam dışında bırakılmıştır."
+    ],
+    "correctIndex": 3,
+    "explanation": "DDK bir yargı organı veya adli savcılık makamı değildir; idari soruşturma sonucunda suç teşkil eden fiillere rastlarsa ilgili evrakı yetkili Cumhuriyet başsavcılığına gönderir, kendisi ceza yargılaması yapamaz.",
+    "legalBasis": "1982 Anayasası m.108 ve 5 No’lu CBK"
+  },
+  {
+    "id": "gd01-idari_yapi-q10",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 10,
+    "difficulty": "İleri",
+    "stem": "6085 sayılı Sayıştay Kanunu ve 1982 Anayasası m.160 uyarınca Sayıştay’ın görev ve kararlarının niteliğine ilişkin aşağıdaki yargılardan hangisi doğrudur?",
+    "options": [
+      "Vergi, benzeri mali yükümlülükler ve ödevler hakkında Danıştay ile Sayıştay kararları arasında uyuşmazlık çıkarsa Anayasa Mahkemesi kararı esas alınır.",
+      "Sayıştay, genel yönetim kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının bütün gelir ve giderleri ile mallarını Cumhurbaşkanı adına denetler ve kararları aleyhine idare mahkemelerinde iptal davası açılır.",
+      "Sayıştay, TBMM adına denetim yapar; sorumluların hesap ve işlemlerini kesin hükme bağlar; Sayıştay kararları aleyhine ilgililer karar düzeltme dışında idari yargı yoluna başvuramaz.",
+      "Sayıştay yalnızca merkezi yönetim idarelerini denetler; belediyeler ve il özel idareleri Sayıştay denetimine tabi değildir.",
+      "Sayıştay Başkan ve üyeleri doğrudan Cumhurbaşkanı tarafından atanır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Anayasa m.160’a göre Sayıştay TBMM adına denetim yapar; belediye ve il özel idarelerini de denetler; kararları hakkında idari yargı yoluna başvurulamaz (yalnızca kendi içinde temyiz/karar düzeltme); Başkan ve üyeleri TBMM seçer; Danıştay-Sayıştay uyuşmazlığında Danıştay kararları esas alınır.",
+    "legalBasis": "1982 Anayasası m.160 ve 6085 SK"
+  },
+  {
+    "id": "gd01-idari_yapi-q11",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 11,
+    "difficulty": "İleri",
+    "stem": "2575 sayılı Danıştay Kanunu uyarınca Danıştayın idari (danışma) ve yargısal görevleri birlikte düşünüldüğünde aşağıdakilerden hangisi Danıştayın idari görevlerinden biridir?",
+    "options": [
+      "İdare mahkemelerinden gelen temyiz başvurularını karara bağlamak",
+      "Bölge idare mahkemeleri arasındaki görev ve yetki uyuşmazlıklarını çözmek",
+      "Cumhurbaşkanlığı seçim tutanaklarını kesinleştirmek",
+      "Cumhurbaşkanı tarafından çıkarılan Cumhurbaşkanlığı kararnamelerinin anayasaya uygunluğunu iptal davasıyla denetlemek",
+      "Kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında iki ay içinde düşüncesini bildirmek"
+    ],
+    "correctIndex": 4,
+    "explanation": "Anayasa m.155 ve 2575 SK m.23 uyarınca kamu hizmetleri imtiyaz şartlaşma ve sözleşmeleri hakkında 2 ay içinde görüş bildirmek Danıştayın idari (danışma) görevidir (2017’de tüzükler kaldırıldığı için tüzük inceleme görevi düşmüştür; kanun tasarıları yerine Cumhurbaşkanı veya bakanlıklarca gönderilen işler incelenir).",
+    "legalBasis": "1982 Anayasası m.155 ve 2575 SK m.23"
+  },
+  {
+    "id": "gd01-idari_yapi-q12",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 12,
+    "difficulty": "İleri",
+    "stem": "6360 sayılı Kanun ve 3152 sayılı (4 No’lu CBK ile uyarlanan) mevzuat uyarınca kurulan Yatırım İzleme ve Koordinasyon Başkanlıkları (YİKOB) ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "YİKOB’lar yalnızca il özel idarelerinin kaldırıldığı 30 büyükşehir belediyesi bulunan illerde valiliğe bağlı olarak kurulmuştur.",
+      "703 sayılı KHK ve sonrasında yapılan düzenlemelerle YİKOB’lara kendi adlarına dava açma ve takip ehliyetiyle uyumlu biçimde kamu tüzel kişiliği tanınmıştır.",
+      "Bakanlıkların ve diğer merkezî idare kuruluşlarının büyükşehirlerdeki taşra yatırımlarının izlenmesi, koordinasyonu, 112 acil çağrı merkezi ve afet-acil yardım hizmetlerinin yürütülmesi görev alanları arasındadır.",
+      "YİKOB’un başında Vali bulunur; Vali bu görevi belirleyeceği bir vali yardımcısı eliyle de yürütebilir.",
+      "YİKOB’ların organları arasında doğrudan il genel seçimiyle belirlenen bir YİKOB Meclisi yer alır ve ilçe belediye başkanlarını görevden alma yetkisine sahiptir."
+    ],
+    "correctIndex": 4,
+    "explanation": "YİKOB bir yerel yönetim (mahalli idare) değil, merkezî idarenin taşra teşkilatı (valilik) bünyesinde yapılandırılmış bir izleme, yatırım ve koordinasyon birimidir; seçilmiş bir meclisi olmadığı gibi seçilmiş belediye başkanlarını görevden alma yetkisi de yoktur.",
+    "legalBasis": "3152 SK m.28/A ve 6360 SK"
+  },
+  {
+    "id": "gd01-idari_yapi-q13",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 13,
+    "difficulty": "İleri",
+    "stem": "233 sayılı Kamu İktisadi Teşebbüsleri (KİT) Hakkında Kanun Hükmünde Kararname uyarınca İktisadi Devlet Teşekkülü (İDT) ile Kamu İktisadi Kuruluşu (KİK) arasındaki temel fark aşağıdakilerden hangisidir?",
+    "options": [
+      "İDT’ler Sayıştay denetimine tabi değildir, KİK’ler ise TBMM tarafından yönetilir.",
+      "233 KHK uyarınca her iki türün de hiçbir tüzel kişiliği yoktur.",
+      "İDT’lerin sermayesinin tamamı devlete aittir ve ticari esaslara göre çalışır; KİK’ler tekel niteliğinde kamu hizmeti veya mal/hizmet üretimi yapar.",
+      "İDT’ler yalnızca özel sektör sermayesiyle kurulurken KİK’ler belediye sermayesiyle kurulur.",
+      "KİK’ler kâr maksimizasyonu için serbest piyasada tam rekabet altında çalışır; İDT’ler ise yalnızca tekel hizmeti sunar."
+    ],
+    "correctIndex": 2,
+    "explanation": "233 sayılı KHK m.2’ye göre İktisadi Devlet Teşekkülü (İDT) sermayesinin tamamı devlete ait olup iktisadi alanda ticari esaslara göre faaliyet göstermek üzere kurulur; Kamu İktisadi Kuruluşu (KİK) ise tekel niteliğindeki mal ve hizmetleri kamu yararı gözeterek üretir ve pazarlar.",
+    "legalBasis": "233 sayılı KHK m.2"
+  },
+  {
+    "id": "gd01-idari_yapi-q14",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 14,
+    "difficulty": "İleri",
+    "stem": "Bağımsız İdari Otoriteler (Düzenleyici ve Denetleyici Kurumlar) — örneğin BDDK, EPDK, RTÜK, Rekabet Kurumu, SPK — hakkında aşağıdaki özelliklerden hangisi yanlıştır?",
+    "options": [
+      "Merkezî idare ile aralarındaki ilişki hiyerarşi değil, ilgili bakanlık ile sınırlı \"ilişkililik\" (bir tür yumuşatılmış vesayet/koordinasyon) bağından ibarettir.",
+      "Kendi düzenledikleri alanlarda yönetmelik/tebliğ gibi düzenleyici işlemler ve idari para cezası gibi yaptırım kararları tesis edebilirler.",
+      "Başkan ve üyeleri görev süreleri dolmadan Bakanın tek taraflı takdirine dayalı idari tasarrufu ile hiçbir sebep gösterilmeksizin görevden alınabilir.",
+      "Tesis ettikleri idari işlemler idari yargı denetimine tabidir.",
+      "Kamu tüzel kişiliğine, idari ve mali özerkliğe sahiptirler."
+    ],
+    "correctIndex": 2,
+    "explanation": "Düzenleyici ve Denetleyici Kurumların temel güvencesi karar alma bağımsızlığı ve kurul üyelerinin görev süresi güvencesidir; görevden alma yalnızca kanunda sayılan ağır suçlar veya görev yapamama gibi istisnai hâllerle sınırlıdır.",
+    "legalBasis": "İdare Teşkilatı — Düzenleyici ve Denetleyici Kurumlar"
+  },
+  {
+    "id": "gd01-idari_yapi-q15",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 15,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 135. maddesinde düzenlenen \"kamu kurumu niteliğindeki meslek kuruluşları\"na ilişkin aşağıdaki anayasal ilkelerden hangisi YANLIŞTIR?",
+    "options": [
+      "İlgili bakanlıkların bu kuruluşlar üzerinde idari ve mali denetim (vesayet) yetkisi bulunmadığı gibi, kendi amaçları dışında faaliyet göstermeleri hâlinde dahi organlarının görevine hiçbir merci tarafından son verilemez.",
+      "Kanunla kurulurlar ve organları kendi üyeleri tarafından kanunda gösterilen usullere göre yargı gözetimi altında, gizli oyla seçilir.",
+      "Kamu kurum ve kuruluşları ile kamu iktisadi teşebbüslerinde asli ve sürekli görevlerde çalışanların meslek kuruluşlarına girme mecburiyeti aranmaz (özel olarak serbest meslek icra edenlerde zorunlu üyelik esastır).",
+      "Bu kuruluşların sorumlu organlarının görevlerine son verilmesine ve yerlerine yenilerinin seçilmesine, yetkili merciin veya Cumhuriyet savcısının istemi üzerine mahkeme kararıyla hükmolunur.",
+      "Millî güvenliğin, kamu düzeninin, suç işlenmesini veya suçun devamını önlemenin yahut yakalamanın gerektirdiği hâllerde gecikmede sakınca varsa, valilikçe faaliyeti durdurulan organ kararı 24 saat içinde görevli hâkimin onayına sunulur ve hâkim 48 saat içinde karar vermezse karar kendiliğinden yürürlükten kalkar."
+    ],
+    "correctIndex": 0,
+    "explanation": "Anayasa m.135 uyarınca bu meslek kuruluşları üzerinde Devletin idari ve mali denetimine ilişkin kurallar kanunla düzenlenir (idari vesayet vardır); ayrıca amaçları dışında faaliyet gösteren sorumlu organların görevlerine yetkili merciin veya savcının istemi üzerine mahkeme kararıyla son verilir.",
+    "legalBasis": "1982 Anayasası m.135"
+  },
+  {
+    "id": "gd01-idari_yapi-q16",
+    "subjectId": "idari_yapi",
+    "category": "ALAN",
+    "numberInSubject": 16,
+    "difficulty": "İleri",
+    "stem": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu ile 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu’nda (668 ve 703 sayılı KHK değişiklikleri sonrası) bu iki kolluk kuvvetinin bağlılık ve emir-komuta ilişkisine dair aşağıdaki yargılardan hangisi doğrudur?",
+    "options": [
+      "Jandarma ve Sahil Güvenlik Komutanları yalnızca Millî Savunma Bakanı tarafından doğrudan atanır ve il sınırlarında valiye karşı hiçbir sorumluluk taşımaz.",
+      "İlçelerde görev yapan ilçe jandarma komutanlıkları, mülki görevler bakımından kaymakamın değil yalnızca belediye başkanının emri altındadır.",
+      "Jandarma Genel Komutanlığı hiçbir taşra biriminde adli kolluk görevi ifa edemez.",
+      "Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı genel olarak Genelkurmay Başkanlığına bağlı olup yalnızca adli konularda İçişleri Bakanlığından emir alır.",
+      "Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı teşkilat ve görev bakımından tamamen İçişleri Bakanlığına bağlıdır; seferberlik ve savaş hâllerinde Cumhurbaşkanı kararıyla belirlenecek bölümleri Kuvvet Komutanlıkları emrine girer."
+    ],
+    "correctIndex": 4,
+    "explanation": "668 sayılı KHK ile 2803 ve 2692 sayılı Kanunlarda yapılan köklü değişiklikle Jandarma ve Sahil Güvenlik Komutanlıkları İçişleri Bakanlığına bağlanmıştır; mülki görevlerde valilerin ve kaymakamların, adli görevlerde Cumhuriyet savcılarının emrinde çalışır, yalnızca seferberlik ve savaş hâlinde Cumhurbaşkanınca belirlenecek birlikler Kuvvet Komutanlıkları emrine girer.",
+    "legalBasis": "2803 SK m.4 ve 2692 SK"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q01",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "1982 Anayasası’nın 127. maddesinde düzenlenen mahalli idarelerle ilgili temel ilkelere ilişkin aşağıdaki yargılardan hangisi yanlıştır?",
+    "options": [
+      "Merkezî idarenin mahalli idareler üzerindeki idari vesayet yetkisi, kanunun açıkça gösterdiği esas ve usuller dairesinde kullanılır.",
+      "Mahalli idarelerin kendi aralarında birlik kurmaları Cumhurbaşkanının iznine değil yalnızca il genel meclisi onayına tabidir.",
+      "Mahalli idarelerin seçimleri beş yılda bir yapılır.",
+      "Mahalli idarelerin seçilmiş organlarının organlık sıfatını kazanmalarına ilişkin itirazların çözümü ve kaybetme konusundaki denetim yargı yolu ile olur.",
+      "Görevleri ile ilgili bir suç sebebiyle hakkında soruşturma veya kovuşturma açılan mahalli idare organları veya bu organların üyeleri, İçişleri Bakanı tarafından geçici bir tedbir olarak kesin hükme kadar görevden uzaklaştırılabilir."
+    ],
+    "correctIndex": 1,
+    "explanation": "Anayasa m.127/son uyarınca mahalli idarelerin belirli kamu hizmetlerinin görülmesi amacı ile kendi aralarında Cumhurbaşkanının (2017 öncesi Bakanlar Kurulunun) izni ile birlik kurmaları kanunla düzenlenir.",
+    "legalBasis": "1982 Anayasası m.127"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q02",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "5393 sayılı Belediye Kanunu’nun 4. maddesine göre bir yerleşim yerinde yeni belediye kurulabilmesi için aranan asgari nüfus koşulu ve kuruluş işlemi aşağıdakilerden hangisinde doğru verilmiştir?",
+    "options": [
+      "Nüfusun 5.000 ve üzeri olması — Danıştay görüşü alınarak Cumhurbaşkanı kararı",
+      "Nüfusun 5.000 ve üzeri olması — İçişleri Bakanının onayı",
+      "Nüfusun 10.000 ve üzeri olması — Kanun ile kuruluş",
+      "Nüfusun 20.000 ve üzeri olması — İl genel meclisi kararı",
+      "Nüfusun 2.000 ve üzeri olması — İçişleri Bakanlığı onayı"
+    ],
+    "correctIndex": 0,
+    "explanation": "5393 SK m.4 uyarınca nüfusu 5.000 ve üzerinde olan yerleşim birimlerinde belediye kurulabilir (il ve ilçe merkezlerinde nüfus şartı olmaksızın belediye kurulması zorunludur); yeni belediye kuruluşu Danıştayın görüşü alınarak Cumhurbaşkanı kararıyla yapılır.",
+    "legalBasis": "5393 SK m.4"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q03",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "5393 sayılı Belediye Kanunu’nun 23. maddesine göre belediye meclisi kararlarının kesinleşmesine ilişkin aşağıdaki süreçlerden hangisi doğrudur?",
+    "options": [
+      "Kesinleşen belediye meclisi kararlarının yürürlüğe girmesi için mülki idare amirinin yazılı onayı şarttır.",
+      "Belediye başkanı, hukuka aykırı gördüğü meclis kararlarını gerekçesini belirterek 5 gün içinde yeniden görüşülmek üzere meclise iade edebilir; yeniden görüşülmesi istenilmeyen kararlar kesinleşir.",
+      "Yeniden görüşülmesi istenilen kararlar, belediye meclisi üye tamsayısının 2/3 çoğunluğuyla ısrar edilirse kesinleşir.",
+      "Kesinleşen belediye meclisi kararları en geç 15 gün içinde en büyük mülki idare amirine gönderilir; gönderilmeden de yürürlüğe girer.",
+      "Belediye başkanı meclis kararlarına karşı doğrudan itiraz edemez; yalnızca Sayıştaya gönderir."
+    ],
+    "correctIndex": 1,
+    "explanation": "5393 SK m.23 uyarınca belediye başkanı hukuka aykırı gördüğü kararları 5 gün içinde meclise iade eder; meclis üye tamsayısının salt çoğunluğu ile ısrar ederse karar kesinleşir. Kesinleşen kararlar en geç 7 gün içinde mülki idare amirine gönderilir; mülki idare amirine gönderilmeyen kararlar yürürlüğe girmez (onay değil yalnızca bildirim yürürlük şartıdır).",
+    "legalBasis": "5393 SK m.23"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q04",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "5393 sayılı Belediye Kanunu’na göre belediye meclisi ve belediye encümeni üyelik yapıları karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Belediye başkanı encümene başkanlık edemez; başkanlığı meclis başkanvekili yürütür.",
+      "Belediye meclisi yalnızca yılda iki kez Ocak ve Temmuz aylarında toplanabilir.",
+      "İl ve ilçe belediye encümenleri il özel idaresi genel sekreterinin katılımıyla toplanır.",
+      "Belediye meclisinin tamamı doğrudan halk tarafından seçilir; belediye encümeninde ise hem seçilmiş meclis üyeleri hem de belediye başkanının birim amirleri arasından seçtiği atanmış üyeler bulunur.",
+      "Belediye encümeninin tamamı halk tarafından seçilir."
+    ],
+    "correctIndex": 3,
+    "explanation": "5393 SK m.33 uyarınca belediye encümeni belediye başkanının başkanlığında karma (seçilmiş + atanmış) bir organdır (il ve 100.000 üzeri belediyelerde 7, diğerlerinde 5 üye). Belediye meclisi ise her ayın ilk haftası (tatil ayı hariç) toplanır ve tamamı seçilmişlerden oluşur.",
+    "legalBasis": "5393 SK m.19, m.20, m.33"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q05",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "5393 sayılı Belediye Kanunu m.30 ve m.31 uyarınca belediye meclisinin feshi ve belediye başkanlığının sona ermesi süreçlerine dair aşağıdaki yargılardan hangisi yanlıştır?",
+    "options": [
+      "Belediye meclisi, kendisine kanunla verilen görevleri süresi içinde yapmayı ihmal eder ve bu durum belediyeye ait işleri sekteye veya gecikmeye uğratırsa İçişleri Bakanlığının bildirimi üzerine Danıştay kararı ile feshedilebilir.",
+      "Belediye meclisi siyasi konularda karar alırsa İçişleri Bakanlığı tarafından Danıştaya başvuru olmaksızın doğrudan feshedilir.",
+      "Belediye başkanı mazeretsiz ve kesintisiz olarak 20 günden fazla görevini terk ederse İçişleri Bakanlığının başvurusu üzerine Danıştay kararıyla başkanlık sıfatı sona erer.",
+      "Meclisin feshi veya toplantıdan men kararlarında yeni meclis seçilinceye kadar meclis görevi belediye encümeninin memur üyeleri tarafından yürütülür.",
+      "Belediye başkanı yıllık faaliyet raporunda meclis üye tamsayısının 3/4 çoğunluğunun yetersizlik oyu vermesi ve Danıştayın bu kararı uygun bulmasıyla başkanlıktan düşebilir."
+    ],
+    "correctIndex": 1,
+    "explanation": "5393 SK m.30’a göre belediyeye verilen görevlerle ilgisi olmayan siyasi konularda karar alınması hâlinde de fesih yetkisi İçişleri Bakanlığına değil, İçişleri Bakanlığının bildirimi üzerine Danıştaya aittir.",
+    "legalBasis": "5393 SK m.26, m.30, m.31"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q06",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 6,
+    "difficulty": "İleri",
+    "stem": "5216 sayılı Büyükşehir Belediyesi Kanunu ve 6360 sayılı Kanun düzenlemeleri uyarınca büyükşehir belediyesi kurulabilmesi için gereken asgari il toplam nüfusu ve büyükşehir belediye sınırlarının kapsamı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Asgari 750.000 nüfus — Yalnızca kentsel yerleşim alanı",
+      "Asgari 300.000 nüfus — İl mülki sınırları",
+      "Asgari 500.000 nüfus — Yalnızca merkez ilçe mücavir alanı",
+      "Asgari 750.000 nüfus — İl mülki sınırları",
+      "Asgari 1.000.000 nüfus — 50 km yarıçaplı alan"
+    ],
+    "correctIndex": 3,
+    "explanation": "5216 SK m.4 (6360 SK değişikliği) uyarınca toplam nüfusu 750.000’den fazla olan illerin il belediyeleri kanunla büyükşehir belediyesine dönüştürülür ve 6360 SK ile tüm büyükşehirlerin hizmet sınırı \"il mülki sınırı\" olarak genişletilmiştir.",
+    "legalBasis": "5216 SK m.4 ve m.5; 6360 SK"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q07",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 7,
+    "difficulty": "İleri",
+    "stem": "5216 sayılı Büyükşehir Belediyesi Kanunu’na göre ilçe belediye meclislerinin aldığı imar ve bütçe dışındaki kararları ile imar kararları üzerindeki büyükşehir belediye meclisi ve başkanı denetimine ilişkin aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "İlçe belediyelerinin imar uygulama planları ve değişiklikleri büyükşehir belediye meclisi tarafından aynen veya değiştirilerek kabul edildikten sonra yürürlüğe girer.",
+      "Büyükşehir belediye başkanı hukuka aykırı gördüğü büyükşehir meclis kararlarını doğrudan iptal eder, meclise geri gönderemez.",
+      "İlçe belediyelerinin bütçeleri büyükşehir belediye meclisinde hiçbir değişiklik yapılmaksızın aynen onaylanmak zorundadır.",
+      "Büyükşehir belediye meclisi üyelerinin tamamı doğrudan genel seçimle ayrıca seçilir.",
+      "İlçe belediye meclislerinin bütçe ve imar dışındaki tüm kararları da büyükşehir belediye meclisinin onayına tabidir."
+    ],
+    "correctIndex": 0,
+    "explanation": "5216 SK m.14 uyarınca ilçe belediye meclislerinin bütçe ve imar dışındaki kararları mülki idare amirine gönderilir; ancak nazım imar planına uygunluk açısından ilçe uygulama imar planları ile bütçeler büyükşehir belediye meclisince aynen veya değiştirilerek kabul edilir. Büyükşehir meclis üyeleri ilçe meclis üyelerinden gelen belirli orandaki üyeler ile belediye başkanlarından oluşur.",
+    "legalBasis": "5216 SK m.13 ve m.14"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q08",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 8,
+    "difficulty": "İleri",
+    "stem": "5302 sayılı İl Özel İdaresi Kanunu’na göre İl Özel İdaresinin organları olan İl Genel Meclisi, İl Encümeni ve Vali’nin görev ve başkanlık ilişkileri dikkate alındığında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "İl Genel Meclisi kararları yalnızca Sayıştay onayından sonra kesinleşir.",
+      "Vali hem İl Encümeninin hem de İl Genel Meclisinin doğal başkanıdır.",
+      "İl Genel Meclisi kendi üyeleri arasından bir başkan seçer; Vali ise İl Encümeninin başkanı ve İl Özel İdaresinin yürütme organıdır.",
+      "6360 sayılı Kanun ile Türkiye’deki 81 ilin tamamında il özel idareleri kaldırılmıştır.",
+      "İl Encümeni yalnızca il genel meclisinin seçtiği 5 üyeden oluşur; atanmış birim amiri bulunmaz."
+    ],
+    "correctIndex": 2,
+    "explanation": "5302 SK m.11 ve m.25 uyarınca İl Genel Meclisi kendi başkanını kendi içinden seçer (Vali artık meclis başkanı değildir); Vali ise İl Encümeninin başkanı ve il özel idaresinin başıdır. 6360 SK ile yalnızca 30 büyükşehirde il özel idareleri kaldırılmıştır (51 ilde devam etmektedir). İl Encümeninde 3 seçilmiş + 3 atanmış + Vali (7 üye) yer alır.",
+    "legalBasis": "5302 SK m.9, m.11, m.25"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q09",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 9,
+    "difficulty": "İleri",
+    "stem": "442 sayılı Köy Kanunu’nda düzenlenen köy idaresinin organları (Köy Derneği, İhtiyar Meclisi ve Muhtar) ile bunların oluşum ve yetki yapısına ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Köy ihtiyar meclisi köy işlerini sıraya koyar, imece ve salma kararlarını alır, köy adına kamulaştırma/satın alma veya ceza kararları gibi idari görevler icra eder.",
+      "Köy muhtarı köy idaresinin başı ve yürütme organı olduğu gibi aynı zamanda köyde devletin (merkezî idarenin) de bir temsilcisi/yardımcısı sıfatıyla idari görevler görür.",
+      "Köy ihtiyar meclisi üyeleri yalnızca il genel meclisi tarafından kendi üyeleri arasından 2 yıllığına atanır ve halk tarafından seçilmezler.",
+      "Köy derneği, köydeki seçmenlerin tamamından oluşan ve köyün muhtarını ile ihtiyar meclisinin seçilmiş üyelerini doğrudan seçen organdır.",
+      "Köy ihtiyar meclisi; köy derneği tarafından seçilen üyelerin yanı sıra köyün imamı ve başöğretmeninden (öğretmeninden) oluşan tabii üyeleri de bünyesinde barındırır."
+    ],
+    "correctIndex": 2,
+    "explanation": "442 SK m.20 ve m.23 uyarınca köy ihtiyar meclisinin seçilmiş azaları il genel meclisi tarafından atanmaz; bizzat köydeki seçmenlerden oluşan \"köy derneği\" tarafından gizli oyla 5 yıllığına (2972 SK) seçilir.",
+    "legalBasis": "442 SK m.20, m.23, m.36 ve 2972 SK"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q10",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 10,
+    "difficulty": "İleri",
+    "stem": "442 sayılı Köy Kanunu’nda düzenlenen \"imece\" ve \"salma\" yükümlülükleri ile belediye gelirleri mevzuatındaki \"harcamalara katılma payı\" arasındaki farklara ilişkin aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "İmece, köyün ortak ve zorunlu işlerinin köylülerin el birliğiyle bedenî çalışmasıyla yapılmasıdır; salma ise köy sandığı gelirinin gideri karşılamadığı hâllerde ihtiyar meclisince hane başına salınan ve tavan sınırı Kanun’da gösterilen nakdî yükümlülüktür.",
+      "Salma yalnızca büyükşehir belediye meclisleri tarafından kent merkezlerindeki esnaftan tahsil edilen bir çevre temizlik vergisidir.",
+      "İmece yalnızca isteğe bağlı köy işlerinde uygulanabilir; zorunlu köy işlerinde kesinlikle başvurulamaz.",
+      "Köy ihtiyar meclisinin salma kararları üzerinde kaymakam veya valinin hiçbir hukuki inceleme veya itirazı dinleme yetkisi yoktur.",
+      "Harcamalara katılma payları yalnızca köy bütçelerine gelir kaydedilir; belediyeler yol, kanalizasyon ve su tesisleri için katılma payı alamaz."
+    ],
+    "correctIndex": 0,
+    "explanation": "442 SK m.13–17 uyarınca imece köylünün ortak işlerde bedenî çalışmasıdır (zorunlu işlerde de uygulanır), salma ise köy bütçe açığını kapatmak için hane başına salınan paradır (kaymakama itiraz/denetim yolu açıktır). Harcamalara katılma payları ise 2464 SK kapsamında belediyelerin tahsil ettiği paylardır.",
+    "legalBasis": "442 SK m.13–17 ve 2464 SK"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q11",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 11,
+    "difficulty": "İleri",
+    "stem": "5355 sayılı Mahalli İdare Birlikleri Kanunu uyarınca kurulan Köylere Hizmet Götürme Birliklerinin (KHGB) teşkilatı ve işleyişine ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Köylere hizmet götürme birliklerinin başkanı ilçelerde kaymakam, merkez ilçede ise vali veya görevlendireceği vali yardımcısıdır.",
+      "Birlik meclisi, birlik başkanı, birlik kapsamındaki köylerin muhtarları ve ilçe/il genel meclisi üyelerinden oluşur.",
+      "Birlik meclisi yılda iki defa Mayıs ve Ekim aylarında olağan olarak toplanır.",
+      "Birlik encümeni; birlik başkanının başkanlığında, birlik meclisinin il genel meclisi üyeleri arasından seçeceği iki ve köy muhtarları arasından seçeceği iki üye olmak üzere beş kişiden oluşur.",
+      "Köylere hizmet götürme birlikleri yalnızca 30 büyükşehir belediyesi sınırları içindeki ilçe merkezlerinde kurulabilir ve üyeleri sadece büyükşehir belediye meclisi üyeleridir."
+    ],
+    "correctIndex": 4,
+    "explanation": "Köylere Hizmet Götürme Birlikleri (5355 SK m.18) köylerin ve il özel idarelerinin var olduğu büyükşehir dışı 51 ilin ilçelerinde/merkez ilçelerinde kurulur; 6360 SK ile büyükşehirlerde köyler mahalleye, il özel idareleri YİKOB’a dönüştüğü için buralarda KHGB yapısı bulunmaz.",
+    "legalBasis": "5355 SK m.18 ve 6360 SK"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q12",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 12,
+    "difficulty": "İleri",
+    "stem": "2972 sayılı Mahalli İdareler ile Mahalle Muhtarlıkları ve İhtiyar Heyetleri Seçimi Hakkında Kanun’a göre belediye meclisi ve il genel meclisi seçimlerinde uygulanan seçim sistemi ve seçim çevresi barajı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Onda bir (%10) seçim çevresi barajlı d’Hondt nispi temsil sistemi",
+      "%7 ülke barajlı Hare-Niemeyer sistemi",
+      "Baraj uygulanmayan tek turlu dar bölge sistemi",
+      "Onda bir (%10) ülke barajlı iki turlu sistem",
+      "Çoğunluk sistemi — %5 ülke barajı"
+    ],
+    "correctIndex": 0,
+    "explanation": "2972 SK m.23 uyarınca belediye meclisi ve il genel meclisi seçimlerinde \"onda bir (%10) seçim çevresi barajlı\" d’Hondt nispi temsil sistemi uygulanır (belediye başkanlığı ve muhtarlıkta ise basit çoğunluk sistemi geçerlidir).",
+    "legalBasis": "2972 SK m.23"
+  },
+  {
+    "id": "gd01-mahalli_idareler-q13",
+    "subjectId": "mahalli_idareler",
+    "category": "ALAN",
+    "numberInSubject": 13,
+    "difficulty": "İleri",
+    "stem": "Belediyelerin tesis ettiği yaptırım ve idari işlemlerin yargısal denetimi açısından 5326 sayılı Kabahatler Kanunu m.27 ve özel kanun hükümleri birlikte değerlendirildiğinde aşağıdaki görevli yargı mercii eşleştirmelerinden hangisi doğrudur?",
+    "options": [
+      "İdari para cezalarına karşı başvuru yolları yalnızca büyükşehir belediyelerinde idari yargıya, diğerlerinde Asliye Hukuk Mahkemesine bırakılmıştır.",
+      "Belediye zabıtasının emir ve yasaklarına aykırılık nedeniyle 5326 sayılı Kanun m.32 / 1608 sayılı Kanun kapsamında belediye encümenince verilen idari para cezalarına karşı İdare Mahkemesine; 3194 sayılı İmar Kanunu m.42 kapsamında verilen imar para cezası ve yıkım kararlarına karşı ise Sulh Ceza Hâkimliğine başvurulur.",
+      "Belediye zabıtasının emir ve yasaklarına aykırılık nedeniyle belediye encümenince verilen salt idari para cezalarına karşı tebliğ/tefhimden itibaren 15 gün içinde Sulh Ceza Hâkimliğine; buna karşılık 3194 sayılı İmar Kanunu kapsamındaki yıkım ve imar para cezası kararlarına karşı ise idari yargıda (İdare Mahkemesinde) iptal davası açılır.",
+      "Belediye encümeninin verdiği tüm idari para cezaları istisnasız Sayıştay tarafından kesin hükme bağlanır.",
+      "Belediye meclisinin imar planı değişikliklerine karşı 15 gün içinde Sulh Ceza Hâkimliğine itiraz edilir."
+    ],
+    "correctIndex": 2,
+    "explanation": "5326 SK m.27/1 uyarınca kanunlarda açıkça idari yargı görevli kılınmadıkça encümenin salt idari para cezası (1608 SK / 5326 m.32) kararlarına karşı 15 gün içinde Sulh Ceza Hâkimliğine başvurulur. Buna karşılık 3194 sayılı İmar Kanunu kapsamındaki yıkım kararları ve aynı işlemle bağlantılı imar para cezaları (5326 m.27/8 ve İYUK uyumu) idari yargıda (İdare Mahkemesinde) denetlenir.",
+    "legalBasis": "5326 SK m.27, 1608 SK ve 3194 SK m.42"
+  },
+  {
+    "id": "gd01-ekonomi-q01",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 1,
+    "difficulty": "İleri",
+    "stem": "Doğrusal bir piyasa ters talep fonksiyonu P = 120 − 2Q ile karşı karşıya olan bir monopolcü firmanın sabit marjinal maliyeti MC = 40 ve sabit maliyeti FC = 200’dür.\n\nBu monopolcü firmanın kârını maksimize ettiği denge noktasında üreteceği miktar (Q*), belirleyeceği fiyat (P*) ve Lerner tekel gücü endeksi (L) sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Q* = 15, P* = 90, L = 0,56",
+      "Q* = 40, P* = 40, L = 0,00",
+      "Q* = 20, P* = 80, L = 0,50",
+      "Q* = 30, P* = 60, L = 0,33",
+      "Q* = 25, P* = 70, L = 0,43"
+    ],
+    "correctIndex": 2,
+    "explanation": "Toplam hasılat TR = P·Q = 120Q − 2Q² olduğundan marjinal hasılat MR = 120 − 4Q olur. Kâr maksimizasyonu için MR = MC eşitlenir: 120 − 4Q = 40 ⇒ 4Q = 80 ⇒ Q* = 20. Denge fiyatı P* = 120 − 2(20) = 80 bulunur. Lerner endeksi L = (P − MC) / P = (80 − 40) / 80 = 0,50’dir (dolayısıyla bu noktada talebin fiyat esnekliği |e_d| = 1 / L = 2’dir).",
+    "legalBasis": "Mikro İktisat — Monopol Dengesi ve Lerner Endeksi"
+  },
+  {
+    "id": "gd01-ekonomi-q02",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 2,
+    "difficulty": "İleri",
+    "stem": "Tam rekabet piyasasında faaliyet gösteren bir firmanın kısa dönemde üretimini tamamen durdurup kapatma (shut-down) kararı almasını belirleyen kritik fiyat eşiği aşağıdakilerden hangisidir?",
+    "options": [
+      "Fiyatın marjinal maliyetin (MC) maksimum değerine eşitlenmesi",
+      "Ortalama sabit maliyetin (AFC) ortalama değişken maliyetin üzerine çıkması",
+      "Toplam kârın sıfır olması (normal kâr düzeyi)",
+      "Fiyatın ortalama toplam maliyetin (ATC) minimum noktasının altına düşmesi",
+      "Fiyatın ortalama değişken maliyetin (AVC) minimum noktasının altına düşmesi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Kısa dönemde firma üretimi durdursa bile sabit maliyetlere katlanmak zorundadır. Fiyat AVC’nin minimumunun üzerindeyse değişken maliyetleri karşılayıp sabit maliyetlerin bir kısmını örtebildiği için üretime devam eder; P < min AVC olduğunda ise üretimi durdurur.",
+    "legalBasis": "Mikro İktisat — Tam Rekabet ve Kapanma Noktası"
+  },
+  {
+    "id": "gd01-ekonomi-q03",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 3,
+    "difficulty": "İleri",
+    "stem": "Mikro iktisatta oligopol modellerinden Cournot, Bertrand ve Stackelberg yaklaşımları karşılaştırıldığında, homojen bir üründe firmaların karar değişkeni olarak FİYATI seçtiği ve simetrik sabit marjinal maliyet altında denge fiyatının marjinal maliyete eşitlendiği (\"Bertrand paradoksu\") model aşağıdakilerden hangisidir?",
+    "options": [
+      "Cournot miktar rekabeti modeli",
+      "Stackelberg lider-izleyici modeli",
+      "Bertrand fiyat rekabeti modeli",
+      "Sweezy dirsekli talep eğrisi modeli",
+      "Chamberlin tekelci rekabet uzun dönem modeli"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bertrand modelinde iki firma homojen ürün için eşanlı fiyat belirler; tüketiciler en düşük fiyatlı firmadan alacağı için fiyat rekabeti sonucunda denge fiyatı marjinal maliyete (P = MC) ve ekonomik kâr sıfıra iner.",
+    "legalBasis": "Mikro İktisat — Oligopol Modelleri"
+  },
+  {
+    "id": "gd01-ekonomi-q04",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 4,
+    "difficulty": "İleri",
+    "stem": "IS-LM modelinde ekonominin \"likidite tuzağı\" (LM eğrisinin tamamen yatay olduğu Keynesyen bölge) içinde bulunduğu bir durumda uygulanan genişletici para politikası ile genişletici maliye politikasının millî gelir (Y) üzerindeki etkinliği hakkında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Para politikası yatırımları iki kat artırırken maliye politikası millî geliri daraltır.",
+      "LM eğrisi dikey olduğu için para arzındaki artış yalnızca fiyatlar genel düzeyini yükseltir.",
+      "Para politikası tam etkilidir; maliye politikası ise tam dışlama (crowding-out) yaratır.",
+      "Para politikası faiz oranlarını düşüremediği için tamamen etkisiz kalır; buna karşılık faizlerin yükselmediği bu bölgede maliye politikası dışlama etkisi olmaksızın tam etkilidir.",
+      "Hem para hem de maliye politikası gelir düzeyini değiştiremez."
+    ],
+    "correctIndex": 3,
+    "explanation": "Likidite tuzağında (LM yatay) para talebinin faiz esnekliği sonsuzdur; para arzı artırıldığında faiz düşmez ve yatırım tetiklenmez (para politikası etkisiz). Maliye politikası ise IS’yi sağa kaydırırken faiz yükselmediği için özel yatırımları dışlamaz (tam etkili).",
+    "legalBasis": "Makro İktisat — IS-LM ve Politika Etkinliği"
+  },
+  {
+    "id": "gd01-ekonomi-q05",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 5,
+    "difficulty": "İleri",
+    "stem": "Mundell-Fleming (açık ekonomi IS-LM-BP) modelinde tam sermaye hareketliliği ve ESNEK (dalgalı) döviz kuru rejimi altında uygulanan genişletici para politikasının nihai etkisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Merkez bankası kuru savunmak için döviz satarak para arzını geri çeker ve politika etkisiz kalır.",
+      "Ulusal para aşırı değerlenir, net ihracat daralır ve dışlama gerçekleşir.",
+      "Maliye politikası tam etkili olurken para politikası gelir üzerinde sıfır etki doğurur.",
+      "Ödemeler bilançosu kalıcı fazlaya geçerken kur sabit kalır.",
+      "Yurt içi faizin düşmesiyle sermaye çıkışı olur, ulusal para değer kaybeder, net ihracat artar ve millî gelir güçlü biçimde yükselir (para politikası tam etkilidir)."
+    ],
+    "correctIndex": 4,
+    "explanation": "Esnek kur + tam sermaye hareketliliği altında genişletici para politikası faizi aşağı çeker -> sermaye çıkışı -> ulusal para değer kaybeder -> net ihracat (NX) artar -> IS sağa kayar ve çıktı yükselir. (Sabit kurda ise tam tersi maliye etkilidir, para etkisizdir.)",
+    "legalBasis": "Makro İktisat — Mundell-Fleming Modeli"
+  },
+  {
+    "id": "gd01-ekonomi-q06",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 6,
+    "difficulty": "İleri",
+    "stem": "Genişletilmiş para çarpanı modelinde nakit tutma oranı c = C/D = 0,25, zorunlu karşılık oranı r = 0,15 ve bankaların tuttuğu fazla (atıl) rezerv oranı e = 0,10’dur.\n\nMerkez bankasının açık piyasa alımı yoluyla parasal tabanı (B) 160 milyar TL artırması durumunda para arzında (M1) meydana gelecek toplam artış kaç milyar TL olur?",
+    "options": [
+      "640 milyar TL",
+      "200 milyar TL",
+      "320 milyar TL",
+      "400 milyar TL",
+      "500 milyar TL"
+    ],
+    "correctIndex": 3,
+    "explanation": "Genişletilmiş para çarpanı m = (1 + c) / (r + e + c) formülüyle hesaplanır: m = (1 + 0,25) / (0,15 + 0,10 + 0,25) = 1,25 / 0,50 = 2,5. Parasal tabandaki 160 milyar TL’lik artış sonucunda para arzı artışı ΔM = m · ΔB = 2,5 × 160 = 400 milyar TL olur.",
+    "legalBasis": "Para ve Bankacılık — Genişletilmiş Para Çarpanı"
+  },
+  {
+    "id": "gd01-ekonomi-q07",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 7,
+    "difficulty": "İleri",
+    "stem": "1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanunu’na göre Bankanın temel amacı ve araç bağımsızlığı çerçevesine ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "TCMB, Hazine ve kamu kurumlarının açıklarını finanse etmek için birincil piyasadan doğrudan devlet tahvili satın alabilir.",
+      "Para Politikası Kurulu başkanlığını Hazine ve Maliye Bakanı yürütür.",
+      "TCMB’nin belirlediği enflasyon hedefi Hükûmetin onayı olmaksızın ilan edilemez ve Banka araç seçemez.",
+      "TCMB’nin temel amacı döviz kurunu sabit tutmak ve Hazine’ye doğrudan avans sağlamaktır.",
+      "TCMB’nin temel amacı fiyat istikrarını sağlamaktır; Banka fiyat istikrarını sağlamak için uygulayacağı para politikasını ve kullanacağı para politikası araçlarını doğrudan kendisi belirler."
+    ],
+    "correctIndex": 4,
+    "explanation": "1211 SK m.4 uyarınca Bankanın temel amacı fiyat istikrarını sağlamaktır; para politikasını ve araçlarını doğrudan kendisi belirler (araç bağımsızlığı). m.56 gereği Hazine’ye ve kamu kurumlarına avans veremez ve ihraç edilen borçlanma araçlarını birincil piyasadan satın alamaz. PPK başkanı TCMB Başkanıdır.",
+    "legalBasis": "1211 SK m.4, m.22/A, m.56"
+  },
+  {
+    "id": "gd01-ekonomi-q08",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 8,
+    "difficulty": "İleri",
+    "stem": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu ve 1982 Anayasası m.161 çerçevesinde merkezi yönetim kesin hesap kanunu teklifi ve Sayıştay denetimine ilişkin aşağıdaki kurallardan hangisi YANLIŞTIR?",
+    "options": [
+      "Merkezi yönetim kesin hesap kanunu teklifi, ilgili olduğu mali yılın sonundan başlayarak en geç 6 ay içinde (Haziran ayı sonuna kadar) Cumhurbaşkanı tarafından TBMM’ye sunulur.",
+      "Sayıştay, genel uygunluk bildirimini, ilişkin olduğu kesin hesap kanunu teklifinin verilmesinden başlayarak en geç 75 gün içinde TBMM’ye sunar.",
+      "Kesin hesap kanunu teklifi ile genel uygunluk bildiriminin TBMM’ye verilmiş olması, ilgili yılın Sayıştayca sonuçlandırılamamış denetim ve hesap yargılamalarını önlemez ve bunların karara bağlandığı anlamına gelmez.",
+      "Kesin hesap kanunu teklifi, yeni yıl bütçe kanunu teklifiyle birlikte görüşülerek karara bağlanır.",
+      "Genel uygunluk bildirimi olmaksızın TBMM tarafından kesin hesap kanunu teklifi her hâlükârda 15 gün içinde oylanıp kesinleştirilmek zorundadır ve Sayıştay belediyeleri denetleyemez."
+    ],
+    "correctIndex": 4,
+    "explanation": "Anayasa m.160 ve 6085 SK uyarınca Sayıştay mahalli idarelerin (belediyeler ve il özel idareleri) hesap ve işlemlerini de denetler; ayrıca TBMM kesin hesap teklifini Sayıştayın genel uygunluk bildirimi ve yeni yıl bütçe kanunu teklifiyle birlikte değerlendirir (15 günde oylama zorunluluğu ve belediye denetimi muafiyeti yanlıştır).",
+    "legalBasis": "5018 SK m.42 ve 1982 Anayasası m.160–161"
+  },
+  {
+    "id": "gd01-ekonomi-q09",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 9,
+    "difficulty": "İleri",
+    "stem": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu’nda yer alan \"harcama yetkilisi\" ve \"gerçekleştirme görevlisi\" ile \"muhasebe yetkilisi\" arasındaki görev ayrılığı ilkesine ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Muhasebe yetkilisi bütçede ödenek bulunup bulunmadığını ve harcama yetkilisinin imzasını kontrol edemez.",
+      "Harcama talimatı yalnızca Sayıştay denetçileri tarafından verilebilir.",
+      "Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşebilir.",
+      "Ödeme emri belgesini düzenleyen gerçekleştirme görevlisi, bütçeden harcama talimatını da bizzat verir.",
+      "Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez; ayrıca malî hizmetler biriminde ön malî kontrol görevini yürütenler malî işlem sürecinde onay makamında görev alamazlar."
+    ],
+    "correctIndex": 4,
+    "explanation": "5018 SK m.60 gereği harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez; malî hizmetler biriminde ön malî kontrol yapanlar onay belgesi ve ödeme emri düzenleme gibi süreçlerde görev alamazlar.",
+    "legalBasis": "5018 SK m.31–33 ve m.60"
+  },
+  {
+    "id": "gd01-ekonomi-q10",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 10,
+    "difficulty": "İleri",
+    "stem": "4054 sayılı Rekabetin Korunması Hakkında Kanun uyarınca Rekabet Kurumunun denetim, yaptırım ve yargısal başvuru rejimine ilişkin aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Rekabeti sınırlayıcı anlaşma, uyumlu eylem ve teşebbüs birliği kararları (m.4) ile hâkim durumun kötüye kullanılması (m.6) hâllerinde Kurul, nihai kararından bir önceki mali yıl yıllık gayri safi gelirlerinin %10’una kadar idari para cezası verebilir.",
+      "Kartelin ortaya çıkarılması amacıyla Kurumla aktif iş birliği yapan teşebbüslere veya yöneticilerine \"pişmanlık\" mekanizması kapsamında para cezası verilmeyebilir ya da cezada indirim yapılabilir.",
+      "7246 sayılı Kanun değişikliği sonrası yerinde inceleme sırasında görevli meslek personeli, bilişim sistemleri ile her türlü ortamda tutulan verileri inceleyebilir ve bunların kopyalarını alabilir.",
+      "Rekabet Kurulu tarafından verilen idari para cezası kararlarına karşı, kararın tebliğinden itibaren 60 gün içinde doğrudan ilk derece mahkemesi sıfatıyla yalnızca Danıştay Dava Dairelerinde dava açılabilir.",
+      "Hâkim durumun kötüye kullanılması hâlleri arasında, başka bir mal veya hizmet piyasasındaki rekabet koşullarını bozmak amacıyla mali, teknolojik ve ticari avantajlardan yararlanma da sayılır."
+    ],
+    "correctIndex": 3,
+    "explanation": "6352 sayılı Kanun değişikliğinden sonra 4054 SK m.55 uyarınca Rekabet Kurulu kararlarına karşı ilk derece mahkemesi Danıştay değil, yetkili idare mahkemesidir (Kurulun bulunduğu yer olan Ankara İdare Mahkemelerinde kararın tebliğinden itibaren 60 gün içinde dava açılır).",
+    "legalBasis": "4054 SK m.4, m.6, m.15, m.16, m.55"
+  },
+  {
+    "id": "gd01-ekonomi-q11",
+    "subjectId": "ekonomi",
+    "category": "ALAN",
+    "numberInSubject": 11,
+    "difficulty": "İleri",
+    "stem": "4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun ve 703 sayılı KHK uyarlamaları çerçevesinde Türkiye’deki özelleştirme rejiminin kurumsal yapısı ve hukuki araçları hakkında aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "703 sayılı KHK ile Başbakanlık ve Özelleştirme Yüksek Kurulu kaldırılmış; daha önce Özelleştirme Yüksek Kuruluna tanınmış olan kuruluşları özelleştirme kapsam ve programına alma ile özelleştirme yöntemini belirleme yetkileri Cumhurbaşkanına devredilmiştir.",
+      "Özelleştirme işlemleri kapsamında satış, kiralama, işletme hakkının devri, mülkiyetin gayri ayni hakların tesisi ve gelir ortaklığı modeli gibi yöntemler uygulanabilir.",
+      "Millî güvenlik ve kamu yararı bakımından stratejik önem taşıyan kuruluşlarda özelleştirme sonrasında da söz hakkını korumak üzere Devlete ait en az bir adet \"imtiyazlı hisse (altın hisse)\" oluşturulması zorunludur/öngörülmüştür.",
+      "Özelleştirme İdaresi Başkanlığı, 4046 sayılı Kanun kapsamında özelleştirme sürecinin yürütülmesinden sorumlu kamu tüzel kişiliğini haiz kuruluş olarak görev yapar.",
+      "4046 sayılı Kanun’a göre özelleştirme kapsamına alınan kuruluşlardaki işlemlerden doğan uyuşmazlıkların tamamı yalnızca 2577 sayılı Kanun’daki genel 60 günlük yargılama usulüne tabidir; ivedi yargılama usulü (İYUK m.20/A) uygulanmaz."
+    ],
+    "correctIndex": 4,
+    "explanation": "2577 sayılı İYUK m.20/A/1-d açık hükmü uyarınca \"Özelleştirme Yüksek Kurulu (Cumhurbaşkanı) kararları\" dâhil özelleştirme kapsamındaki işlemler ivedi yargılama usulüne (30 gün dava açma süresi, istinaf yok, 15 gün doğrudan Danıştay temyizi) tabidir.",
+    "legalBasis": "4046 SK m.3, m.13, m.18 ve 2577 SK m.20/A"
+  }
+];
+    const container = document.getElementById('questions-container');
+    const tbody = document.querySelector('#answer-table tbody');
+
+    const optLetters = ['A', 'B', 'C', 'D', 'E'];
+
+    let currentSubject = '';
+
+    const subjectTitles = {
+      'turkce': 'Türkçe (1 - 20)',
+      'insan_haklari': 'İnsan Hakları (21 - 30)',
+      'inkilap_tarihi': 'Atatürk İlkeleri ve İnkılap Tarihi (31 - 40)',
+      'sosyo_ekonomik': 'Türkiye Sosyo-Ekonomik Yapısı (41 - 60)',
+      'idare_hukuku': 'İdare Hukuku ve Mahalli İdareler (61 - 120)'
+    };
+
+    allQuestions.forEach((q, idx) => {
+      if (q.subjectId !== currentSubject) {
+        currentSubject = q.subjectId;
+        const sDiv = document.createElement('div');
+        sDiv.className = 'section-title';
+        sDiv.textContent = subjectTitles[currentSubject] || currentSubject.toUpperCase();
+        container.appendChild(sDiv);
+      }
+
+      const qDiv = document.createElement('div');
+      qDiv.className = 'question';
+
+      let optsHtml = '';
+      q.options.forEach((opt, oIdx) => {
+        optsHtml += `<div class="option"><strong>${optLetters[oIdx]})</strong> ${opt}</div>`;
+      });
+
+      qDiv.innerHTML = `
+        <div class="question-stem"><strong>${idx + 1}.</strong> ${q.stem}</div>
+        <div class="options">${optsHtml}</div>
+      `;
+      container.appendChild(qDiv);
+
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td><strong>${idx + 1}</strong></td>
+        <td>${q.subjectId}</td>
+        <td><strong>${optLetters[q.correctIndex]}</strong></td>
+        <td>${q.explanation} <em>(${q.legalBasis})</em></td>
+      `;
+      tbody.appendChild(tr);
+    });
+  </script>
+</body>
+</html>

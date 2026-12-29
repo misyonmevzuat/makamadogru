@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('5901', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_5901_P03_04: AnayasaTestPack[] = [
+  {
+    id: 'kanun-5901-test-03',
+    testNumber: 3,
+    title: 'Test 03 · Türk Vatandaşlığının İstisnai Hallerde ve Evlenme Yoluyla Kazanılması',
+    articleRange: '5901 s. K. m. 12 & 16',
+    focusSummary: 'İstisnai vatandaşlığa alınma (Cumhurbaşkanı kararı, yatırım, konut, bilim/spor), evlenme yoluyla kazanma (3 yıl evlilik, aile birliği, ölüm istisnası).',
+    durationMinutes: 25,
+    questions: [
+      q(3, 1, 'Temel',
+        '5901 sayılı Kanun m.12 uyarınca istisnai hallerde Türk vatandaşlığını kazandırma kararı hangi makam tarafından verilir?',
+        [
+          'Cumhurbaşkanı kararı ile',
+          'İçişleri Bakanlığı kararıyla',
+          'TBMM oylamasıyla',
+          'Anayasa Mahkemesi kararıyla',
+          'Valilik onaylı',
+        ],
+        0,
+        '5901 m.12 uyarınca istisnai vatandaşlığa alma kararı Cumhurbaşkanı kararıyla gerçekleşir.',
+        '5901 s. Kanun m.12'
+      ),
+      q(3, 2, 'Orta',
+        '5901 sayılı Kanun m.12 gereğince istisnai vatandaşlığa alınmada aranan temel güvenlik şartı nedir?',
+        [
+          'Milli güvenlik ve kamu düzeni bakımından engel teşkil edecek bir halinin bulunmaması',
+          'En az 20 yıl Türkiye’de yaşamak',
+          'Türk soyundan gelmek',
+          'Askerlik yapmış olmak',
+          'Büyükelçi tavsiyesi',
+        ],
+        0,
+        'İstisnai yolla vatandaşlıkta dahi milli güvenlik ve kamu düzeni engeli olmama şartı aranır.',
+        '5901 s. Kanun m.12'
+      ),
+      q(3, 3, 'İleri',
+        '5901 sayılı Kanun m.12 kapsamında hangi faaliyetlerde bulunan kişiler istisnai olarak Türk vatandaşlığına alınabilir?',
+        [
+          'Sanayi, bilim, teknoloji, ekonomik, sosyal, sportif veya kültürel alanlarda olağanüstü hizmeti geçecek veya yatırım yapacak olanlar',
+          'Sadece turizmle uğraşanlar',
+          'Yurtdışından gelen öğrenciler',
+          'Yalnızca komşu ülke vatandaşları',
+          'Emekli memurlar',
+        ],
+        0,
+        'Yatırım yapanlar, bilimsel/sanatsal üstün başarı gösterenler Cumhurbaşkanı kararıyla istisnai olarak vatandaşlığa alınabilir.',
+        '5901 s. Kanun m.12'
+      ),
+      q(3, 4, 'Temel',
+        '5901 sayılı Kanun m.16 uyarınca bir Türk vatandaşıyla evlenen yabancı doğrudan Türk vatandaşı olur mu?',
+        [
+          'Hayır, evlenme kendiliğinden Türk vatandaşlığı kazandırmaz; en az 3 yıl evli kalma ve diğer şartları taşıyıp başvuru yapması gerekir',
+          'Evet, nikah masasında anında Türk vatandaşı olur',
+          'Sadece çocuk doğurursa olur',
+          'İçişleri Bakanı izin verirse olur',
+          '5 yıl beklemek zorundadır',
+        ],
+        0,
+        'Evlenme doğrudan vatandaşlık kazandırmaz; 3 yıl evlilik, aile birliği içinde yaşama ve başvuru şartı vardır.',
+        '5901 s. Kanun m.16'
+      ),
+      q(3, 5, 'Orta',
+        '5901 sayılı Kanun m.16 uyarınca evlenme yoluyla Türk vatandaşlığını kazanmak isteyen yabancıda aranan en az evlilik süresi ne kadardır?',
+        [
+          'En az üç (3) yıl',
+          '1 yıl',
+          '5 yıl',
+          '10 yıl',
+          '6 ay',
+        ],
+        0,
+        'Evlenme yoluyla başvuru için Türk vatandaşı eşle en az 3 yıldır evli olmak şarttır.',
+        '5901 s. Kanun m.16'
+      ),
+      q(3, 6, 'İleri',
+        '5901 sayılı Kanun m.16/2 uyarınca evlilik birliği devam ederken Türk eşin vefat etmesi durumunda yabancı eşin vatandaşlık başvuru hakkı ne olur?',
+        [
+          'Aile birliği içinde yaşama şartı aranmaksızın başvuru hakkı devam eder',
+          'Başvuru hakkı tamamen düşer',
+          'Sınır dışı edilir',
+          '10 yıl daha beklemek zorundadır',
+          'Yabancı eş miras alamaz',
+        ],
+        0,
+        'Türk eşin başvurudan sonra ölmesi durumunda aile birliği içinde yaşama şartı aranmaz.',
+        '5901 s. Kanun m.16'
+      ),
+      q(3, 7, 'Temel',
+        '5901 sayılı Kanun m.16 uyarınca evlenme yoluyla vatandaşlık başvurusunda bulunan yabancının evlilikle bağdaşmayan bir faaliyette bulunması neye yol açar?',
+        [
+          'Başvurusu reddedilir veya vatandaşlığa alınmaz',
+          'Müebbet hapis cezası alır',
+          'Para cezası öder',
+          'Vatandaşlığı 10 yıl sonra düşer',
+          'Hiçbir etkisi yoktur',
+        ],
+        0,
+        'Evlilik birliği ile bağdaşmayan (örneğin evli görünmesine rağmen başka amaçlarla evlilik yürütme vb.) hallerde başvuru kabul edilmez.',
+        '5901 s. Kanun m.16'
+      ),
+      q(3, 8, 'Orta',
+        '5901 sayılı Kanun m.16 uyarınca evlenmeyle Türk vatandaşlığını kazanan yabancının sonradan evliliğin butlanına (geçersizliğine) karar verilirse vatandaşlığı ne olur?',
+        [
+          'Evlenmede iyiniyetli (İyi niyetli) ise Türk vatandaşlığını korur',
+          'Anında Türk vatandaşlığı düşer ve sınır dışı edilir',
+          'Yabancı uyruklu çocukları da vatandaşlıktan çıkarılır',
+          'Mal varlığına el konulur',
+          '1 yıl içinde evlenirse kalır',
+        ],
+        0,
+        'Butlan kararında iyi niyetli olan eş Türk vatandaşlığını muhafaza eder.',
+        '5901 s. Kanun m.16/4'
+      ),
+      q(3, 9, 'Temel',
+        '5901 sayılı Kanun m.12 kapsamında istisnai olarak vatandaşlığa alınan kişilerin aileleri (eş ve çocukları) doğrudan vatandaşlık kazanır mı?',
+        [
+          'İstisnai vatandaşlığa alınan kişinin eşi ve ergin olmayan çocukları, milli güvenlik engeli olmamak kaydıyla aynı kararnameyle vatandaşlık kazanabilir',
+          'Hayır, herkes ayrı ayrı 5 yıl beklemek zorundadır',
+          'Sadece erkek çocuklar kazanır',
+          'Çocuklar 18 yaşına kadar bekler',
+          'Eşler asla kazanamaz',
+        ],
+        0,
+        'İstisnai kazanmada milli güvenlik engeli yoksa eş ve çocuklar da aynı kararla vatandaşlık kazanabilir.',
+        '5901 s. Kanun m.12'
+      ),
+      q(3, 10, 'İleri',
+        '5901 sayılı Kanun m.12 ve m.16 hükümleri birlikte değerlendirildiğinde, istisnai vatandaşlık ile evlenme yoluyla vatandaşlık arasındaki temel fark nedir?',
+        [
+          'İstisnai vatandaşlıkta Cumhurbaşkanı kararı ve olağanüstü hizmet/yatırım şartı varken, evlenme yolunda 3 yıl evlilik ve İçişleri Bakanlığı kararı esastır',
+          'Hiçbir fark yoktur',
+          'İkisi de mahkeme kararıyla olur',
+          'Evlenme yoluyla vatandaşlığı TBMM onaylar',
+          'İstisnai vatandaşlık için Türkçe bilmek şart değildir',
+        ],
+        0,
+        'İstisnai yolda CB kararı ve yatırım/hizmet, evlenme yolunda ise 3 yıl evlilik ve Bakanlık kararı esastır.',
+        '5901 s. Kanun m.12, 16'
+      )
+    ]
+  },
+  {
+    id: 'kanun-5901-test-04',
+    testNumber: 4,
+    title: 'Test 04 · Yeniden Kazanma, Evlat Edinilme ve Seçme Hakkı',
+    articleRange: '5901 s. K. m. 13, 17, 21',
+    focusSummary: 'Vatandaşlığı yeniden kazanma (ikamet şartlı/şartsız), evlat edinilen ergin olmayan çocukların durumu ve seçme hakkı ile vatandaşlık kazanılması.',
+    durationMinutes: 25,
+    questions: [
+      q(4, 1, 'Temel',
+        '5901 sayılı Kanun m.13 uyarınca çıkma izniyle Türk vatandaşlığını kaybeden kişilerin vatandaşlığı yeniden kazanması hangi şartla mümkündür?',
+        [
+          'İkamet şartı aranmaksızın İçişleri Bakanlığı kararıyla yeniden kazanabilirler',
+          'Türkiye’de 20 yıl yaşamak zorundadırlar',
+          'Sadece TBMM kararıyla alabilirler',
+          'Asla yeniden Türk vatandaşı olamazlar',
+          'Yeniden evlenmeleri şarttır',
+        ],
+        0,
+        '5901 m.13 uyarınca çıkma izniyle vatandaşlıktan çıkanlar ikamet şartı aranmaksızın İçişleri Bakanlığı kararıyla yeniden Türk vatandaşlığını kazanabilirler.',
+        '5901 s. Kanun m.13'
+      ),
+      q(4, 2, 'Orta',
+        '5901 sayılı Kanun m.14 uyarınca çıkma dışındaki sebeplerle (örneğin kaybettirme veya başka nedenle) Türk vatandaşlığını kaybedenlerin yeniden kazanması nasıl düzenlenmiştir?',
+        [
+          'Türkiye’de en az 3 yıl ikamet etmek ve milli güvenlik engeli olmamak şartıyla Cumhurbaşkanı kararıyla (veya kaybettirilenler için)',
+          'Doğrudan valilik kararıyla',
+          'Sınır kapısında başvuruyla',
+          'Para ödemek suretiyle',
+          'Şartsız anında kazanılır',
+        ],
+        0,
+        'Çıkma dışındaki kayıplarda yeniden kazanma için 3 yıl ikamet ve CB/Bakanlık usulü aranır.',
+        '5901 s. Kanun m.14'
+      ),
+      q(4, 3, 'İleri',
+        '5901 sayılı Kanun m.17 uyarınca bir Türk vatandaşı tarafından evlat edinilen ergin olmayan (küçük) yabancı çocuk Türk vatandaşlığını nasıl kazanır?',
+        [
+          'Milli güvenlik ve kamu düzeni bakımından engel teşkil eden bir hali bulunmamak kaydıyla, başvuru tarihinden itibaren Türk vatandaşlığını kazanır',
+          'Evlat edinmeyle otomatik olarak hiçbir şey değişmez',
+          '18 yaşına gelince sınavla alınır',
+          'Sadece anne Türkse kazanır',
+          'Cumhurbaşkanı özel izin verirse alır',
+        ],
+        0,
+        '5901 m.17 gereğince evlat edinilen ergin olmayan yabancı çocuk, milli güvenlik engeli yoksa başvuru üzerine Türk vatandaşlığını kazanır.',
+        '5901 s. Kanun m.17'
+      ),
+      q(4, 4, 'Temel',
+        '5901 sayılı Kanun m.21 uyarınca ana veya babalarına bağlı olarak Türk vatandaşlığını kaybeden çocuklar ergin olduktan sonra ne kadar süre içinde seçme hakkını kullanarak yeniden Türk vatandaşı olabilirler?',
+        [
+          'Ergin olduklarından itibaren üç (3) yıl içinde',
+          '1 ay içinde',
+          '10 yıl içinde',
+          'Süre sınırlaması yoktur',
+          'Asla olamazlar',
+        ],
+        0,
+        '5901 m.21 gereğince ana-babaya bağlı vatandaşlık kaybeden çocuklar ergin olduktan sonraki 3 yıl içinde seçme hakkıyla Türk vatandaşlığını yeniden kazanabilirler.',
+        '5901 s. Kanun m.21'
+      ),
+      q(4, 5, 'Orta',
+        '5901 sayılı Kanun m.21 uyarınca seçme hakkı ile Türk vatandaşlığını kazanan çocukların bu kazanması hangi tarihten itibaren geçerli olur?',
+        [
+          'Seçme hakkını kullandığı (karar tarihinden itibaren)',
+          'Doğum tarihinden itibaren geriye dönük',
+          '18 yaşını doldurduğu gün',
+          'Okul bitirdiği gün',
+          'Evlendiği gün',
+        ],
+        0,
+        'Seçme hakkıyla kazanılan vatandaşlık karar tarihinden itibaren hüküm ifade eder.',
+        '5901 s. Kanun m.21'
+      ),
+      q(4, 6, 'İleri',
+        '5901 sayılı Kanun m.13–17 hükümleri birlikte değerlendirildiğinde, vatandaşlığın yeniden kazanılması ile evlat edinilme arasındaki ortak hukuki güvence nedir?',
+        [
+          'Her iki durumda da milli güvenlik ve kamu düzeni bakımından engel teşkil etmeme şartının aranmasıdır',
+          'Her ikisi de otomatik gerçekleşir',
+          'İkisinde de ikamet şartı zorunludur',
+          'İkisi de mahkeme kararıyla iptal olunur',
+          'Sadece yabancılara uygulanır',
+        ],
+        0,
+        'Tüm vatandaşlık kazanma yollarında milli güvenlik ve kamu düzeni şartı ortak filtredir.',
+        '5901 s. Kanun m.11, 12, 13, 17'
+      ),
+      q(4, 7, 'Temel',
+        '5901 sayılı Kanun m.13 uyarınca çıkma izniyle vatandaşlıktan ayrılan kişinin yeniden başvurmasında Türkçe bilme veya gelir sahibi olma şartları aranır mı?',
+        [
+          'Önceden Türk vatandaşı olduğu ve uyum sorunu olmayacağı için genel yoldaki ağır şartlar aranmaz; ancak milli güvenlik engeli olmamalıdır',
+          '5 yıl yeniden ikamet zorunludur',
+          'Türkçe sınavına girmesi şarttır',
+          'Hiçbir şart aranmaz, dilekçe yeterlidir',
+          'Milletvekili olmak zorundadır',
+        ],
+        0,
+        'Yeniden kazanmada (çıkma ile gidenlerde) süreç çok daha kolaylaştırılmıştır.',
+        '5901 s. Kanun m.13'
+      ),
+      q(4, 8, 'Orta',
+        '5901 sayılı Kanun m.17 uyarınca evlat edinilen yabancı çocuk ergin (reşit) ise doğrudan evlat edinmeyle Türk vatandaşlığını kazanabilir mi?',
+        [
+          'Hayır, evlat edinilen kişinin "ergin olmayan" (küçük) olması şarttır; ergin kişiler genel yolla veya istisnai yolla başvurmalıdır',
+          'Evet, erginler de anında vatandaş olur',
+          'Sadece kadınlar erginse kazanır',
+          'Mahkeme kararıyla kazanır',
+          'Bakan onayıyla olur',
+        ],
+        0,
+        'Evlat edinme yoluyla vatandaşlık kazanmada çocuğun ergin olmaması şarttır.',
+        '5901 s. Kanun m.17'
+      ),
+      q(4, 9, 'Temel',
+        '5901 sayılı Kanun m.21 uyarınca seçme hakkını kullanmak isteyen kişinin başvuru yeri nereyedir?',
+        [
+          'Yurt içinde yerleşim yeri valiliği, yurt dışında dış temsilcilikler (konsolosluklar)',
+          'Doğrudan Anayasa Mahkemesi',
+          'Belediye başkanlığı',
+          'Emniyet genel müdürlüğü',
+          'Noterlik',
+        ],
+        0,
+        'Vatandaşlık başvuruları yurt içinde valiliklere, yurt dışında dış temsilciliklere yapılır.',
+        '5901 s. Kanun m.21, 38'
+      ),
+      q(4, 10, 'İleri',
+        '5901 sayılı Kanun m.21 kapsamında seçme hakkı ile vatandaşlığını geri alan bir kişinin ergin olmadan önce anne-babasıyla birlikte kaybettiği haklar (örneğin mülkiyet veya miras hakları) geri gelir mi?',
+        [
+          'Vatandaşlığı kazandığı andan itibaren Türk vatandaşlarına tanınan haklardan yararlanır; geçmişteki haklar için özel kanun hükümleri uygulanır',
+          'Geçmişteki tüm tapular otomatik iptal olur',
+          'Miras hakları tamamen yanar',
+          'Asla hak iddia edemez',
+          'Devlet tazminat öder',
+        ],
+        0,
+        'Seçme hakkıyla vatandaşlık kazanıldıktan sonra genel vatandaşlık haklarından yararlanılır.',
+        '5901 s. Kanun m.21'
+      )
+    ]
+  }
+];

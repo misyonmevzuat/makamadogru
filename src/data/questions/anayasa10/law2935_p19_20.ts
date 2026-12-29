@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2935', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2935_P19_20: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2935-test-19',
+    testNumber: 19,
+    title: 'Test 19 · OHAL Kanunu Kapanış Sentezi',
+    articleRange: '2935 s. K. m. 1–33',
+    focusSummary: 'OHAL rejiminin tüm kuralları ve son pratik sentez soruları.',
+    durationMinutes: 25,
+    questions: [
+      q(19, 1, 'Temel',
+        '2935 sayılı Kanun uyarınca yurtta olağanüstü hal ilan etme yetkisi hangi makama aittir?',
+        [
+          'Cumhurbaşkanı',
+          'TBMM',
+          'MGK',
+          'İçişleri Bakanlığı',
+          'Danıştay',
+        ],
+        0,
+        'OHAL ilan yetkisi Cumhurbaşkanına aittir.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(19, 2, 'Orta',
+        '2935 sayılı Kanun m.3 uyarınca ilan edilen OHAL süresi en çok ne kadar olabilir?',
+        [
+          '6 ayı geçmemek üzere',
+          '1 yıl',
+          '3 yıl',
+          '30 gün',
+          'Sınırsız',
+        ],
+        0,
+        'OHAL en çok 6 ay için ilan edilir.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(19, 3, 'İleri',
+        '2935 sayılı Kanun m.4 ve Anayasa m.119 uyarınca TBMM OHAL süresini her defasında en çok ne kadar uzatabilir?',
+        [
+          '4 ayı geçmemek üzere',
+          '1 yıl',
+          '6 ay',
+          '3 ay',
+          'Sınırsız',
+        ],
+        0,
+        'TBMM OHAL’i her defasında 4 ayı geçmemek üzere uzatabilir.',
+        'Anayasa m.119; 2935 s. Kanun m.4'
+      ),
+      q(19, 4, 'Temel',
+        '2935 sayılı Kanun m.6 uyarınca tabii afet durumlarında uygulanan mal ve çalışma yükümlülüğünün hukuki dayanağı nedir?',
+        [
+          'Toplumsal dayanışma ve kamu yararı amacıyla devlete tanınan olağanüstü yetkilerdir',
+          'Özel mülkiyete el koyma yetkisidir',
+          'Zorunlu askerliktir',
+          'Vergi cezasıdır',
+          'Belediye encümeni kararıdır',
+        ],
+        0,
+        'Mal ve çalışma yükümlülüğü kriz anlarında kamu yararı için öngörülmüştür.',
+        '2935 s. Kanun m.6–7'
+      ),
+      q(19, 5, 'Orta',
+        '2935 sayılı Kanun m.11 uyarınca sokağa çıkma yasağı ve toplantı kısıtlamaları getirme yetkisi kime aittir?',
+        [
+          'Cumhurbaşkanı ve Valiler (mülki amirler)',
+          'Sadece muhtarlar',
+          'Belediye başkanı',
+          'Baro başkanı',
+          'Üniversite rektörleri',
+        ],
+        0,
+        'Sokağa çıkma yasağı gibi tedbirler mülki amirlerce alınır.',
+        '2935 s. Kanun m.11'
+      ),
+      q(19, 6, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.148 uyarınca OHAL CBK’larına karşı AYM’de iptal davası açılması mümkün müdür?',
+        [
+          'Hayır, Anayasa m.148 uyarınca OHAL CBK’larına karşı AYM’de iptal davası açılamaz',
+          'Evet, her zaman açılabilir',
+          'Sadece CHP başvurabilir',
+          'Danıştay iptal edebilir',
+          'Yargıtay başsavcısı dava açabilir',
+        ],
+        0,
+        'Anayasa m.148/1 uyarınca OHAL CBK’ları AYM denetimi dışındadır.',
+        'Anayasa m.148; 2935 s. Kanun'
+      ),
+      q(19, 7, 'Temel',
+        '2935 sayılı Kanun m.21 uyarınca valinin askeri birliklerden yardım istemesi halinde askeri makamların konumu nedir?',
+        [
+          'Talebi derhal yerine getirmekle yükümlüdürler',
+          'Reddetme hakları vardır',
+          'Genelkurmay izni şarttır',
+          'Askerler sivil amire bağlı değildir',
+          'Sadece savaşta yardım ederler',
+        ],
+        0,
+        'Askeri birlikler valinin yardım talebini derhal yerine getirir.',
+        '2935 s. Kanun m.21'
+      ),
+      q(19, 8, 'Orta',
+        '2935 sayılı Kanun m.33 ve Anayasa m.125 uyarınca idari işlemlerin yargı denetimi bakımından genel kural nedir?',
+        [
+          'Bireysel idari işlemlere karşı idari yargı yolu açıktır',
+          'Yargı yolu tamamen kapalıdır',
+          'Sadece Sayıştay bakar',
+          'Vali kararları yargılanamaz',
+          'Uyuşmazlık Mahkemesi bakar',
+        ],
+        0,
+        'Anayasa m.125 gereğince idari işlemlerin yargı denetimi esastır.',
+        'Anayasa m.125; 2935 s. Kanun m.33'
+      ),
+      q(19, 9, 'Temel',
+        '2935 sayılı Kanun m.25 uyarınca OHAL tedbirlerine aykırı hareket edenlere hangi cezalar verilir?',
+        [
+          'Hapis ve adli para cezası',
+          'Sadece kınama',
+          'Para cezası yoktur',
+          'Sınır dışı',
+          'Vatandaşlıktan çıkarma',
+        ],
+        0,
+        'OHAL yasaklarına aykırılıklar hapis ve adli para cezasıyla cezalandırılır.',
+        '2935 s. Kanun m.25'
+      ),
+      q(19, 10, 'İleri',
+        '2935 sayılı Kanun m.1–33 hükümleri bir bütün olarak değerlendirildiğinde, Türk idare hukukundaki önemi nedir?',
+        [
+          'Olağanüstü yönetim usullerini, hak rejimini ve devletin kriz yetkilerini düzenleyen temel kanundur',
+          'Vergi toplama kanunudur',
+          'Belediye teşkilat kanunudur',
+          'Askeri ceza kanunudur',
+          'Seçim yasasıdır',
+        ],
+        0,
+        '2935 sayılı Kanun olağanüstü yönetim usullerini düzenleyen temel metindir.',
+        '2935 s. Kanun m.1–33'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2935-test-20',
+    testNumber: 20,
+    title: 'Test 20 · 2935 Sayılı OHAL Kanunu Büyük Final Provası',
+    articleRange: '2935 s. K. Tamamı (1–33)',
+    focusSummary: 'Kaymakamlık sınavı formatında 2935 sayılı Kanun soruları ve final özeti.',
+    durationMinutes: 25,
+    questions: [
+      q(20, 1, 'Temel',
+        '2935 sayılı Kanun m.1 uyarınca bu Kanunun konusu nedir?',
+        [
+          'Olağanüstü hal ilanı, tedbirleri ve esasları',
+          'Milletvekili seçimi',
+          'Siyasi partiler',
+          'Anayasa Mahkemesi teşkili',
+          'Türk vatandaşlığı',
+        ],
+        0,
+        'Kanun OHAL rejimini ve tedbirlerini düzenler.',
+        '2935 s. Kanun m.1'
+      ),
+      q(20, 2, 'Orta',
+        '2935 sayılı Kanun m.3 uyarınca OHAL ilan etme yetkisi kimdedir?',
+        [
+          'Cumhurbaşkanı',
+          'TBMM',
+          'MGK',
+          'İçişleri Bakanlığı',
+          'Danıştay',
+        ],
+        0,
+        'OHAL ilan yetkisi Cumhurbaşkanına aittir.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(20, 3, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.119 uyarınca OHAL CBK’larının TBMM onay süresi ne kadardır?',
+        [
+          '3 ay içinde görüşülüp karara bağlanmalıdır',
+          '1 yıl içinde',
+          'Süre sınırsızdır',
+          '1 hafta içinde',
+          'OHAL bitiminde',
+        ],
+        0,
+        'OHAL CBK’ları 3 ay içinde TBMM’de görüşülmelidir.',
+        'Anayasa m.119; 2935 s. Kanun'
+      ),
+      q(20, 4, 'Temel',
+        '2935 sayılı Kanun m.6 uyarınca tabii afetlerde mal yükümlülüğünün şartı nedir?',
+        [
+          'Bedellerinin ödenmesi veya iade edilerek tazmin edilmesi',
+          'Bedel ödenmemesi',
+          'Hibe edilmesi',
+          'Kupon verilmesi',
+          'Bonoyla ödenmesi',
+        ],
+        0,
+        'Mal yükümlülüğünde bedel ödemesi esastır.',
+        '2935 s. Kanun m.6'
+      ),
+      q(20, 5, 'Orta',
+        '2935 sayılı Kanun m.11 uyarınca konut arama emrini gecikmesinde sakınca bulunan hallerde kim verebilir?',
+        [
+          'Mülki amir (vali / kaymakam)',
+          'Muhtar',
+          'Bekçi',
+          'Belediye başkanı',
+          'Polis memuru',
+        ],
+        0,
+        'Gecikmesinde sakınca bulunan hallerde mülki amir yazılı arama emri verebilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(20, 6, 'İleri',
+        '2935 sayılı Kanun m.33 ve Anayasa m.125 uyarınca OHAL işlemlerinde yürütmenin durdurulması kararı verilebilmesi nasıl düzenlenebilir?',
+        [
+          'Kanunla sınırlanabilir veya yasaklanabilir',
+          'Hiçbir şekilde sınırlanamaz',
+          'Sadece Danıştay verebilir',
+          'Vali verebilir',
+          'Mahkemeler yasaklayamaz',
+        ],
+        0,
+        'Anayasa m.125/6 uyarınca kanunla OHAL’de YD kısıtlaması getirilebilir.',
+        'Anayasa m.125; 2935 s. Kanun m.33'
+      ),
+      q(20, 7, 'Temel',
+        '2935 sayılı Kanun m.21 uyarınca valinin yardım isteyeceği askeri makam kimdir?',
+        [
+          'Garnizon komutanı',
+          'BM komutanı',
+          'NATO',
+          'Uluslararası polis',
+          'Askeri mahkeme',
+        ],
+        0,
+        'Vali garnizon komutanından askeri yardım isteyebilir.',
+        '2935 s. Kanun m.21'
+      ),
+      q(20, 8, 'Orta',
+        '2935 sayılı Kanun m.4 uyarınca TBMM’nin uzatma yetkisi her defasında en çok ne kadardır?',
+        [
+          '4 ayı geçmemek üzere',
+          '1 yıl',
+          '6 ay',
+          '30 gün',
+          'Sınırsız',
+        ],
+        0,
+        'TBMM her defasında 4 ayı geçmemek üzere uzatabilir.',
+        'Anayasa m.119; 2935 s. Kanun m.4'
+      ),
+      q(20, 9, 'Temel',
+        '2935 sayılı Kanun m.25 uyarınca OHAL yasaklarına muhalefetin cezası nedir?',
+        [
+          'Hapis ve adli para cezası',
+          'Sadece kınama',
+          'Para cezası yok',
+          'Sınır dışı',
+          'Vatandaşlıktan çıkarma',
+        ],
+        0,
+        'OHAL yasaklarına aykırılıklar hapis ve adli para cezasıyla cezalandırılır.',
+        '2935 s. Kanun m.25'
+      ),
+      q(20, 10, 'İleri',
+        '2935 sayılı Kanun m.1–33 hükümleri bir bütün olarak değerlendirildiğinde, bu kanunun önemi nedir?',
+        [
+          'Olağanüstü yönetim usullerini ve kriz tedbirlerini düzenleyen temel anayasal kanundur',
+          'Vergi yasasıdır',
+          'Belediye yasasıdır',
+          'Askeri ceza yasasıdır',
+          'Seçim yasasıdır',
+        ],
+        0,
+        '2935 sayılı Kanun olağanüstü hal rejiminin temel kanunudur.',
+        '2935 s. Kanun m.1–33'
+      )
+    ]
+  }
+];

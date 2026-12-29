@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_07: AnayasaTestPack = {
+  id: 'anayasa-karma-07',
+  testNumber: 7,
+  title: 'Karma Test 7 · Siyasi Partiler Hukuku, Yasaklar, Mali Denetim ve Kapatma',
+  articleRange: '2709 m.68–69 · 2820 · 6216',
+  focusSummary:
+    'Parti kuruluşu ve üyelik yasakları, 7393 sayılı Kanunla değişen seçime katılma yeterliği, Hazine yardımı, AYM’nin mali denetimi, ihtar ve kapatma nisapları.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      7,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 68. maddesi ile 2820 sayılı Siyasi Partiler Kanununun 8. ve 10. maddeleri birlikte değerlendirildiğinde bir siyasi partinin kuruluşu ve tüzel kişilik kazanması sürecine ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Siyasi partiler önceden izin almaksızın kurulurlar ve genel merkezleri Ankara’da bulunur.',
+        'Bir siyasi parti, parti üyesi olma yeterliğine sahip en az 30 Türk vatandaşı tarafından kurulabilir.',
+        'Kuruluş bildirisi ve eklerinin İçişleri Bakanlığına verilmesiyle parti tüzel kişilik kazanır.',
+        'İçişleri Bakanlığı, kuruluş bildirisi ve belgelerin birer örneğini 3 gün içinde Anayasa Mahkemesi ile Yargıtay Cumhuriyet Başsavcılığına gönderir.',
+        'Siyasi parti tüzük ve programında yapılan değişiklikler altı ay içinde Anayasa Mahkemesi siciline işlenmedikçe geçerlilik kazanmaz.',
+      ],
+      4,
+      '2820 m.10 uyarınca siyasi partilerin sicili Yargıtay Cumhuriyet Başsavcılığı tarafından tutulur (AYM değil). Parti tüzük, program ve kurucularında/teşkilatında yapılan değişiklikler 15 gün içinde Yargıtay Cumhuriyet Başsavcılığına bildirilir; üye listeleri ise altı ayda bir gönderilir.',
+      '2709 m.68 · 2820 m.8, 10'
+    ),
+    qKarma(
+      7,
+      2,
+      'İleri',
+      '2709 sayılı Anayasanın 68. maddesinin beşinci fıkrası ile 2820 sayılı Kanunun 11. maddesi uyarınca aşağıdaki kişilerden hangisi siyasi partilere üye olabilir?',
+      [
+        'Danıştay tetkik hâkimi olarak görev yapan yargı mensubu',
+        'Yükseköğretim kurumlarındaki öğretim elemanları (profesör, doçent, doktor öğretim üyesi)',
+        'Sayıştay denetçisi',
+        'İşçi niteliği taşımayan 657 sayılı Kanuna tabi devlet memuru',
+        'Türk Silahlı Kuvvetleri mensubu muvazzaf subay',
+      ],
+      1,
+      '2709 m.68/5 ve 2820 m.11’e göre; hâkimler ve savcılar, Sayıştay dahil yüksek yargı organları mensupları, kamu kurum ve kuruluşlarının memur statüsündeki görevlileri, işçi niteliği taşımayan diğer kamu görevlileri, TSK mensupları ile yükseköğretim öncesi öğrencileri siyasi partilere üye olamazlar. Yükseköğretim elemanları ise yasak dışında olup 2547 m.59’daki esaslara göre parti üyesi olabilirler.',
+      '2709 m.68/5–6 · 2820 m.11 · 2547 m.59'
+    ),
+    qKarma(
+      7,
+      3,
+      'İleri',
+      '7393 sayılı Kanunla 2820 sayılı Siyasi Partiler Kanununun 36. maddesinde yapılan değişiklik dikkate alındığında, bir siyasi partinin seçimlere katılabilme yeterliliğine ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'TBMM’de en az 20 milletvekili ile grup kurmuş olan bir siyasi parti hiçbir ilde teşkilatlanmasa dahi genel seçimlere katılabilir.',
+        'Bir ilde teşkilatlanmış sayılmak için o ildeki bütün ilçelerde kongre yapmış olmak zorunludur.',
+        'Siyasi partinin seçimlere katılabilmesi için illerin en az yarısında oy verme gününden en az altı ay evvel teşkilat kurmuş ve büyük kongresini yapmış olması şarttır; TBMM’de grubu bulunmak artık tek başına seçime katılma yeterliği sağlamaz.',
+        'Üst üste iki defa olağan büyük kongresini yapmayan parti kendiliğinden kapanır.',
+        'Seçime katılma yeterliliğine sahip partilerin listesini İçişleri Bakanlığı seçimden 3 gün önce belirler.',
+      ],
+      2,
+      '2022 tarihli 7393 sayılı Kanunla 2820 m.36/1’deki "veya TBMM’de grubu bulunması" şartı yürürlükten kaldırılmıştır. Güncel kurala göre seçime katılabilmek için illerin en az yarısında (41 il) oy verme gününden en az 6 ay evvel teşkilat kurmuş (merkez ilçe dahil ilçelerin en az 1/3’ünde teşkilat) ve büyük kongresini yapmış olmak gerekir. Üst üste iki defa büyük kongre yapmayan parti kendiliğinden kapanmaz, seçime katılma yeterliğini kaybeder.',
+      '2820 m.36 (7393 sy. Kanun)'
+    ),
+    qKarma(
+      7,
+      4,
+      'İleri',
+      '2820 sayılı Siyasi Partiler Kanununun Ek 1. maddesi uyarınca siyasi partilere yapılacak Devlet (Hazine) yardımıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Son milletvekili genel seçimlerinde toplam geçerli oyların %7’lik genel barajını aşan siyasi partilere her yıl Devlet yardımı yapılır.',
+        'Milletvekili genel seçimlerinde %7 barajını aşamamakla birlikte toplam geçerli oyların %3’ünden fazlasını alan siyasi partilere de orantılı olarak Devlet yardımı yapılır.',
+        'Genel bütçe gelirleri "(B) Cetveli" toplamının beşbinde ikisi oranında ödenek her yıl ilgili bakanlık bütçesine konulur.',
+        'Milletvekili genel seçiminin yapılacağı yıl bu yardım üç katı, mahalli idareler genel seçiminin yapılacağı yıl ise iki katı ödenir; her iki seçim aynı yıl yapılırsa ödeme tutarı üç katını geçemez.',
+        'Seçim yılındaki katlı Devlet yardımı, yalnızca seçimlerden sonra en geç 90 gün içinde ödenir.',
+      ],
+      4,
+      '2820 sayılı Kanun Ek m.1 uyarınca seçim yılındaki katlı yardım (3 kat veya 2 kat), Yüksek Seçim Kurulunun seçim takvimine dair kararının ilanını izleyen 10 gün içinde ödenir.',
+      '2709 m.68/son · 2820 Ek m.1'
+    ),
+    qKarma(
+      7,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 69. maddesi ve 2820 sayılı Siyasi Partiler Kanunu m.74 birlikte değerlendirildiğinde siyasi partilerin mali denetimine ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Siyasi partilerin mali denetimi Anayasa Mahkemesi tarafından yerine getirilir ve Anayasa Mahkemesi bu denetimi yerine getirirken Sayıştaydan yardım sağlar.',
+        'Parti genel merkezi ve bağlı teşkilatların kesinhesapları Nisan ayı sonuna kadar MKYK’ca incelenip karara bağlandıktan sonra Haziran ayı sonuna kadar Anayasa Mahkemesine ve bilgi için Yargıtay Cumhuriyet Başsavcılığına verilir.',
+        'Anayasa Mahkemesinin mali denetim sonucunda verdiği kararlar kesindir.',
+        'Kamu kurum ve kuruluşları, belediyeler ve KİT’ler siyasi partilere hiçbir şekilde bağış yapamaz.',
+        'Sendikalar, kamu kurumu niteliğindeki meslek kuruluşları ve derneklerin dahi özel kanunlarına uyarak siyasi partilere ayni veya nakdi yardım yapması Anayasa tarafından tamamen yasaklanmıştır.',
+      ],
+      4,
+      '2820 sayılı Kanun m.66 uyarınca kamu kurumları, belediyeler ve KİT’ler bağış yapamaz; ancak işçi ve işveren sendikaları, kamu kurumu niteliğindeki meslek kuruluşları, dernekler, vakıflar ve kooperatifler kendi özel kanunlarına uymak şartıyla siyasi partilere maddi yardım ve bağışta bulunabilirler.',
+      '2709 m.69 · 2820 m.66, 74, 75'
+    ),
+    qKarma(
+      7,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 69. ve 149. maddeleri ile 6216 sayılı Kanun ve 2820 sayılı Kanun birlikte incelendiğinde bir siyasi partinin kapatılmasına veya Devlet yardımından yoksun bırakılmasına karar verilebilmesi için gereken usul ve oylama yeter sayısı aşağıdakilerden hangisidir?',
+      [
+        'Kapatma davasını Yargıtay Cumhuriyet Başsavcısı açar; Anayasa Mahkemesi Genel Kurulunca karar verilebilmesi için toplantıya katılan üyelerin üçte iki (2/3) oy çokluğu şarttır.',
+        'Kapatma davasını Adalet Bakanı doğrudan AYM’ye açar; karar için üye tamsayısının salt çoğunluğu yeterlidir.',
+        'Kapatma kararı için Anayasa Mahkemesinin toplantıya katılan üyelerinin beşte üç (3/5) oy çokluğu aranır.',
+        'Anayasa Mahkemesi kapatma davasında sözlü savunma olmaksızın yalnızca dosya üzerinden 15 gün içinde karar vermek zorundadır.',
+        'Parti kapatma kararına karşı 30 gün içinde Yargıtay Ceza Genel Kuruluna temyiz başvurusu yapılabilir.',
+      ],
+      0,
+      '2709 m.69/4 ve 2010 değişikliği sonrası m.149/3 uyarınca kapatma davasını Yargıtay Cumhuriyet Başsavcısı açar ve AYM Genel Kurulunun toplantıya katılan üyelerinin 2/3 oy çokluğuyla (6216 m.65) karar verilir.',
+      '2709 m.69, 149 · 6216 m.52, 65 · 2820 m.95'
+    ),
+    qKarma(
+      7,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 69. maddesi ve 84. maddesinde 2010 Anayasa değişikliği ile yapılan düzenleme dikkate alındığında, bir siyasi partinin temelli kapatılmasına beyan ve eylemleriyle sebep olan milletvekilleri bakımından aşağıdaki sonuçlardan hangisi doğrudur?',
+      [
+        'Kapatmaya sebep olan milletvekillerinin milletvekilliği kararın Resmî Gazetede yayımlandığı gün kendiliğinden düşer.',
+        'Kapatılan partinin tüm üyeleri, kapatma kararından sonra 10 yıl boyunca hiçbir seçimde bağımsız aday dahi olamaz.',
+        'Siyasi partinin kapatılmasına beyan ve eylemleriyle sebep olduğu Anayasa Mahkemesinin kesin kararında belirtilen kişiler, bu kararın Resmî Gazetede gerekçeli olarak yayımlanmasından başlayarak 5 yıl süreyle bir başka partinin kurucusu, üyesi, yöneticisi ve deneticisi olamazlar; ancak 2010 değişikliğiyle milletvekilliklerinin düşmesi yaptırımı kaldırılmıştır.',
+        'Bir siyasi partinin kapatılması, kapatılan partinin tüm milletvekillerinin yasama dokunulmazlığını ortadan kaldırır.',
+        'Kapatmaya sebep olan kişiler ömür boyu siyasi yasaklı hâle gelir ve bir daha oy kullanamazlar.',
+      ],
+      2,
+      '2709 m.69/9 gereğince temelli kapatmaya beyan veya eylemleriyle sebep olan kişiler, kararın RG’de gerekçeli yayımlanmasından başlayarak 5 yıl süreyle başka bir partinin kurucusu, üyesi, yöneticisi ve deneticisi olamazlar. 2010 değişikliğiyle m.84/son kaldırıldığı için milletvekillikleri artık düşmez.',
+      '2709 m.69/9, 84 (2010 değişikliği)'
+    ),
+    qKarma(
+      7,
+      8,
+      'İleri',
+      '2820 sayılı Siyasi Partiler Kanununun 53–59. maddeleri uyarınca parti içi disiplin cezalarına karşı üyelerin başvurabilecekleri yargı yoluyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Hakkında kesin çıkarma veya geçici çıkarma cezası verilen parti üyesi, parti içi itiraz yollarını tükettikten sonra nihai kararın kendisine tebliğinden itibaren 30 gün içinde itiraz edebilir.',
+        'Partiden çıkarma cezasına karşı açılacak itiraz davasında görevli mahkeme, kararı veren parti organının bulunduğu yer Asliye Hukuk Mahkemesidir.',
+        'Mahkeme bu itirazı dosya üzerinde inceleyerek en geç 30 gün içinde kesin karara bağlar.',
+        'Parti içi disiplin cezası sürecinde savunma süresi kural olarak 15 gün olup, alenen veya basın/yayın yoluyla yahut seçimlerde işlenen disiplin suçlarında bu süre 7 gündür.',
+        'Parti içi disiplin cezalarında parti içi yollar tüketilmeden doğrudan Anayasa Mahkemesine bireysel başvuru yapılır.',
+      ],
+      4,
+      '2820 m.57 uyarınca geçici veya kesin çıkarma cezasına karşı üye, parti içi yolları tükettikten sonra nihai kararın tebliğinden itibaren 30 gün içinde kararı veren parti organının bulunduğu yer Asliye Hukuk Mahkemesine itiraz edebilir; mahkeme 30 günde kesin karar verir.',
+      '2820 m.56, 57, 59'
+    ),
+    qKarma(
+      7,
+      9,
+      'İleri',
+      '2820 sayılı Kanunun 102 ve 104. maddeleri ile 2709 sayılı Anayasa m.69 birlikte değerlendirildiğinde; Anayasa Mahkemesinin parti hakkında verdiği "ihtar kararı"na uyulmaması hâlinde uygulanabilecek yaptırım aşağıdakilerden hangisidir?',
+      [
+        'İhtar kararına uyulmaması hâlinde parti otomatik olarak ve doğrudan kapatılır.',
+        'İhtar kararının gereklerini yerine getirmeyen siyasi parti hakkında Yargıtay Cumhuriyet Başsavcısının başvurusu üzerine Anayasa Mahkemesi, partinin Devlet yardımından kısmen veya tamamen yoksun bırakılmasına karar verir.',
+        'İhtar kararına uyulmazsa partinin bütün malvarlığı il valiliği tarafından müsadere edilir.',
+        'İhtar kararının gereklerini yerine getirmeyen parti genel başkanına 5 yıl hapis cezası verilir.',
+        'AYM ihtar kararı veremez; ihtar yetkisi yalnız Yüksek Seçim Kuruluna aittir.',
+      ],
+      1,
+      '2820 m.102 ve m.104 uyarınca; mali denetim veya 68/4 dışındaki emredici hükümlere aykırılık nedeniyle AYM’nin verdiği ihtara uymayan siyasi parti hakkında Başsavcılığın başvurusu üzerine Devlet yardımından kısmen veya tamamen yoksun bırakma kararı verilir.',
+      '2709 m.69 · 2820 m.102, 104'
+    ),
+    qKarma(
+      7,
+      10,
+      'Orta',
+      '2820 sayılı Siyasi Partiler Kanununa göre bir siyasi partide; büyük kongre, merkez karar ve yönetim kurulu, il yönetim kurulu ve ilçe yönetim kurulu organlarının üye sayıları ve kongre sürelerine ilişkin aşağıdaki bilgilerden hangisi yanlıştır?',
+      [
+        'Siyasi partilerin ilk büyük kongrelerini tüzel kişilik kazanmalarından itibaren en geç 2 yıl içinde yapmaları zorunludur.',
+        'Büyük kongrelerin toplanma süresi parti tüzüğünde 2 yıldan az ve 3 yıldan fazla olmamak üzere gösterilir.',
+        'Büyük kongre üyelerinin en az beşte birinin (1/5) yazılı istemi üzerine büyük kongre olağanüstü toplantıya çağrılır.',
+        'Partinin seçilecek merkez karar ve yönetim organlarının üye sayısı 15’ten, merkez disiplin kurulu ile il yönetim kurulu üye sayısı 7’den, ilçe yönetim kurulu üye sayısı 5’ten az olamaz.',
+        'Bir siyasi partinin ilçe yönetim kurulu üye sayısı en az 15, büyük kongresinin olağan toplantı aralığı ise 5 yıldır.',
+      ],
+      4,
+      '2820 m.14–20 uyarınca: ilk büyük kongre 2 yıl içinde, olağan büyük kongre 2–3 yıl arayla toplanır. Merkez karar organı en az 15, MDK ve il yönetim en az 7, ilçe yönetim en az 5 (belde en az 3) üyeden oluşur.',
+      '2820 m.14, 15, 16, 19, 20'
+    ),
+    qKarma(
+      7,
+      11,
+      'İleri',
+      '2820 sayılı Kanunun 95. maddesi uyarınca Yargıtay Cumhuriyet Başsavcısının siyasi parti kapatma davası açma istemini reddetmesi hâlinde izlenecek kanun yolu aşağıdakilerden hangisidir?',
+      [
+        'Başsavcılığın ret kararına karşı, istemde bulunan siyasi parti veya Adalet Bakanlığı tebliğden itibaren 30 gün içinde Siyasi Partilerle İlgili Yasakları İnceleme Kuruluna yazılı olarak itiraz edebilir; Kurul itirazı 30 gün içinde kesin olarak karara bağlar.',
+        'Ret kararına karşı 10 gün içinde TBMM Anayasa Komisyonuna itiraz edilir.',
+        'Başsavcının ret kararı kesindir; hiçbir kurula veya mahkemeye itiraz edilemez.',
+        'İtiraz, ret kararının tebliğinden itibaren 7 gün içinde Danıştay İdari Dava Daireleri Kuruluna yapılır.',
+        'Başsavcılığın ret kararına karşı yalnızca Cumhurbaşkanı bizzat Anayasa Mahkemesinde itiraz davası açar.',
+      ],
+      0,
+      '2820 m.95/2-3 uyarınca Başsavcı istemi yeterli delil yokluğu gerekçesiyle reddederse, istemde bulunan parti veya Adalet Bakanlığı 30 gün içinde Yargıtay Ceza Daireleri Başkanlarından oluşan Siyasi Partilerle İlgili Yasakları İnceleme Kuruluna itiraz edebilir; Kurul 30 gün içinde kesin karara bağlar.',
+      '2820 m.95'
+    ),
+    qKarma(
+      7,
+      12,
+      'İleri',
+      '2709 sayılı Anayasa m.69/6 ve m.68/4 birlikte incelendiğinde, bir siyasi partinin eylemleri sebebiyle kapatılmasına dayanak teşkil eden "odak olma" kavramı Anayasada nasıl tanımlanmıştır?',
+      [
+        'Partinin herhangi bir ilçe üyesinin tek başına suç işlemesi, parti organları derhal kınasa dahi partiyi kendiliğinden odak haline getirir.',
+        'Odak olma hâli yalnızca parti tüzüğünün Resmî Gazetede ilanıyla oluşur; fiilî eylemlere bakılmaz.',
+        'Bir siyasi partinin odak hâline geldiğine karar vermek için TBMM’deki milletvekillerinin en az yarısının hüküm giymesi gerekir.',
+        'Bir siyasi partinin 68/4’teki yasaklara aykırı fiillerin işlendiği bir odak hâline geldiğinin kabulü için, bu nitelikteki fiillerin o parti üyelerince yoğun bir şekilde işlenmesi ve bu durumun o partinin büyük kongre, genel başkan veya merkez karar ve yönetim organları ya da TBMM grubu veya grup yönetim kurulunca zımnen veya açıkça benimsenmesi yahut bu fiillerin doğrudan doğruya anılan parti organlarınca kararlılık içinde işlenmesi gerekir.',
+        'Odak olma koşulunda yalnızca Devlet yardımından yoksun bırakma uygulanabilir; kapatma kararı verilemez.',
+      ],
+      3,
+      '2709 m.69/6 (2001 Anayasa değişikliği) "odak olma" kavramını bu iki unsurla açıkça sınırlandırmıştır. AYM fiillerin ağırlığına göre kapatma yerine Devlet yardımından yoksun bırakma kararı da verebilir (m.69/7).',
+      '2709 m.68/4, 69/6–7 · 2820 m.101, 103'
+    ),
+    qKarma(
+      7,
+      13,
+      'İleri',
+      '2820 sayılı Siyasi Partiler Kanununun 22, 23 ve 27. maddeleri ile 584 sayılı TBMM İçtüzüğü birlikte değerlendirildiğinde TBMM’deki siyasi parti gruplarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'TBMM’de en az 20 milletvekiline sahip siyasi partiler Meclis grubu kurabilir.',
+        'Parti grubu kurulduktan sonra, grubun içyönetmeliği 15 gün içinde grup üye tamsayısının salt çoğunluğu ile kabul edilir ve Meclis Başkanlığına verilir.',
+        'TBMM Başkanı ve Başkanvekilleri, üyesi bulundukları siyasi partinin veya parti grubunun Meclis içinde veya dışındaki faaliyetlerine görevlerinin gereği olan haller dışında katılamazlar.',
+        'Siyasi parti grupları, Meclis soruşturmasıyla ilgili olarak kendi içlerinde görüşme yapabilir ve milletvekillerine oy verme yönünde bağlayıcı grup kararı alabilirler.',
+        'Parti grupları Genel Kurulda kendi parti görüşlerini ve tekliflerini belirleme yetkisine sahiptir.',
+      ],
+      3,
+      '2709 m.100 ve 584 sayılı İçtüzük m.113 ile 2820 m.27/2 uyarınca siyasi parti gruplarında, yasama dokunulmazlığının kaldırılması veya Meclis soruşturmasıyla ilgili görüşme yapılamaz ve karar alınamaz.',
+      '2709 m.80, 95, 100 · 2820 m.22, 23, 27 · 584 m.18, 113'
+    ),
+    qKarma(
+      7,
+      14,
+      'İleri',
+      '2820 sayılı Kanun m.19 ve m.20 kapsamında siyasi partilerin il veya ilçe yönetim kurullarının merkez organlarınca işten el çektirilmesi usulü hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Kanunda gösterilen istisnai hâller dışında yetkili merkez organının (MKYK) üye tamsayısının en az üçte ikisinin (2/3) gizli oyu ile işten el çektirilebilir; el çektirilen il yönetiminde 45 gün, ilçe yönetiminde 30 gün içinde kongre toplanarak yeni yönetim kurulu seçilir.',
+        'İşten el çektirme kararı genel başkanın tek başına sözlü talimatıyla verilir ve 6 ay içinde kongre yapılmaz.',
+        'El çektirilen il veya ilçe teşkilatının yeni yönetimi mutlaka YSK tarafından atanır.',
+        'İl ve ilçe yönetim kurullarının her ikisi için de olağanüstü kongre toplama süresi 90 gündür.',
+        'İşten el çektirme kararına karşı yalnızca Cumhuriyet savcılığı 7 gün içinde itiraz edebilir.',
+      ],
+      0,
+      '2820 sayılı Kanun m.19–21 uyarınca istisna haller dışında MKYK üye tamsayısının 2/3 gizli oyu ile il veya ilçe başkan ve yönetim kuruluna işten el çektirebilir; tebliğden itibaren ilde 45 gün, ilçede 30 gün içinde kongre toplanır.',
+      '2820 m.19, 20, 21'
+    ),
+    qKarma(
+      7,
+      15,
+      'İleri',
+      '2820 sayılı Siyasi Partiler Kanunu m.37 ve 2839 sayılı Kanun birlikte incelendiğinde, siyasi partilerin "merkez adaylığı" göstermesine ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Merkez adaylığı sınırı TBMM üye tamsayısının %25’i olup hiçbir şekilde YSK’ya bildirilmez.',
+        'Siyasi partiler, önseçim veya aday yoklaması yaptıkları seçim çevrelerinde toplam TBMM üye tamsayısının %5’ini (30 milletvekilliği) aşmamak üzere, ilçe/il ve sıra belirterek merkez adayı gösterebilirler ve bunu önseçimden en az 10 gün önce YSK’ya bildirirler.',
+        'Merkez adayları yalnızca seçimlerden bir gün önce belirlenir.',
+        '2839 sayılı Kanun uyarınca merkez adaylığı sadece bağımsız adaylar tarafından kullanılabilir.',
+        'Siyasi partiler merkez adayı belirlediklerinde %7 ülke barajından muaf tutulurlar.',
+      ],
+      1,
+      '2820 sayılı Kanun m.37/3 uyarınca siyasi partiler önseçim veya aday yoklaması yaptıkları seçim çevrelerinde toplam TBMM üye tamsayısının %5’ini (30 MV) aşmamak üzere merkez adayı gösterebilir ve bunu en az 10 gün önce YSK’ya bildirirler.',
+      '2820 m.37'
+    ),
+    qKarma(
+      7,
+      16,
+      'Orta',
+      '2820 sayılı Kanun m.107, m.109 ve m.110 uyarınca bir siyasi partinin kendi büyük kongre kararıyla kapanması hâli ile Anayasa Mahkemesi kararıyla kapatılması hâlinde partinin mallarının akıbetine ilişkin aşağıdaki eşleştirmelerden hangisi doğrudur?',
+      [
+        'Her iki kapanma türünde de mallar parti kurucularına eşit paylarla dağıtılır.',
+        'Büyük kongre kararıyla kapanmada mallar mutlaka belediyeye geçer; AYM kapatmasında Vakıflar Genel Müdürlüğüne geçer.',
+        'Büyük kongre kararıyla (gizli oyla) kapanmada mallar Hazineye veya başka bir partiye devredilebilir; Anayasa Mahkemesi kararıyla kapatmada malların tamamı Hazineye geçer.',
+        'Her iki halde de mallar Yargıtay Cumhuriyet Başsavcılığına devredilir.',
+        'AYM kararıyla kapatmada parti malları milletvekillerinin şahsi mülkiyetine geçer.',
+      ],
+      2,
+      '2820 m.107 uyarınca AYM tarafından kapatılan partinin tüm malları doğrudan Hazineye geçer. m.109–110 uyarınca büyük kongrenin gizli oyla aldığı kapanma kararında mallar Hazineye veya kabul etmesi şartıyla başka bir siyasi partiye devredilebilir.',
+      '2820 m.107, 109, 110'
+    ),
+    qKarma(
+      7,
+      17,
+      'İleri',
+      '2820 sayılı Siyasi Partiler Kanunu m.67 ve m.72 uyarınca siyasi partilerin borçlanma ve mali işlemlerine ilişkin aşağıdaki sınırlamalardan hangisi doğrudur?',
+      [
+        'Siyasi partiler hiçbir yerden kredi veya borç alamazlar (kredili veya ipotek karşılığı mal satın alımı hariç) ve üyelerine ya da üçüncü kişilere hiçbir suretle borç para veremezler.',
+        'Siyasi partiler bankalardan sınırsız ticari kredi kullanıp ticari işletme kurabilirler.',
+        'Siyasi partiler seçim kampanyalarında yabancı vakıflardan düşük faizli kredi alabilirler.',
+        'Partiler amaçlarına uygun gelir sağlamak için anonim şirket kurarak ticaret yapabilirler.',
+        'Partilerin gelir kaynakları içinde yalnızca üyelik aidatı bulunur; yayın gelirleri ve bağışlar yasaktır.',
+      ],
+      0,
+      '2709 m.69/2 ve 2820 m.67 ile m.72 uyarınca siyasi partiler ticari faaliyette bulunamaz, kredili/ipotekli mal alımı dışında kredi veya borç alamaz ve kimseye borç para veremezler.',
+      '2709 m.69/2 · 2820 m.61, 67, 72'
+    ),
+    qKarma(
+      7,
+      18,
+      'İleri',
+      '2820 sayılı Kanunun 12. maddesine göre bir vatandaşın siyasi partiye üyelik başvurusunun yetkili parti organı tarafından reddedilmesi hâlinde izleyebileceği hukuki prosedür nasıldır?',
+      [
+        'Üyelik başvurusunun reddine karşı 15 gün içinde Anayasa Mahkemesinde iptal davası açılır.',
+        'Reddedilen kişi, ilçe seçim kuruluna başvurarak kendisini zorla parti üyesi yaptırabilir.',
+        'Partiler üyelik başvurusunu ret kararı verse dahi 30 gün sonra kişi kendiliğinden üye sayılır.',
+        'Reddedilen başvuru sahibi parti tüzüğünde gösterilen bir üst organa itiraz edebilir; üst kademe organının vereceği karar kesindir.',
+        'Üyelik başvurusunun reddine karşı kaymakamlığa yapılan itiraz üzerine kaymakam partiyi üye almaya zorlar.',
+      ],
+      3,
+      '2820 m.12 uyarınca üyelik istemi reddedilen kimse parti tüzüğünde gösterilen üst kademeye itiraz edebilir; bu organın kararı kesindir.',
+      '2820 m.12'
+    ),
+    qKarma(
+      7,
+      19,
+      'İleri',
+      '2709 sayılı Anayasa m.68/2 ve 2820 sayılı Kanun m.96 ile m.108 birlikte değerlendirildiğinde bir siyasi partinin isim, amblem ve rumuzlarının korunmasına ilişkin olarak aşağıdakilerden hangisi doğrudur?',
+      [
+        'Temelli kapatılan bir siyasi partinin adı, amblemi, rumuzu, rozeti ve benzeri işaretleri başka bir siyasi parti tarafından kullanılamaz; keza kapatılan parti başka bir ad altında kurulamaz.',
+        'Kapatılan bir partinin adı ve amblemi, aradan 5 yıl geçtikten sonra yeni kurulan herhangi bir parti tarafından serbestçe kullanılabilir.',
+        'Yeni kurulan partiler, hâlen TBMM’de grubu bulunan mevcut bir partinin amblemini YSK izniyle kullanabilir.',
+        'Kapatılan bir partinin adı, yalnızca İçişleri Bakanlığının yazılı izniyle başka bir partiye devredilir.',
+        'Parti isim ve amblem uyuşmazlıkları yalnızca ilçe belediye encümenince çözülür.',
+      ],
+      0,
+      '2820 m.96 uyarınca AYM tarafından temelli kapatılan siyasi partiler başka bir ad altında kurulamaz ve bunların adı, amblemleri, rumuzları, rozetleri ve benzeri işaretleri başka bir siyasi parti tarafından kullanılamaz.',
+      '2709 m.68, 69 · 2820 m.96, 108'
+    ),
+    qKarma(
+      7,
+      20,
+      'İleri',
+      'Bir siyasi partinin ilçe teşkilatının yaptığı harcamalara ilişkin belgeler, ilçe kongresi ve genel merkeze hesap verilmesi süreçleri 2820 sayılı Kanun ile 2709 sayılı Anayasa m.69 ışığında incelendiğinde aşağıdakilerden hangisi doğrudur?',
+      [
+        'Bağlı ilçeler de dâhil olmak üzere parti teşkilatlarının gelir ve giderleri birleştirilerek partinin kesinhesabı Nisan sonuna kadar MKYK tarafından karara bağlanır ve Haziran ayı sonuna kadar Anayasa Mahkemesine sunulur; AYM mali denetimi Sayıştay yardımıyla kesin olarak yapar.',
+        'Her ilçe teşkilatı kendi kesinhesabını ayrı ayrı doğrudan kaymakamlığa ve ilçe seçim kuruluna teslim eder.',
+        'Partilerin gelir-gider denetimini TBMM adına Kamu Denetçiliği Kurumu yapar.',
+        'Kesinhesaplarını süresinde AYM’ye vermeyen parti hakkında doğrudan 2/3 oyla kapatma kararı verilir.',
+        'Partilerin harcamaları yalnızca 3 yılda bir büyük kongre sonrasında Maliye müfettişlerince denetlenir.',
+      ],
+      0,
+      '2709 m.69/3 ve 2820 m.74 uyarınca parti genel merkezi ve bağlı il/ilçe teşkilatlarının kesinhesapları Nisan sonuna kadar MKYK’ca karara bağlandıktan sonra Haziran ayı sonuna kadar Anayasa Mahkemesine (ve bilgi için Yargıtay Cumhuriyet Başsavcılığına) verilir. AYM Sayıştay yardımıyla kesin denetim yapar.',
+      '2709 m.69/3 · 2820 m.74, 75, 104'
+    ),
+  ],
+};
+
+export const KARMA_PACK_08: AnayasaTestPack = {
+  id: 'anayasa-karma-08',
+  testNumber: 8,
+  title: 'Karma Test 8 · Cumhurbaşkanı Seçimi, YSK Teşkilatı ve Anayasa Halkoylaması',
+  articleRange: '2709 m.79, 101, 175 · 6271 · 7062 · 3376',
+  focusSummary:
+    'Cumhurbaşkanı aday gösterme şartları ve iki turlu seçim, 116/3 üçüncü dönem istisnası, YSK (7062) oluşumu ve görev süresi, 3376 sayılı Halkoylaması Kanununun 60 günlük süresi.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      8,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 101. maddesi ve 6271 sayılı Cumhurbaşkanı Seçimi Kanunu (700/703 sayılı KHK uyumu dahil) birlikte değerlendirildiğinde Cumhurbaşkanı adayı olabilme şartları ve aday gösterme usulüne ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanı, kırk yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliğine sahip Türk vatandaşları arasından doğrudan halk tarafından seçilir.',
+        'Siyasi parti grupları Cumhurbaşkanı adayı gösterebilir.',
+        'En son yapılan genel seçimlerde toplam geçerli oyların tek başına veya birlikte en az %5’ini almış olan siyasi partiler Cumhurbaşkanı adayı gösterebilir.',
+        'En az yüz bin seçmen tarafından Cumhurbaşkanı adayı gösterilebilir.',
+        'Siyasi parti grupları ortak Cumhurbaşkanı adayı göstermek isterlerse ayrıca her bir grup için yüz bin seçmen imzası toplamaları şarttır.',
+      ],
+      4,
+      '2709 m.101/3 ve 6271 m.7 uyarınca parti grupları, %5 oy alan partiler ve 100.000 seçmen birbirinden bağımsız üç ayrı aday gösterme yoludur; parti grupları için ayrıca seçmen imzası şartı yoktur.',
+      '2709 m.101 · 6271 m.6, 7'
+    ),
+    qKarma(
+      8,
+      2,
+      'İleri',
+      '2709 sayılı Anayasanın 101. ve 116. maddeleri ile 6271 sayılı Kanunun 3. maddesi birlikte incelendiğinde Cumhurbaşkanının görev süresi ve yeniden aday olabilmesiyle ilgili aşağıdaki yargılardan hangisi doğrudur?',
+      [
+        'Bir kimse üst üste olmamak kaydıyla hayatı boyunca sınırsız sayıda Cumhurbaşkanı seçilebilir.',
+        'Cumhurbaşkanının görev süresi beş yıldır ve bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir; ancak Cumhurbaşkanının ikinci döneminde TBMM tarafından seçimlerin yenilenmesine karar verilmesi hâlinde Cumhurbaşkanı bir defa daha aday olabilir.',
+        'İkinci döneminde Cumhurbaşkanının kendi iradesiyle seçimlerin yenilenmesine karar vermesi hâlinde de üçüncü defa aday olma hakkı doğar.',
+        'Cumhurbaşkanının görev süresi dört yıldır ve her dönemde üç kez seçilebilir.',
+        'TBMM seçimleri yenilediğinde görevdeki Cumhurbaşkanının görevi yeni seçimden 1 gün önce derhal sona erer.',
+      ],
+      1,
+      '2709 m.101/2 ve m.116/3 uyarınca görev süresi 5 yıldır ve en fazla iki defa seçilebilir; yalnız ikinci döneminde TBMM tarafından seçimlerin yenilenmesine karar verilmesi halinde Cumhurbaşkanı bir defa daha aday olabilir.',
+      '2709 m.101/2, 116/3–4 · 6271 m.3'
+    ),
+    qKarma(
+      8,
+      3,
+      'İleri',
+      '2709 sayılı Anayasanın 101. maddesinin dördüncü fıkrası ve 6271 sayılı Kanunun 4. maddesi uyarınca Cumhurbaşkanı seçiminin iki turlu oylama usulüne ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Genel oyla yapılacak seçimde, geçerli oyların salt çoğunluğunu alan aday Cumhurbaşkanı seçilir.',
+        'İlk oylamada bu çoğunluk sağlanamazsa, bu oylamayı izleyen ikinci Pazar günü ikinci oylama yapılır.',
+        'İkinci oylamaya, ilk oylamada en çok oy almış bulunan iki aday katılır ve geçerli oyların çoğunluğunu alan aday Cumhurbaşkanı seçilir.',
+        'İkinci oylamaya katılmaya hak kazanan adaylardan birinin herhangi bir nedenle seçime katılmaması hâlinde ikinci oylama, boşalan adaylığın birinci oylamadaki sıraya göre ikame edilmesi suretiyle yapılır.',
+        'İkinci oylamaya tek adayın kalması durumunda bu oylama iptal edilerek baştan yeni adaylık başvurusu alınır.',
+      ],
+      4,
+      '2709 m.101/4 son cümle ve 6271 m.4/4 uyarınca ikinci oylamaya tek adayın kalması hâlinde bu oylama "referandum şeklinde" yapılır; aday geçerli oyların salt çoğunluğunu alırsa Cumhurbaşkanı seçilir.',
+      '2709 m.101/4 · 6271 m.4'
+    ),
+    qKarma(
+      8,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 79. maddesi ile 7062 sayılı Yüksek Seçim Kurulunun Teşkilat ve Görevleri Hakkında Kanun birlikte değerlendirildiğinde Yüksek Seçim Kurulunun kuruluşu ve üye yapısına ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Yüksek Seçim Kurulu yedi asıl ve dört yedek üyeden oluşur.',
+        'Üyelerin altısı Yargıtay, beşi Danıştay Genel Kurullarınca kendi üyeleri arasından üye tamsayılarının salt çoğunluğu ve gizli oyla seçilir.',
+        'Bu üyeler salt çoğunluk ve gizli oyla aralarından bir Başkan ve bir Başkanvekili seçerler; kalan üyelerden Yargıtay ve Danıştaydan seçilenler arasından ad çekme ile ikişer yedek üye ayrılır.',
+        'YSK üyelerinin görev süresi 4 yıl olup aynı üye en fazla bir defa görev yapabilir.',
+        'Yüksek Seçim Kurulu Başkan ve Başkanvekili ad çekmeye girmezler.',
+      ],
+      3,
+      '7062 sayılı Kanun m.4 uyarınca YSK üyelerinin görev süresi 6 yıldır ve süresi biten üyeler yeniden seçilebilirler.',
+      '2709 m.79 · 7062 m.4, 5'
+    ),
+    qKarma(
+      8,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 175. maddesi ile 3376 sayılı Anayasa Değişikliklerinin Halkoyuna Sunulması Hakkında Kanun birlikte incelendiğinde Anayasa değişikliklerinin halkoyuna sunulmasına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'TBMM üye tamsayısının 3/5’i ile (360) veya daha fazla oyla ancak 2/3’ünden (400) az oyla kabul edilen Anayasa değişikliği kanunu Cumhurbaşkanı tarafından Meclise iade edilmezse halkoyuna sunulması zorunludur.',
+        'Üye tamsayısının 2/3 (400) veya daha fazla oyuyla kabul edilen Anayasa değişikliği kanunu Cumhurbaşkanınca doğrudan onaylanabileceği gibi ihtiyari olarak halkoyuna da sunulabilir.',
+        '3376 sayılı Kanunun 2. maddesi uyarınca Anayasa değişikliğinin halkoyuna sunulması, ilgili kanunun Resmî Gazetede yayımını takip eden 60. günden sonraki ilk Pazar günü yapılır.',
+        'Halkoylamasında Anayasa değişikliğinin kabul edilmiş sayılması için geçerli oyların yarısından fazlasının "Evet" yönünde olması gerekir.',
+        'Cumhurbaşkanı tarafından bir daha görüşülmek üzere TBMM’ye geri gönderilen Anayasa değişikliği kanununu Meclis tekrar görüşüp salt çoğunlukla (301) aynen kabul ederse Cumhurbaşkanı kanunu onaylamak zorundadır.',
+      ],
+      4,
+      '2709 m.175/4–5 uyarınca Cumhurbaşkanının geri gönderdiği Anayasa değişikliği kanununun Meclis tarafından tekrar kabul edilebilmesi için mutlaka üye tamsayısının en az 2/3 (400) çoğunluğu gerekir ve bu halde dahi Cumhurbaşkanı halkoyuna sunabilir.',
+      '2709 m.175 · 3376 m.2, 6'
+    ),
+    qKarma(
+      8,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 175. maddesi uyarınca Anayasa değişikliklerinin oylanma usulüne ve TBMM Genel Kurulunun oylama yöntemine ilişkin aşağıdaki yargılardan hangisi doğrudur?',
+      [
+        'Anayasa değişikliklerinin birinci görüşmesinde açık oylama, ikinci görüşmesinde işaret oyuyla oylama yapılır.',
+        'Anayasanın değiştirilmesini teklif etmek için TBMM üye tamsayısının en az beşte biri (120 milletvekili) yeterlidir.',
+        'TBMM’de Anayasa değişikliği teklifi iki defa görüşülür; değiştirme teklifinin kabulü Meclisin üye tamsayısının beşte üç (360) çoğunluğunun gizli oyuyla mümkündür.',
+        'Cumhurbaşkanı da doğrudan Anayasa değişikliği teklifi hazırlayıp TBMM Genel Kuruluna sunabilir.',
+        'Anayasa değişikliğine ilişkin teklifler komisyonlarda görüşüldükten sonra ivedilikle tek görüşmede sonuçlandırılır.',
+      ],
+      2,
+      '2709 m.175/1-2’ye göre teklif TBMM üye tamsayısının en az 1/3’ü (200 MV) tarafından yazıyla yapılır; iki defa görüşülür ve her iki görüşme dahil değiştirme teklifinin kabulü üye tamsayısının 3/5 çoğunluğunun (360) gizli oyuyla mümkündür.',
+      '2709 m.175 · 584 m.93, 94'
+    ),
+    qKarma(
+      8,
+      7,
+      'İleri',
+      '6271 sayılı Cumhurbaşkanı Seçimi Kanunu uyarınca "yüz bin seçmen tarafından Cumhurbaşkanı adayı gösterilmesi" sürecinde seçmenlerin aday tekliflerini verme usulüyle ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'Seçmenler bizzat bağlı bulundukları ilçe seçim kurullarına başvurarak aday teklifinde bulunabilirler ve imzalanan teklifler belirlenen süre içinde 100.000’e ulaştığında adaylık süreci YSK tarafından kesinleştirilir.',
+        'Yüz bin seçmen imzası noterlikler dışında yalnızca belediye meclisi üyelerince toplanır.',
+        'Bir seçmen aynı seçim döneminde birden fazla Cumhurbaşkanı adayı için teklifte bulunabilir.',
+        'Yüz bin seçmenin gösterdiği aday için hiçbir mali emanet yatırılmaz.',
+        'Yüz bin seçmen tarafından gösterilen adayın kesin listesi TBMM Başkanlığınca onaylanır.',
+      ],
+      0,
+      '6271 sayılı Kanun m.8/A uyarınca seçmenler bizzat bağlı bulundukları ilçe seçim kurullarına başvurarak yalnızca bir aday için teklifte bulunabilirler; emanet yatırılır ve kesinleştirme YSK tarafından yapılır.',
+      '2709 m.101 · 6271 m.8/A'
+    ),
+    qKarma(
+      8,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 106. maddesi ile 6271 sayılı Kanunun 5. maddesi birlikte değerlendirildiğinde Cumhurbaşkanlığı makamının herhangi bir nedenle boşalması hâlinde yapılacak seçim ve zamanlamaya ilişkin aşağıdaki kurallardan hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanlığı makamının herhangi bir nedenle boşalması hâlinde, 45 gün içinde Cumhurbaşkanı seçimi yapılır.',
+        'Genel seçime bir yıl veya daha az kalmışsa Türkiye Büyük Millet Meclisi seçimi de Cumhurbaşkanı seçimi ile birlikte yenilenir.',
+        'Genel seçime bir yıldan fazla kalmışsa seçilen Cumhurbaşkanı Türkiye Büyük Millet Meclisi seçim tarihine kadar görevine devam eder.',
+        'TBMM genel seçimine 1 yıldan fazla süre varken boşalma üzerine seçilip kalan süreyi tamamlayan Cumhurbaşkanı açısından bu süre görev döneminden sayılır.',
+        'Yeni Cumhurbaşkanı seçilinceye kadar Cumhurbaşkanı yardımcısı Cumhurbaşkanlığına vekâlet eder ve Cumhurbaşkanına ait yetkileri kullanır.',
+      ],
+      3,
+      '2709 m.106/3 son cümle uyarınca genel seçime bir yıldan fazla kalmışsa seçilen Cumhurbaşkanı TBMM seçim tarihine kadar görevine devam eder ve kalan süreyi tamamlayan Cumhurbaşkanı açısından bu süre dönemden sayılmaz.',
+      '2709 m.106/2–4 · 6271 m.5'
+    ),
+    qKarma(
+      8,
+      9,
+      'Orta',
+      '3376 sayılı Anayasa Değişikliklerinin Halkoyuna Sunulması Hakkında Kanun kapsamında halkoylamasında kullanılan oyların rengi ve anlamı ile geçerlilik esaslarına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Oy pusulasında beyaz renk üzerinde "Evet" ve kahverengi renk üzerinde "Hayır" ibareleri yer alır; Yüksek Seçim Kurulu halkoylaması sürecini yönetir.',
+        'Halkoylamasında yalnızca TBMM’de grubu bulunan partiler propaganda yapabilir; radyo ve televizyonda konuşma hakkı yoktur.',
+        'Halkoylaması günü seçmenler sadece kapalı muhtarlık binalarında açık oy kullanır.',
+        'Halkoylamasına katılım oranı %75’in altında kalırsa sonuç geçersiz sayılır.',
+        'Halkoylaması sonucunun kesin ilanından itibaren 30 gün içinde Danıştaya iptal davası açılabilir.',
+      ],
+      0,
+      '3376 sayılı Kanun m.5 ve m.6 uyarınca oy pusulasında beyaz zemin üzerinde "Evet", kahverengi zemin üzerinde "Hayır" ibaresi bulunur; geçerli oyların yarısından fazlası "Evet" ise kabul edilmiş sayılır ve katılım barajı yoktur.',
+      '2709 m.79, 175 · 3376 m.5, 6, 9'
+    ),
+    qKarma(
+      8,
+      10,
+      'İleri',
+      '6271 sayılı Cumhurbaşkanı Seçimi Kanunu uyarınca seçimlerin normal zamanında yapılması hâlinde seçim sürecinin başlangıcı ve oy verme günüyle ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı seçimi, milletvekili seçiminden mutlaka 6 ay önce ayrı bir Pazar günü yapılır.',
+        'Seçimin başlangıç tarihini Cumhurbaşkanlığı İletişim Başkanlığı ilan eder.',
+        'Bir önceki seçimin yapıldığı tarihten itibaren beş yılın dolmasından önceki son Pazar günü oy verilir ve bu günden geriye doğru hesaplanacak altmış günlük sürenin ilk günü seçimin başlangıç tarihidir.',
+        'Oy verme işlemi her zaman Ekim ayının ilk Pazar günü yapılır.',
+        'Seçim sürecinde aday listeleri kesinleştikten sonra il seçim kurullarınca yeni aday eklenebilir.',
+      ],
+      2,
+      '6271 m.3/1-2 ve 2839 m.6 uyarınca Cumhurbaşkanı seçimi ile TBMM genel seçimi 5 yılda bir aynı günde, önceki seçimin yapıldığı tarihten itibaren beş yılın dolmasından önceki son Pazar günü yapılır ve oy verme gününden geriye doğru 60 günlük sürenin ilk günü seçimin başlangıç tarihidir.',
+      '2709 m.77, 101 · 6271 m.3 · 2839 m.6'
+    ),
+    qKarma(
+      8,
+      11,
+      'İleri',
+      '2709 sayılı Anayasanın 102. ve 103. maddeleri ile 6271 sayılı Kanunun 20. maddesi birlikte değerlendirildiğinde seçilen Cumhurbaşkanının göreve başlaması ve andiçme törenine ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı seçilen kişinin kesinleşen seçim sonucu YSK Başkanı tarafından TBMM Genel Kuruluna sunulur ve yeni Cumhurbaşkanı TBMM önünde ant içerek görevine başlar.',
+        'Cumhurbaşkanı yeminini Anayasa Mahkemesi Genel Kurulu önünde yapar ve görevine o an başlar.',
+        'YSK tutanağı ilan ettikten sonra ant içme töreni yapılmasa dahi yeni Cumhurbaşkanı tüm kararnameleri imzalayabilir.',
+        'Ant içme metni Cumhurbaşkanının kendi seçeceği ifadelerle her seçimde serbestçe belirlenir.',
+        'Seçilen kişi TBMM üyesi ise, Cumhurbaşkanı seçilmesiyle birlikte milletvekilliği sıfatı görev süresi boyunca askıda kalmaya devam eder.',
+      ],
+      0,
+      '2709 m.101/son ve m.103 ile 6271 m.20 uyarınca Cumhurbaşkanı seçilen kişinin TBMM üyeliği sona erer; YSK’nın kesinleşen tutanağı TBMM Genel Kuruluna sunmasıyla yeni Cumhurbaşkanı TBMM önünde ant içer ve göreve başlar.',
+      '2709 m.101/son, 103 · 6271 m.20'
+    ),
+    qKarma(
+      8,
+      12,
+      'İleri',
+      '7062 sayılı Yüksek Seçim Kurulunun Teşkilat ve Görevleri Hakkında Kanun uyarınca YSK’nın çalışma düzeni, toplanma ve karar yeter sayılarıyla ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'Kurul yalnızca 3 üyeyle toplanabilir ve eşitlik halinde karar reddedilmiş sayılır.',
+        'Kurul, 7 asıl üyenin tamamıyla (eksiklik varsa yedeklerin katılımıyla) toplanır ve katılanların salt çoğunluğuyla karar verir; oyların eşitliği hâlinde Başkanın bulunduğu taraf üstün tutulur.',
+        'YSK toplantılarına TBMM Başkanı da oy hakkıyla katılır.',
+        'YSK’nın siyasi parti seçim itirazlarına dair kararlarına karşı Yargıtay Ceza Genel Kuruluna başvurulabilir.',
+        'YSK üyelerinin görev süresi dolmadan Cumhurbaşkanı kararnamesiyle görevden alınmaları mümkündür.',
+      ],
+      1,
+      '7062 sayılı Kanun m.9 uyarınca YSK, Başkan dahil 7 üye ile toplanır ve salt çoğunlukla karar verir; oyların eşitliği halinde Başkanın bulunduğu taraf üstün tutulur.',
+      '2709 m.79 · 7062 m.4, 9'
+    ),
+    qKarma(
+      8,
+      13,
+      'İleri',
+      '2709 sayılı Anayasanın 175. maddesine göre TBMM’de kabul edilen bir Anayasa değişikliği kanununun Cumhurbaşkanı tarafından farklı tutumlarla karşılanması hâli düşünüldüğünde aşağıdakilerden hangisi mümkündür?',
+      [
+        'TBMM üye tamsayısının 3/5’i ile 2/3’ü arasında (360–399 oy) kabul edilen bir Anayasa değişikliği kanununu Cumhurbaşkanı TBMM’ye iade edebilir veya Resmî Gazetede yayımlayarak zorunlu halkoyuna sunabilir; ancak doğrudan onaylayıp yürürlüğe koyamaz.',
+        '365 oyla kabul edilen bir Anayasa değişikliği kanununu Cumhurbaşkanı isterse halkoyuna sunmadan doğrudan onaylayıp yürürlüğe koyabilir.',
+        '410 oyla kabul edilen bir Anayasa değişikliği kanunu mutlaka zorunlu halkoyuna sunulur; Cumhurbaşkanı doğrudan onaylayamaz.',
+        'Cumhurbaşkanı Anayasa değişikliklerini TBMM’ye geri gönderme yetkisine sahip değildir.',
+        'Cumhurbaşkanı geri gönderilen Anayasa değişikliği kanunu TBMM’de yeniden 360 oyla kabul edilirse doğrudan yürürlüğe girmek zorundadır.',
+      ],
+      0,
+      '2709 m.175/3-5’e göre 360–399 oy aralığındaki kabulde Cumhurbaşkanı ya geri gönderir ya da zorunlu halkoyuna sunar (doğrudan onaylayamaz). 400+ oy kabulünde ise dilerse onaylar, dilerse halkoyuna sunar (veya geri gönderir).',
+      '2709 m.175 · 3376 m.2'
+    ),
+    qKarma(
+      8,
+      14,
+      'İleri',
+      '6271 sayılı Cumhurbaşkanı Seçimi Kanunu uyarınca Cumhurbaşkanı seçiminin "finansmanı ve adaylara yapılabilecek bağışlar" ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Adaylara yalnızca Türk vatandaşları tarafından nakdi yardım ve bağışta bulunulabilir.',
+        'Yabancı devletlerden, uluslararası kuruluşlardan, tüzel kişilerden ve Türk uyrukluğunda olmayan gerçek kişilerden bağış ve yardım alınamaz.',
+        'Adayların kabul edecekleri nakdi yardımların her bir kişi için üst sınırı kanunda gösterilen en yüksek Devlet memuru brüt aylığı esas alınarak belirlenir.',
+        'Adayların seçim hesaplarının denetimi Yüksek Seçim Kurulu tarafından yapılır ve usulsüz/aşırı bağışlar Hazineye irat kaydedilir.',
+        'Adaylara özel şirketlerin (anonim ve limited şirketlerin) sınırsız sponsorluk ve nakdi bağış yapması 6271 sayılı Kanunla serbest bırakılmıştır.',
+      ],
+      4,
+      '6271 sayılı Kanun m.14 uyarınca adaylar yabancı devletlerden, uluslararası kuruluşlardan, tüzel kişilerden ve Türk uyrukluğunda olmayan gerçek kişilerden bağış ve yardım alamazlar.',
+      '6271 m.14'
+    ),
+    qKarma(
+      8,
+      15,
+      'İleri',
+      '2709 sayılı Anayasanın 175. maddesinin son fıkrası gereğince, TBMM tarafından halkoyuna sunulması öngörülen bir Anayasa değişikliği kanununda halkoylamasına sunulacak maddelerin oylanmasına ilişkin özel yöntem hangisidir?',
+      [
+        'Halkoylamasına sunulan her bir Anayasa maddesi mutlaka birbirinden bağımsız ayrı zarflarda oylanır; birlikte oylama yapılamaz.',
+        'Hangi maddelerin birlikte veya ayrı oylanacağına YSK değil yalnızca Cumhurbaşkanı karar verir.',
+        'Meclis, Anayasa değişikliği hakkındaki kanunların kabulü sırasında, bu kanunun halkoylamasına sunulması halinde Anayasanın değiştirilen hükümlerinden hangilerinin birlikte, hangilerinin ayrı ayrı oylanacağını da karara bağlayabilir.',
+        'Anayasa değişiklikleri paket halinde dahi oylanamaz; en fazla 3 madde bir arada sorulabilir.',
+        'Halkoylaması pusulalarının şeklini TBMM Dilekçe Komisyonu belirler.',
+      ],
+      2,
+      '2709 m.175/son uyarınca hangi hükümlerin birlikte, hangilerinin ayrı ayrı oylanacağını Meclis karara bağlar.',
+      '2709 m.175/son · 3376 m.5'
+    ),
+    qKarma(
+      8,
+      16,
+      'Orta',
+      '2709 sayılı Anayasa ve 7062 sayılı Kanun kapsamında ilçe ve il seçim kurullarının düzenlediği seçim tutanaklarına karşı yapılan itirazlarda en son ve kesin karar mercii aşağıdakilerden hangisidir?',
+      [
+        'Yüksek Seçim Kurulu',
+        'Danıştay İdari Dava Daireleri Kurulu',
+        'Anayasa Mahkemesi İkinci Bölümü',
+        'Yargıtay Hukuk Genel Kurulu',
+        'TBMM Anayasa Komisyonu',
+      ],
+      0,
+      '2709 m.79 ve 7062 m.6 uyarınca ilçe seçim kurulunun işlemlerine karşı il seçim kuruluna, il seçim kurulu kararlarına ve tutanaklara karşı kesin karar mercii Yüksek Seçim Kuruludur.',
+      '2709 m.79 · 298 m.110–130 · 7062 m.6'
+    ),
+    qKarma(
+      8,
+      17,
+      'İleri',
+      '6271 sayılı Kanun m.13 ve 298 sayılı Kanun birlikte değerlendirildiğinde Cumhurbaşkanı seçiminin propaganda döneminde adayların radyo ve televizyondan yararlanma hakkına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'TRT’de propaganda konuşması yalnızca ilk turdan önce yapılır, ikinci oylamada yayın hakkı verilmez.',
+        'Yalnızca TBMM’de grubu bulunan partilerin adaylarına TRT’de süre tanınır; 100.000 seçmenle aday olanlara yayın hakkı verilmez.',
+        'Yayın sıralaması alfabetik sıraya göre Cumhurbaşkanlığı İletişim Başkanlığınca belirlenir.',
+        'Cumhurbaşkanı adayları, YSK tarafından belirlenen esaslar dahilinde Türkiye Radyo ve Televizyon Kurumu (TRT) radyo ve televizyonlarından eşit sürelerde yararlanırlar.',
+        'Adaylar yabancı dillerde de TRT propaganda yayını yapabilirler.',
+      ],
+      3,
+      '6271 m.13 uyarınca Cumhurbaşkanı adayları (aday gösterme usulünden bağımsız olarak) YSK’nın belirlediği esaslar çerçevesinde ad çekmeyle saptanan sırada ve eşit sürelerde TRT üzerinden propaganda konuşması yapma hakkına sahiptirler.',
+      '2709 m.31, 79 · 6271 m.13 · 298 m.52'
+    ),
+    qKarma(
+      8,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 101. maddesi ile 6271 sayılı Kanun m.4 birlikte incelendiğinde, Cumhurbaşkanlığı seçiminin ikinci turundan önce birinci turda ikinci sırayı alan adayın vefatı hâlinde uygulanacak prosedür nasıl işler?',
+      [
+        'İkinci oylama birinci oylamayı takip eden ikinci Pazar günü yapılır; vefat eden adayın yerine birinci oylamada üçüncü en çok oyu almış olan aday ikame edilir ve oylama bu iki aday arasında gerçekleştirilir.',
+        'İkinci tur süresiz olarak ertelenir ve 6 ay sonra baştan adaylık başvurusu alınır.',
+        'Birinci turda en çok oyu alan aday hiçbir oylama yapılmaksızın doğrudan seçilmiş ilan edilir.',
+        'TBMM Genel Kurulu 3/5 çoğunlukla yeni Cumhurbaşkanını kendi içinden seçer.',
+        'Ölen adayın mensup olduğu parti genel başkanı doğrudan aday sayılır.',
+      ],
+      0,
+      '2709 m.101/4 ve 6271 m.4/3 uyarınca ikinci oylamaya katılmaya hak kazanan adaylardan birinin herhangi bir nedenle seçime katılmaması hâlinde boşalan adaylık birinci oylamadaki sıraya göre ikame edilir.',
+      '2709 m.101/4 · 6271 m.4/3'
+    ),
+    qKarma(
+      8,
+      19,
+      'İleri',
+      '2709 sayılı Anayasanın 116. maddesi uyarınca Cumhurbaşkanı veya TBMM tarafından seçimlerin yenilenmesine karar verilmesi hâlinde "seçim tarihi" ve "göreve devam" bakımından aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Yenileme kararının alındığı anda mevcut Meclis fesholunur ve Cumhurbaşkanına 60 gün süreyle TBMM Başkanı vekâlet eder.',
+        'Yenileme kararının alındığı tarihten sonraki altmışıncı günü takip eden ilk Pazar günü her iki seçim birlikte yapılır; yeni TBMM ve yeni Cumhurbaşkanı göreve başlayıncaya kadar mevcut Meclisin ve Cumhurbaşkanının yetki ve görevleri devam eder.',
+        'Yenileme kararının yayımından 30 gün sonra yalnızca TBMM seçimi yapılır.',
+        'Cumhurbaşkanı seçim yenileme kararını yalnızca Anayasa Mahkemesinin izniyle alabilir.',
+        'TBMM’nin seçim yenileme kararı alabilmesi için üye tamsayısının salt çoğunluğu (301) yeterlidir.',
+      ],
+      1,
+      '2709 m.116/1-4 ve 6271 m.3/4 uyarınca TBMM (3/5) veya CB tarafından yenileme kararı alınırsa 60. günü takip eden ilk Pazar günü her iki seçim birlikte yapılır; yeniler göreve başlayıncaya kadar mevcut organların yetkileri sürer.',
+      '2709 m.116 · 6271 m.3 · 2839 m.8'
+    ),
+    qKarma(
+      8,
+      20,
+      'İleri',
+      'Bir ilçede Anayasa değişikliği halkoylamasının icrası sırasında, 3376 sayılı Kanun ve 298 sayılı Kanunun ilgili hükümleri çerçevesinde oy sayım tutanağında maddi hesap hatası yapıldığı iddia edilmektedir. Bu tutanağa karşı ilçe ve il seçim kurulları nezdindeki itiraz zinciri sonucunda verilecek nihai karara karşı aşağıdaki mercilerden hangisine başvurulabilir?',
+      [
+        'YSK kararına karşı 10 gün içinde Danıştay Onuncu Dairesinde iptal davası açılır.',
+        'İlçe seçim kurulu kararına karşı doğrudan İl İdare Kuruluna başvurulur.',
+        'Halkoylaması itirazları TBMM Dilekçe Komisyonu tarafından kesin karara bağlanır.',
+        'YSK’nın sayım tutanağı kararına karşı 30 gün içinde AYM’ye bireysel başvuru yapılır.',
+        'İlçe seçim kurulu kararına karşı il seçim kuruluna, il seçim kurulu kararına karşı Yüksek Seçim Kuruluna itiraz edilir; YSK’nın verdiği karar kesin olup Anayasa Mahkemesi dahil başka hiçbir mercie başvurulamaz.',
+      ],
+      4,
+      '2709 m.79, 3376 m.9 ve 298 sayılı Kanun hükümleri uyarınca halkoylamasındaki itirazlar seçim kurulları hiyerarşisi içinde (ilçe -> il -> YSK) kesin karara bağlanır ve YSK kararlarına karşı başka hiçbir mercie başvurulamaz.',
+      '2709 m.79 · 3376 m.9 · 298 m.110–130 · 7062 m.6'
+    ),
+  ],
+};

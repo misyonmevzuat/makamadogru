@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('5901', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_5901_P09_10: AnayasaTestPack[] = [
+  {
+    id: 'kanun-5901-test-09',
+    testNumber: 9,
+    title: 'Test 09 · Türk Vatandaşlığı Kanunu Sentez ve Uygulama',
+    articleRange: '5901 s. K. Tamamı',
+    focusSummary: 'Doğum, genel yolla, istisnai yolla kazanma, çıkma, kaybettirme, Mavi Kart ve karma vakalar.',
+    durationMinutes: 25,
+    questions: [
+      q(9, 1, 'Temel',
+        '5901 sayılı Kanun uyarınca Türk vatandaşlığının kazanılması yolları arasında aşağıdakilerden hangisi yer almaz?',
+        [
+          'Mahkeme kararıyla doğrudan vatandaşlığa atanma',
+          'Doğumla kazanma (soybağı/doğum yeri)',
+          'Yetkili makam kararıyla (genel yolla kazanma)',
+          'İstisnai yolla kazanma (CB kararı)',
+          'Evlenme yoluyla kazanma',
+        ],
+        0,
+        'Mahkeme kararıyla doğrudan vatandaşlığa atanma diye bir kazanma yolu yoktur; idari kararlar esastır.',
+        '5901 s. Kanun m.6–16'
+      ),
+      q(9, 2, 'Orta',
+        '5901 sayılı Kanun m.11 uyarınca genel yolla vatandaşlık başvurusunda aranan ikamet süresi kaç yıldır?',
+        [
+          'Kesintisiz 5 yıl',
+          '3 yıl',
+          '10 yıl',
+          '1 yıl',
+          'İkamet şartı yoktur',
+        ],
+        0,
+        'Genel yolla vatandaşlıkta kesintisiz 5 yıl ikamet şarttır.',
+        '5901 s. Kanun m.11'
+      ),
+      q(9, 3, 'İleri',
+        '5901 sayılı Kanun m.12 uyarınca istisnai vatandaşlığa alma kararını veren makam hangisidir?',
+        [
+          'Cumhurbaşkanı',
+          'İçişleri Bakanı',
+          'TBMM',
+          'Anayasa Mahkemesi',
+          'Vali',
+        ],
+        0,
+        'İstisnai vatandaşlığa alma yetkisi Cumhurbaşkanına aittir.',
+        '5901 s. Kanun m.12'
+      ),
+      q(9, 4, 'Temel',
+        '5901 sayılı Kanun m.16 uyarınca evlenme yoluyla vatandaşlık başvurusunda aranan en az evlilik süresi ne kadardır?',
+        [
+          '3 yıl',
+          '1 yıl',
+          '5 yıl',
+          '6 ay',
+          '10 yıl',
+        ],
+        0,
+        'Evlenme yoluyla başvuru için en az 3 yıl evli olmak gerekir.',
+        '5901 s. Kanun m.16'
+      ),
+      q(9, 5, 'Orta',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart sahipleri hangi haklardan yararlanamaz?',
+        [
+          'Seçme ve seçilme hakkı, askerlik ödevi ve asli/sürekli kamu memurluğu',
+          'Mülk edinme hakkı',
+          'Şirket kurma hakkı',
+          'Çalışma hakkı',
+          'Miras hakkı',
+        ],
+        0,
+        'Mavi Kartlılar seçme-seçilme, askerlik ve asli memuriyet dışındaki haklardan yararlanır.',
+        '5901 s. Kanun m.28'
+      ),
+      q(9, 6, 'İleri',
+        '5901 sayılı Kanun m.31 uyarınca vatandaşlığın "iptal" edilmesi hangi durumda söz konusu olur?',
+        [
+          'Yalan beyan ve önemli hususların gizlenmesi suretiyle vatandaşlık kazanıldığının tespiti halinde',
+          'Vergi borcu ödenmediğinde',
+          'Askerlik yapılmadığında',
+          'Yurtdışına taşınıldığında',
+          'İşsiz kalındığında',
+        ],
+        0,
+        'İptal kurumu yalan beyan ve gizleme ile haksız kazanılan durumlarda uygulanır.',
+        '5901 s. Kanun m.31'
+      ),
+      q(9, 7, 'Temel',
+        '5901 sayılı Kanun m.25 uyarınca çıkma izni vermeye yetkili makam hangisidir?',
+        [
+          'İçişleri Bakanlığı',
+          'Cumhurbaşkanı',
+          'TBMM',
+          'Valilik',
+          'Mahkeme',
+        ],
+        0,
+        'Çıkma izni İçişleri Bakanlığı tarafından verilir.',
+        '5901 s. Kanun m.25'
+      ),
+      q(9, 8, 'Orta',
+        '5901 sayılı Kanun m.44 uyarınca çifte / çoklu vatandaşlık durumu Türk hukukunda nasıl düzenlenmiştir?',
+        [
+          'Kural olarak kabul edilmiştir; birden fazla vatandaşlığa sahip olmak mümkündür',
+          'Kesinlikle yasaktır',
+          'Sadece 2 tanesine izin verilir',
+          'Cumhurbaşkanı iznine bağlıdır',
+          'Mahkeme kararıyla mümkündür',
+        ],
+        0,
+        'Türk hukuku çok vatandaşlığı benimsemiştir.',
+        '5901 s. Kanun m.44'
+      ),
+      q(9, 9, 'Temel',
+        '5901 sayılı Kanun m.38 uyarınca yurt içindeki vatandaşlık başvuruları nereye yapılır?',
+        [
+          'Valiliklere',
+          'Doğrudan Bakanlığa',
+          'Belediyelere',
+          'Noterliklere',
+          'Emniyete',
+        ],
+        0,
+        'Yurt içinde başvurular valiliklere yapılır.',
+        '5901 s. Kanun m.38'
+      ),
+      q(9, 10, 'İleri',
+        '5901 sayılı Kanun m.1–46 hükümleri birlikte ele alındığında, vatandaşlık hukukunun temel dayanağı nedir?',
+        [
+          'Birey ile devlet arasındaki hukuki ve siyasi bağın anayasal ve kanuni esaslara bağlanmasıdır',
+          'Yabancıların sınır dışı edilmesidir',
+          'Vergi gelirlerinin artırılmasıdır',
+          'Nüfus sayımının yapılmasıdır',
+          'Askeri alımların düzenlenmesidir',
+        ],
+        0,
+        'Vatandaşlık kanunu devlet-birey bağının hukuki temelidir.',
+        '5901 s. Kanun m.1–46'
+      )
+    ]
+  },
+  {
+    id: 'kanun-5901-test-10',
+    testNumber: 10,
+    title: 'Test 10 · 5901 Sayılı Türk Vatandaşlığı Kanunu Büyük Final Sentezi',
+    articleRange: '5901 s. K. Tamamı (m. 1–46)',
+    focusSummary: 'Kaymakamlık sınavı formatında 5901 sayılı Kanun soruları ve final provası.',
+    durationMinutes: 25,
+    questions: [
+      q(10, 1, 'Temel',
+        '5901 sayılı Kanun m.1 uyarınca bu Kanunun amacı nedir?',
+        [
+          'Türk vatandaşlığının kazanılması ve kaybetilmesine ilişkin usul ve esasları düzenlemek',
+          'Yabancıların çalışma izinlerini düzenlemek',
+          'Pasaport kanununu uygulamak',
+          'Nüfus hizmetlerini yürütmek',
+          'Milletvekili seçimlerini düzenlemek',
+        ],
+        0,
+        'Kanun Türk vatandaşlığının kazanılması ve kaybedilmesi esaslarını düzenler.',
+        '5901 s. Kanun m.1'
+      ),
+      q(10, 2, 'Orta',
+        '5901 sayılı Kanun m.6 uyarınca doğumla vatandaşlık kazanmada esas alınan temel ilke nedir?',
+        [
+          'Soybağı esası',
+          'Doğum yeri esprisi',
+          'İkamet esası',
+          'Vergi ödeme esprisi',
+          'Eğitim durumu esprisi',
+        ],
+        0,
+        'Doğumla kazanmada temel ilke soybağı esasıdır.',
+        '5901 s. Kanun m.6'
+      ),
+      q(10, 3, 'İleri',
+        '5901 sayılı Kanun m.11 uyarınca genel yolla vatandaşlık başvurusunda aranan ikamet süresi ve karar makamı kimdir?',
+        [
+          'Kesintisiz 5 yıl ikamet ve İçişleri Bakanlığı',
+          '3 yıl ikamet ve Cumhurbaşkanı',
+          '10 yıl ikamet ve TBMM',
+          'İkamet şartı yok, valilik',
+          '2 yıl ikamet ve Danıştay',
+        ],
+        0,
+        'Genel yolla başvuru için kesintisiz 5 yıl ikamet ve İçişleri Bakanlığı kararı gerekir.',
+        '5901 s. Kanun m.11, 39'
+      ),
+      q(10, 4, 'Temel',
+        '5901 sayılı Kanun m.12 uyarınca istisnai vatandaşlığa alma kararı hangi makam tarafından verilir?',
+        [
+          'Cumhurbaşkanı kararı',
+          'İçişleri Bakanlığı',
+          'TBMM',
+          'Anayasa Mahkemesi',
+          'Vali',
+        ],
+        0,
+        'İstisnai vatandaşlığa alma Cumhurbaşkanı kararıyla yapılır.',
+        '5901 s. Kanun m.12'
+      ),
+      q(10, 5, 'Orta',
+        '5901 sayılı Kanun m.16 uyarınca evlenme yoluyla başvuruda aranan asgari evlilik süresi kaç yıldır?',
+        [
+          '3 yıl',
+          '1 yıl',
+          '5 yıl',
+          '10 yıl',
+          '6 ay',
+        ],
+        0,
+        'Evlenme yoluyla başvuru için en az 3 yıl evli olmak şarttır.',
+        '5901 s. Kanun m.16'
+      ),
+      q(10, 6, 'İleri',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart sahiplerine tanınmayan haklar nelerdir?',
+        [
+          'Seçme ve seçilme, askerlik ödevi ve asli/sürekli kamu memurluğu',
+          'Mülk edinme',
+          'Şirket kurma',
+          'Çalışma',
+          'Miras',
+        ],
+        0,
+        'Mavi Kartlılar seçme-seçilme, askerlik ve memuriyet haklarından yararlanamaz.',
+        '5901 s. Kanun m.28'
+      ),
+      q(10, 7, 'Temel',
+        '5901 sayılı Kanun m.31 uyarınca vatandaşlığın "iptal" edilmesi hangi sebebe dayanır?',
+        [
+          'Yalan beyan veya önemli hususların gizlenmesi',
+          'Vergi borcu',
+          'Askerlik yapmama',
+          'Yurtdışına taşınma',
+          'İşsiz kalma',
+        ],
+        0,
+        'İptal sebebi yalan beyan ve gizlemedir.',
+        '5901 s. Kanun m.31'
+      ),
+      q(10, 8, 'Orta',
+        '5901 sayılı Kanun m.25 uyarınca çıkma izni vermeye yetkili makam hangisidir?',
+        [
+          'İçişleri Bakanlığı',
+          'Cumhurbaşkanı',
+          'TBMM',
+          'Valilik',
+          'Mahkeme',
+        ],
+        0,
+        'Çıkma izni İçişleri Bakanlığı tarafından verilir.',
+        '5901 s. Kanun m.25'
+      ),
+      q(10, 9, 'Temel',
+        '5901 sayılı Kanun m.44 uyarınca çok vatandaşlık durumu Türk hukukunda nasıldır?',
+        [
+          'Mümkündür (kabul edilmiştir)',
+          'Yasaktır',
+          'İzne bağlıdır',
+          'Mahkeme kararı gerekir',
+          'Sadece çocuklara tanınır',
+        ],
+        0,
+        'Çok vatandaşlık Türk hukukunda kabul edilmiştir.',
+        '5901 s. Kanun m.44'
+      ),
+      q(10, 10, 'İleri',
+        '5901 sayılı Kanun m.1–46 hükümleri bir bütün olarak incelendiğinde, bu kanunun temel işlevi nedir?',
+        [
+          'Türk vatandaşlığının kazanılması, kaybedilmesi ve Mavi Kart statüsünü güvence altına alarak hukuki düzeni sağlamak',
+          'Yabancıları ülkeye yerleştirmek',
+          'Nüfus istatistiği tutmak',
+          'Pasaport basmak',
+          'Vize vermek',
+        ],
+        0,
+        '5901 sayılı Kanun vatandaşlık rejimini düzenleyen temel yasal metindir.',
+        '5901 s. Kanun m.1–46'
+      )
+    ]
+  }
+];

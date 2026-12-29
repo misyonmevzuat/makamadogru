@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2893', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2893_P09_10: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2893-test-09',
+    testNumber: 9,
+    title: 'Test 09 · Türk Bayrağı Kanunu Kapanış Sentezi',
+    articleRange: '2893 s. K. m. 1–9',
+    focusSummary: 'Bayrak Kanununun genel hükümleri, ölçüleri, törenleri ve koruma kuralları.',
+    durationMinutes: 25,
+    questions: [
+      q(9, 1, 'Temel',
+        '2893 sayılı Kanun uyarınca Türk Bayrağının şekli nedir?',
+        [
+          'Al zemin üzerine beyaz ay ve yıldız',
+          'Beyaz zemin üzerine kırmızı ay',
+          'Mavi zemin üzerine sarı yıldız',
+          'Yeşil zemin üzerine beyaz ay',
+          'Siyah zemin',
+        ],
+        0,
+        'Türk Bayrağı al zemin üzerine beyaz ay ve yıldızdan oluşur.',
+        '2893 s. Kanun m.2'
+      ),
+      q(9, 2, 'Orta',
+        '2893 sayılı Kanun m.3 uyarınca bayrak çekme saatleri nasıldır?',
+        [
+          'Güneş doğuşunda çekilir, batışında indirilir',
+          '24 saat kesintisiz kalır',
+          'Sadece gece çekilir',
+          'Öğle vakti çekilir',
+          'İsteğe bağlıdır',
+        ],
+        0,
+        'Gündüz çekilir, batışta indirilir.',
+        '2893 s. Kanun m.3'
+      ),
+      q(9, 3, 'İleri',
+        '2893 sayılı Kanun m.4 uyarınca hangi binada bayrak hiçbir zaman yarıya çekilmez?',
+        [
+          'Türkiye Büyük Millet Meclisi (TBMM)',
+          'Çankaya Köşkü',
+          'Valilik binaları',
+          'Emniyet Müdürlüğü',
+          'Belediye binaları',
+        ],
+        0,
+        'TBMM’de bayrak hiçbir zaman yarıya çekilmez.',
+        '2893 s. Kanun m.4'
+      ),
+      q(9, 4, 'Temel',
+        '2893 sayılı Kanun m.6 uyarınca tabuta bayrak örtme hakkı kime aittir?',
+        [
+          'Şehitler, askerler, polisler ve devlet protokolü',
+          'Herkes',
+          'Sadece yabancılar',
+          'Zenginler',
+          'Hiç kimse',
+        ],
+        0,
+        'Tabuta bayrak örtme hakkı şehitler, askerler, polisler ve devlet erkanına mahsustur.',
+        '2893 s. Kanun m.6'
+      ),
+      q(9, 5, 'Orta',
+        '2893 sayılı Kanun m.7 uyarınca yırtık, kirli veya soluk bayrak asmanın cezai karşılığı nedir?',
+        [
+          'Mülki amir tarafından idari para cezası',
+          'Hapis cezası (TCK m.300)',
+          'Ödül',
+          'Cezası yoktur',
+          'Sınır dışı',
+        ],
+        0,
+        'Yırtık/kirli bayrak asmak mülki amirlerce idari para cezasıyla cezalandırılır.',
+        '2893 s. Kanun m.7, 8'
+      ),
+      q(9, 6, 'İleri',
+        '2893 sayılı Kanun m.8 uyarınca idari para cezası vermeye yetkili makam kimdir?',
+        [
+          'Mahallin en büyük mülki amiri (Vali / Kaymakam)',
+          'Asliye Ceza Hakimi',
+          'Cumhuriyet Başsavcısı',
+          'Belediye Başkanı',
+          'Okul Müdürü',
+        ],
+        0,
+        'İdari para cezası vermeye mülki amir yetkilidir.',
+        '2893 s. Kanun m.8'
+      ),
+      q(9, 7, 'Temel',
+        '2893 sayılı Kanun m.7 uyarınca Türk Bayrağının elbise, üniforma veya masa örtüsü yapılması yasak mıdır?',
+        [
+          'Evet, elbise ve masa örtüsü yapılması yasaktır',
+          'Serbesttir',
+          'Sadece yazın serbesttir',
+          'İzinle serbesttir',
+          'Kanunda hüküm yoktur',
+        ],
+        0,
+        'Bayrağın elbise veya masa örtüsü yapılması yasaktır.',
+        '2893 s. Kanun m.7'
+      ),
+      q(9, 8, 'Orta',
+        '2893 sayılı Kanun m.4 uyarınca millî yas ilan etme yetkisi hangi makama aittir?',
+        [
+          'Cumhurbaşkanı',
+          'TBMM',
+          'İçişleri Bakanlığı',
+          'Valilikler',
+          'Diyanet',
+        ],
+        0,
+        'Millî yas ilan yetkisi Cumhurbaşkanına aittir.',
+        '2893 s. Kanun m.4'
+      ),
+      q(9, 9, 'Temel',
+        '2893 sayılı Kanun m.3 uyarınca gece gönderde kalacak bayraklar için aranan zorunluluk nedir?',
+        [
+          'İyice aydınlatılması zorunludur',
+          'Aydınlatma şart değildir',
+          'Karanlıkta bırakılır',
+          'Bekçi tutulur',
+          'Direk sökülür',
+        ],
+        0,
+        'Gece gönderde kalacak bayrakların aydınlatılması şarttır.',
+        '2893 s. Kanun m.3'
+      ),
+      q(9, 10, 'İleri',
+        '2893 sayılı Kanun m.1–9 hükümleri bir bütün olarak incelendiğinde, bu kanunun Türk milletine ve devletine yüklediği en temel ödev nedir?',
+        [
+          'Türk Bayrağının onurunu, saygınlığını korumak ve kurallara uygun şekilde bayrağı yüceltmek',
+          'Bayrak satmak',
+          'Yabancı bayrakları yasaklamak',
+          'Tüm binaları kırmızıya boyamak',
+          'Askeri zorunluluğu artırmak',
+        ],
+        0,
+        'Bayrak kanunu milletin onur simgesi olan bayrağın korunmasını ve saygınlığını emreder.',
+        '2893 s. Kanun m.1–9'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2893-test-10',
+    testNumber: 10,
+    title: 'Test 10 · 2893 Sayılı Türk Bayrağı Kanunu Büyük Final Sentezi',
+    articleRange: '2893 s. K. Tamamı (m. 1–9)',
+    focusSummary: 'Kaymakamlık sınavı formatında Türk Bayrağı Kanunu soruları ve final provası.',
+    durationMinutes: 25,
+    questions: [
+      q(10, 1, 'Temel',
+        '2893 sayılı Kanun m.1 uyarınca bu Kanunun amacı nedir?',
+        [
+          'Türk Bayrağının şeklini, özelliklerini, çekilmesini, indirilmesini ve korunmasını düzenlemek',
+          'Bayrak imalatını denetlemek',
+          'Okullarda törenleri kaldırmak',
+          'Ticari markaları korumak',
+          'Vergi toplamak',
+        ],
+        0,
+        'Kanun bayrağın şeklini, kullanımını ve korunmasını düzenler.',
+        '2893 s. Kanun m.1'
+      ),
+      q(10, 2, 'Orta',
+        '2893 sayılı Kanun m.2 uyarınca Türk Bayrağının en boy oranı standardı nedir?',
+        [
+          '1 : 1,5 (veya 2:3)',
+          '1 : 2',
+          '3 : 4',
+          'Kare (1:1)',
+          'Oranı yoktur',
+        ],
+        0,
+        'Bayrağın en boy oranı 1 : 1,5 olarak belirlenmiştir.',
+        '2893 s. Kanun m.2'
+      ),
+      q(10, 3, 'İleri',
+        '2893 sayılı Kanun m.3 uyarınca kamu kurumlarında bayrak çekme ve indirme saatleri nasıldır?',
+        [
+          'Güneş doğuşunda çekilir, batışında indirilir',
+          '24 saat kalır',
+          'Gece çekilir',
+          'Öğle vakti iner',
+          'İsteğe bağlıdır',
+        ],
+        0,
+        'Gündüz çekilir, batışta indirilir.',
+        '2893 s. Kanun m.3'
+      ),
+      q(10, 4, 'Temel',
+        '2893 sayılı Kanun m.4 uyarınca bayrağın yarıya çekileceği resmi günler hangileridir?',
+        [
+          '10 Kasım ve Cumhurbaşkanınca ilan edilen millî yas günleri',
+          '29 Ekim',
+          '23 Nisan',
+          '1 Mayıs',
+          'Her hafta sonu',
+        ],
+        0,
+        'Bayrak 10 Kasım’da ve millî yas günlerinde yarıya çekilir.',
+        '2893 s. Kanun m.4'
+      ),
+      q(10, 5, 'Orta',
+        '2893 sayılı Kanun m.6 uyarınca kimlerin tabutuna bayrak örtülebilir?',
+        [
+          'Şehitler, askerler, polisler ve protokolde yer alan devlet erkanı',
+          'Herkes',
+          'Sadece yabancılar',
+          'Zenginler',
+          'Hiç kimse',
+        ],
+        0,
+        'Tabuta bayrak örtme hakkı şehitler, asker, polis ve devlet erkanına mahsustur.',
+        '2893 s. Kanun m.6'
+      ),
+      q(10, 6, 'İleri',
+        '2893 sayılı Kanun m.7 uyarınca yasaklara aykırı davrananlara kim idari para cezası verir?',
+        [
+          'Mahallin en büyük mülki amiri (Vali veya Kaymakam)',
+          'Asliye Ceza Hakimi',
+          'Cumhuriyet Başsavcısı',
+          'Belediye Başkanı',
+          'Okul Müdürü',
+        ],
+        0,
+        'İdari para cezası vermeye mülki amir yetkilidir.',
+        '2893 s. Kanun m.8'
+      ),
+      q(10, 7, 'Temel',
+        '2893 sayılı Kanun m.7 uyarınca siyasi parti ambleminde bayrak kullanmak yasal mıdır?',
+        [
+          'Kesinlikle yasaktır',
+          'Serbesttir',
+          'İzinle serbesttir',
+          'Sadece seçimde serbesttir',
+          'Kanunda hüküm yoktur',
+        ],
+        0,
+        'Siyasi parti amblem ve flamalarında Türk Bayrağı kullanılamaz.',
+        '2893 s. Kanun m.7'
+      ),
+      q(10, 8, 'Orta',
+        '2893 sayılı Kanun m.4 uyarınca TBMM’de bayrak yarıya çekilir mi?',
+        [
+          'Asla çekilmez; TBMM’de bayrak hiçbir zaman yarıya indirilmez',
+          'Her millî yasta çekilir',
+          '10 Kasım’da çekilir',
+          'Vali talimatıyla çekilir',
+          'Gece yarısı çekilir',
+        ],
+        0,
+        'TBMM bayrağı hiçbir zaman yarıya çekilmez.',
+        '2893 s. Kanun m.4'
+      ),
+      q(10, 9, 'Temel',
+        '2893 sayılı Kanun m.3 uyarınca gece gönderde kalacak bayrağın şartı nedir?',
+        [
+          'Aydınlatılması zorunludur',
+          'Aydınlatma şart değildir',
+          'Karanlıkta kalır',
+          'Bekçi tutulur',
+          'Direk sökülür',
+        ],
+        0,
+        'Gece gönderde kalacak bayrakların aydınlatılması şarttır.',
+        '2893 s. Kanun m.3'
+      ),
+      q(10, 10, 'İleri',
+        '2893 sayılı Kanun m.1–9 hükümleri bir bütün olarak değerlendirildiğinde, Türk Bayrağının hukuki statüsü nedir?',
+        [
+          'Devletin bağımsızlığının ve ulusal egemenliğinin en temel simgesi olup kanunla sıkı şekilde korunmuştur',
+          'Ticari bir amblemdir',
+          'Sadece spor sembolüdür',
+          'Turistik bir bayraktır',
+          'Belediye logosudur',
+        ],
+        0,
+        'Türk Bayrağı devletin egemenlik alameti ve en kutsal hukuki simgesidir.',
+        '2893 s. Kanun m.1–9'
+      )
+    ]
+  }
+];

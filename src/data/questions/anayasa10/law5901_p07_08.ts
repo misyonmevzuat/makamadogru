@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('5901', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_5901_P07_08: AnayasaTestPack[] = [
+  {
+    id: 'kanun-5901-test-07',
+    testNumber: 7,
+    title: 'Test 07 · Mavi Kart Uygulaması ve Hakları (5901 s. K. m. 28)',
+    articleRange: '5901 s. K. m. 28',
+    focusSummary: 'Mavi Kart (Üçüncü dereceye kadar altsoylar, seçme-seçilme ve memuriyet dışındaki haklardan yararlanma, askerlik muafiyeti).',
+    durationMinutes: 25,
+    questions: [
+      q(7, 1, 'Temel',
+        '5901 sayılı Kanun m.28 uyarınca düzenlenen "Mavi Kart" (eski pembe kart) kime verilir?',
+        [
+          'Doğumla Türk vatandaşı olup da çıkma izni almak suretiyle Türk vatandaşlığını kaybedenler ve bunların üçüncü dereceye kadar altsoylarına',
+          'Türkiye’yi turist olarak ziyaret eden yabancılara',
+          'Türkiye’de evlenen tüm yabancılara',
+          'Siyasi mültecilere',
+          'Yabancı devlet diplomatlarına',
+        ],
+        0,
+        '5901 m.28 gereğince çıkma izniyle Türk vatandaşlığını kaybedenler ve 3. dereceye kadar altsoylarına Mavi Kart verilir.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 2, 'Orta',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart sahiplerine tanınmayan / yasak olan haklar arasında hangisi yer almaz?',
+        [
+          'Miras edinme ve mülk sahibi olma',
+          'Seçme ve seçilme hakkı',
+          'Askerlik yapma ödevi',
+          'Kamu kurum ve kuruluşlarında asli ve sürekli memur olarak atanma',
+          'Seçme-seçilme ve askerlik',
+        ],
+        0,
+        'Mavi Kartlılar mülk edinme, çalışma ve miras haklarından yararlanırlar; seçme-seçilme, askerlik ve memuriyet hakları yoktur.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 3, 'İleri',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart sahiplerinin Türkiye’de mülk edinme ve şirket kurma hakları Türk vatandaşları ile aynı mıdır?',
+        [
+          'Evet, Türk vatandaşlarına tanınan mülkiyet ve ekonomik haklardan aynen yararlanmaya devam ederler',
+          'Hayır, hiçbir mülk edinemezler',
+          'Sadece kiracı olabilirler',
+          'Şirket kurmaları yasaktır',
+          'Sadece tarla alabilirler',
+        ],
+        0,
+        'Mavi Kartlılar mülk edinme, şirket kurma ve çalışma haklarında Türk vatandaşları gibi işlem görürler.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 4, 'Temel',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kartlılar Türkiye’de askerlik hizmeti yapmakla yükümlü müdür?',
+        [
+          'Hayır, askerlik hizmeti yapma yükümlülükleri yoktur',
+          'Evet, zorunlu askerlik yaparlar',
+          'Sadece bedelli askerlik yaparlar',
+          'Savaş çıkarsa çağrılırlar',
+          'Gönüllü asker olurlar',
+        ],
+        0,
+        'Mavi Kartlılar Türk vatandaşlığından çıktıkları için askerlik hizmetinden muaftır.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 5, 'Orta',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart sahiplerinin kaçıncı dereceye kadar altsoyları Mavi Karttan yararlanabilir?',
+        [
+          'Üçüncü (3.) dereceye kadar altsoyları',
+          'Sadece çocukları',
+          'Torunları bile yararlanamaz',
+          'Sınırsız soy',
+          'Yalnızca eşleri',
+        ],
+        0,
+        'Çıkma izni alanların üçüncü dereceye kadar altsoyları da Mavi Kart haklarından yararlanabilir.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 6, 'İleri',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart sahiplerinin kamu kurumlarında "asli ve sürekli memur" olarak kadroya atanması mümkün müdür?',
+        [
+          'Hayır, asli ve sürekli kamu görevlerine (memuriyete) atanamazlar; ancak sözleşmeli statüde veya özel sektörde çalışabilirler',
+          'Evet, her devlet kurumunda vali veya bakan olabilirler',
+          'Sadece belediye başkanı seçilebilirler',
+          'Hakim ve savcı olabilirler',
+          'Askeri general olabilirler',
+        ],
+        0,
+        'Mavi Kartlılar asli ve sürekli kamu görevlerine (memuriyete) atanamazlar.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 7, 'Temel',
+        '5901 sayılı Kanun m.28 kapsamında Mavi Kartlılar Türkiye’deki belediye seçimlerinde oy kullanabilir mi?',
+        [
+          'Hayır, seçme ve seçilme hakları bulunmadığından oy kullanamazlar',
+          'Evet, tüm seçimlerde oy kullanırlar',
+          'Sadece muhtarlık seçiminde oy verirler',
+          'Belediye başkanı seçilebilirler',
+          'Milletvekili seçebilirler',
+        ],
+        0,
+        'Seçme ve seçilme hakları Mavi Kartlılar için kısıtlanmıştır (oy kullanamazlar).',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 8, 'Orta',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart sahiplerine sosyal güvenlik hakları (emeklilik, sağlık vb.) bakımından nasıl bir statü uygulanır?',
+        [
+          'Türk vatandaşları gibi sosyal güvenlik haklarından yararlanırlar',
+          'Hiçbir sosyal güvenceleri yoktur',
+          'Sadece yurtdışı sigortaları geçerlidir',
+          'Sağlık hizmetlerinden ücretli yararlanamazlar',
+          'Emekli olamazlar',
+        ],
+        0,
+        'Sosyal güvenlik ve çalışma haklarında Türk vatandaşlarıyla benzer haklara sahiptirler.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 9, 'Temel',
+        '5901 sayılı Kanun m.28 uyarınca Mavi Kart belgesi hangi kurum tarafından düzenlenip verilir?',
+        [
+          'Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü / Valilikler',
+          'Milli Eğitim Bakanlığı',
+          'Ulaştırma Bakanlığı',
+          'Kültür ve Turizm Bakanlığı',
+          'Belediye başkanlığı',
+        ],
+        0,
+        'Mavi Kartlar Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü koordinesinde valiliklerce verilir.',
+        '5901 s. Kanun m.28'
+      ),
+      q(7, 10, 'İleri',
+        '5901 sayılı Kanun m.28 ve m.13 hükümleri birlikte düşünüldüğünde, Mavi Kart sahibi bir kişi yeniden tam Türk vatandaşlığına dönmek isterse ne yapmalıdır?',
+        [
+          'İçişleri Bakanlığına başvurarak yeniden kazanma (m.13) hükümlerinden yararlanıp Mavi Kartı iade edebilir',
+          '5 yıl yeniden ikamet etmek zorundadır',
+          'Asla geri dönemezyi',
+          'Sadece TBMM kararıyla dönebilir',
+          'Yabancı vatandaşlıktan çıkamaz',
+        ],
+        0,
+        'Mavi Kartlılar istedikleri zaman m.13 şartlarıyla tam Türk vatandaşlığına geri dönebilirler.',
+        '5901 s. Kanun m.13, 28'
+      )
+    ]
+  },
+  {
+    id: 'kanun-5901-test-08',
+    testNumber: 8,
+    title: 'Test 08 · Vatandaşlık Başvuru İnceleme Komisyonu ve Usuller',
+    articleRange: '5901 s. K. m. 36–45',
+    focusSummary: 'Başvuru makamları, Vatandaşlık Başvuru İnceleme Komisyonu, çok vatandaşlık durumu ve idari yargı denetimi.',
+    durationMinutes: 25,
+    questions: [
+      q(8, 1, 'Temel',
+        '5901 sayılı Kanun m.38 uyarınca Türk vatandaşlığını kazanmak veya kaybetmek isteyenlerin başvuracağı yerler nerelerdir?',
+        [
+          'Yurt içinde valilikler, yurt dışında dış temsilcilikler (konsolosluklar)',
+          'Doğrudan Anayasa Mahkemesi',
+          'Belediye vezneleri',
+          'Noterler',
+          'Emniyet karakolları',
+        ],
+        0,
+        '5901 m.38 gereğince başvurular yurt içinde valiliğe, yurt dışında konsolosluklara yapılır.',
+        '5901 s. Kanun m.38'
+      ),
+      q(8, 2, 'Orta',
+        '5901 sayılı Kanun uyarınca illerde kurulan "Vatandaşlık Başvuru İnceleme Komisyonu"nun başkanı kimdir?',
+        [
+          'Vali veya görevlendireceği vali yardımcısı',
+          'İl Emniyet Müdürü',
+          'Belediye Başkanı',
+          'Cumhuriyet Başsavcısı',
+          'Nüfus Müdürü',
+        ],
+        0,
+        'Başvuru İnceleme Komisyonuna vali veya görevlendirdiği vali yardımcısı başkanlık eder.',
+        '5901 s. Kanun m.38; Uygulama Yönetmeliği'
+      ),
+      q(8, 3, 'İleri',
+        '5901 sayılı Kanun m.44 uyarınca bir Türk vatandaşının aynı zamanda birden fazla yabancı devlet vatandaşlığına (çok vatandaşlığa) sahip olması hukuken mümkün müdür?',
+        [
+          'Evet, Türk hukuku çok vatandaşlığa izin vermektedir; birden fazla yabancı vatandaşlığa sahip olmak Türk vatandaşlığını kaybettirmez',
+          'Kesinlikle yasaktır, anında vatandaşlıktan çıkarılır',
+          'Sadece 2 vatandaşlığa izin verilir',
+          'Cumhurbaşkanı izin verirse olabilir',
+          'Sadece Avrupa ülkeleri vatandaşlığı kabul edilir',
+        ],
+        0,
+        'Türk vatandaşlık hukuku çok vatandaşlığı (çifte/çoklu vatandaşlık) kabul etmiştir.',
+        '5901 s. Kanun m.44'
+      ),
+      q(8, 4, 'Temel',
+        '5901 sayılı Kanun uyarınca vatandaşlık başvurularının reddedilmesi durumunda idari karara karşı idari yargıda dava açma süresi ve mercii nedir?',
+        [
+          'İşlemin tebliğinden itibaren İYUK uyarınca 60 gün içinde İdare Mahkemesinde iptal davası açılabilir',
+          '1 yıl içinde Danıştaya',
+          'Dava açılamaz, idarenin kararı kesindir',
+          'Sadece Cumhurbaşkanına itiraz edilir',
+          'Anayasa Mahkemesine bireysel başvuru yapılır',
+        ],
+        0,
+        'Vatandaşlık ret kararlarına karşı 60 gün içinde idari yargıda iptal davası açılabilir.',
+        '5901 s. Kanun; İYUK'
+      ),
+      q(8, 5, 'Orta',
+        '5901 sayılı Kanun m.40 uyarınca vatandaşlık işlemlerinde ispat ve belge sahteciliği yapıldığının tespiti durumunda ne yapılır?',
+        [
+          'İşlem iptal edilir ve Cumhuriyet Başsavcılığına suç duyurusunda bulunulur',
+          'Para cezası alınır',
+          'Hiçbir şey yapılmaz',
+          'Kişi vatandaş bırakılır',
+          'Bakanlık özür diler',
+        ],
+        0,
+        'Sahte belgeyle yapılan vatandaşlık işlemleri iptal edilir ve adli soruşturma açılır.',
+        '5901 s. Kanun m.40'
+      ),
+      q(8, 6, 'İleri',
+        '5901 sayılı Kanun m.42 uyarınca reşit olmayan çocukların vatandaşlık işlemlerinde ana ve babanın ortak talebi aranır mı?',
+        [
+          'Genellikle ana ve babanın müşterek talebi veya velayet hakkına sahip olanın başvurusu aranır',
+          'Sadece babanın imzası yeterlidir',
+          'Çocuk tek başına başvurabilir',
+          'Muhtar onay vermelidir',
+          'Mahkeme kararı şarttır',
+        ],
+        0,
+        'Çocukların vatandaşlık işlemlerinde velayet hakkı ve ana-babanın muvafakati esastır.',
+        '5901 s. Kanun m.42'
+      ),
+      q(8, 7, 'Temel',
+        '5901 sayılı Kanun m.45 uyarınca vatandaşlık hizmetlerinin yürütülmesine ilişkin usul ve esaslar neyle belirlenir?',
+        [
+          'Cumhurbaşkanınca çıkarılan Yönetmelikle',
+          'Valilik genelgeleriyle',
+          'Meclis içtüzüğüyle',
+          'Noter birliği kararıyla',
+          'Belediye meclis kararıyla',
+        ],
+        0,
+        'Vatandaşlık Kanununun uygulanması yönetmelikle düzenlenir.',
+        '5901 s. Kanun m.45'
+      ),
+      q(8, 8, 'Orta',
+        '5901 sayılı Kanun m.43 uyarınca vatandaşlık kazanma veya kaybetme kararlarının Resmi Gazete’de yayımlanması zorunlu olan haller hangileridir?',
+        [
+          'Bakanlık ve Cumhurbaşkanı kararları ilgili olduğu durumlarda ve kanuni zorunluluklarda Resmi Gazete’de yayımlanır',
+          'Hiçbir karar RG’de çıkmaz',
+          'Sadece ret kararları yayınlanır',
+          'Valilik kararları RG’dedir',
+          'Sadece doğumlar yayınlanır',
+        ],
+        0,
+        'Vatandaşlık kararları niteliğine göre Resmi Gazete’de ilan edilir.',
+        '5901 s. Kanun m.43'
+      ),
+      q(8, 9, 'Temel',
+        '5901 sayılı Kanun uyarınca çok vatandaşlığa sahip kişilerin Türkiye’deki hak ve ödevleri (örneğin askerlik) nasıl düzenlenmiştir?',
+        [
+          'Türkiye’de bulundukları sürece Türk vatandaşlarına uygulanan kurallar (askserlik ödevi dahil) uygulanır',
+          'Askerlikten tamamen muaftırlar',
+          'Sadece yabancı kanunlara tabidirler',
+          'Vergi ödemezler',
+          'Oy kullanamazlar',
+        ],
+        0,
+        'Çifte vatandaşlar Türkiye’de Türk kanunlarına tabi olup vatandaşlık ödevlerini (askserlik vb.) yerine getirirler.',
+        '5901 s. Kanun m.44'
+      ),
+      q(8, 10, 'İleri',
+        '5901 sayılı Kanun m.1–46 hükümleri bir bütün olarak değerlendirildiğinde, bu kanunun Türk hukuk sistemindeki temel koruma değeri nedir?',
+        [
+          'Milli egemenliği, devletin ülkesi ve milletiyle bölünmez bütünlüğünü ve vatandaşlık bağının hukuki güvenliğini sağlamak',
+          'Yabancıların ülkeye girişini yasaklamak',
+          'Vergi gelirlerini artırmak',
+          'Belediye bütçesini denetlemek',
+          'Nüfus müdürlüklerini kapatmak',
+        ],
+        0,
+        'Vatandaşlık kanunu devletin millet unsuru ile kurduğu hukuki bağın en temel güvencesidir.',
+        '5901 s. Kanun m.1–46'
+      )
+    ]
+  }
+];

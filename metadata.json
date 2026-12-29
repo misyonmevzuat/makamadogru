@@ -1,0 +1,6 @@
+{
+  "name": "Makama Doğru — Kaymakamlık Sınavı Hazırlık Platformu",
+  "description": "38 Genel Yetenek ve Genel Kültür ile 82 Alan Bilgisi sorusundan oluşan 120 soruluk tam kapsamlı Kaymakamlık Sınavı hazırlık kursu, konu özetleri ve deneme sınavı platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

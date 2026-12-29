@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2893', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2893_P03_04: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2893-test-03',
+    testNumber: 3,
+    title: 'Test 03 · Türk Bayrağının Yarıya Çekilmesi ve İstisnalar',
+    articleRange: '2893 s. K. m. 4',
+    focusSummary: 'Yarıya çekilme halleri (10 Kasım, millî yas), TBMM’de bayrağın yarıya çekilmemesi kuralı ve Anıtkabir uygulaması.',
+    durationMinutes: 25,
+    questions: [
+      q(3, 1, 'Temel',
+        '2893 sayılı Kanun m.4 uyarınca Türk Bayrağı her yıl hangi tarihte ve hangi gerekçeyle yarıya çekilir?',
+        [
+          '10 Kasım gününde, Atatürk’ün anısına yas alameti olarak',
+          '29 Ekim Cumhuriyet Bayramında',
+          '23 Nisan Ulusal Egemenlik Bayramında',
+          '1 Ocak yılbaşında',
+          '19 Mayıs Gençlik Bayramında',
+        ],
+        0,
+        '2893 m.4 gereğince her yıl 10 Kasım’da Atatürk’ün vefatı nedeniyle bayraklar yarıya çekilir.',
+        '2893 s. Kanun m.4'
+      ),
+      q(3, 2, 'Orta',
+        '2893 sayılı Kanun m.4 uyarınca 10 Kasım dışında bayrağın yarıya çekileceği diğer durum nedir?',
+        [
+          'Cumhurbaşkanınca ilan edilen millî yas günlerinde',
+          'Başbakanlık genelgesiyle her cuma',
+          'Valilik kararıyla her kar yağdığında',
+          'Belediye seçimlerinde',
+          'Milletvekili vefatlarında otomatik olarak',
+        ],
+        0,
+        'Cumhurbaşkanınca ilan edilen millî yas günlerinde bayraklar yarıya çekilir.',
+        '2893 s. Kanun m.4'
+      ),
+      q(3, 3, 'İleri',
+        '2893 sayılı Kanun m.4 ve Tüzük hükümleri göz önüne alındığında, Türkiye Büyük Millet Meclisi (TBMM) binasındaki bayrak 10 Kasım’da veya millî yas günlerinde yarıya çekilir mi?',
+        [
+          'Asla yarıya çekilmez; TBMM bayrağı hiçbir zaman yarıya indirilmez',
+          'Her millî yasta yarıya çekilir',
+          'Sadece Meclis başkanı izin verirse çekilir',
+          'Geceleri yarıya çekilir',
+          'Yalnızca 29 Ekim’de yarıya çekilir',
+        ],
+        0,
+        'Türkiye Büyük Millet Meclisi’nde bayrak hiçbir zaman (10 Kasım dahil) yarıya çekilmez.',
+        '2893 s. Kanun m.4; Tüzük'
+      ),
+      q(3, 4, 'Temel',
+        '2893 sayılı Kanun m.4 uyarınca Anıtkabir’deki bayrak hangi gün yarıya çekilir?',
+        [
+          'Yalnızca 10 Kasım günü yarıya çekilir (diğer millî yaslarda Anıtkabir bayrağı da yarıya çekilmez kuralı veya özel tüzük hükümleri uygulanır)',
+          'Her gün yarıya çekilir',
+          'Hiçbir zaman yarıya çekilmez',
+          'Sadece 23 Nisan’da yarıya çekilir',
+          'Yazın yarıya çekilir',
+        ],
+        0,
+        'Anıtkabir’de bayrak kural olarak yalnızca 10 Kasım’da yarıya çekilir.',
+        '2893 s. Kanun m.4; Tüzük'
+      ),
+      q(3, 5, 'Orta',
+        '2893 sayılı Kanun m.4 uyarınca bayrağın yarıya çekileceği günlerde çekilme ve indirilme merasimi nasıldır?',
+        [
+          'Bayrak önce tepeye kadar çekilir, ardından törenle yarıya indirilir; gün batımında inerken önce tepeye çekilip sonra tamamen indirilir',
+          'Doğrudan yarıya asılır ve hiç dokunulmaz',
+          'Yerde sürünerek çekilir',
+          'Sadece akşam indirilirken yarıya çekilir',
+          'Merasim gerekmez',
+        ],
+        0,
+        'Yarıya çekilen bayrak önce tepeye çekilir, sonra yarıya indirilir; inerken de önce tepeye çıkıp sonra iner.',
+        '2893 s. Kanun m.4; Tüzük'
+      ),
+      q(3, 6, 'İleri',
+        '2893 sayılı Kanun m.4 uyarınca millî yas ilan edilme yetkisi hangi makama aittir?',
+        [
+          'Cumhurbaşkanlığına',
+          'İçişleri Bakanlığına',
+          'TBMM Başkanlığına',
+          'Genelkurmay Başkanlığına',
+          'Diyanet İşleri Başkanlığına',
+        ],
+        0,
+        'Millî yas ilan etme yetkisi Cumhurbaşkanına aittir.',
+        '2893 s. Kanun m.4'
+      ),
+      q(3, 7, 'Temel',
+        '2893 sayılı Kanun m.4 uyarınca yarıya çekilen bayrağın direğin neresinde durması gerekir?',
+        [
+          'Direğin tam ortasında (yarı boyunda)',
+          'Direğin en tepesinde',
+          'Direğin 1/4 hizasında',
+          'Direğin en dibinde',
+          'Yerde',
+        ],
+        0,
+        'Yarıya çekilen bayrak direğin tam ortasında asılı kalır.',
+        '2893 s. Kanun m.4'
+      ),
+      q(3, 8, 'Orta',
+        '2893 sayılı Kanun m.4 uyarınca yabancı devletlerin Türkiye’deki temsilciliklerinde (büyükelçiliklerde) Türk Bayrağı yarıya çekilir mi?',
+        [
+          'Türkiye’de millî yas ilan edildiğinde yabancı temsilcilikler de Türk Bayrağını yarıya çekebilir veya kendi bayraklarını yarıya indirebilirler',
+          'Kesinlikle yasaktır',
+          'Sadece kendi ülkelerinde çekerler',
+          'Türk bayrağına dokunamazlar',
+          'Vali izin verirse çekerler',
+        ],
+        0,
+        'Millî yas günlerinde diplomatik teamüller gereği yabancı temsilcilikler de bayraklarını yarıya indirebilirler.',
+        '2893 s. Kanun m.4; Diplomatik Usul'
+      ),
+      q(3, 9, 'Temel',
+        '2893 sayılı Kanun m.4 uyarınca 10 Kasım’da bayrağın yarıya çekileceği saat aralığı nedir?',
+        [
+          'Güneşin doğuşundan gün batımına kadar (veya Atatürk’ün vefat saati olan 09:05’ten itibaren gün batımına kadar)',
+          'Sadece 09:05 ile 10:05 arası',
+          'Gece yarısı',
+          'Sadece öğleden sonra',
+          '1 hafta boyunca',
+        ],
+        0,
+        '10 Kasım günü güneşin doğuşuyla birlikte (veya 09:05’te) bayrak yarıya çekilir ve gün batımında indirilir.',
+        '2893 s. Kanun m.4'
+      ),
+      q(3, 10, 'İleri',
+        '2893 sayılı Kanun m.4 ve Tüzük hükümleri birlikte incelendiğinde, yarıya çekme kuralının ulusal onur ve saygı bakımından önemi nedir?',
+        [
+          'Milletin ortak acısını ve ulusal yası devletin egemenlik alameti olan bayrakla simgelemesidir',
+          'Sadece estetik bir uygulamadır',
+          'Devlet bütçesini simgeler',
+          'Askeri bir tatbikattır',
+          'Zorunlu olmayan bir gelenektir',
+        ],
+        0,
+        'Yarıya çekme, milletin ve devletin ortak yasını ve saygısını simgeleyen en yüksek saygı nişanesidir.',
+        '2893 s. Kanun m.4'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2893-test-04',
+    testNumber: 4,
+    title: 'Test 04 · Türk Bayrağının Tabutlara Örtülmesi ve Protokol Kuralları',
+    articleRange: '2893 s. K. m. 6',
+    focusSummary: 'Tabutlara bayrak örtme yetkisi (Cumhurbaşkanı, şehitler, asker/polis, eski devlet adamları) ve diğer yasaklar.',
+    durationMinutes: 25,
+    questions: [
+      q(4, 1, 'Temel',
+        '2893 sayılı Kanun m.6 uyarınca hangi kişilerin tabutlarına Türk Bayrağı örtülebilir?',
+        [
+          'Cumhurbaşkanı, şehitler, askerler, polisler, eski Cumhurbaşkanları, milletvekilleri, bakanlar ve Tüzükte belirtilen protokol görevlileri',
+          'Her Türk vatandaşının tabutuna örtülebilir',
+          'Sadece zengin işadamlarının tabutuna örtülür',
+          'Yabancı devlet vatandaşlarının tabutuna örtülür',
+          'Hiç kimsenin tabutuna örtülemez',
+        ],
+        0,
+        '5901 m.6 ve Tüzük uyarınca şehitler, askerler, polisler, devlet erkanı ve protokol listesindekilerin tabutuna bayrak örtülebilir.',
+        '2893 s. Kanun m.6; Tüzük'
+      ),
+      q(4, 2, 'Orta',
+        '2893 sayılı Kanun m.6 ve Tüzük uyarınca sıradan bir vatandaşın vefatında tabutuna Türk Bayrağı örtülmesi yasal mıdır?',
+        [
+          'Hayır; şehitler, askerler, polisler ve devlet protokolü dışındaki özel kişilerin tabutuna bayrak örtülemez',
+          'Evet, her vatandaş dilediği gibi örtebilir',
+          'Muhtar izin verirse örtülür',
+          'Belediye başkanı onaylarsa örtülür',
+          'Para ödenirse örtülür',
+        ],
+        0,
+        'Tabuta bayrak örtmek kanunla belirlenmiş özel kişilere (şehitler, asker, polis, devlet erkanı) mahsustur.',
+        '2893 s. Kanun m.6; Tüzük'
+      ),
+      q(4, 3, 'İleri',
+        '2893 sayılı Kanun m.6 uyarınca tabuta örtülen Türk Bayrağı, defin işleminden önce ne yapılır?',
+        [
+          'Mezara indirilmez; defin işleminden önce tabuttan alınarak saygıyla katlanıp ailesine teslim edilir',
+          'Birlikte mezara gömülür',
+          'Yakılır',
+          'Camide bırakılır',
+          'Polis tarafından el konulur',
+        ],
+        0,
+        'Bayrak tabuttan alınarak katlanır ve merasimle aileye/yetkililere teslim edilir; mezara konulmaz.',
+        '2893 s. Kanun m.6; Tüzük'
+      ),
+      q(4, 4, 'Temel',
+        '2893 sayılı Kanun m.6 uyarınca şehit cenazelerinde tabuta örtülen bayrağın duruş şekli nasıldır?',
+        [
+          'Tabutun üzerine düzgün ve saygıyla serilir',
+          'Tabutun altına serilir',
+          'Buruşturularak konur',
+          'Ters olarak örtülür',
+          'Yere serilir',
+        ],
+        0,
+        'Bayrak tabut üzerine kurallara uygun olarak saygıyla serilir.',
+        '2893 s. Kanun m.6; Tüzük'
+      ),
+      q(4, 5, 'Orta',
+        '2893 sayılı Kanun m.6 uyarınca emekli öğretmen veya doktorların vefatında tabutlarına Türk Bayrağı örtülebilir mi?',
+        [
+          'Özel kanunlarında veya Tüzükte belirtilen devlet protokolü listesinde yer almıyorlarsa kural olarak örtülemez',
+          'Evet, tüm meslekler örtmekte serbesttir',
+          'Vali izin verirse örtülür',
+          'Dernek kararıyla örtülür',
+          'Herkes örtebilir',
+        ],
+        0,
+        'Tabuta bayrak örtme hakkı Tüzük’te sayılan şehit, asker, polis, gaziler ve devlet erkanına aittir.',
+        '2893 s. Kanun m.6; Tüzük'
+      ),
+      q(4, 6, 'İleri',
+        '2893 sayılı Kanun m.6 ve Tüzük hükümleri çerçevesinde gazilerin tabutlarına Türk Bayrağı örtülmesi kuralı nedir?',
+        [
+          'Şehit ve gazilerin tabutlarına Türk Bayrağı örtülebilir',
+          'Sadece aktif askerlere örtülür, gazilere örtülmez',
+          'Sadece harp gazilerine örtülür',
+          'Gaziler vefatında bayrak örtemez',
+          'Valilik iznine tabidir',
+        ],
+        0,
+        'Şehitler ve gazilerin vefatlarında tabutlarına bayrak örtülmesi yasal haktır.',
+        '2893 s. Kanun m.6; Tüzük'
+      ),
+      q(4, 7, 'Temel',
+        '2893 sayılı Kanun m.6 uyarınca tabuttan alınan bayrağın aileye teslim edilmesindeki anlam nedir?',
+        [
+          'Devletin ve milletin şükran nişanesi olarak hatıra ve onur simgesi şeklinde teslim edilir',
+          'Satılması için verilir',
+          'Belediyeye geri verilir',
+          'Yakılması emredilir',
+          'Önemli bir anlamı yoktur',
+        ],
+        0,
+        'Bayrak, devletin şükran nişanesi olarak ailesine hatıra olarak emanet edilir.',
+        '2893 s. Kanun m.6; Tüzük'
+      ),
+      q(4, 8, 'Orta',
+        '2893 sayılı Kanun m.6 uyarınca yabancı devletlerin Türkiye’de vefat eden büyükelçilerinin tabutlarına Türk Bayrağı örtülebilir mi?',
+        [
+          'Diplomatik teamüller ve karşılıklılık ilkesi çerçevesinde özel izinle örtülebilir',
+          'Kesinlikle yasaktır',
+          'Her yabancıya örtülür',
+          'Sadece kendi bayrakları örtülür',
+          'Cumhurbaşkanı kararı şarttır',
+        ],
+        0,
+        'Karşılıklılık ve diplomatik protokol kuralları çerçevesinde uygulama yapılabilir.',
+        '2893 s. Kanun m.6; Protokol Kuralları'
+      ),
+      q(4, 9, 'Temel',
+        '2893 sayılı Kanun m.6 uyarınca tabuta örtülen bayrağın temiz ve sağlam olması zorunlu mudur?',
+        [
+          'Evet, yırtık, sökük veya kirli bayrak tabuta örtülemez',
+          'Yırtık olması önemli değildir',
+          'Eski bayraklar tabuta örtülür',
+          'Temizlik şartı aranmaz',
+          'Boyanabilir',
+        ],
+        0,
+        'Bayrağın her kullanımda (tabuta örtme dahil) temiz, sağlam ve saygın olması şarttır.',
+        '2893 s. Kanun m.6, 7'
+      ),
+      q(4, 10, 'İleri',
+        '2893 sayılı Kanun m.6 ve m.7 hükümleri birlikte değerlendirildiğinde, tabuta örtülen bayrağın sonradan ticari amaçla sergilenmesi veya satılması yasak mıdır?',
+        [
+          'Kesinlikle yasaktır; bayraklar hatıra olarak saklanır, ticari eşya yapılamaz',
+          'Serbesttir, satılabilir',
+          'Açık artırmada satılır',
+          'Müzelere verilir',
+          'Belediyeler satın alır',
+        ],
+        0,
+        'Bayrağın ticari amaçla kullanılması veya satılması 2893 sayılı Kanun’un yasakları kapsamındadır.',
+        '2893 s. Kanun m.6, 7'
+      )
+    ]
+  }
+];

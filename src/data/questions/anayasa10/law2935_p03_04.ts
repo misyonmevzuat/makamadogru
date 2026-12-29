@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2935', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2935_P03_04: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2935-test-03',
+    testNumber: 3,
+    title: 'Test 03 · Şiddet Olayları ve Kamu Düzeninin Bozulmasında OHAL Tedbirleri',
+    articleRange: '2935 s. K. m. 9–11',
+    focusSummary: 'Sokağa çıkma yasağı, belirli yerlerde dolaşım/toplanma kısıtlaması, üst ve araç arama yetkisi.',
+    durationMinutes: 25,
+    questions: [
+      q(3, 1, 'Temel',
+        '2935 sayılı Kanun m.11 uyarınca şiddet olayları ve kamu düzeninin ciddi bozulması hallerinde alınabilecek tedbirler arasında hangisi yer alır?',
+        [
+          'Sokağa çıkma veya belirli yerlerde dolaşım/toplanma yasağı koymak',
+          'Tüm vatandaşların tapularını iptal etmek',
+          'Ülke genelinde para birimini değiştirmek',
+          'Milletvekili seçimlerini süresiz ertelemek',
+          'Tüm okulları 10 yıllığına kapatmak',
+        ],
+        0,
+        '2935 m.11 uyarınca kamu düzeni ve güvenliğinin bozulmasında sokağa çıkma yasağı, dolaşım ve toplanma kısıtlamaları getirilebilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(3, 2, 'Orta',
+        '2935 sayılı Kanun m.11/c uyarınca OHAL bölgesinde konutların, üstlerin ve araçların aranması hangi şartla yapılabilir?',
+        [
+          'Her arama için mutlaka hakim kararı şarttır',
+          'Gecikmesinde sakınca bulunan hallerde mülki amirin (vali/kaymakam) yazılı emriyle, normal durumlarda hakim kararıyla arama yapılabilir',
+          'Sadece askerler arama yapabilir, sivil polis yapamaz',
+          'Arama yapmak tamamen yasaktır',
+          'Sadece gece yarısı arama yapılabilir',
+        ],
+        1,
+        'OHAL m.11/c gereğince gecikmesinde sakınca bulunan hallerde mülki amirin yazılı emriyle arama ve elkoyma yapılabilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(3, 3, 'İleri',
+        '2935 sayılı Kanun m.11/d uyarınca gazete, dergi, broşür, kitap gibi yayınların basılması, çoğaltılması ve dağıtılmasının denetlenmesi veya yasaklanması yetkisi kime verilmiştir?',
+        [
+          'Sadece Kültür Bakanına',
+          'Mülki amire / yetkili makama (valiliğe)',
+          'Basın İlan Kurumuna',
+          'Uluslararası Basın Konseyine',
+          'Mahkemelere',
+        ],
+        1,
+        'OHAL m.11/d uyarınca kamu düzenini bozucu yayınların basılması, dağıtılması ve satılması mülki amir kararıyla önlenebilir / yasaklanabilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(3, 4, 'Temel',
+        '2935 sayılı Kanun m.11/e uyarınca ruhsatlı silah ve mühimmatın taşınması veya depolanması konusunda vali hangi yetkiye sahiptir?',
+        [
+          'Tüm silahları vatandaşlara dağıtma',
+          'Ruhsatlı silah ve mühimmatın taşınmasını veya devrini yasaklama ya da teslim alarak muhafaza etme',
+          'Silah fabrikalarını özelleştirme',
+          'Silah ruhsat ücretlerini kaldırma',
+          'Avcılığı teşvik etme',
+        ],
+        1,
+        'Vali, kamu düzenini korumak amacıyla ruhsatlı silahların taşınmasını yasaklayabilir veya geçici olarak teslim alabilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(3, 5, 'Orta',
+        '2935 sayılı Kanun m.11/f uyarınca belirli kişilerin OHAL bölgesine girmesinin veya bölgeden çıkmasının yasaklanması kararı kim tarafından alınır?',
+        [
+          'Mahalle muhtarı',
+          'İlgili Bakanlıklar veya mülki amirler / valilik',
+          'Belediye başkanı',
+          'Siyasi parti il başkanı',
+          'Muhtarlar derneği',
+        ],
+        1,
+        'Kamu düzenini tehlikeye düşüren kişilerin bölgeye giriş/çıkışı vali veya ilgili makamlarca yasaklanabilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(3, 6, 'İleri',
+        '2935 sayılı Kanun m.11 ve sendikalar/grev hukuku ilişkisi göz önüne alındığında, OHAL döneminde grev ve lokavtlar ertelenebilir mi?',
+        [
+          'Hayır, grev hakkı mutlak olup asla ertelenemez',
+          'Evet, mülki amirler veya Cumhurbaşkanı kararıyla grev ve lokavtlar ertelenebilir veya yasaklanabilir',
+          'Sadece memurlar grev yapabilir',
+          'Grev yapmak zorunlu hale gelir',
+          'İşçiler işten çıkarılır',
+        ],
+        1,
+        'OHAL döneminde ekonomik ve kamu düzenini korumak amacıyla grev ve lokavtlar ertelenebilir.',
+        '2935 s. Kanun m.11; Toplu İş Sözleşmesi Kanunu'
+      ),
+      q(3, 7, 'Temel',
+        '2935 sayılı Kanun m.11 uyarınca derneklerin faaliyetlerinin durdurulması veya denetlenmesi hangi koşullarda mümkündür?',
+        [
+          'Asla durdurulamaz',
+          'Kamu düzenini bozma tehlikesi varsa mülki amir kararıyla faaliyetleri geçici olarak durdurulabilir',
+          'Sadece Anayasa Mahkemesi kapatabilir',
+          'Dernekler kendi kendini kapatır',
+          'Belediye encümeni karar verir',
+        ],
+        1,
+        'OHAL m.11 uyarınca kamu düzenini korumak için dernek faaliyetleri mülki amir kararıyla geçici olarak durdurulabilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(3, 8, 'Orta',
+        '2935 sayılı Kanun m.11/g uyarınca kimlik belgesi taşıma zorunluluğu OHAL bölgesinde nasıl uygulanır?',
+        [
+          'Kimlik taşımak isteğe bağlıdır',
+          'Bölgede bulunan herkesin nüfus cüzdanı veya resmi kimlik belgesini yanında taşıması ve sorulduğunda ibraz etmesi zorunludur',
+          'Sadece yabancılar kimlik taşır',
+          'Kimlik yerine ehliyet geçerli değildir',
+          'Sadece akşamları kimlik sorulur',
+        ],
+        1,
+        'OHAL bölgesinde güvenlik kontrolleri için kimlik belgesi taşıma yükümlülüğü getirilmiştir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(3, 9, 'Temel',
+        '2935 sayılı Kanun m.11 uyarınca alınan tedbirlere vatandaşların uymaması durumunda hangi kanuni süreç işletilir?',
+        [
+          'Hiçbir işlem yapılmaz',
+          'Kanunun ceza hükümleri (m.25–27) uyarınca adli soruşturma açılır ve cezalandırılırlar',
+          'Ödül verilir',
+          'Sadece uyarı yapılır',
+          'Yurtdışına tatile gönderilirler',
+        ],
+        1,
+        'OHAL tedbir ve yasaklarına uymayanlar hakkında hapis ve adli para cezaları uygulanır.',
+        '2935 s. Kanun m.25–27'
+      ),
+      q(3, 10, 'İleri',
+        '2935 sayılı Kanun m.11 kapsamındaki tedbirlerin uygulanmasında kolluk kuvvetlerinin (polis ve jandarma) yetkileri normal döneme göre nasıl bir değişiklik gösterir?',
+        [
+          'Yetkileri kısıtlanır, silah taşıyamazlar',
+          'Kamu düzenini ve güvenliğini tesis etmek amacıyla arama, yakalama, kontrol ve elkoyma yetkileri genişletilir',
+          'Kolluk kuvvetleri görevden çekilir',
+          'Sadece trafik kontrolü yaparlar',
+          'Askeri birlikler polise emir verir',
+        ],
+        1,
+        'OHAL’de kamu düzenini korumak için kolluk kuvvetlerinin durdurma, arama ve tedbir yetkileri genişletilir.',
+        '2935 s. Kanun m.11, 21–24'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2935-test-04',
+    testNumber: 4,
+    title: 'Test 04 · Ağır Ekonomik Bunalım ve Piyasa Düzenlemeleri',
+    articleRange: '2935 s. K. m. 9–10',
+    focusSummary: 'Ağır ekonomik bunalım hallerinde üretim, stok, fiyat ve dağıtım düzenlemeleri.',
+    durationMinutes: 25,
+    questions: [
+      q(4, 1, 'Temel',
+        '2935 sayılı Kanun m.9 uyarınca "ağır ekonomik bunalım" sebebiyle ilan edilen OHAL’de devlete hangi piyasa düzenleme yetkileri verilir?',
+        [
+          'Tüm bankaları kapatma',
+          'Mal ve hizmet üretimi, stok kontrolü, fiyat tespiti ve dağıtım düzenlemeleri yapma',
+          'Serbest piyasa ekonomisini tamamen kaldırma ve özel mülkiyeti kamulaştırma',
+          'Parayı tamamen ortadan kaldırma',
+          'Vergileri sıfırlama',
+        ],
+        1,
+        '2935 m.9 gereğince ağır ekonomik bunalımda temel gıda, ilaç, enerji gibi kritik mallarda üretim, stok ve fiyat düzenlemeleri yapılabilir.',
+        '2935 s. Kanun m.9'
+      ),
+      q(4, 2, 'Orta',
+        '2935 sayılı Kanun m.9 uyarınca temel maddelerin stoklanmasının yasaklanması ve piyasa denetimi hangi makamlarca yürütülür?',
+        [
+          'Sadece belediye zabıtası',
+          'Valilikler, ilgili bakanlıklar ve denetim birimleri',
+          'Uluslararası ticaret örgütü',
+          'Siyasi partiler',
+          'Tüketici dernekleri',
+        ],
+        1,
+        'Stokçuluk ve piyasa bozulmalarına karşı valilikler ve bakanlıklar denetim ve müdahale yetkisini kullanır.',
+        '2935 s. Kanun m.9'
+      ),
+      q(4, 3, 'İleri',
+        '2935 sayılı Kanun m.10 uyarınca ekonomik bunalım tedbirlerine aykırı olarak haksız fiyat artışı veya stokçuluk yapanlara uygulanacak yaptırımlar nasıldır?',
+        [
+          'Sadece kınama cezası verilir',
+          'Ağır idari para cezaları, işyeri kapatma ve kanuni adli cezai soruşturmalar uygulanır',
+          'İşyerleri devlete hibe edilir',
+          'Para cezası uygulanmaz',
+          'Yurtdışı yasak getirilir',
+        ],
+        1,
+        'Stokçuluk ve haksız fiyat artışlarına karşı 2935 ve ilgili ticaret/ceza kanunları uyarınca idari ve adli yaptırımlar uygulanır.',
+        '2935 s. Kanun m.10, 25'
+      ),
+      q(4, 4, 'Temel',
+        '2935 sayılı Kanun m.9 kapsamında enerji, su ve gıda gibi hayati ihtiyaç maddelerinin dağıtımında kısıtlamaya gidilebilir mi?',
+        [
+          'Hayır, hiçbir kısıtlama yapılamaz',
+          'Evet, ağır ekonomik bunalım veya afet hallerinde karne veya rasyon usulü dahil dağıtım kısıtlamaları getirilebilir',
+          'Sadece lüks tüketim malları kısıtlanır',
+          'Su dağıtımı yasaklanır',
+          'Sadece fabrikalara elektrik verilir',
+        ],
+        1,
+        'Hayati maddelerin adil dağıtımı için kısıtlama ve düzenlemeler yapılabilir.',
+        '2935 s. Kanun m.9'
+      ),
+      q(4, 5, 'Orta',
+        '2935 sayılı Kanun m.9 uyarınca çalışma saatlerinin ve işyeri açılış-kapanış saatlerinin düzenlenmesi yetkisi kime verilmiştir?',
+        [
+          'Sadece işçi sendikalarına',
+          'Mülki amirlere ve ilgili idari makamlara',
+          'Esnaf odalarına',
+          'Mahalle muhtarlarına',
+          'Mahkemelere',
+        ],
+        1,
+        'Kamu düzeni ve ekonomik düzenlemeler çerçevesinde çalışma ve işyeri saatleri mülki amirce düzenlenebilir.',
+        '2935 s. Kanun m.9'
+      ),
+      q(4, 6, 'İleri',
+        '2935 sayılı Kanun m.9 ve Anayasa m.48 (çalışma ve sözleşme hürriyeti) ilişkisi çerçevesinde ekonomik OHAL tedbirleri ölçülülük ilkesine uygun olmak zorunda mudur?',
+        [
+          'Hayır, OHAL’de ölçülülük aranmaz',
+          'Evet, Anayasa m.13 ve m.15 gereğince tüm OHAL tedbirleri ölçülülük ilkesine ve durumun gerektirdiği ölçüde sınırlamaya tabi olmak zorundadır',
+          'Sadece ekonomik bakanlar karar verir',
+          'Ölçülülük sadece savaşta aranır',
+          'Anayasa Mahkemesi ekonomik tedbiri denetleyemez',
+        ],
+        1,
+        'Hukuk devletinde OHAL tedbirleri dahi anayasal ölçülülük ve durumun gerekliliği ilkelerine uymak zorundadır.',
+        'Anayasa m.13, 15; 2935 s. K.'
+      ),
+      q(4, 7, 'Temel',
+        '2935 sayılı Kanun m.9 uyarınca ithalat ve ihracatta OHAL döneminde kısıtlama veya düzenleme yapılabilir mi?',
+        [
+          'Hayır, dış ticaret serbestisi asla kısıtlanamaz',
+          'Evet, ülke ekonomisini ve temel mal arzını korumak için dış ticaret rejiminde geçici düzenlemeler yapılabilir',
+          'Sadece tarım ürünleri yasaklanır',
+          'İthalat tamamen durdurulur',
+          'İhracat zorunlu kılınır',
+        ],
+        1,
+        'Ekonomik güvenlik ve arz güvenliği için dış ticarette düzenlemeler yapılabilir.',
+        '2935 s. Kanun m.9'
+      ),
+      q(4, 8, 'Orta',
+        '2935 sayılı Kanun m.9 uyarınca piyasada tekel (monopol) oluşturulmasını önleyici tedbirler alınabilir mi?',
+        [
+          'Hayır, tekel serbesttir',
+          'Evet, halkın temel ihtiyaç maddelerine erişimini engelleyen tekelci ve karaborsacı faaliyetlere karşı acil tedbirler alınır',
+          'Sadece büyük şirketler korunur',
+          'Rekabet Kurumu kapatılır',
+          'Piyasa tamamen serbest bırakılır',
+        ],
+        1,
+        'Karaborsa ve tekelciliğe karşı OHAL’de etkin önlemler alınır.',
+        '2935 s. Kanun m.9'
+      ),
+      q(4, 9, 'Temel',
+        '2935 sayılı Kanun m.10 uyarınca alınan ekonomik tedbirlerin uygulanmasını denetlemekle görevli zabıta ve denetim ekiplerine direnmenin cezası nedir?',
+        [
+          'Ödül verilir',
+          'Kanuni ceza hükümlerine göre ağır adli cezalar uygulanır',
+          'Sadece uyarı yapılır',
+          'Para cezası alınmaz',
+          'İşyeri ödüllendirilir',
+        ],
+        1,
+        'Denetim görevlilerine direnme fiilleri suç teşkil eder ve cezalandırılır.',
+        '2935 s. Kanun m.10, 25'
+      ),
+      q(4, 10, 'İleri',
+        '2935 sayılı Kanun m.9–10 hükümleri uyarınca alınan ekonomik kararların Resmi Gazete’de yayımlanması zorunlu mudur?',
+        [
+          'Hayır, gizli kararlardır',
+          'Evet, genel düzenleyici nitelikteki ekonomik karar ve tedbirler Resmi Gazete’de yayımlanarak yürürlüğe girer',
+          'Sadece valilik panosuna asılır',
+          'Sözlü olarak duyurulur',
+          'Televizyonda okunur',
+        ],
+        1,
+        'Genel düzenleyici OHAL tedbirleri Resmi Gazete’de yayımlanır.',
+        '2935 s. Kanun m.9–10'
+      )
+    ]
+  }
+];

@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_17: AnayasaTestPack = {
+  id: 'anayasa-karma-17',
+  testNumber: 17,
+  title: 'Karma Test 17 · Mahalli İdareler, Yükseköğretim, TRT ve Meslek Kuruluşları',
+  articleRange: '2709 m.127, 130–135 · 5393 · 5302 · 5216 · 442 · 2972 · 2547',
+  focusSummary:
+    'İl özel idaresi, belediye ve köyün anayasal statüsü, 5 yıllık seçim ve organlık kaybı yargısal denetimi, İçişleri Bakanının geçici görevden uzaklaştırma yetkisi, Cumhurbaşkanı izniyle kurulan mahalli birlikler, üniversitelerin kanunla kuruluşu, TRT özerkliği ve meslek kuruluşları.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      17,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 127. maddesi ile 5393 sayılı Belediye Kanunu ve 5216 sayılı Büyükşehir Belediyesi Kanunu birlikte incelendiğinde, mahalli idarelerin kuruluşu ve karar organlarının belirlenmesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'İl özel idaresi, belediye ve köy şeklindeki üç mahalli idare türünün kuruluş esasları ile karar organları Anayasa gereği ancak kanunla düzenlenebilir; genel karar organları seçmenler tarafından beş yılda bir seçilir.',
+        'Yeni bir büyükşehir belediyesi ya da ilçe belediyesi kurulması, Anayasanın 123/3. maddesi dayanak gösterilerek olağan Cumhurbaşkanlığı kararnamesiyle yapılabilir.',
+        'Büyükşehir belediye meclisi ve il genel meclisi seçimle değil, ilçe kaymakamları arasından valinin belirlemesiyle oluşturulur.',
+        'Mahalli idare seçimlerinin yenilenme dönemi altı yılda bir olup aynı gün milletvekili seçimleri de yapılır.',
+        'Köy ihtiyar meclisi üyeleri ve muhtar doğrudan İçişleri Bakanlığı tarafından atanır.',
+      ],
+      0,
+      'Anayasanın 127. maddesi mahalli idareleri il, belediye ve köy halkının müşterek yerel ihtiyaçlarını karşılamak üzere kuruluş esasları kanunla belirtilen ve genel karar organları seçmenlerce oluşturulan kamu tüzelkişileri olarak tanımlar. Genel seçimleri 5 yılda bir yapılır (2972 sy. Kanun). Mahalli idareler anayasal olarak münhasır kanun alanında kaldığından CBK ile kurulamaz veya kaldırılamaz.',
+      '2709 m.127 · 5393 m.4 · 5216 m.4 · 2972 m.8'
+    ),
+    qKarma(
+      17,
+      2,
+      'İleri',
+      'Bir ilçe belediye başkanı hakkında görevle ilgili bir suç sebebiyle Cumhuriyet başsavcılığınca soruşturma başlatılması durumunda, 2709 sayılı Anayasanın 127/4. maddesi ile 5393 sayılı Belediye Kanununun 47. maddesi birlikte değerlendirildiğinde geçici tedbir yetkisi kime aittir ve süreç nasıl işler?',
+      [
+        'İçişleri Bakanı, kesin hükme kadar geçici bir tedbir olarak belediye başkanını görevden uzaklaştırabilir; 5393 sayılı Kanun gereğince bu uzaklaştırma kararı iki ayda bir gözden geçirilir.',
+        'Belediye başkanını geçici olarak görevden uzaklaştırma yetkisi ilçe kaymakamına aittir ve kaymakam kararı kesindir.',
+        'Soruşturma açıldığı anda belediye başkanlığı sıfatı İçişleri Bakanının onayıyla tamamen ve kesin biçimde düşer; yargı kararı beklenmez.',
+        'Geçici görevden uzaklaştırma yetkisini yalnızca Vali kullanabilir ve karar bir yıl boyunca gözden geçirilmez.',
+        'Belediye başkanı hakkındaki görevden uzaklaştırma tedbiri yalnızca TBMM Genel Kurulu kararıyla uygulanabilir.',
+      ],
+      0,
+      'Anayasanın 127/4. maddesi iki ayrı mekanizma kurar: Seçilmiş organların organlık sıfatını kaybetmeleri hakkındaki denetim yalnız yargı yoluyla (Danıştay) olur. Ancak görevleriyle ilgili bir suç sebebiyle hakkında soruşturma veya kovuşturma açılan mahalli idare organları veya bu organların üyelerini geçici bir tedbir olarak kesin hükme kadar İçişleri Bakanı görevden uzaklaştırabilir. 5393 m.47 bu tedbirin iki ayda bir gözden geçirilerek kamu yararı kalmazsa kaldırılmasını öngörür.',
+      '2709 m.127/4 · 5393 m.47 · 2575 m.24'
+    ),
+    qKarma(
+      17,
+      3,
+      'İleri',
+      '2709 sayılı Anayasanın 127/6. maddesi (2017 değişikliği sonrası metni) ve 5355 sayılı Mahalli İdare Birlikleri Kanunu uyarınca, birden fazla mahalli idarenin belirli kamu hizmetlerini görmek amacıyla kendi aralarında birlik kurmaları için gerekli izin mercii aşağıdakilerden hangisidir?',
+      [
+        'Bakanlar Kurulunun ortak kararnamesi',
+        'Cumhurbaşkanının izni',
+        'TBMM İçişleri Komisyonunun onayı',
+        'Danıştay Birinci Dairesinin uygunluk kararı',
+        'Bölge İdare Mahkemesinin tescil kararı',
+      ],
+      1,
+      '2017 Anayasa değişikliği ile Anayasanın 127. maddesinin son fıkrasında yer alan Bakanlar Kurulu ibaresi kaldırılmış ve yerine Cumhurbaşkanı ibaresi getirilmiştir. Buna göre mahalli idarelerin belirli kamu hizmetlerinin görülmesi amacı ile kendi aralarında Cumhurbaşkanının izni ile birlik kurmaları, görevleri, yetkileri ve mali işleri kanunla (5355 sayılı Kanun) düzenlenir.',
+      '2709 m.127/6 · 5355 m.4'
+    ),
+    qKarma(
+      17,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 127. maddesinin 3. fıkrası ile 2972 sayılı Mahalli İdareler İle Mahalle Muhtarlıkları ve İhtiyar Heyetleri Seçimi Hakkında Kanun çerçevesinde, milletvekili genel seçimine bir yıldan az süre kala mahalli idareler ara seçimi veya genel seçiminin ertelenmesi/birleştirilmesi nasıl düzenlenmiştir?',
+      [
+        'Anayasaya göre milletvekili genel veya ara seçiminden önceki veya sonraki bir yıl içinde yapılması gereken mahalli idareler organlarına veya bu organların üyelerine ilişkin genel veya ara seçimler milletvekili genel veya ara seçimleriyle birlikte yapılır.',
+        'Mahalli idare seçimleri hiçbir nedenle milletvekili seçimleriyle birleştirilemez; daima ayrı tarihlerde yapılır.',
+        'Cumhurbaşkanı, ekonomik gerekçelerle mahalli idare seçimlerini herhangi bir yıl sınırı olmaksızın iki yıl erteleyebilir.',
+        'Milletvekili genel seçiminin yapılacağı yıl mutlaka tüm köy muhtarlığı seçimleri iptal edilir ve atama yapılır.',
+        'Anayasanın 127. maddesindeki birleştirme kuralı yalnız büyükşehir belediye başkanlıkları için geçerlidir.',
+      ],
+      0,
+      'Anayasanın 127/3. maddesinin açık hükmü uyarınca milletvekili genel veya ara seçiminden önceki veya sonraki bir yıl içinde yapılması gereken mahalli idareler organlarına veya bu organların üyelerine ilişkin genel veya ara seçimler milletvekili genel veya ara seçimleriyle birlikte yapılır. Bu anayasal kural seçim ekonomisi ve seçmen katılımını korumak amacıyla konulmuştur.',
+      '2709 m.127/3 · 2972 m.8, 29'
+    ),
+    qKarma(
+      17,
+      5,
+      'Orta',
+      '5302 sayılı İl Özel İdaresi Kanunu ve 5393 sayılı Belediye Kanunu ile 2709 sayılı Anayasanın 127. maddesi karşılaştırıldığında, il özel idaresinin ve belediyenin yürütme organlarına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'İl özel idaresinin karar organı olan il genel meclisi seçimle oluşurken yürütme organı niteliğindeki vali merkezî idarece atanır; belediyede ise hem karar organı (belediye meclisi) hem de yürütme organı (belediye başkanı) doğrudan seçmenler tarafından seçilir.',
+        'İl özel idaresinde vali de il genel meclisi tarafından seçilmektedir.',
+        'Belediye encümeni doğrudan tüm ilçe seçmenlerinin oyuyla beş yıllığına seçilir.',
+        'Büyükşehir belediyesi bulunan illerde il özel idareleri tüzelkişiliklerini koruyarak köy hizmetlerine devam eder.',
+        'Köy muhtarının yürütme yetkisi yoktur; tüm köy işlerini kaymakam doğrudan yürütür.',
+      ],
+      0,
+      'İl özel idaresi karma bir yapıya sahiptir: İl genel meclisi halk tarafından seçilir ancak başı ve yürütme organı merkezden atanan Vali dir (5302 m.29). Belediyelerde ise hem meclis hem de başkan halk tarafından seçilir (5393 m.17, 37). 6360 sayılı Kanun uyarınca büyükşehir belediyesi bulunan illerde il özel idarelerinin tüzelkişiliği kaldırılmıştır.',
+      '2709 m.127 · 5302 m.9, 25, 29 · 5393 m.17, 37 · 6360'
+    ),
+    qKarma(
+      17,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 127. maddesinin 4. fıkrası ile 5393 sayılı Belediye Kanununun 30. maddesi birlikte incelendiğinde, bir belediye meclisinin görevine ilişkin işleri süreklilik arz edecek biçimde ihmal etmesi veya belediyeye verilen görevlerle ilgisi olmayan siyasi konularda karar alması durumunda meclisin feshedilmesine hangi merci karar verir?',
+      [
+        'İçişleri Bakanlığının bildirimi üzerine Danıştay',
+        'Doğrudan il valisi ve il idare kurulu',
+        'Cumhurbaşkanı kararıyla Resmî Gazete ilanı',
+        'TBMM Yerel Yönetimler Alt Komisyonu',
+        'Sayıştay Temyiz Kurulu',
+      ],
+      0,
+      'Anayasanın 127/4. maddesi uyarınca mahalli idarelerin seçilmiş organlarının organlık sıfatını kazanmalarına ilişkin itirazların çözümü ve kaybetmeleri konusundaki denetim yargı yolu ile olur. 5393 sayılı Belediye Kanunu m.30 bu anayasal ilkenin somutlaşması olarak meclisin kanunun öngördüğü durumlarda İçişleri Bakanlığının bildirimi üzerine Danıştay kararı ile feshedileceğini hükme bağlar.',
+      '2709 m.127/4 · 5393 m.30 · 2575 m.24'
+    ),
+    qKarma(
+      17,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 127/5. maddesinde tanımlanan merkezi idarenin mahalli idareler üzerindeki "idari vesayet" yetkisinin anayasal amaçları arasında aşağıdakilerden hangisi sayılmamıştır?',
+      [
+        'Mahalli hizmetlerin idarenin bütünlüğü ilkesine uygun şekilde yürütülmesini sağlamak',
+        'Kamu görevlerinde birliği sağlamak',
+        'Toplum yararını korumak',
+        'Mahalli ihtiyaçların gereği gibi karşılanmasını sağlamak',
+        'Belediye bütçelerinin tamamını doğrudan merkezi bakanlık bütçesine aktararak yerel özerkliği ortadan kaldırmak',
+      ],
+      4,
+      'Anayasanın 127/5. maddesinde merkezi idarenin mahalli idareler üzerindeki idari vesayet yetkisinin dört anayasal amacı sayılmıştır: (1) Mahalli hizmetlerin idarenin bütünlüğü ilkesine uygun şekilde yürütülmesi, (2) Kamu görevlerinde birlik sağlanması, (3) Toplum yararının korunması, (4) Mahalli ihtiyaçların gereği gibi karşılanması. Yerel yönetimlere görevleri ile orantılı gelir kaynakları sağlanması Anayasa güvencesidir (m.127/son).',
+      '2709 m.127/5-6'
+    ),
+    qKarma(
+      17,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 130. ve 131. maddeleri ile 2547 sayılı Yükseköğretim Kanunu birlikte incelendiğinde, üniversitelerin kuruluşu, bilimsel özerkliği ve yükseköğretim denetimiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Devlet tarafından veya kazanç amacına yönelik olmamak şartıyla vakıflar tarafından kurulacak yükseköğretim kurumları yalnızca kanunla kurulur.',
+        'Üniversiteler kamu tüzelkişiliğine ve bilimsel özerkliğe sahiptir; ancak fakülte, enstitü ve yüksekokul binaları Devletin gözetim ve denetimi altındadır.',
+        'Üniversite yöneticileri, öğretim üyeleri ve yardımcıları hiçbir şartta ülke dışında veya içinde bilimsel araştırma ve yayında bulunma hürriyetinden mahrum bırakılamazlar; ancak üniversite binaları içinde serbestçe suç işlenmesi hâlinde kolluk müdahalesi için hiçbir savcılık izni gerekmeksizin genel hükümlere göre müdahale yapılamaz değil, bizzat üniversite özerkliği kolluk görevlilerinin suç kovuşturmasına engel değildir.',
+        'Vakıflar tarafından kurulan yükseköğretim kurumları dahi Anayasa gereği Devletin gözetim ve denetimine tabi olup kamu tüzelkişiliğine sahiptir.',
+        'Yükseköğretim Kurulunun (YÖK) bütün üyeleri yalnızca üniversiteler arası kurultay tarafından seçilir; Cumhurbaşkanının üye veya rektör atama yetkisi Anayasada tamamen kaldırılmıştır.',
+      ],
+      4,
+      'Anayasanın 130/6 ve 131/2. maddeleri gereğince rektörler Cumhurbaşkanınca atanır; Yükseköğretim Kurulu (YÖK) ise üniversiteler ve Cumhurbaşkanınca seçilen üyelerden oluşur (Cumhurbaşkanı YÖK üyelerinin bir kısmını doğrudan, bir kısmını da Üniversitelerarası Kurulun seçtiği adaylar arasından atar; 3 sayılı CBK I sayılı cetvelde yer alırlar). Hem devlet hem vakıf üniversiteleri kanunla kurulur ve kamu tüzelkişiliğine sahiptir.',
+      '2709 m.130, 131 · 2547 m.6, 13 · 3 CBK'
+    ),
+    qKarma(
+      17,
+      9,
+      'Orta',
+      '2709 sayılı Anayasanın 130. maddesinin 9. fıkrası ile 2547 sayılı Yükseköğretim Kanunu uyarınca, üniversite organlarının yetkili makamlara hesap verme ve yükseköğretim kurumları üzerinde Devletin denetim yetkisi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Yükseköğretim kurumlarının, öğretim elemanlarının ve öğrencilerinin öğrenim ve öğretim hürriyetini ihlal etmeyen hallerde yönetim ve denetim esasları kanunla düzenlenir; üniversiteler Sayıştayın mali denetimine ve YÖK’ün yükseköğretim denetimine tabidir.',
+        'Devlet üniversiteleri Sayıştay denetiminden tamamen muaftır.',
+        'Vakıf üniversiteleri Anayasanın 130. maddesi uyarınca hiçbir devlet denetimine tabi değildir.',
+        'Üniversite öğretim üyeleri siyasi partilere kesinlikle üye olamazlar.',
+        'Üniversitelerde rektörlerin görevden alınması yalnız Danıştay Genel Kurulu kararıyla mümkündür.',
+      ],
+      0,
+      'Devlet üniversiteleri 5018 sayılı Kanunun II sayılı cetvelinde özel bütçeli idare olarak yer alır ve Sayıştay denetimine tabidir (m.160). Vakıf üniversiteleri de m.130/2 ve 130/10 gereği mali, idari ve ekonomik konularda Devletin gözetim ve denetimine tabidir. 1995 Anayasa değişikliğinden beri öğretim elemanları yükseköğretim kurumlarının organlarında görev almamak kaydıyla siyasi partilere üye olabilirler (m.68/6 ve 2820 m.11).',
+      '2709 m.68/6, 130, 131, 160 · 5018 (II) Sayılı Cetvel · 2547'
+    ),
+    qKarma(
+      17,
+      10,
+      'İleri',
+      '2709 sayılı Anayasanın 131. maddesi ile 2547 sayılı Yükseköğretim Kanununun 6. maddesi birlikte incelendiğinde, Yükseköğretim Kurulu (YÖK) üyelerinin belirlenme usulü ve hukuki niteliği hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Yükseköğretim Kurulu; üniversiteler tarafından seçilen ve Cumhurbaşkanınca atanan üyeler ile Cumhurbaşkanı tarafından doğrudan seçilip atanan üyelerden oluşur (2017 uyum düzenlemeleri sonrası 21 üyeli yapı).',
+        'Yükseköğretim Kurulu üyelerinin tamamı TBMM Genel Kurulu tarafından 2/3 çoğunlukla seçilir.',
+        'Genelkurmay Başkanlığı tarafından seçilen bir askeri temsilci hâlen YÖK doğal üyesidir.',
+        'YÖK ayrı bir kamu tüzelkişiliği olmayıp Millî Eğitim Bakanlığına bağlı bir şube müdürlüğüdür.',
+        'YÖK üyeleri ömür boyu görev yapar ve 65 yaş haddine tabi değildir.',
+      ],
+      0,
+      'Anayasanın 131/2. maddesi YÖK’ün üniversiteler ve Cumhurbaşkanınca seçilen üyelerden kurulacağını hükme bağlar. 2017/2018 düzenlemeleriyle Bakanlar Kurulu kontenjanı Cumhurbaşkanına geçmiş ve Genelkurmay temsilciliği kaldırılmıştır; 21 üye (7 doğrudan CB, 7 Üniversitelerarası Kurulun seçip CB’nin atadığı profesörler + diğer kurumsal kontenjanlarla 2547 m.6 yapısı) kamu tüzelkişiliğini haiz özerk bir yükseköğretim kuruluşunu oluşturur.',
+      '2709 m.131 · 2547 m.6 · 3 CBK'
+    ),
+    qKarma(
+      17,
+      11,
+      'İleri',
+      '2709 sayılı Anayasanın 133. maddesi ile 6112 sayılı Radyo ve Televizyonların Kuruluş ve Yayın Hizmetleri Hakkında Kanun ve 2954 sayılı Türkiye Radyo ve Televizyon Kanunu birlikte okunduğunda, TRT ile RTÜK’ün anayasal statüsü hakkında aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Devletçe kamu tüzelkişiliği olarak kurulan tek radyo ve televizyon kurumu (TRT) ile kamu tüzelkişilerinden yardım gören haber ajanslarının özerkliği ve yayınlarının tarafsızlığı esastır.',
+        '1993 Anayasa değişikliği ile radyo ve televizyon istasyonları kurmak ve işletmek üzerindeki devlet tekeli kaldırılmış; kanunla düzenlenecek şartlar çerçevesinde özel radyo ve televizyon kurulması serbest bırakılmıştır.',
+        'Radyo ve Televizyon Üst Kurulu (RTÜK) dokuz üyeden oluşur ve üyeleri TBMM Genel Kurulu tarafından siyasi parti gruplarının üye sayısı oranında belirlenecek adaylar arasından seçilir.',
+        'RTÜK üyeleri Anayasa m.133 uyarınca doğrudan Cumhurbaşkanı tarafından hiçbir Meclis seçimi olmaksızın atanır.',
+        'RTÜK kararlarına karşı idari yargı yolu açıktır.',
+      ],
+      3,
+      '2005 değişikliği ile Anayasanın 133/2. maddesine RTÜK’ün anayasal statüsü eklenmiştir: RTÜK, TBMM Genel Kurulunca seçilen 9 üyeden oluşur. Siyasi parti gruplarının üye sayısı oranında belirlenen kontenjana göre göstereceği ikişer kat aday arasından TBMM Genel Kurulu seçim yapar. Dolayısıyla RTÜK üyelerini Cumhurbaşkanı değil TBMM seçer.',
+      '2709 m.133 · 6112 m.34–35 · 2954'
+    ),
+    qKarma(
+      17,
+      12,
+      'Orta',
+      '2709 sayılı Anayasanın 135. maddesinde düzenlenen "kamu kurumu niteliğindeki meslek kuruluşları"nın (barolar, tabip odaları, ticaret ve sanayi odaları vb.) hukuki nitelikleri ve kuruluş/denetim esasları hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Belli bir mesleğe mensup olanların müşterek ihtiyaçlarını karşılamak, mesleki faaliyetlerini kolaylaştırmak ve mesleğin genel menfaatlere uygun gelişmesini sağlamak amacıyla kanunla kurulurlar ve organları kendi üyeleri tarafından kanunda gösterilen usullere göre yargı gözetimi altında gizli oyla seçilir.',
+        'Kamu kurumu niteliğindeki meslek kuruluşları özel hukuk derneği statüsünde olup Dernekler Kanununa göre valiliğe bildirimle kurulurlar.',
+        'Organ seçimlerinde yargı gözetimi şart değildir; meslek kuruluşu yönetim kurulu oylamayı kendisi denetler.',
+        'Bu kuruluşlar mali ve idari bakımdan Devletin hiçbir denetimine tabi değildir.',
+        'Kamu kurum ve kuruluşları ile kamu iktisadi teşebbüslerinde asli ve sürekli görevlerde çalışanların da mesleklerini yürütebilmeleri için ilgili meslek kuruluşuna zorunlu üye olmaları şarttır.',
+      ],
+      0,
+      'Anayasanın 135. maddesi uyarınca kamu kurumu niteliğindeki meslek kuruluşları ve üst kuruluşları: (1) Kanunla kurulur ve kamu tüzelkişisidir; (2) Organları kendi üyeleri tarafından kanunda gösterilen usullere göre yargı gözetimi altında gizli oyla seçilir (m.135/2); (3) Kamu kurumları ile KİT’lerde asli ve sürekli görevlerde çalışanlar bakımından üyelik mecburiyeti yoktur (m.135/1); (4) Devletin idari ve mali denetimine tabidir (m.135/5); (5) Amaçları dışında faaliyet gösteremezler (m.135/3).',
+      '2709 m.135 · 1136 · 5174'
+    ),
+    qKarma(
+      17,
+      13,
+      'İleri',
+      '2709 sayılı Anayasanın 135. maddesinin 6. ve 7. fıkraları çerçevesinde, amaçları dışında faaliyet gösteren kamu kurumu niteliğindeki meslek kuruluşlarının sorumlu organlarının görevlerine son verilmesi ve geçici olarak faaliyetten men edilmesi süreçleri nasıl işler?',
+      [
+        'Sorumlu organların görevlerine son verilmesine ve yerlerine yenilerinin seçilmesine Adalet Bakanlığının veya Cumhuriyet başsavcılığının istemi üzerine mahkeme karar verir; millî güvenlik, kamu düzeni, suç işlenmesini önleme gibi gecikmesinde sakınca bulunan hâllerde ise kanunla görevlendirilen merci bu kuruluşları faaliyetten men edebilir ve kararını 24 saat içinde görevli hâkimin onayına sunar.',
+        'Vali, amaç dışı faaliyet tespit ettiği baro veya ticaret odası yönetim kurulunu mahkeme kararı olmaksızın süresiz olarak feshedebilir.',
+        'Geçici faaliyetten men kararının hâkim onayına sunulması için kanunda otuz günlük bir süre tanınmıştır.',
+        'Hâkim, kendisine sunulan geçici faaliyetten men kararını bir ay içinde karara bağlar.',
+        'Meslek kuruluşlarının merkez organları yalnızca TBMM İçişleri Komisyonu kararıyla kapatılabilir.',
+      ],
+      0,
+      'Anayasanın 135/6-7. maddeleri iki güvenceyi net biçimde ayırır: (1) Amaçları dışında faaliyet gösteren meslek kuruluşlarının sorumlu organlarının görevine son verilmesine kanunun belirlediği merciin veya Cumhuriyet savcısının istemi üzerine mahkeme karar verir; (2) Türk Devletinin varlık ve bağımsızlığının, ülkenin ve milletin bölünmezliğinin, toplumun huzurunun korunması gibi gecikmesinde sakınca bulunan hâllerde kanunla yetkili kılınan merci (örneğin İçişleri Bakanlığı/vali) faaliyetten men edebilir, ancak bu karar 24 saat içinde görevli hâkimin onayına sunulur ve hâkim 48 saat içinde kararını açıklamazsa idari karar kendiliğinden yürürlükten kalkar.',
+      '2709 m.135/6-7'
+    ),
+    qKarma(
+      17,
+      14,
+      'İleri',
+      '2709 sayılı Anayasanın 132. ve 134. maddeleri birlikte incelendiğinde, Türk Silahlı Kuvvetleri ve Emniyet Teşkilatına bağlı yükseköğretim kurumları ile Atatürk Kültür, Dil ve Tarih Yüksek Kurumu hakkında aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Türk Silahlı Kuvvetleri ve emniyet teşkilatına bağlı yükseköğretim kurumları özel kanunlarının hükümlerine tabidir.',
+        'Atatürk Kültür, Dil ve Tarih Yüksek Kurumu Anayasa m.134 uyarınca anayasal statüye sahip bir kamu kuruluşudur.',
+        'Millî Savunma Üniversitesi ve Polis Akademisi bütünüyle YÖK’ün doğrudan idari amirliği altında yönetilir ve özel kanun hükümleri uygulanmaz.',
+        'Atatürk Kültür, Dil ve Tarih Yüksek Kurumu Atatürkçü düşünceyi, Atatürk ilke ve inkılâplarını, Türk kültürünü, Türk tarihini ve Türk dilini bilimsel yoldan araştırmak amacıyla kurulmuştur.',
+        'Yükseköğretim alanındaki 2547 sayılı Kanun genel düzenleme niteliğindeyken askeri ve polis yükseköğretim kurumları m.132 gereğince kendi özel kanunlarıyla düzenlenir.',
+      ],
+      2,
+      'Anayasanın 132. maddesi açıkça Türk Silahlı Kuvvetleri ve emniyet teşkilatına bağlı yükseköğretim kurumlarının özel kanunlarının hükümlerine tabi olduğunu öngörür (örneğin 6756 ve 4652 sayılı Kanunlar / Millî Savunma Üniversitesi ve Polis Akademisi mevzuatı). Atatürk Kültür, Dil ve Tarih Yüksek Kurumu m.134’te anayasal kurum olarak yer alır.',
+      '2709 m.132, 134 · 4652 · 664 KHK'
+    ),
+    qKarma(
+      17,
+      15,
+      'İleri',
+      '442 sayılı Köy Kanunu ve 2709 sayılı Anayasanın 127. maddesi çerçevesinde, köy idaresinin organları ve köy tüzelkişiliğinin kurulması/kaldırılması hakkında aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Köyün organları köy derneği, köy ihtiyar meclisi ve muhtardır; köy tüzelkişiliğinin kurulması kanunla öngörülen esaslar dahilinde (nüfus ölçütüne bağlı olarak 5442 ve 442 uyarınca) idari işlemle (İçişleri Bakanlığı kararıyla) gerçekleşirken, köy sınırları veya statüsü 6360 sayılı Kanun ile büyükşehirlerde mahalleye dönüştürülmüştür.',
+        'Köy derneği yalnızca köydeki erkek seçmenlerden oluşan bir danışma kuruludur.',
+        'Köy muhtarı ve ihtiyar meclisi 5393 sayılı Kanuna göre belediye meclisi tarafından atanır.',
+        'Köylerin kamu tüzelkişiliği Anayasada yer almamaktadır; yalnızca dernek statüsündedirler.',
+        'Köy bütçesi TBMM Plan ve Bütçe Komisyonu tarafından onaylanmadan yürürlüğe giremez.',
+      ],
+      0,
+      'Anayasanın 127/1. maddesi köyü açıkça üç mahalli idare türünden biri (kamu tüzelkişisi) olarak sayar. 442 sayılı Köy Kanununa göre köy derneği köydeki tüm seçmen kadın ve erkeklerden oluşur; muhtar ve ihtiyar meclisi seçmenlerce seçilir. 5442 m.2 uyarınca yeni köy kurulması veya yerinin değiştirilmesi İçişleri Bakanlığı kararı ile yapılır; büyükşehirlerde ise 6360 sayılı Kanunla köylerin tüzelkişiliği kaldırılarak mahalleye dönüştürülmüştür.',
+      '2709 m.127 · 442 m.1, 20, 33 · 5442 m.2 · 6360'
+    ),
+    qKarma(
+      17,
+      16,
+      'İleri',
+      '5393 sayılı Belediye Kanunu ve 2709 sayılı Anayasanın 127. maddesi uyarınca, bir belediyenin kurulabilmesi için gereken nüfus eşiği ile büyükşehir belediyesi kurulmasının anayasal/yasal şartı aşağıdakilerden hangisinde doğru verilmiştir?',
+      [
+        'Belediye kurulabilmesi için nüfusun 5.000 ve üzerinde olması (ve Cumhurbaşkanı kararı); büyükşehir belediyesi kurulabilmesi için ise ilin toplam nüfusunun 750.000’den fazla olması ve kanunla kurulması gerekir.',
+        'Her ikisi için de nüfusun en az 50.000 olması şarttır ve her ikisi de vali kararıyla kurulur.',
+        'Belediye kurulması için nüfus 2.000, büyükşehir kurulması için nüfus 100.000 yeterlidir.',
+        'Büyükşehir belediyesi Cumhurbaşkanı kararıyla, ilçe belediyesi ise yalnızca kanunla kurulabilir.',
+        'Köylerin belediyeye dönüşmesi için TBMM üye tamsayısının 3/5 çoğunluğu aranır.',
+      ],
+      0,
+      '5393 sayılı Belediye Kanunu m.4 uyarınca nüfusu 5.000 ve üzerinde olan yerleşim birimlerinde (içme ve kullanma suyu, mesafe gibi diğer şartlarla Danıştay görüşü alınarak müşterek/Cumhurbaşkanı kararıyla) belediye kurulabilir (il ve ilçe merkezlerinde nüfus şartı olmaksızın belediye kurulması zorunludur). 5216 sayılı Kanun m.4’e göre ise büyükşehir belediyeleri toplam nüfusu 750.000’den fazla olan illerin il belediyelerinin kanunla büyükşehir belediyesine dönüştürülmesi suretiyle kurulur.',
+      '2709 m.127 · 5393 m.4 · 5216 m.4'
+    ),
+    qKarma(
+      17,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 127. maddesi ile 5393 sayılı Belediye Kanununun 23. ve 76. maddeleri çerçevesinde, belediye meclisi kararlarının kesinleşmesi üzerinde kaymakam veya valinin denetim yetkisi (2005 sonrası reformu) nasıldır?',
+      [
+        'Mülki idare amiri hukuka aykırı gördüğü belediye meclisi kararını doğrudan iptal edemez veya onaylamama yoluyla yürürlüğe girmesini süresiz engelleyemez; belediye meclis kararları belediye başkanının iadesi veya kesinleşmesinden sonra en geç yedi gün içinde mülki idare amirine gönderilir, hukuka aykırı gören mülki idare amiri idari yargıya (iptal davası) başvurabilir.',
+        'İlçe kaymakamı onaylamadıkça hiçbir belediye meclisi kararı yürürlüğe giremez.',
+        'Vali uygun görmediği belediye meclisi kararını değiştirerek kendi yerine yeni karar yazıp yürürlüğe koyar.',
+        'Belediye meclisi kararları yalnızca TBMM İçişleri Komisyonu onayıyla kesinleşir.',
+        'Mülki idare amirinin belediye kararlarına karşı idari yargıda dava açma ehliyeti yoktur.',
+      ],
+      0,
+      '5393 sayılı Belediye Kanunu m.23 uyarınca belediye meclis kararlarının yürürlüğe girmesi için mülki idare amirinin ön onayı şartı kaldırılmıştır; ancak kesinleşen kararlar en geç 7 gün içinde mahallin en büyük mülki idare amirine gönderilir (gönderilmeyen kararlar yürürlüğe girmez). Mülki idare amiri hukuka aykırı gördüğü kararlar aleyhine 10 gün içinde idari yargıya (iptal davası) başvurabilir. Böylece yerinden yönetim özerkliği ile idari vesayet yargı denetimi ekseninde dengelenmiştir.',
+      '2709 m.125, 127/5 · 5393 m.23'
+    ),
+    qKarma(
+      17,
+      18,
+      'Orta',
+      '2709 sayılı Anayasanın 130. maddesi ve 2547 sayılı Kanun gereğince üniversitelerde dekanların ve öğretim üyelerinin atanması hakkında aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Fakülte dekanları, rektörün önereceği üniversite içinden veya dışından üç profesör arasından Yükseköğretim Kurulu tarafından seçilip atanır; öğretim üyeleri (profesör, doçent, doktor öğretim üyesi) kendi üniversite organlarınca ilgili kanun usulüne göre atanır.',
+        'Dekanlar doğrudan öğrenciler ve araştırma görevlileri arasındaki seçimle belirlenir.',
+        'Fakülte dekanları her yıl il valisi tarafından atanır.',
+        'Üniversite öğretim üyeleri, YÖK tarafından verilen disiplin cezası olmaksızın üniversite rektörü tarafından keyfî biçimde görevden atılabilir.',
+        'Devlet üniversitelerinde dekanlar Cumhurbaşkanı kararıyla 3 sayılı CBK I sayılı cetvelden atanır.',
+      ],
+      0,
+      '2547 sayılı Yükseköğretim Kanunu m.16 gereğince dekan, rektörün önereceği üniversite içinden veya dışından üç profesör arasından Yükseköğretim Kurulunca üç yıl süreyle seçilir ve atanır (rektörler ise Cumhurbaşkanınca atanır). Anayasanın 130/7. maddesi de üniversite öğretim üyelerinin ve yardımcılarının serbestçe bilimsel araştırma yapabilme güvencesini ve görevlerinin kanunla güvenceye bağlanmasını öngörür.',
+      '2709 m.130 · 2547 m.13, 16, 23–26'
+    ),
+    qKarma(
+      17,
+      19,
+      'İleri',
+      '2709 sayılı Anayasanın 135. maddesi ile 5362, 5174 ve 1136 sayılı meslek kuruluşu kanunları birlikte incelendiğinde, kamu kurumu niteliğindeki meslek kuruluşlarının "üye olma zorunluluğu" ve "disiplin yetkisi" hakkında aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Serbest olarak mesleklerini icra eden avukat, doktor, eczacı ve tüccar gibi kişilerin meslek faaliyetine başlayabilmeleri için ilgili meslek odasına veya baroya üye olmaları kanunen zorunludur.',
+        'Meslek kuruluşları kendi üyeleri hakkında kanunla öngörülen mesleki disiplin cezaları (uyarma, kınama, geçici men, meslekten çıkarma vb.) verebilir.',
+        'Anayasanın 129. maddesi uyarınca meslek kuruluşu mensuplarına da savunma hakkı tanınmadıkça disiplin cezası verilemez ve bütün disiplin kararları yargı denetimine tabidir.',
+        'Kamuda memur veya KİT’te asli ve sürekli görevde çalışan bir mühendis veya doktorun mesleğini kamu kurumunda yürütmesi için meslek odasına üye olma zorunluluğu yoktur.',
+        'Baro veya tabip odası yönetim kurullarının verdiği tüm disiplin cezaları idari yargı denetimi dışındadır; kesinlikle dava açılamaz.',
+      ],
+      4,
+      'Anayasanın 129/2-3 maddeleri açıkça kamu kurumu niteliğindeki meslek kuruluşları ve bunların üst kuruluşları mensuplarına da savunma hakkı tanınmadıkça disiplin cezası verilemeyeceğini ve disiplin kararlarının yargı denetimi dışında bırakılamayacağını hükme bağlar. Bu nedenle E şıkkı yanlıştır.',
+      '2709 m.129/2-3, 135 · 1136 · 5174'
+    ),
+    qKarma(
+      17,
+      20,
+      'İleri',
+      '2709 sayılı Anayasanın 127. maddesi ve 5216 sayılı Büyükşehir Belediyesi Kanunu ışığında, bir büyükşehir belediyesi ile sınırları içindeki ilçe belediyesi arasındaki ilişki hangi hukuki kavramla açıklanır ve büyükşehir belediye başkanının ilçe belediyesi üzerindeki denetim sınırı nedir?',
+      [
+        'İlişki merkezi idare–mahalli idare arasındaki klasik hiyerarşi değil, 5216 sayılı Kanunla öngörülen imar ve bütçe koordinasyonuna dayalı kanuni vesayet/denetim ilişkisidir; büyükşehir belediyesi kanunun tanıdığı sınırlar dışında ilçe belediye meclisinin yerine geçerek keyfî işlem yapamaz.',
+        'Büyükşehir belediye başkanı, ilçe belediye başkanının doğrudan hiyerarşik amiridir ve ilçe belediye başkanını görevden alabilir.',
+        'Büyükşehir sınırları içindeki ilçe belediyelerinin ayrı kamu tüzelkişiliği yoktur.',
+        'İlçe belediye bütçelerinin tamamı doğrudan Cumhurbaşkanı tarafından hazırlanır.',
+        'İlçe belediyeleri büyükşehir sınırları içinde hiçbir vergi ve harç tahsil edemez.',
+      ],
+      0,
+      '5216 sayılı Kanun çerçevesinde ilçe belediyeleri de ayrı kamu tüzelkişiliğine ve seçilmiş organlara sahip anayasal mahalli idarelerdir. Büyükşehir belediye başkanı ilçe belediye başkanının hiyerarşik amiri değildir ve görevden alamaz; yalnızca 5216 m.14 ve imar (m.7/b) kapsamında imar planlarının bütüne uygunluğunu denetleme veya bütçelerin meclis kararlarını kanun çerçevesinde inceleme gibi sınırlı bir kanuni koordinasyon/vesayet ilişkisi söz konusudur.',
+      '2709 m.127 · 5216 m.7, 14, 25'
+    ),
+  ],
+};
+
+export const KARMA_PACK_18: AnayasaTestPack = {
+  id: 'anayasa-karma-18',
+  testNumber: 18,
+  title: 'Karma Test 18 · Yargı Bağımsızlığı, HSK, Yüksek Mahkemeler ve Sayıştay',
+  articleRange: '2709 m.138–160 · 6087 · 2575 · 2797 · 2247 · 6085',
+  focusSummary:
+    'Mahkemelerin bağımsızlığı ve 65 yaş hâkimlik teminatı, askerî mahkemelerin kaldırılması, HSK 13 üyeli yapı ve TBMM/CB seçim oranları, Yargıtay ve Danıştay üye/başsavcı seçimleri, Uyuşmazlık Mahkemesi ve Sayıştay kararlarının kesinliği.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      18,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 138. maddesi ile 584 sayılı TBMM İçtüzüğü birlikte incelendiğinde, yasama organının görülmekte olan bir davaya ilişkin tutumu ve mahkeme kararlarının bağlayıcılığı hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Görülmekte olan bir dava hakkında Yasama Meclisinde yargı yetkisinin kullanılması ile ilgili soru sorulamaz, görüşme yapılamaz veya herhangi bir beyanda bulunulamaz; yasama ve yürütme organları ile idare, mahkeme kararlarına uymak zorundadır.',
+        'Milletvekilleri meclis kürsüsünden görülmekte olan bir davada mahkemeye somut tavsiye vermek üzere soru önergesi verebilir.',
+        'Cumhurbaşkanı, kamu yararı gerekçesiyle kesinleşmiş bir yargı kararının uygulanmasını idari kararla süresiz olarak durdurabilir.',
+        'TBMM çıkaracağı özel bir kanunla belirli bir şahıs hakkında kesinleşmiş ceza mahkemesi kararını doğrudan bozabilir.',
+        'İdare, yargı kararlarını ancak kendi bütçe imkanları elverirse ve gecikmeli olarak uygulamakla yükümlüdür.',
+      ],
+      0,
+      'Anayasanın 138/3. maddesi yasama meclisinde görülmekte olan davalar hakkında yargı yetkisinin kullanılmasıyla ilgili soru sorulamayacağını, görüşme yapılamayacağını ve beyanda bulunulamayacağını kesin biçimde hükme bağlar (584 m.97 de paraleldir). 138/4 ise yasama, yürütme ve idarenin mahkeme kararlarına uymak zorunda olduğunu, bu kararları hiçbir suretle değiştiremeyeceğini ve yerine getirilmesini geciktiremeyeceğini düzenler.',
+      '2709 m.138/3-4 · 584 m.97'
+    ),
+    qKarma(
+      18,
+      2,
+      'Orta',
+      '2709 sayılı Anayasanın 139. ve 140. maddeleri ile 2802 sayılı Hâkimler ve Savcılar Kanunu birlikte değerlendirildiğinde, hâkimlik ve savcılık teminatına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Hâkimler ve savcılar azlolunamaz, kendileri istemedikçe Anayasada gösterilen yaştan önce emekliye ayrılamazlar.',
+        'Bir mahkemenin veya kadronun kaldırılması sebebiyle de olsa, hâkim ve savcılar aylık, ödenek ve diğer özlük haklarından yoksun kılınamazlar.',
+        'Adli ve idari yargı hâkim ve savcıları, idari görevleri yönünden Adalet Bakanlığına bağlıdırlar.',
+        'Hâkimler ve savcılar adli ve idari görevleri sırasında her konuda doğrudan Adalet Bakanından yargısal emir ve talimat alırlar.',
+        'Hâkimler ve savcılar kanunda belirtilenlerden başka, resmi ve özel hiçbir görev alamazlar.',
+      ],
+      3,
+      'Anayasanın 138/2. maddesi hiçbir organ, makam, merci veya kişinin yargı yetkisinin kullanılmasında mahkemelere ve hâkimlere emir ve talimat veremeyeceğini, genelge gönderemeyeceğini, tavsiye ve telkinde bulunamayacağını kesin olarak yasaklar. Adalet Bakanlığına bağlılık m.140/6 uyarınca yalnızca hâkim ve savcıların "idari görevleri" yönündendir; yargısal görevlerinde tamamen bağımsızdırlar.',
+      '2709 m.138, 139, 140'
+    ),
+    qKarma(
+      18,
+      3,
+      'İleri',
+      '2709 sayılı Anayasanın 139. ve 140. maddeleri uyarınca hâkim ve savcıların yaş haddi (zorunlu emeklilik yaşı) ile 142. maddesinin 2017 değişikliği sonrası "askerî mahkemeler" konusundaki kuralı aşağıdakilerden hangisinde doğru verilmiştir?',
+      [
+        'Hâkim ve savcılar kendileri istemedikçe altmış beş yaşını bitirinceye kadar hizmette kalırlar; 2017 değişikliği ile disiplin mahkemeleri dışında askerî mahkemeler kurulamaz, ancak savaş hâlinde asker kişilerin görevleriyle ilgili olarak işledikleri suçlara ait davalara bakmakla görevli askerî mahkemeler kurulabilir.',
+        'Hâkim ve savcılar için zorunlu emeklilik yaşı yetmiştir; barış zamanında dahi yüksek askerî ceza mahkemeleri faaliyet gösterir.',
+        'Yaş haddi altmış beş olmakla birlikte Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi hâlen faaliyettedir.',
+        'Disiplin mahkemeleri dahil hiçbir askerî yargı birimi savaş hâlinde bile kurulamaz.',
+        'Hâkimlerin emeklilik yaşı altmış iki olup yalnızca Anayasa Mahkemesi üyeleri yetmiş iki yaşına kadar çalışır.',
+      ],
+      0,
+      'Anayasanın 140/4. maddesi hâkim ve savcıların altmış beş yaşını bitirinceye kadar hizmet göreceğini hükme bağlar (AYM üyelerinde de yaş haddi 65’tir!). 2017 Anayasa değişikliğiyle Askerî Yargıtay, Askerî Yüksek İdare Mahkemesi ve barış dönemi askerî mahkemeleri kaldırılmış; 142/2’ye disiplin mahkemeleri dışında askerî mahkeme kurulamayacağı, ancak savaş hâlinde asker kişilerin görev suçları için askerî mahkeme kurulabileceği kuralı eklenmiştir.',
+      '2709 m.139, 140/4, 142/2, 147'
+    ),
+    qKarma(
+      18,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 159. maddesi (2017 değişikliği sonrası yürürlükteki hâli) ve 6087 sayılı Hâkimler ve Savcılar Kurulu Kanunu uyarınca HSK’nın üye sayısı, daire yapısı ve üyelerin belirlenme usulü aşağıdakilerden hangisidir?',
+      [
+        'HSK on üç üyeden oluşur ve iki daire hâlinde çalışır; Adalet Bakanı Kurulun Başkanı, Adalet Bakan Yardımcısı tabii üyesidir; dört üyesini Cumhurbaşkanı, yedi üyesini Türkiye Büyük Millet Meclisi seçer.',
+        'HSK yirmi iki üyeden oluşur ve üç daire hâlinde çalışır; üyelerin çoğunluğu doğrudan adli yargı hâkimlerince seçilir.',
+        'HSK on bir üyeden oluşur; tamamı Anayasa Mahkemesi Genel Kurulu tarafından belirlenir.',
+        'HSK on üç üyeden oluşur; Adalet Bakanı yalnızca toplantılara gözlemci olarak katılır, Kurula başkanlık edemez.',
+        'HSK üyelerinin görev süresi on iki yıldır ve bir kez seçilen üye tekrar seçilemez.',
+      ],
+      0,
+      '2017 Anayasa değişikliği ile HSYK’nın adı HSK olarak değiştirilmiş, üye sayısı 22’den 13’e ve daire sayısı 3’ten 2’ye indirilmiştir. Adalet Bakanı Kurulun başkanı, Adalet Bakan Yardımcısı (eski Müsteşar) tabii üyesidir. Geri kalan 11 üyenin 4’ünü doğrudan Cumhurbaşkanı (3 adli + 1 idari yargı hâkim/savcıları arasından), 7’sini ise TBMM (3 Yargıtay, 1 Danıştay, 3 hukuk/avukat kontenjanından) seçer. Görev süresi 4 yıl olup süresi biten üyeler bir kez daha seçilebilir.',
+      '2709 m.159 · 6087 m.3, 4, 18'
+    ),
+    qKarma(
+      18,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 159. maddesi ve 6087 sayılı Kanun gereğince Türkiye Büyük Millet Meclisinin HSK’ya seçeceği yedi üyenin aday belirleme ve Genel Kurul seçim turları hangi sırayla işler?',
+      [
+        'TBMM Anayasa ve Adalet Komisyonları Üyelerinden Kurulu Karma Komisyon her bir üyelik için 3 kat aday belirler (2/3; olmazsa 3/5; olmazsa ad çekme); Genel Kurulda ise ilk turda 2/3 (400), ikinci turda 3/5 (360) çoğunluk aranır, bu da sağlanamazsa en çok oy alan iki aday arasında ad çekme usulü ile seçim tamamlanır.',
+        'Adayları YÖK belirler; Genel Kurul ilk turda salt çoğunlukla (301) seçim yapar.',
+        'Genel Kurul üçüncü turda basit çoğunluk (toplantıya katılanların salt çoğunluğu) ile seçimi kesinleştirir.',
+        'Karma Komisyon yalnızca 1 aday gösterir ve Genel Kurul açık oyla oylar.',
+        'TBMM tarafından seçilen yedi üyenin de mutlaka Cumhurbaşkanı tarafından ayrıca onaylanması gerekir.',
+      ],
+      0,
+      'Anayasanın 159/4-5. fıkraları TBMM seçimindeki nitelikli turları dikkatle kurgular: Karma Komisyon her üyelik için 3 aday belirler (1. oylama 2/3, 2. oylama 3/5, olmazsa ad çekme). Genel Kurul ise gizli oyla her üye için ayrı ayrı oylama yapar: 1. oylamada üye tamsayısının 2/3’ü (400), 2. oylamada 3/5’i (360) aranır; ikinci oylamada da 3/5 sağlanamazsa en çok oy alan iki aday arasında ad çekme (kura) usulü ile üye seçimi tamamlanır! (Burada AYM seçimindeki 3. tur oylamasından farklı olarak ad çekme vardır!)',
+      '2709 m.159/4-5 · 6087 m.20'
+    ),
+    qKarma(
+      18,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 159/10. maddesi ile 6087 sayılı Kanun uyarınca Hâkimler ve Savcılar Kurulu kararlarının yargısal denetimi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Kurulun meslekten çıkarma cezasına ilişkin olanlar dışındaki kararlarına karşı yargı mercilerine başvurulamaz; meslekten çıkarma kararlarına karşı ilk derece mahkemesi sıfatıyla Danıştayda iptal davası açılabilir.',
+        'HSK tarafından verilen uyarma, kınama ve yer değiştirme cezalarının tamamına karşı idare mahkemesinde dava açılabilir.',
+        'HSK’nın meslekten çıkarma cezası kararlarına karşı dahi hiçbir yargı yoluna başvurulamaz.',
+        'HSK’nın bütün kararlarına karşı doğrudan Anayasa Mahkemesinde iptal davası açılır.',
+        'HSK’nın meslekten çıkarma kararları Yargıtay Hukuk Genel Kurulunca incelenir.',
+      ],
+      0,
+      '2010 Anayasa değişikliği ile HSK’nın (o dönem HSYK) meslekten çıkarma cezasına ilişkin kararları yargı denetimine açılmış, ancak meslekten çıkarma dışındaki diğer tüm kararları (yer değiştirme, yükselme, uyarma/kınama vb.) yargı denetimi dışında bırakılmıştır (m.159/10). 6087 sayılı Kanun uyarınca meslekten çıkarma kararlarına karşı yeniden inceleme ve itiraz süreçlerinden sonra ilk derece mahkemesi olarak Danıştayda dava açılır (2575 m.24).',
+      '2709 m.159/10 · 6087 m.33 · 2575 m.24'
+    ),
+    qKarma(
+      18,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 154. maddesi ve 2797 sayılı Yargıtay Kanunu birlikte incelendiğinde, Yargıtay üyelerinin ve Yargıtay Cumhuriyet Başsavcısının seçilme usulü aşağıdakilerden hangisinde doğru verilmiştir?',
+      [
+        'Yargıtay üyelerinin tamamı Hâkimler ve Savcılar Kurulunca (üye tamsayısının salt çoğunluğu ve gizli oyla) seçilir; Yargıtay Cumhuriyet Başsavcısı ve Başsavcıvekili ise Yargıtay Genel Kurulunun kendi üyeleri arasından göstereceği beşer aday arasından Cumhurbaşkanı tarafından dört yıl için seçilir.',
+        'Yargıtay üyelerinin dörtte üçünü HSK, dörtte birini ise Cumhurbaşkanı seçer.',
+        'Yargıtay Birinci Başkanı, Yargıtay Genel Kurulunca aday gösterilen 3 kişi arasından Cumhurbaşkanı tarafından atanır.',
+        'Yargıtay Cumhuriyet Başsavcısını doğrudan HSK gizli oyla seçer.',
+        'Yargıtay üyelerinin görev süresi beş yıl olup tekrar seçilemezler.',
+      ],
+      0,
+      'Yargıtay ile Danıştay arasındaki çok kritik Kaymakamlık sınav farkı: Yargıtay üyelerinin tamamını HSK seçer (m.154/2); oysa Danıştay üyelerinin 3/4’ünü HSK, 1/4’ünü Cumhurbaşkanı seçer (m.155/3)! Yargıtay Cumhuriyet Başsavcısı ve Başsavcıvekili Yargıtay Genel Kurulunun göstereceği 5’er aday içinden Cumhurbaşkanınca 4 yıl için seçilir. Yargıtay Birinci Başkanı ve daire başkanları ise Yargıtay Genel Kurulunca kendi üyeleri içinden 4 yıl için seçilir.',
+      '2709 m.154, 155 · 2797 m.29–32'
+    ),
+    qKarma(
+      18,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 155. maddesi ve 2575 sayılı Danıştay Kanunu çerçevesinde Danıştayın görevleri ve üyelerinin belirlenmesiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Danıştay, idari mahkemelerce verilen ve kanunun başka bir idari yargı merciine bırakmadığı karar ve hükümlerin son inceleme merciidir; kanunla gösterilen belli davalara da ilk ve son derece mahkemesi olarak bakar.',
+        'Danıştay üyelerinin dörtte üçü idari yargı hâkim ve savcıları arasından Hâkimler ve Savcılar Kurulunca, dörtte biri ise nitelikleri kanunda belirtilen görevliler arasından Cumhurbaşkanınca seçilir.',
+        'Danıştay Başkanı, Başsavcı, başkanvekilleri ve daire başkanları, kendi üyeleri arasından Danıştay Genel Kurulunca üye tamsayısının salt çoğunluğu ve gizli oyla dört yıl için seçilirler.',
+        'Danıştay, kanun tasarı ve teklifleri hakkında görüş bildirmek ve tüzük tasarılarını incelemekle hâlen anayasal olarak görevlidir.',
+        'Danıştay kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında iki ay içinde düşüncesini bildirir.',
+      ],
+      3,
+      '2017 Anayasa değişikliğiyle birlikte tüzükler ve kanun tasarıları kaldırıldığı için m.155/2’deki "Başbakan ve Bakanlar Kurulunca gönderilen kanun tasarıları hakkında düşüncesini bildirmek, tüzük tasarılarını incelemek" ifadeleri yürürlükten kaldırılmıştır! Güncel m.155/2’de Danıştay yalnız "kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında iki ay içinde düşüncesini bildirmek" ve kanunla gösterilen diğer işleri yapmakla görevlidir.',
+      '2709 m.155/2-4 · 2575 m.23, 24'
+    ),
+    qKarma(
+      18,
+      9,
+      'İleri',
+      '2709 sayılı Anayasanın 158. maddesi ve 2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanun birlikte incelendiğinde, Uyuşmazlık Mahkemesinin yapısı ve görev alanı hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Uyuşmazlık Mahkemesi adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümlemeye yetkilidir; Mahkemenin başkanlığını Anayasa Mahkemesince kendi üyeleri arasından görevlendirilen üye yapar.',
+        'Uyuşmazlık Mahkemesi, Anayasa Mahkemesi ile Yargıtay arasındaki görev uyuşmazlığında Yargıtayın kararını esas alır.',
+        'Uyuşmazlık Mahkemesinin başkanlığını dönüşümlü olarak Yargıtay Birinci Başkanı ve Danıştay Başkanı yürütür.',
+        '2017 sonrasında da Uyuşmazlık Mahkemesi içinde Askerî Yargıtaydan gelen askerî hâkim üyeler görev yapmaya devam etmektedir.',
+        'Uyuşmazlık Mahkemesinin verdiği görev belirleme kararlarına karşı Danıştay İdari Dava Daireleri Kuruluna itiraz edilebilir.',
+      ],
+      0,
+      'Anayasanın 158. maddesi gereğince Uyuşmazlık Mahkemesi, adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözer (2017’de askerî yargı kalktığı için yalnız adli ve idari yargı kalmıştır). Başkanlığı AYM’nin kendi üyeleri arasından görevlendirdiği bir AYM üyesi yürütür; üyeleri Yargıtay ve Danıştaydan gelir. Diğer mahkemelerle Anayasa Mahkemesi arasındaki görev uyuşmazlıklarında ise AYM kararı esas alınır (m.158/son).',
+      '2709 m.158 · 2247 m.1–5'
+    ),
+    qKarma(
+      18,
+      10,
+      'İleri',
+      '2709 sayılı Anayasanın 160. maddesi ve 6085 sayılı Sayıştay Kanunu birlikte değerlendirildiğinde, Sayıştayın anayasal konumu, denetim kapsamı ve kararlarının kesinliğiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Sayıştay, merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının bütün gelir ve giderleri ile mallarını Türkiye Büyük Millet Meclisi adına denetlemek ve sorumluların hesap ve işlemlerini kesin hükme bağlamakla görevlidir.',
+        'Sayıştayın kesin hükümleri hakkında ilgililer yazılı bildirim tarihinden itibaren on beş gün içinde bir kereye mahsus olmak üzere karar düzeltilmesi isteminde bulunabilirler; bu kararlar dolayısıyla idari yargı yoluna başvurulamaz.',
+        'Vergi, benzeri mali yükümlülükler ve ödevler hakkında Danıştay ile Sayıştay kararları arasındaki uyuşmazlıklarda Danıştay kararları esas alınır.',
+        'Mahalli idarelerin hesap ve işlemlerinin denetimi ve kesin hükme bağlanması Sayıştay tarafından yapılır.',
+        'Sayıştay Başkanı ve üyeleri 3 sayılı CBK kapsamında Cumhurbaşkanı tarafından atanır ve doğrudan Cumhurbaşkanına karşı sorumludurlar.',
+      ],
+      4,
+      'Sayıştay, Anayasada Yargı bölümü (m.160) içinde düzenlenmiş yüksek hesap mahkemesidir; denetim görevini "Türkiye Büyük Millet Meclisi adına" yapar ve 6085 sayılı Kanun m.13–14 uyarınca Sayıştay Başkanı ile üyeleri Türkiye Büyük Millet Meclisi Genel Kurulunca seçilir (CBK ile atanmazlar!). Vergi uyuşmazlıklarında Danıştay kararlarının üstünlüğü, 15 gün içinde 1 kez karar düzeltme ve idari yargıya kapalı olma kuralları m.160’ta açıkça yazılıdır.',
+      '2709 m.160 · 6085 m.13, 14, 54'
+    ),
+    qKarma(
+      18,
+      11,
+      'Orta',
+      '2709 sayılı Anayasanın 141. maddesi uyarınca mahkemelerdeki duruşmaların açıklığı, kararların gerekçeliliği ve çocuk yargılamalarına ilişkin anayasal ilkeler hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Mahkemelerde duruşmalar herkese açıktır; ancak genel ahlakın veya kamu güvenliğinin kesin olarak gerekli kıldığı hâllerde duruşmanın bir kısmının veya tamamının kapalı yapılmasına karar verilebilir; küçüklerin yargılanması hakkında kanunla özel hükümler konulur ve bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır.',
+        'Duruşmaların kapalı yapılmasına yalnızca il valisi karar verebilir.',
+        'Ara kararların ve kısa kararların gerekçeli yazılmasına gerek olmayıp yalnız temyiz aşamasında gerekçe yazılır.',
+        'Küçüklerin yargılanmasında da yetişkinlerden farklı olarak duruşmalar mutlaka stadyum ve kamuya açık salonlarda yapılır.',
+        'Davaların en az giderle ve mümkün olan süratle sonuçlandırılması yargının değil yalnızca Maliye Bakanlığının görevidir.',
+      ],
+      0,
+      'Anayasanın 141. maddesi dört temel yargılama güvencesini içerir: (1) Duruşmaların açıklığı (istisnası yalnız genel ahlak veya kamu güvenliğinin kesin zorunluluğu hâlinde mahkeme kararıyla kapalılık); (2) Küçüklerin yargılanmasına dair kanunla özel hükümler konulması (5395 sy. Çocuk Koruma Kanunu gereği kapalı duruşma); (3) Bütün mahkemelerin her türlü kararlarının gerekçeli olarak yazılması; (4) Davaların en az giderle ve mümkün olan süratle sonuçlandırılmasının yargının görevi olması.',
+      '2709 m.141 · 5395 · 5271 m.182'
+    ),
+    qKarma(
+      18,
+      12,
+      'İleri',
+      '2709 sayılı Anayasanın 142. maddesinde 2017 yılında yapılan değişiklik sonrasında "askerî mahkemeler" dışında özel veya olağanüstü mahkemelerin kurulmasına ilişkin Anayasa ilkeleri (m.37 ve m.142) nasıl bir bütün oluşturur?',
+      [
+        'Hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarılamaz (doğal hâkim ilkesi); yargı yetkisine sahip olağanüstü merciler kurulamaz ve disiplin mahkemeleri dışında savaş hâli hariç askerî mahkeme de kurulamaz.',
+        'Cumhurbaşkanı kamu düzenini sağlamak amacıyla geçici olağanüstü mahkemeler kurmaya yetkilidir.',
+        'Savaş hâlinde dahi asker kişilerin görev suçları için askerî mahkeme kurulması anayasaya aykırıdır.',
+        'Mahkemelerin kuruluşu, görev ve yetkileri Cumhurbaşkanlığı kararnamesi ile serbestçe düzenlenir.',
+        'Kanuni hâkim güvencesi sadece ceza davalarında geçerlidir; hukuk ve idare davalarını kapsamaz.',
+      ],
+      0,
+      'Anayasanın 37. maddesi "Kanuni hâkim güvencesi"ni düzenler (hiç kimse kanunen tabi olduğu mahkemeden başka merci önüne çıkarılamaz ve bir kimseyi tabi olduğu mahkemeden başka merci önüne çıkarma sonucunu doğuran yargı yetkisine sahip olağanüstü merciler kurulamaz). m.142/1 mahkemelerin kuruluş, görev ve yetkilerinin kanunla düzenlenmesini şart koşar; m.142/2 ise disiplin mahkemeleri dışında (savaş hâlinde asker kişilerin görev suçları hariç) askerî mahkeme kurulamayacağını emreder.',
+      '2709 m.37, 142'
+    ),
+    qKarma(
+      18,
+      13,
+      'İleri',
+      '2709 sayılı Anayasanın 144. ve 159. maddeleri birlikte incelendiğinde, adalet hizmetleri ile savcıların idari görevleri yönünden yürütülen denetim ve teftiş mekanizması kime aittir?',
+      [
+        'Adalet hizmetleri ile savcıların idari görevleri yönünden Adalet Bakanlığınca, hâkim ve savcıların görevlerini kanunlara uygun yapıp yapmadıklarının denetlenmesi ise Hâkimler ve Savcılar Kuruluna bağlı Teftiş Kurulu tarafından (Kurul müfettişlerince) yapılır; ayrıca Adalet Bakanlığı müfettişleri de adalet hizmetlerini teftiş eder.',
+        'Hâkimlerin verdiği kararların hukuki isabeti Adalet Bakanlığı müfettişlerince bozulabilir.',
+        'Hâkimler ve savcılar hakkındaki disiplin soruşturmalarını tamamen Devlet Denetleme Kurulu yürütür.',
+        'Yargıtay ve Danıştay üyeleri HSK Teftiş Kurulunun disiplin denetimine tabidir.',
+        'Hâkimlerin görevden alınması kararını doğrudan Adalet Bakanlığı Teftiş Kurulu verir.',
+      ],
+      0,
+      '2010 ve 2017 değişiklikleri sonrası 2709 m.144 gereğince adalet hizmetleri ile savcıların idari görevleri yönünden Adalet Bakanlığınca Adalet müfettişleri veya iç denetçiler eliyle denetim yapılırken; hâkim ve savcıların görevlerini kanun ve mevzuata uygun yapıp yapmadıklarını inceleme, soruşturma ve denetleme Hâkimler ve Savcılar Kurulu (m.159/9) Teftiş Kurulu eliyle yürütülür. Yargı organları DDK kapsamı dışındadır (m.108/2).',
+      '2709 m.108/2, 144, 159/9 · 6087'
+    ),
+    qKarma(
+      18,
+      14,
+      'İleri',
+      '2709 sayılı Anayasanın 159. maddesi uyarınca Hâkimler ve Savcılar Kuruluna seçilen üyelerin "üye dağılımı ve kaynak kontenjanları" bakımından aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı seçeceği 4 üyeyi birinci sınıf olup birinci sınıfa ayrılmayı gerektiren nitelikleri yitirmemiş adli ve idari yargı hâkim ve savcıları arasından (3 adli, 1 idari) doğrudan seçer; TBMM ise 7 üyenin 3’ünü Yargıtay üyeleri, 1’ini Danıştay üyeleri, 3’ünü ise yükseköğretim kurumlarının hukuk dallarında görev yapan öğretim üyeleri ile avukatlar arasından seçer.',
+        'TBMM seçeceği 7 üyenin tamamını serbest avukatlar arasından seçer.',
+        'Cumhurbaşkanı seçeceği 4 üyenin ikisini Sayıştay üyeleri arasından belirler.',
+        'Adalet Bakan Yardımcısı, TBMM’nin seçtiği 7 üye arasında sayılır.',
+        'Danıştay kontenjanından HSK’ya 3 üye, Yargıtay kontenjanından ise 1 üye seçilir.',
+      ],
+      0,
+      '2709 m.159/3 HSK’nın 13 üyeli kompozisyonunu açıkça böler: (1) Başkan Adalet Bakanı + tabii üye Adalet Bakan Yardımcısı = 2; (2) Cumhurbaşkanı tarafından doğrudan seçilen 4 üye = 3’ü adli yargı, 1’i idari yargı hâkim/savcılarından; (3) TBMM tarafından seçilen 7 üye = 3’ü Yargıtay üyelerinden, 1’i Danıştay üyelerinden, 3’ü ise hukuk dallarında görev yapan öğretim üyeleri ile avukatlar arasından (en az biri öğretim üyesi ve en az biri avukat olacak şekilde). Toplam 2+4+7 = 13 üye.',
+      '2709 m.159/2-3 · 6087 m.3, 18'
+    ),
+    qKarma(
+      18,
+      15,
+      'İleri',
+      '2797 sayılı Yargıtay Kanunu ve 2575 sayılı Danıştay Kanunu ile 2709 sayılı Anayasa m.154–155 karşılaştırıldığında, Yargıtay ve Danıştay yüksek yargı mensuplarıyla ilgili aşağıdaki yargılardan hangisi doğrudur?',
+      [
+        'Hem Yargıtay üyelerinin hem de Danıştay üyelerinin görev süreleri 2016/2017 düzenlemeleriyle 12 yıl olarak belirlenmiştir; bir kimse iki defa üye seçilemez ve her iki yüksek mahkemenin başkanları kendi genel kurullarınca dört yıl için seçilir.',
+        'Yargıtay üyeleri ömür boyu görev yaparken yalnız Danıştay üyeleri 12 yılla sınırlandırılmıştır.',
+        'Danıştay Başsavcısı, Danıştay Genel Kurulunun gösterdiği 5 aday arasından Cumhurbaşkanınca seçilir.',
+        'Yargıtay üyeliğine seçilebilmek için avukatlık veya öğretim üyeliği yapmış olmak yeterlidir; Yargıtay’ın tamamı serbest avukatlardan seçilir.',
+        'Danıştay Başkanını doğrudan Cumhurbaşkanı atar.',
+      ],
+      0,
+      '2016 yılında 6723 sayılı Kanunla Yargıtay ve Danıştay üyelerinin görev süresi 12 yılla sınırlandırılmıştır (bir kimse iki defa seçilemez; yaş haddi 65’tir). Dikkat edilmesi gereken ince fark: Yargıtay Cumhuriyet Başsavcısı ve vekili Genel Kurulun 5’er adayı arasından Cumhurbaşkanınca seçilirken (m.154/3), Danıştay Başsavcısı kendi üyeleri arasından Danıştay Genel Kurulunca 4 yıl için seçilir (m.155/4)!',
+      '2709 m.154, 155 · 2797 m.29 · 2575 m.9, 10'
+    ),
+    qKarma(
+      18,
+      16,
+      'İleri',
+      '2709 sayılı Anayasanın 143. maddesi (eski Devlet Güvenlik Mahkemeleri maddesinin yürürlükten kaldırılması) ve 145. maddesi (eski Askerî Yargı maddesinin mülga durumu) birlikte değerlendirildiğinde, Türk Anayasa tarihindeki yargı birliği reformu hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        '2004 Anayasa değişikliği ile Devlet Güvenlik Mahkemeleri (m.143) kaldırılmış, 2017 Anayasa değişikliği ile de barış dönemi askerî mahkemeleri (m.145), Askerî Yargıtay (m.156) ve Askerî Yüksek İdare Mahkemesi (m.157) tamamen ilga edilerek adli ve idari yargı alanında yargı birliği pekiştirilmiştir.',
+        'Devlet Güvenlik Mahkemeleri 2017 değişikliği ile yeniden kurulmuştur.',
+        'Askerî Yüksek İdare Mahkemesi hâlen idari yargı içinde asker kişilerin davalarına bakmaya devam etmektedir.',
+        '2017 sonrasında Danıştay da kaldırılarak tüm idari davalar Yargıtay bünyesine alınmıştır.',
+        'Disiplin mahkemeleri de 2017 değişikliğiyle Anayasadan tamamen çıkarılmıştır.',
+      ],
+      0,
+      'Anayasal gelişim kronolojisi Kaymakamlık sınavlarının sıkça sorduğu bir analiz konusudur: (1) 2004 (5170 sy. Kanun) ile DGM’ler (m.143) kaldırıldı; (2) 2017 (6771 sy. Kanun) ile m.145, m.156 (Askerî Yargıtay) ve m.157 (AYİM) tamamen yürürlükten kaldırıldı, m.142/2’ye "Disiplin mahkemeleri dışında askerî mahkemeler kurulamaz; ancak savaş hâlinde..." kuralı eklendi. Danıştay ve HSK/adli-idari yargı ayrımı devam etmektedir.',
+      '2709 m.142/2, 143(mülga), 145(mülga), 156(mülga), 157(mülga)'
+    ),
+    qKarma(
+      18,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 138. ve 140. maddeleri ile 2802 sayılı Kanun kapsamında bir ildeki belediyenin veya valiliğin kamulaştırmasız el atma ya da idari işlem kaynaklı bir uyuşmazlıkta yerel idare mahkemesinin verdiği kararın uygulanmaması veya yerel yöneticinin hâkime müdahale etmesi durumunda anayasal ihlal hangi ilkeler bakımından doğar?',
+      [
+        'Mahkemelerin bağımsızlığı ve yargı kararlarının bağlayıcılığı (m.138) ile hukuk devleti ilkesinin (m.2) ihlali',
+        'Yalnızca TBMM İçtüzüğünün soru önergesi kurallarının ihlali',
+        'Yalnızca yasama sorumsuzluğunun ihlali',
+        'Yalnızca kanunların geri yürümezliği ilkesinin ihlali',
+        'Yalnızca merkezi idarenin yetki genişliği ilkesinin ihlali',
+      ],
+      0,
+      'Bir idari makamın veya yerel yöneticinin hâkime telkinde bulunması yahut kesinleşmiş/yürütülmesi zorunlu mahkeme kararını uygulamaktan kaçınması doğrudan m.138 (Mahkemelerin bağımsızlığı: hiç kimse emir/talimat/tavsiye veremez ve idare mahkeme kararlarına uymak zorundadır) ve bunun temelindeki hukuk devleti (m.2) ilkesinin ağır ihlalidir.',
+      '2709 m.2, 138/2-4 · 2577 m.28'
+    ),
+    qKarma(
+      18,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 160. maddesi ile 6085 sayılı Sayıştay Kanunu gereğince Sayıştay denetimine tabi olan ve olmayan kurumlara ilişkin aşağıdaki eşleştirmelerden hangisi yanlıştır?',
+      [
+        'Merkezî yönetim bütçesi kapsamındaki genel bütçeli idareler — Sayıştay denetimine tabidir.',
+        'Sosyal güvenlik kurumları — Sayıştay denetimine tabidir.',
+        'Mahalli idareler (belediyeler ve il özel idareleri) — Sayıştay denetimine tabidir.',
+        'Özel bütçeli idareler ve düzenleyici/denetleyici kurumlar — 5018 ve 6085 uyarınca Sayıştay denetimine tabidir.',
+        'Siyasi partilerin mali denetimi — Yargısal olarak yalnız Sayıştay tarafından yapılır; Anayasa Mahkemesinin siyasi parti mali denetim yetkisi yoktur.',
+      ],
+      4,
+      'Anayasanın 69/3. maddesi gereğince siyasi partilerin gelir ve giderlerinin amaçlarına uygunluğunun denetimi münhasıran Anayasa Mahkemesi tarafından yapılır; Anayasa Mahkemesi bu denetim görevini yerine getirirken Sayıştaydan yalnızca "yardım sağlar" (nihai ve bağlayıcı mali denetim kararı AYM’ye aittir). Diğer dört seçenek ise m.160 ve 6085 kapsamında doğrudur.',
+      '2709 m.69/3, 160 · 6085 m.4 · 2820 m.74'
+    ),
+    qKarma(
+      18,
+      19,
+      'İleri',
+      '2247 sayılı Uyuşmazlık Mahkemesi Kanunu ile 2709 sayılı Anayasanın 158. maddesi kapsamında, biri adli yargı (örneğin Asliye Hukuk Mahkemesi) ve diğeri idari yargı (örneğin İdare Mahkemesi) olmak üzere her iki mahkemenin de aynı uyuşmazlıkta birbirlerinin kararını beklemeden ya da ardışık olarak "görevsizlik kararı" verip bunların kesinleşmesi hâlinde ortaya çıkan hukuki durum ve çözüm yolu nedir?',
+      [
+        'Ortada "olumsuz görev uyuşmazlığı" vardır; taraflardan birinin başvurusu üzerine son görevsizlik kararını veren mahkeme dosyayı Uyuşmazlık Mahkemesine gönderir ve Uyuşmazlık Mahkemesinin belirlediği yargı mercii davaya bakmak zorundadır.',
+        'Dava iki mahkeme tarafından da reddedildiği için vatandaş hak arama hürriyetini kaybeder ve dava tamamen düşer.',
+        'Vatandaş dosyayı Yargıtay Hukuk Genel Kuruluna göndererek görevli mahkemeyi seçtirir.',
+        'Cumhurbaşkanlığı İdari İşler Başkanlığı uyuşmazlığı çözer.',
+        'Son görevsizlik kararını veren mahkeme her koşulda zorunlu olarak davayı görmeye devam eder.',
+      ],
+      0,
+      '2247 sayılı Kanun m.14 uyarınca adli ve idari yargı mercilerinin her ikisinin de karşılıklı olarak aynı konuda ve taraflarca açılmış davada görevsizlik kararı vererek bu kararların kesinleşmesi hâlinde "olumsuz görev uyuşmazlığı" doğar. İlgili kişinin istemi üzerine son görevsizlik kararını veren yargı mercii dosyayı Uyuşmazlık Mahkemesine gönderir; Uyuşmazlık Mahkemesinin kesin kararı ilgili yargı kolunu bağlar (2709 m.158).',
+      '2709 m.36, 158 · 2247 m.14'
+    ),
+    qKarma(
+      18,
+      20,
+      'İleri',
+      '2709 sayılı Anayasanın 140. maddesi ve 6087 sayılı HSK Kanunu ışığında, bir hâkim veya savcı hakkında "yer değiştirme" veya "kınama" disiplin cezası uygulanmasına karşılık "meslekten çıkarma" cezası uygulanması arasında yargısal denetim ve idari itiraz yönünden nasıl bir fark vardır?',
+      [
+        'HSK Genel Kurulunun meslekten çıkarma cezasına ilişkin kararlarına karşı Danıştayda iptal davası açılabilirken, yer değiştirme ve kınama gibi meslekten çıkarma dışındaki kararlarına karşı yalnızca HSK bünyesinde yeniden inceleme ve itiraz yolları tüketilebilir, yargı mercilerine başvurulamaz.',
+        'Her üç ceza için de doğrudan İdare Mahkemesinde dava açılır.',
+        'Meslekten çıkarma cezasına karşı Anayasa Mahkemesine, yer değiştirme cezasına karşı ise Yargıtaya başvurulur.',
+        'Kınama cezasına karşı Danıştayda dava açılırken meslekten çıkarma cezası kesindir.',
+        'HSK’nın bütün disiplin kararları TBMM Adalet Komisyonunun onayına tabidir.',
+      ],
+      0,
+      '2709 m.159/10 hükmü açıkça HSK’nın meslekten çıkarma cezasına ilişkin olanlar dışındaki kararlarına karşı yargı mercilerine başvurulamayacağını düzenler. Bu nedenle 6087 sayılı Kanun m.33 uyarınca kınama veya yer değiştirme cezalarında ilgililer daire kararına karşı HSK Genel Kuruluna itiraz/yeniden inceleme yoluna gidebilir ancak dava açamaz; yalnızca meslekten çıkarma cezalarında yargı yolu (ilk derece olarak Danıştay) açıktır.',
+      '2709 m.159/10 · 6087 m.33 · 2575 m.24'
+    ),
+  ],
+};

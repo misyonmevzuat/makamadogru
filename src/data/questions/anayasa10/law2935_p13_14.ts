@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2935', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2935_P13_14: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2935-test-13',
+    testNumber: 13,
+    title: 'Test 13 · OHAL Tedbirleri ve İdari Yetki Sınırları',
+    articleRange: '2935 s. K. m. 1–20',
+    focusSummary: 'Valilik yetkileri, kamu hizmetlerinin yürütülmesi ve kısıtlamalar.',
+    durationMinutes: 25,
+    questions: [
+      q(13, 1, 'Temel',
+        '2935 sayılı Kanun m.3 uyarınca OHAL ilan etme kararı Cumhurbaşkanı tarafından alındıktan sonra hangi sürede Resmi Gazete’de yayımlanır?',
+        [
+          'Aynı gün',
+          '3 gün içinde',
+          '1 hafta içinde',
+          '1 ay içinde',
+          'Süre sınırlı değildir',
+        ],
+        0,
+        'OHAL ilan kararı aynı gün Resmi Gazete’de yayımlanır.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(13, 2, 'Orta',
+        '2935 sayılı Kanun m.6 uyarınca mal yükümlülüğü uygulamasında öncelikli olarak hangi tür mallar hedeflenir?',
+        [
+          'Kurtarma, taşıma, sağlık ve iaşe için gerekli araç ve gereçler',
+          'Lüks otomobiller ve yatlar',
+          'Sanat eserleri',
+          'Siyasi parti binaları',
+          'Yabancı sermayeli fabrikalar',
+        ],
+        0,
+        'Mal yükümlülüğü acil kurtarma ve iaşe için gerekli taşınır/taşınmazlarla sınırlıdır.',
+        '2935 s. Kanun m.6'
+      ),
+      q(13, 3, 'İleri',
+        '2935 sayılı Kanun m.11 uyarınca valilik tarafından ilan edilen seyahat kısıtlamalarına uymayan kişilere uygulanacak yaptırım hangi kanun maddesine dayanır?',
+        [
+          '2935 sayılı Kanun m.25 (ceza hükümleri)',
+          'Türk Medeni Kanunu',
+          'İş Kanunu',
+          'Vergi Usul Kanunu',
+          'Belediye Kanunu',
+        ],
+        0,
+        'OHAL tedbirlerine muhalefet edenler OHAL Kanunu m.25 hükümlerine göre cezalandırılır.',
+        '2935 s. Kanun m.25'
+      ),
+      q(13, 4, 'Temel',
+        '2935 sayılı Kanun m.7 uyarınca çalışma yükümlülüğünden muaf olan kesimler arasında kimler yer alır?',
+        [
+          'Hastalar, gebeler, küçük çocuklu anneler ve mazeretliler',
+          'Sadece milletvekilleri',
+          'Tüm devlet memurları',
+          'Yabancı uyruklu işadamları',
+          'Emekligeneral ve amiraller',
+        ],
+        0,
+        'Sağlık durumu ve özel mazeretleri olanlar çalışma yükümlülüğünden muaftır.',
+        '2935 s. Kanun m.7'
+      ),
+      q(13, 5, 'Orta',
+        '2935 sayılı Kanun m.13 uyarınca birden fazla ili kapsayan OHAL durumlarında koordinasyon kim tarafından sağlanır?',
+        [
+          'Cumhurbaşkanınca görevlendirilen koordinatör vali',
+          'En kıdemli belediye başkanı',
+          'İl jandarma komutanı',
+          'Bölge adliye mahkemesi başkanı',
+          'Ticaret odası başkanı',
+        ],
+        0,
+        'Çok illi OHAL’de Cumhurbaşkanınca koordinatör vali görevlendirilir.',
+        '2935 s. Kanun m.13'
+      ),
+      q(13, 6, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.119 hükümleri çerçevesinde OHAL CBK’larının TBMM denetimi ile ilgili olarak hangisi doğrudur?',
+        [
+          'Aynı gün Meclise sunulur ve 3 ay içinde görüşülmezse yürürlükten kalkar',
+          'Meclis onayı gerekmez',
+          'Sadece Senato onaylar',
+          'Anayasa Mahkemesi onaylar',
+          'Avrupa Parlamentosu onaylar',
+        ],
+        0,
+        'OHAL CBK’ları aynı gün Meclise sunulur ve 3 ay içinde görüşülmelidir.',
+        'Anayasa m.119; 2935 s. Kanun'
+      ),
+      q(13, 7, 'Temel',
+        '2935 sayılı Kanun m.21 uyarınca kolluk kuvvetlerinin yetersiz kaldığı durumlarda valinin başvuracağı askeri makam kimdir?',
+        [
+          'Garnizon komutanı / askeri birlikler',
+          'Birleşmiş Milletler barış gücü',
+          'NATO karargahı',
+          'Uluslararası polis teşkilatı',
+          'Askeri mahkeme başkanı',
+        ],
+        0,
+        'Vali garnizon komutanından ve askeri birliklerden yardım isteyebilir.',
+        '2935 s. Kanun m.21'
+      ),
+      q(13, 8, 'Orta',
+        '2935 sayılı Kanun m.33 uyarınca idari yargı denetiminde idarenin takdir yetkisi OHAL döneminde nasıl denetlenir?',
+        [
+          'Kamu yararı ve hizmet gerekleri yönünden yargı denetimine tabidir',
+          'Hiçbir şekilde denetlenemez',
+          'Sadece Sayıştay denetler',
+          'Vali takdir ederse kesinleşir',
+          'Bakanlar kurulu onaylarsa denetlenmez',
+        ],
+        0,
+        'İdarenin takdir yetkisi OHAL’de de kamu yararı hukuki ölçütüyle denetlenir.',
+        'Anayasa m.125; İYUK'
+      ),
+      q(13, 9, 'Temel',
+        '2935 sayılı Kanun m.4 uyarınca TBMM’nin OHAL süresini uzatma yetkisinin azami süresi her defasında ne kadardır?',
+        [
+          '4 ayı geçmemek üzere',
+          '1 yılı geçmemek üzere',
+          '6 ayı geçmemek üzere',
+          '30 günü geçmemek üzere',
+          'Sınırsız',
+        ],
+        0,
+        'TBMM her defasında 4 ayı geçmemek üzere uzatabilir.',
+        'Anayasa m.119; 2935 s. Kanun m.4'
+      ),
+      q(13, 10, 'İleri',
+        '2935 sayılı Kanun m.1–33 hükümleri bir bütün olarak ele alındığında, OHAL tedbirlerinin uygulanmasında başat amaç nedir?',
+        [
+          'Anayasal düzenin ve kamu güvenliğinin hızla yeniden tesis edilmesi',
+          'Ekonomi üzerinde devlet tekelinin kurulması',
+          'Yerel yönetimlerin tamamen feshedilmesi',
+          'Temel hakların kalıcı olarak kısıtlanması',
+          'Uluslararası ticaretin durdurulması',
+        ],
+        0,
+        'OHAL tedbirlerinin amacı krizin atlatılıp anayasal düzene en kısa sürede dönülmesidir.',
+        'Anayasa m.15, 119; 2935 s. K.'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2935-test-14',
+    testNumber: 14,
+    title: 'Test 14 · OHAL Hukuku Pratik Sentez',
+    articleRange: '2935 s. K. Tamamı',
+    focusSummary: 'Kolluk yetkileri, yargı yolu, CBK rejimi ve pratik vakalar.',
+    durationMinutes: 25,
+    questions: [
+      q(14, 1, 'Temel',
+        '2935 sayılı Kanun m.3 uyarınca OHAL ilan etme yetkisi kimdedir?',
+        [
+          'Cumhurbaşkanı',
+          'Türkiye Büyük Millet Meclisi',
+          'Milli Güvenlik Kurulu',
+          'İçişleri Bakanı',
+          'Genelkurmay Başkanı',
+        ],
+        0,
+        'OHAL ilan etme yetkisi Cumhurbaşkanına aittir.',
+        'Anayasa m.119; 2935 s. Kanun m.3'
+      ),
+      q(14, 2, 'Orta',
+        '2935 sayılı Kanun m.11 uyarınca OHAL bölgesinde konut araması hangi makamın yazılı emriyle acil durumlarda yapılabilir?',
+        [
+          'Mülki amirin (vali / kaymakam) yazılı emriyle',
+          'Muhtarın izniyle',
+          'Mahalle bekçisinin kararıyla',
+          'Belediye zabıtasının yazısıyla',
+          'Parti temsilcisinin onayıyla',
+        ],
+        0,
+        'Gecikmesinde sakınca bulunan hallerde mülki amirin yazılı emriyle arama yapılabilir.',
+        '2935 s. Kanun m.11'
+      ),
+      q(14, 3, 'İleri',
+        '2935 sayılı Kanun m.33 ve Anayasa m.125 gereğince idarenin işlemlerine karşı yargı yolunun açık olması kuralı OHAL’de nasıl uygulanır?',
+        [
+          'Bireysel işlemlere karşı yargı yolu açıktır, ancak kanunla YD sınırlaması getirilebilir',
+          'Yargı yolu tamamen kapanır',
+          'Sadece Asliye Hukuk bakar',
+          'Valilik kararları yargılanamaz',
+          'Uyuşmazlık Mahkemesi kapatılır',
+        ],
+        0,
+        'Anayasa m.125/2 gereği bireysel işlemlere karşı dava hakkı vardır.',
+        'Anayasa m.125; 2935 s. Kanun m.33'
+      ),
+      q(14, 4, 'Temel',
+        '2935 sayılı Kanun m.9 uyarınca ağır ekonomik bunalımda fiyat ve stok denetimi kimler tarafından yapılır?',
+        [
+          'Valilikler ve bakanlık denetim birimleri',
+          'Sadece tüketici dernekleri',
+          'Uluslararası ticaret odası',
+          'Belediye zabıtası',
+          'Muhtarlıklar',
+        ],
+        0,
+        'Stok ve fiyat denetimi valilikler ve yetkili idari birimlerce yürütülür.',
+        '2935 s. Kanun m.9'
+      ),
+      q(14, 5, 'Orta',
+        '2935 sayılı Kanun m.25 uyarınca OHAL yasaklarına uymayanlara hangi cezalar verilir?',
+        [
+          'Hapis ve adli para cezası',
+          'Sadece kınama cezası',
+          'Para cezası verilmez',
+          'Sınır dışı edilirler',
+          'Vatandaşlıktan çıkarılırlar',
+        ],
+        0,
+        'OHAL yasaklarına aykırılıklar hapis ve adli para cezasıyla cezalandırılır.',
+        '2935 s. Kanun m.25'
+      ),
+      q(14, 6, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.148 uyarınca OHAL CBK’larına karşı AYM denetimi yönünden durum nedir?',
+        [
+          'Anayasa m.148 uyarınca AYM’de iptal davası açılamaz',
+          'AYM her türlü OHAL kararını iptal edebilir',
+          'Danıştay AYM’ye başvurabilir',
+          'Sadece Meclis başkanı AYM’ye götürebilir',
+          'Vatandaşlar bireysel başvuruyla iptal ettirebilir',
+        ],
+        0,
+        'Anayasa m.148/1 açıkça OHAL CBK’larının AYM denetimi dışındadır.',
+        'Anayasa m.148; 2935 s. Kanun'
+      ),
+      q(14, 7, 'Temel',
+        '2935 sayılı Kanun m.21 uyarınca askeri birliklerden yardım isteme yetkisi kime aittir?',
+        [
+          'Valiye',
+          'Belediye başkanına',
+          'Muhtara',
+          'Emniyet müdürüne',
+          'Hakime',
+        ],
+        0,
+        'Vali garnizon komutanından ve askeri birliklerden yardım isteyebilir.',
+        '2935 s. Kanun m.21'
+      ),
+      q(14, 8, 'Orta',
+        '2935 sayılı Kanun m.4 uyarınca TBMM’nin uzatma yetkisi her defasında en çok ne kadardır?',
+        [
+          '4 ayı geçmemek üzere',
+          '1 yıl',
+          '6 ay',
+          '30 gün',
+          'Sınırsız',
+        ],
+        0,
+        'TBMM her defasında 4 ayı geçmemek üzere OHAL süresini uzatabilir.',
+        'Anayasa m.119; 2935 s. Kanun m.4'
+      ),
+      q(14, 9, 'Temel',
+        '2935 sayılı Kanun m.1 uyarınca kanunun temel amacı nedir?',
+        [
+          'Olağanüstü hallerde devletin ve toplumun güvenliğini, hak ve hürriyetleri düzenlemek',
+          'Vergi toplamak',
+          'Şirket kurmak',
+          'Seçim yapmak',
+          'Askeri darbe yapmak',
+        ],
+        0,
+        'Kanunun amacı kriz durumlarında güvenlik ve hak rejimini düzenlemektir.',
+        '2935 s. Kanun m.1'
+      ),
+      q(14, 10, 'İleri',
+        '2935 sayılı Kanun m.1–33 hükümleri dikkate alındığında, hukuk devleti ve OHAL ilişkisi için ne söylenebilir?',
+        [
+          'OHAL, hukuk devleti ilkelerine bağlı olarak krizleri aşmak için öngörülmüş anayasal bir rejimdir',
+          'Hukuk devletinin tamamen ortadan kalktığı zamandır',
+          'Kuralların olmadığı kaotik bir dönemdir',
+          'Sadece silahlı kuvvetlerin yönetimidir',
+          'Uluslararası hukukun geçerli olmadığı sistemdir',
+        ],
+        0,
+        'OHAL rejimi hukuk devleti ilkeleri ve Anayasa çerçevesinde uygulanan geçici bir rejimdir.',
+        'Anayasa m.15, 119; 2935 s. K.'
+      )
+    ]
+  }
+];

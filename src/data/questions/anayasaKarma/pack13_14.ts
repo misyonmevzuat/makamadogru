@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_13: AnayasaTestPack = {
+  id: 'anayasa-karma-13',
+  testNumber: 13,
+  title: 'Karma Test 13 · Cumhurbaşkanlığı Makamı, Vekâlet, Yardımcılar, Bakanlar ve Yüce Divan',
+  articleRange: '2709 m.101–106 · 6271 · 1 CBK · 584 · 6216',
+  focusSummary:
+    'Cumhurbaşkanı seçilme yeterliği ve iki dönem kuralı, makamın boşalması halinde 45 gün ve 1 yıl eşiği, Cumhurbaşkanı yardımcıları ve bakanların atanması/ant içmesi/cezai sorumluluğu, 301-360-400 Yüce Divan nisapları ve 6216 m.57 yargılama süresi.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      13,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 101. ve 116. maddeleri ile 6271 sayılı Cumhurbaşkanı Seçimi Kanunu birlikte değerlendirildiğinde, Cumhurbaşkanının görev süresi ve yeniden seçilebilme sınırına ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı kırk yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından halk tarafından beş yıl için seçilir; bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir.',
+        'Cumhurbaşkanının ikinci döneminde TBMM üye tamsayısının 3/5 çoğunluğu ile seçimlerin yenilenmesine karar vermesi hâlinde dahi görevdeki Cumhurbaşkanı üçüncü kez aday olamaz.',
+        'Cumhurbaşkanı seçilen milletvekilinin Türkiye Büyük Millet Meclisi üyeliği, yeni Cumhurbaşkanı seçildikten sonraki ilk yasama yılının başında sona erer.',
+        'Cumhurbaşkanlığına aday gösterebilmek için siyasi parti grupları dışındaki tek başına ya da birlikte son genel seçimlerde toplam geçerli oyların en az %10’unu almış partilerin desteği zorunludur.',
+        'Seçmenler tarafından Cumhurbaşkanlığına aday gösterme işlemi yalnızca en az 500.000 seçmenin noter onaylı imzasıyla gerçekleştirilebilir.',
+      ],
+      0,
+      '2709 m.101/1-2 ve 6271 m.6 uyarınca Cumhurbaşkanı 40 yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliğine sahip Türk vatandaşları arasından doğrudan halk tarafından 5 yıl için seçilir ve bir kimse en fazla iki defa seçilebilir. Ancak m.116/3 istisnasına göre Cumhurbaşkanının ikinci döneminde TBMM seçimlerin yenilenmesine (3/5 = 360 çoğunlukla) karar verirse Cumhurbaşkanı bir defa daha aday olabilir. Seçilenin MV üyeliği seçildiği anda (mazbata/kesinleşme) sona erer; parti barajı tek başına veya birlikte %5’tir; seçmen imzası 100.000’dir.',
+      '2709 m.101, 116 · 6271 m.3, 6, 8/A'
+    ),
+    qKarma(
+      13,
+      2,
+      'İleri',
+      '6271 sayılı Cumhurbaşkanı Seçimi Kanunu ve 2709 sayılı Anayasanın 101. maddesine göre, Cumhurbaşkanlığı seçiminin iki turlu yapısı ile ikinci tura geçmeden önce adaylardan birinin ölümü veya seçilme yeterliliğini kaybetmesi hâlinde uygulanacak usul aşağıdakilerden hangisidir?',
+      [
+        'İlk oylamada geçerli oyların salt çoğunluğu sağlanamazsa iki hafta sonraki pazar günü ikinci oylama yapılır; ikinci oylamaya katılmaya hak kazanan adaylardan birinin ölümü hâlinde ikinci oylama, boşalan adaylığın birinci oylamadaki sıraya göre ikame edilmesi suretiyle gerçekleştirilir.',
+        'İlk oylamada geçerli oyların salt çoğunluğu sağlanamazsa bir hafta sonraki pazar günü ikinci oylama yapılır ve üçüncü sıradaki aday da ikinci oylamaya davet edilir.',
+        'İkinci oylamaya katılmaya hak kazanan iki adaydan birinin ölümü hâlinde seçim tamamen iptal edilir ve 90 gün sonra ilk tur yeniden başlar.',
+        'İkinci oylamaya tek aday kalırsa seçim doğrudan referandum olmaksızın YSK kararıyla kesinleşir ve oy verme işlemi yapılmaz.',
+        'Cumhurbaşkanı seçimi birinci turunda oyların en az %45’ini alan aday mutlak surette seçilmiş sayılır.',
+      ],
+      0,
+      '2709 m.101/3-4 ve 6271 m.4 uyarınca genel oyla yapılacak seçimde geçerli oyların salt çoğunluğunu alan aday Cumhurbaşkanı seçilir; sağlanamazsa bu oylamayı izleyen ikinci pazar günü ikinci oylama yapılır. İkinci oylamaya katılmaya hak kazanan adaylardan birinin herhangi bir nedenle seçime katılmaması (ölüm/çekilme/yeterlik kaybı) hâlinde ikinci oylama, boşalan adaylığın birinci oylamadaki sıraya göre ikame edilmesi suretiyle yapılır; ikinci oylamaya tek adayın kalması hâlinde ise bu oylama referandum şeklinde gerçekleştirilir.',
+      '2709 m.101/3-5 · 6271 m.4'
+    ),
+    qKarma(
+      13,
+      3,
+      'Orta',
+      '2709 sayılı Anayasanın 106. maddesi ve 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi hükümleri birlikte dikkate alındığında, Cumhurbaşkanlığı makamının boşalması veya Cumhurbaşkanının geçici olarak görevinden ayrılması durumunda vekâlet ve seçim takvimine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanının hastalık ve yurt dışına çıkma gibi sebeplerle geçici olarak görevinden ayrılması hâllerinde, Cumhurbaşkanı yardımcısı Cumhurbaşkanına vekâlet eder ve Cumhurbaşkanına ait yetkileri kullanır.',
+        'Cumhurbaşkanlığı makamının herhangi bir nedenle boşalması hâlinde kırk beş gün içinde Cumhurbaşkanı seçimi yapılır; yenisi seçilene kadar Cumhurbaşkanı yardımcısı Cumhurbaşkanlığına vekâlet eder.',
+        'Genel seçime bir yıl veya daha az kalmışsa Türkiye Büyük Millet Meclisi seçimi de Cumhurbaşkanı seçimi ile birlikte yenilenir.',
+        'Genel seçime bir yıldan fazla kalmışsa seçilen Cumhurbaşkanı, Türkiye Büyük Millet Meclisi seçim tarihine kadar görevine devam eder ve bu şekilde kalan süreyi tamamlayan Cumhurbaşkanı açısından bu süre dönemden sayılmaz.',
+        'Cumhurbaşkanlığı makamının boşalması hâlinde yeni Cumhurbaşkanı seçilinceye kadar Cumhurbaşkanına TBMM Başkanı vekâlet eder.',
+      ],
+      4,
+      '2017 Anayasa değişikliği öncesinde Cumhurbaşkanına TBMM Başkanı vekâlet etmekteydi; ancak yürürlükteki 2709 m.106/2-3 gereğince hem boşalma hem de hastalık/yurt dışına çıkma hâllerinde Cumhurbaşkanına TBMM Başkanı değil, Cumhurbaşkanı yardımcısı (birden fazla yardımcı varsa en yaşlısı veya görevlendirilen) vekâlet eder ve Cumhurbaşkanına ait yetkileri kullanır. 45 gün ve 1 yıl eşiği kuralları A, B, C, D seçeneklerinde doğru verilmiştir.',
+      '2709 m.106/2-3 · 6271 m.3 · 1 CBK m.2'
+    ),
+    qKarma(
+      13,
+      4,
+      'İleri',
+      'Cumhurbaşkanı yardımcıları ve bakanların atanması, statüsü, siyasi sorumluluğu ve ant içme usulüne ilişkin 2709 m.106 ve 584 sayılı TBMM İçtüzüğü m.3 birlikte incelendiğinde aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı seçildikten sonra bir veya daha fazla Cumhurbaşkanı yardımcısı atayabilir; Cumhurbaşkanı yardımcıları ve bakanlar milletvekili seçilme yeterliliğine sahip olanlar arasından Cumhurbaşkanı tarafından atanır ve görevden alınır.',
+        'Bakanlar yalnız milletvekilleri arasından atanabilir ve bakan atanan milletvekilinin yasama dokunulmazlığı askıya alınmakla birlikte Meclis üyeliği devam eder.',
+        'Cumhurbaşkanı yardımcıları ve bakanlar göreve başlamadan önce Anayasa Mahkemesi Genel Kurulu önünde ant içerler.',
+        'TBMM Genel Kurulu, üye tamsayısının 3/5 çoğunluğu ile kabul edeceği güvensizlik önergesiyle bir bakanı görevden düşürebilir.',
+        'Cumhurbaşkanı yardımcıları ve bakanlar görevleriyle ilgili işlemlerden dolayı TBMM’ye karşı siyasal olarak sorumludur.',
+      ],
+      0,
+      '2709 m.106/1, 4, 5 ve 584 m.3 uyarınca: CB bir veya daha fazla yardımcı atayabilir; yardımcılar ve bakanlar MV seçilme yeterliliğine sahip olanlar arasından CB tarafından atanır ve görevden alınır; MV atanırsa TBMM üyeliği kesilir (ancak yasama dokunulmazlığından m.106/10 gereği yararlanırlar). Göreve başlarken m.81’deki yazılı metin üzerinden TBMM önünde ant içerler (584 m.3). CB’ye karşı sorumludurlar; TBMM’nin gensoru/güvensizlik oyuyla bakan düşürme yetkisi kaldırılmıştır.',
+      '2709 m.106 · 584 m.3'
+    ),
+    qKarma(
+      13,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 105. ve 106. maddeleri ile 584 sayılı TBMM İçtüzüğünün ilgili hükümleri uyarınca, Cumhurbaşkanı, Cumhurbaşkanı yardımcıları ve bakanların görevleriyle ilgili suç iddiasıyla Yüce Divana sevk sürecinde aranan Meclis nisapları aşağıdakilerden hangisinde doğru sırayla verilmiştir?',
+      [
+        'Soruşturma açılması istemi: 301 — Soruşturma açılması kararı: 360 — Yüce Divana sevk kararı: 400',
+        'Soruşturma açılması istemi: 200 — Soruşturma açılması kararı: 301 — Yüce Divana sevk kararı: 360',
+        'Soruşturma açılması istemi: 301 — Soruşturma açılması kararı: 400 — Yüce Divana sevk kararı: 450',
+        'Soruşturma açılması istemi: 120 — Soruşturma açılması kararı: 360 — Yüce Divana sevk kararı: 400',
+        'Soruşturma açılması istemi: 360 — Soruşturma açılması kararı: 400 — Yüce Divana sevk kararı: 450',
+      ],
+      0,
+      '2709 m.105/2-4 ve m.106/5-7 uyarınca hem Cumhurbaşkanı hem de görevleriyle ilgili suç işledikleri iddiasıyla Cumhurbaşkanı yardımcıları ve bakanlar hakkında: (1) Soruşturma açılması istemi TBMM üye tamsayısının salt çoğunluğunun (301) vereceği önergeyle istenir; (2) Meclis, önergeyi en geç bir ay içinde görüşür ve üye tamsayısının 3/5’inin (360) gizli oyuyla soruşturma açılmasına karar verebilir; (3) Soruşturma komisyonu raporunun sunumundan sonra Genel Kurul üye tamsayısının 2/3’ünün (400) gizli oyuyla Yüce Divana sevk kararı alabilir.',
+      '2709 m.105, 106 · 584 m.107–113'
+    ),
+    qKarma(
+      13,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 105. maddesi ve 584 sayılı TBMM İçtüzüğüne göre, Cumhurbaşkanı hakkında Meclis soruşturması açılmasına karar verilmesi hâlinde kurulacak soruşturma komisyonunun yapısı ve çalışma takvimiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Soruşturma, Meclisteki siyasi partilerin güçleri oranında komisyona verebilecekleri üye sayısının üç katı olarak gösterecekleri adaylar arasından her siyasi parti için ayrı ayrı ad çekme suretiyle kurulacak on beş kişilik bir komisyon tarafından yapılır.',
+        'Komisyon, soruşturma sonucunu belirten raporunu iki ay içinde Meclis Başkanlığına sunar; soruşturmanın bu sürede bitirilememesi hâlinde komisyona bir aylık yeni ve kesin bir süre verilir.',
+        'Rapor Başkanlığa verildiği tarihten itibaren on gün içinde dağıtılır, dağıtımından itibaren on gün içinde Genel Kurulda görüşülür.',
+        'Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı bu süreç içinde seçimlerin yenilenmesine karar verebilir.',
+        'Yüce Divana sevk kararı alınması hâlinde dosya en geç yedi gün içinde Anayasa Mahkemesine gönderilir.',
+      ],
+      3,
+      '2709 m.105/5 uyarınca hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı, seçimlerin yenilenmesine karar veremez. Bu yasak, Cumhurbaşkanının cezai soruşturma sürecini seçim kararıyla kesintiye uğratmasını önlemeye yöneliktir. Diğer tüm seçeneklerdeki komisyon kuruluş usulü (15 üye, ad çekme), 2+1 aylık rapor süresi, 10+10 günlük dağıtım ve görüşme takvimi ile 6216 m.57/584’teki 7 günlük dosya intikali doğrudur.',
+      '2709 m.105/3-5 · 584 m.109–112'
+    ),
+    qKarma(
+      13,
+      7,
+      'İleri',
+      '6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanunun 57. maddesi (7551 sayılı Kanun değişikliği dahil) ve 2709 sayılı Anayasanın 105–106. maddeleri birlikte incelendiğinde, Yüce Divan yargılaması ve görevden düşme sonucuna ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Yüce Divan yargılaması Anayasa Mahkemesince üç ay içinde tamamlanır; bu sürede tamamlanamazsa ilave üç aylık ek süre içinde kesin olarak sonuçlandırılır; Yüce Divanda seçilmeye engel bir suçtan mahkûm edilen Cumhurbaşkanının, yardımcısının veya bakanın görevi sona erer.',
+        'Yüce Divan yargılamasının üç ay içinde tamamlanamaması hâlinde dosya zamanaşımından düşer ve ek süre verilemez.',
+        'Yüce Divanda yargılanan bir bakan hakkında herhangi bir adli para cezasına hükmedilmesi durumunda dahi bakanlık görevi otomatik olarak sona erer.',
+        'Yüce Divan kararlarına karşı Yargıtay Ceza Genel Kuruluna temyiz başvurusunda bulunulabilir.',
+        'Görevde bulunduğu sırada işlediği iddia edilen kişisel suçlardan dolayı Cumhurbaşkanı yardımcıları hiçbir şekilde yasama dokunulmazlığından yararlanamaz.',
+      ],
+      0,
+      '2709 m.105/6 ve m.106/8’de öngörülen 3 ay + ilave 3 ay kuralı, 2025 yılında 7551 sayılı Kanunla 6216 m.57’ye de işlenmiştir ("üç ay içinde tamamlanır, bu sürede tamamlanamadığı takdirde ilave üç aylık ek süre içinde kesin olarak sonuçlandırılır"). Yüce Divanda yalnızca "seçilmeye engel bir suçtan" mahkûmiyet hâlinde görev sona erer. Yüce Divan kararlarına karşı yeniden inceleme yalnız AYM Genel Kurulunda istenir ve kararı kesindir (m.148/7). CB yardımcıları ve bakanlar kişisel suçlarında m.83 dokunulmazlığından yararlanırlar (m.106/10).',
+      '2709 m.105/6, 106/8-10, 148/7 · 6216 m.57'
+    ),
+    qKarma(
+      13,
+      8,
+      'Orta',
+      '2709 sayılı Anayasanın 106. maddesinin 9. fıkrası ile 6216 sayılı Kanun hükümleri birlikte değerlendirildiğinde, görevi sona eren Cumhurbaşkanı yardımcıları ve bakanların yargılanma usulü hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Görevi sona erdikten sonra da görevleriyle ilgili suçlardan dolayı haklarında 106. maddedeki Meclis soruşturması usulü uygulanmaya devam eder; Yüce Divanda yargılanırlar.',
+        'Görevi sona eren bakanlar görevleriyle ilgili suçlardan dolayı doğrudan Ağır Ceza Mahkemesinde yargılanırlar.',
+        'Görevi sona erdikten sonra bakanların görevleriyle ilgili suçlarında soruşturma izni Adalet Bakanı tarafından verilir.',
+        'Görevi sona eren Cumhurbaşkanı yardımcıları hakkında Meclis soruşturması açılamaz; yalnızca Danıştay 1. Dairesi yetkilidir.',
+        'Görevi sona erdikten sonra işledikleri kişisel suçlar için de mutlaka Yüce Divana sevk kararı gerekir.',
+      ],
+      0,
+      '2709 m.106/9 açıkça "Görevde bulundukları sürede görevleriyle ilgili işledikleri iddia edilen suçlardan dolayı, görevleri bittikten sonra da beşinci, altıncı ve yedinci fıkra hükümleri uygulanır" diyerek eski Cumhurbaşkanı yardımcıları ve bakanların görev suçları için de TBMM soruşturma mekanizması (301-360-400) ve Yüce Divan yargılamasını korumaktadır. Görevleri bittikten sonra işledikleri kişisel suçlar ise genel hükümlere tabidir.',
+      '2709 m.106/9 · 6216 m.57'
+    ),
+    qKarma(
+      13,
+      9,
+      'Orta',
+      '2709 sayılı Anayasanın 101. ve 106. maddeleri çerçevesinde, bir milletvekilinin bakan olarak atanması ile Türkiye Büyük Millet Meclisi Başkanlık Divanı üyesinin bakan olarak atanması arasında milletvekilliği statüsü bakımından doğan hukuki sonuç aşağıdakilerden hangisidir?',
+      [
+        'Her iki hâlde de milletvekilinin TBMM üyeliği bakan olarak atandığı anda sona erer.',
+        'TBMM Başkanlık Divanı üyesi bakan atanırsa üyeliği sürer, düz milletvekili atanırsa üyeliği sona erer.',
+        'Bakan atanan milletvekilinin TBMM üyeliği yalnız bakanlık görevi devam ettiği sürece askıda kalır; bakanlıktan ayrılınca milletvekilliğine geri döner.',
+        'Bakan atanan milletvekilinin TBMM üyeliğinin düşmesi için TBMM Genel Kurulunun salt çoğunlukla karar alması gerekir.',
+        'Cumhurbaşkanı yardımcısı atanan milletvekilinin üyeliği sona ermezken yalnız bakan atananların üyeliği sona erer.',
+      ],
+      0,
+      '2709 m.106/4 açık kuralı uyarınca: "Türkiye Büyük Millet Meclisi üyeleri, Cumhurbaşkanı yardımcısı veya bakan olarak atanırlarsa üyelikleri sona erer." Başkanlık Divanı üyesi olsun ya da olmasın milletvekilliği sıfatının bakanlığa veya Cumhurbaşkanı yardımcılığına atanmayla birlikte kendiliğinden kesin olarak sona ermesi, sert kuvvetler ayrılığı (yasama-yürütme bağdaşmazlığı) ilkesinin zorunlu sonucudur ve görev bitince milletvekilliğine geri dönüş mümkün değildir.',
+      '2709 m.106/4'
+    ),
+    qKarma(
+      13,
+      10,
+      'İleri',
+      'Cumhurbaşkanı yardımcıları ve bakanların görevleriyle ilgili olmayan kişisel suçları hakkında yürütülecek ceza muhakemesi süreci, 2709 m.106/10 ve m.83 çerçevesinde nasıl işler?',
+      [
+        'Cumhurbaşkanı yardımcıları ve bakanlar görevleriyle ilgili olmayan suçlarda yasama dokunulmazlığına ilişkin hükümlerden yararlanır; dokunulmazlığın kaldırılmasına TBMM karar verir.',
+        'Kişisel suçlarında haklarında 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun uyarınca Cumhurbaşkanı izin verir.',
+        'Kişisel suçlarında doğrudan Cumhuriyet başsavcılığınca tutuklama kararı verilerek yargılanırlar; Meclisten izin alınmaz.',
+        'Kişisel suçlarında Yargıtay 3. Ceza Dairesi tek dereceli olarak doğrudan soruşturma yürütür.',
+        'Kişisel suçları nedeniyle dokunulmazlıklarının kaldırılması için Meclis üye tamsayısının 2/3 (400) çoğunluğu şarttır.',
+      ],
+      0,
+      '2709 m.106/10 uyarınca: "Cumhurbaşkanı yardımcıları ve bakanlar, görevleriyle ilgili olmayan suçlarda yasama dokunulmazlığına ilişkin hükümlerden yararlanır." Dolayısıyla m.83 gereği ağır cezayı gerektiren suçüstü hâli ve m.14’teki durumlar (seçimden önce soruşturulmasına başlanmak kaydıyla) dışında TBMM Genel Kurulunun basit çoğunlukla dokunulmazlık kaldırma kararı olmadan tutulamaz, sorguya çekilemez, tutuklanamaz ve yargılanamazlar.',
+      '2709 m.106/10, 83'
+    ),
+    qKarma(
+      13,
+      11,
+      'Orta',
+      '2709 sayılı Anayasanın 104. maddesi ve 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ışığında, Cumhurbaşkanının "Devlet Başkanı" sıfatından doğan görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?',
+      [
+        'Türkiye Cumhuriyetini ve Türk Milletinin birliğini temsil etmek; Anayasanın uygulanmasını, Devlet organlarının düzenli ve uyumlu çalışmasını temin etmek',
+        'Yabancı devletlere Türkiye Cumhuriyetinin temsilcilerini göndermek, Türkiye Cumhuriyetine gönderilecek yabancı devlet temsilcilerini kabul etmek',
+        'Milletlerarası antlaşmaları onaylamak ve yayımlamak',
+        'Sürekli hastalık, sakatlık ve kocama sebebiyle belirli kişilerin cezalarını hafifletmek veya kaldırmak',
+        'Türkiye Büyük Millet Meclisinin çıkardığı kanunları Anayasaya uygunluk açısından re’sen iptal etmek',
+      ],
+      4,
+      '2709 m.104 uyarınca Cumhurbaşkanı Devleti ve Milletin birliğini temsil eder, diplomatik temsilci atar/kabul eder, uluslararası antlaşmaları onaylar/yayımlar ve sürekli hastalık, sakatlık, kocama sebebiyle özel af yetkisi kullanır. Kanunları Anayasaya aykırılık nedeniyle iptal etme yetkisi Cumhurbaşkanına değil, yalnızca Anayasa Mahkemesine aittir; Cumhurbaşkanı kanunu en çok 15 gün içinde bir daha görüşülmek üzere TBMM’ye geri gönderebilir veya yayımlandıktan sonra 60/10 gün içinde AYM’de iptal davası açabilir.',
+      '2709 m.104, 150'
+    ),
+    qKarma(
+      13,
+      12,
+      'İleri',
+      '2709 sayılı Anayasanın 101. maddesi ile 6271 sayılı Cumhurbaşkanı Seçimi Kanunu uyarınca, Cumhurbaşkanı seçim takvimi ve seçilen adayın göreve başlama süreci hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı seçimi, görevdeki Cumhurbaşkanının görev süresinin dolmasından önceki altmış gün içinde tamamlanır; yeni seçilen Cumhurbaşkanı TBMM önünde ant içerek göreve başlar.',
+        'Cumhurbaşkanı seçiminin tamamlanması görev süresinin dolmasından sonraki otuz gün içinde gerçekleşir.',
+        'Yeni seçilen Cumhurbaşkanı, YSK’nın geçici sonuçları ilan etmesiyle birlikte ant içmeden tam yetkili olarak göreve başlar.',
+        'Cumhurbaşkanı, Yargıtay Birinci Başkanlık Kurulu huzurunda ant içer.',
+        'Cumhurbaşkanının görev süresi dolduğu hâlde yeni Cumhurbaşkanı seçilememişse mevcut Cumhurbaşkanının görevi derhal düşer ve TBMM Başkanı makamı devralır.',
+      ],
+      0,
+      '6271 m.3/1-2 ve 2709 m.103 uyarınca Cumhurbaşkanı seçimi, görev süresinin dolmasından önceki 60 gün içinde tamamlanır (TBMM ve CB seçimleri birlikte 5 yılda bir aynı gün yapılır; önceki CB yeni seçilen göreve başlayıncaya kadar görevine devam eder). Seçilen Cumhurbaşkanı m.103 gereği TBMM önünde ant içerek göreve başlar.',
+      '2709 m.101, 103 · 6271 m.3'
+    ),
+    qKarma(
+      13,
+      13,
+      'İleri',
+      '2017 Anayasa değişikliği sonrasında yürütme organının yapısı ile 1 sayılı Cumhurbaşkanlığı Kararnamesindeki merkezî teşkilat unsurları değerlendirildiğinde aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Yürütme yetkisi ve görevi, Cumhurbaşkanı tarafından, Anayasaya ve kanunlara uygun olarak kullanılır ve yerine getirilir.',
+        'Cumhurbaşkanı, Devlet başkanıdır ve bu sıfatla Türkiye Cumhuriyetini ve Türk Milletinin birliğini temsil eder.',
+        'Bakanlıkların kurulması, kaldırılması, görevleri ve yetkileri, teşkilat yapısı ile merkez ve taşra teşkilatlarının kurulması Cumhurbaşkanlığı kararnamesi ile düzenlenir.',
+        'Cumhurbaşkanı, bakanlar arasından Başbakan sıfatıyla bir koordinatör atayarak Bakanlar Kurulu toplantılarına başkanlık ettirebilir.',
+        'Cumhurbaşkanı, üst kademe kamu yöneticilerini atar, görevlerine son verir ve bunların atanmalarına ilişkin usul ve esasları Cumhurbaşkanlığı kararnamesi ile düzenler.',
+      ],
+      3,
+      '2017 Anayasa değişikliği ile çift başlı yürütme (Cumhurbaşkanı + Başbakan/Bakanlar Kurulu) tamamen kaldırılarak tek başlı yürütme sistemine geçilmiştir. Başbakanlık ve Bakanlar Kurulu kurumları Anayasadan çıkarılmıştır; Cumhurbaşkanı yardımcılarına da "Başbakan" sıfatı veya Bakanlar Kurulu statüsü tanınmamıştır. Bakanlıkların kuruluşu ve teşkilatının CBK ile düzenlenmesi (m.106/son) ve üst kademe kamu yöneticilerinin atanması (m.104/9) doğrudur.',
+      '2709 m.8, 104, 106 · 1 CBK'
+    ),
+    qKarma(
+      13,
+      14,
+      'İleri',
+      '1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinde yer alan Politika Kurulları ve Cumhurbaşkanlığı Ofislerinin hukuki konumuyla ilgili aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Politika kurulları doğrudan yürütme veya icra kararı alma yerine strateji geliştirme, politika önerileri sunma ve uygulamaları izleme işlevini Cumhurbaşkanına bağlı olarak yerine getirir.',
+        'Politika kurulları TBMM tarafından seçilen üyelerden oluşur ve bakanlara bağlayıcı talimat verebilirler.',
+        'Cumhurbaşkanlığı Ofislerinin kendi bütçesi ve kamu tüzelkişiliği bulunmadığından ayrı bir taşınır mal edinemezler.',
+        'Politika kurullarının başkanı doğal üye olarak TBMM Başkanıdır.',
+        'Cumhurbaşkanlığına bağlı tüm ofisler ve kurumlar Anayasanın 106. maddesi gereği yalnızca kanunla kurulabilir.',
+      ],
+      0,
+      '1 sayılı CBK’da düzenlenen Politika Kurulları (Eğitim ve Öğretim, Ekonomi, Güvenlik ve Dış Politikalar, Hukuk vb.) icrai bakanlık teşkilatı olmayıp Cumhurbaşkanlığına politika önerisi sunan ve izleme yapan danışma/strateji birimleridir; başkanlıkları Cumhurbaşkanına aittir (Başkanvekilleri atanır). Cumhurbaşkanlığı Ofisleri ise kamu tüzelkişiliğini haiz, idari ve mali özerkliğe sahip özel bütçeli kuruluşlardır; m.123/3 gereği kamu tüzelkişiliği kanunla veya CBK ile kurulabilir.',
+      '2709 m.104, 123/3 · 1 CBK m.20–38, 525'
+    ),
+    qKarma(
+      13,
+      15,
+      'İleri',
+      '2709 sayılı Anayasanın 101. maddesi ile 6271 sayılı Kanun çerçevesinde, "birinci turda geçerli oyların %48’ini alan Aday X, %32’sini alan Aday Y ve %20’sini alan Aday Z" senaryosunda, ikinci tur oylamasından 3 gün önce Aday Y’nin vefat etmesi hâlinde hukuki sonuç ne olur?',
+      [
+        'İkinci oylama, boşalan adaylığın birinci oylamadaki sıraya göre ikame edilmesiyle Aday X ile Aday Z arasında gerçekleştirilir.',
+        'Seçim takvimi sıfırlanarak 45 gün sonra yeniden birinci tur oylaması yapılır.',
+        'Aday X birinci turda en yüksek oyu aldığı için ikinci oylama yapılmaksızın Cumhurbaşkanı ilan edilir.',
+        'İkinci oylama yalnızca Aday X’in katılımıyla referandum şeklinde yapılır; Aday Z ikinci tura yükselemez.',
+        'Ölen Aday Y’nin partisi başka bir kişiyi doğrudan ikinci tura aday olarak bildirebilir.',
+      ],
+      0,
+      '2709 m.101/4 ve 6271 m.4/3 çok nettir: İkinci oylamaya katılmaya hak kazanan adaylardan birinin ölümü veya seçilme yeterliliğini kaybetmesi hâlinde ikinci oylama, boşalan adaylığın birinci oylamadaki sıraya göre ikame edilmesi suretiyle yapılır. Yani 3. sıradaki Aday Z, Aday Y’nin yerine ikinci oylamaya yükselir. Referandum ancak birinci oylamada ya da ikame edilebilecek başka aday kalmaması sonucu tek aday kaldığında uygulanır.',
+      '2709 m.101/4 · 6271 m.4/3'
+    ),
+    qKarma(
+      13,
+      16,
+      'Orta',
+      '2709 sayılı Anayasanın 105. ve 106. maddelerine göre, Cumhurbaşkanı hakkında verilen Yüce Divana sevk önergesinin reddedilmesi veya soruşturma sürecinin işleyişiyle ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı hakkında soruşturma açılması istemini içeren önerge, en geç bir ay içinde görüşülür ve gizli oyla karara bağlanır; oylamada 360 oya ulaşılamazsa önerge reddedilmiş sayılır.',
+        'Soruşturma açılması önergesi en az 120 milletvekilinin imzasıyla verilebilir.',
+        'Soruşturma komisyonu üyeleri yalnızca iktidar ve ana muhalefet partilerinin grup başkanvekillerince doğrudan atanır.',
+        'Yüce Divana sevk oylaması Genel Kurulda açık oyla yapılır.',
+        'Cumhurbaşkanının görev süresi bittikten sonra görevde işlediği iddia edilen suçlardan dolayı Meclis soruşturması açılamaz.',
+      ],
+      0,
+      '2709 m.105/2-3 gereğince önerge TBMM üye tamsayısının salt çoğunluğuyla (301) verilir, en geç 1 ay içinde görüşülür ve üye tamsayısının 3/5’inin (360) gizli oyuyla soruşturma açılmasına karar verilebilir. Komisyon Meclisteki siyasi partilerin güçleri oranında gösterecekleri 3 kat aday arasından ad çekmeyle 15 üyeli kurulur. Yüce Divana sevk de 400 gizli oyla yapılır. Görevi biten Cumhurbaşkanı hakkında da görev süresi içindeki suçlarından ötürü m.105 usulü uygulanır (m.105/7).',
+      '2709 m.105 · 584 m.107–111'
+    ),
+    qKarma(
+      13,
+      17,
+      'İleri',
+      'Cumhurbaşkanının görev süresinin dolmasına 10 ay kala görevinden istifa etmesi hâlinde, 2709 sayılı Anayasanın 106. maddesi uyarınca uygulanacak hukuki rejim aşağıdakilerden hangisinde doğru verilmiştir?',
+      [
+        '45 gün içinde yapılacak seçimde TBMM seçimi de Cumhurbaşkanı seçimiyle birlikte yenilenir; yenisi seçilinceye kadar Cumhurbaşkanı yardımcısı vekâlet eder.',
+        'Yalnızca Cumhurbaşkanı seçimi yapılır; seçilen Cumhurbaşkanı kalan 10 aylık süreyi tamamlar ve bu süre dönemden sayılmaz.',
+        'TBMM Başkanı 45 gün içinde Meclis içinden yeni bir Cumhurbaşkanı seçer.',
+        'Genel seçime bir yıldan az kaldığı için yeni Cumhurbaşkanı seçimi yapılmaz; Cumhurbaşkanı yardımcısı kalan 10 ay boyunca asıl Cumhurbaşkanı sıfatıyla görev yapar.',
+        '60 gün içinde yalnızca Cumhurbaşkanı seçimi yapılır ve seçilen Cumhurbaşkanı 5 yıl görev yapar.',
+      ],
+      0,
+      '2709 m.106/2-3 ayrımı çok önemlidir: Genel seçime 1 yıl veya daha az kalmışsa (örnekte 10 ay kalmıştır) 45 gün içinde Cumhurbaşkanı seçimiyle birlikte TBMM seçimi de yenilenir (ve yeni dönem 5 yıllık tam dönem olarak başlar). Sadece genel seçime 1 yıldan fazla kalmışsa yalnız Cumhurbaşkanı seçimi yapılır ve seçilen yeni Cumhurbaşkanı TBMM seçim tarihine kadar kalan süreyi tamamlayıp (dönemden sayılmadan) görev yapar.',
+      '2709 m.106/2-3 · 6271 m.3'
+    ),
+    qKarma(
+      13,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 104. maddesinde düzenlenen Cumhurbaşkanının sürekli hastalık, sakatlık ve kocama sebebiyle belirli kişilerin cezalarını hafifletmesi veya kaldırması yetkisi ("özel af") hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Bu yetki bireysel ve öznel nitelikte bir Cumhurbaşkanı kararıdır; TBMM’nin m.87’de öngörülen 3/5 çoğunluklu genel ve özel af yetkisinden farklı olarak belirli kişilere özgü sağlık/yaş nedenlerine dayanır ve kanun niteliğinde değildir.',
+        'Bu yetkiyi kullanabilmek için Cumhurbaşkanının TBMM’den önceden üye tamsayısının salt çoğunluğuyla izin alması gerekir.',
+        'Cumhurbaşkanı bu yetki kapsamında toplu olarak bir suç türünün tüm faillerini affeden genel düzenleme çıkarabilir.',
+        'Cumhurbaşkanının bu yetkisi Yüce Divan tarafından verilen mahkûmiyet kararları üzerinde kesinlikle uygulanamaz.',
+        'Bu işlem Anayasa Mahkemesinin norm denetimine tabi olan bir Cumhurbaşkanlığı kararnamesidir.',
+      ],
+      0,
+      '2709 m.104/16 ile tanınan yetki bireysel/idari nitelikte "Cumhurbaşkanı kararı"dır; sürekli hastalık, sakatlık ve kocama sebeplerine (Adli Tıp raporu vb. dayanaklarla) münhasırdır. Genel veya objektif nitelikte af çıkarma yetkisi yalnız TBMM’ye (m.87, üye tamsayısının 3/5’i ile kanunla; orman suçları hariç) aittir. Bireysel af işlemi CBK olmadığından AYM norm denetimine değil, idari işlem niteliği çerçevesinde değerlendirilir.',
+      '2709 m.87, 104/16, 169/3'
+    ),
+    qKarma(
+      13,
+      19,
+      'İleri',
+      '1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ve 2709 sayılı Anayasa m.106 birlikte değerlendirildiğinde, Bakan Yardımcılarının hukuki statüsü ile Bakanlıkların iç örgütlenmesi bakımından aşağıdakilerden hangisi doğrudur?',
+      [
+        'Bakan yardımcıları 106. maddede sayılan "bakan" statüsünde anayasal siyasi görevliler olmayıp 3 sayılı CBK I sayılı cetvelde yer alan üst kademe kamu yöneticileridir; bakanın emrinde ve ona yardımcı olmak üzere görev yaparlar.',
+        'Bakan yardımcıları da bakanlar gibi TBMM önünde ant içerek göreve başlar ve görev suçlarından dolayı 106. maddeye göre doğrudan Yüce Divanda yargılanırlar.',
+        'Bakan yardımcılarına milletvekillerine tanınan yasama dokunulmazlığı m.106/10 gereğince aynen uygulanır.',
+        'Bakan yardımcılarını atama ve görevden alma yetkisi münhasıran ilgili bakana aittir.',
+        'Bakanlıkların görev ve yetkileri yalnızca TBMM’nin çıkaracağı kanunlarla düzenlenebilir; bu alanda CBK çıkarılamaz.',
+      ],
+      0,
+      'Bakan yardımcıları 2017 anayasal çerçevesinde 1 CBK m.504 ve 3 CBK I sayılı cetvel uyarınca üst kademe kamu yöneticisi statüsünde olup Cumhurbaşkanı tarafından atanır ve görevden alınırlar. Anayasa m.106’daki ant içme, yasama dokunulmazlığı (m.106/10) ve Yüce Divan (m.106/5-9) hükümleri "Cumhurbaşkanı yardımcıları ve bakanlar" için öngörülmüştür; bakan yardımcıları için değil. Bakanlıkların kurulması, kaldırılması ve teşkilat yapısı m.106/son gereği CBK ile düzenlenir.',
+      '2709 m.106 · 1 CBK m.504 · 3 CBK (I) Sayılı Cetvel'
+    ),
+    qKarma(
+      13,
+      20,
+      'İleri',
+      '6271 sayılı Cumhurbaşkanı Seçimi Kanununa göre, Cumhurbaşkanlığı seçiminin birinci turu için en az 100.000 seçmen tarafından aday gösterilmek isteyen bir vatandaşın adaylık başvuru sürecine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Siyasi parti grupları ile tek başına veya birlikte en son yapılan milletvekili genel seçiminde toplam geçerli oyların en az %5’ini almış olan siyasi partiler Cumhurbaşkanı adayı gösterebilir.',
+        'En az yüz bin seçmen de Yüksek Seçim Kurulunun belirlediği usul ve süre içinde ilçe seçim kurullarına başvurarak aday gösterebilir.',
+        'Bir seçmen, aynı seçim döneminde birden fazla Cumhurbaşkanı adayı için teklifte bulunabilir.',
+        'Cumhurbaşkanı adaylığına başvuruda aday gösterilen kişinin yazılı muvafakatinin bulunması zorunludur.',
+        'Seçilme yeterliliğini taşıdığı YSK tarafından incelenen ve kesinleşen adaylar Resmî Gazete’de ilan edilir.',
+      ],
+      2,
+      '6271 sayılı Kanunun 8/A maddesi uyarınca her seçmen yalnız bir aday için teklifte bulunabilir; birden fazla aday için imza veremez. %5 oy barajı (tek başına veya birlikte), parti gruplarının aday göstermesi, 100.000 seçmen imzası (ilçe seçim kurullarına bizzat başvuru) ve adayın yazılı muvafakati 6271 m.7–8/A’nın temel kurallarıdır.',
+      '2709 m.101/3 · 6271 m.7, 8, 8/A'
+    ),
+  ],
+};
+
+export const KARMA_PACK_14: AnayasaTestPack = {
+  id: 'anayasa-karma-14',
+  testNumber: 14,
+  title: 'Karma Test 14 · Cumhurbaşkanlığı Kararnameleri, Kanun–CBK İlişkisi ve Yönetmelikler',
+  articleRange: '2709 m.104, 123, 124 · 1 CBK · 3 CBK · 6216',
+  focusSummary:
+    'Olağan CBK konu/hak sınırları, mahfuz kanun alanları, kanunda açıkça düzenlenen konuda CBK çıkarma yasağı, kanun–CBK çatışması ve hükümsüz kalma, CBK ile kamu tüzelkişiliği ve bakanlık teşkilatı kurulması, yönetmelik yetkisi.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      14,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 104. maddesinin 17. fıkrasına göre olağan (normal dönem) Cumhurbaşkanlığı kararnamelerinin konu ve hak sınırları incelendiğinde, aşağıdaki konulardan hangisi olağan bir Cumhurbaşkanlığı kararnamesi ile düzenlenebilir?',
+      [
+        'Sosyal ve ekonomik haklar bölümünde yer alan sağlık hizmetlerinin ve sosyal güvenlik biriminin idari yürütme usulüne ilişkin —kanunla açıkça düzenlenmemiş ve münhasır kanun kaydı taşımayan— yürütme ayrıntıları',
+        'Suç ve cezaların konulması veya ağırlaştırılmasına ilişkin esaslar',
+        'Seçme, seçilme ve siyasi faaliyette bulunma haklarının sınırlandırılması',
+        'Yeni bir vergi veya mali yükümlülük ihdas edilmesi',
+        'Mülkiyet ve miras haklarına yönelik sınırlama getirilmesi',
+      ],
+      0,
+      '2709 m.104/17 uyarınca olağan CBK’larla: (1) Yalnızca yürütme yetkisine ilişkin konular düzenlenebilir; (2) Anayasanın İkinci Kısmının Birinci Bölümü (Temel Haklar ve Ödevler genel) ve İkinci Bölümü (Kişinin Hakları ve Ödevleri — mülkiyet m.35, suç/ceza m.38 dahil) ile Dördüncü Bölümü (Siyasi Haklar — seçme/seçilme m.67, vergi m.73) CBK ile düzenlenemez! Yalnızca Üçüncü Bölümdeki Sosyal ve Ekonomik Haklar ve Ödevler alanında, kanunda açıkça düzenlenmemiş ve münhasır kanun kaydı bulunmayan yürütme konuları düzenlenebilir.',
+      '2709 m.104/17, 35, 38, 67, 73'
+    ),
+    qKarma(
+      14,
+      2,
+      'İleri',
+      '2709 sayılı Anayasanın 104. maddesinin 17. fıkrası ile Anayasa Mahkemesinin konuya ilişkin yerleşik içtihadı birlikte değerlendirildiğinde, "Anayasada münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz" kuralı uyarınca aşağıdakilerden hangisi CBK ile düzenlenemez?',
+      [
+        'Memurların ve diğer kamu görevlilerinin görev ve yetkileri, hakları ve yükümlülükleri, aylık ve ödenekleri ile diğer özlük işleri',
+        'Bakanlıkların kurulması, kaldırılması, görev ve yetkileri ile merkez ve taşra teşkilatlarının kurulması',
+        'Devlet Denetleme Kurulunun işleyişi, üyelerinin görev süresi ve diğer özlük işleri',
+        'Millî Güvenlik Kurulu Genel Sekreterliğinin teşkilatı ve görevleri',
+        'Kamu tüzelkişiliği kurulması',
+      ],
+      0,
+      '2709 m.128/2 açıkça "Memurların ve diğer kamu görevlilerinin nitelikleri, atanmaları, görev ve yetkileri, hakları ve yükümlülükleri, aylık ve ödenekleri ve diğer özlük işleri kanunla düzenlenir" hükmünü koyduğu için bu alan Anayasada münhasıran kanunla düzenlenmesi öngörülen bir alandır (yalnızca üst kademe kamu yöneticilerinin atanmalarına ilişkin usul ve esaslar CBK ile düzenlenir; özlük hakları ise kanunla!). Buna karşılık Anayasa bakanlık kuruluşunu (m.106/son), DDK işleyişini (m.108/son) ve MGK Genel Sekreterliğini (m.118/son) doğrudan CBK’ya bırakmış, kamu tüzelkişiliğini (m.123/3) ise "kanunla veya CBK ile" demiştir.',
+      '2709 m.104/17, 106, 108, 118, 123/3, 128/2'
+    ),
+    qKarma(
+      14,
+      3,
+      'İleri',
+      'Bir Cumhurbaşkanlığı kararnamesi ile yürürlükteki bir kanun arasında norm çatışması doğması veya TBMM’nin sonradan aynı konuda kanun çıkarması hâlinde ortaya çıkacak hukuki sonuçlar hakkında 2709 m.104/17’ye göre aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması hâlinde kanun hükümleri uygulanır; TBMM’nin aynı konuda kanun çıkarması durumunda Cumhurbaşkanlığı kararnamesi hükümsüz hâle gelir.',
+        'Cumhurbaşkanlığı kararnamesi kanundan daha sonra yürürlüğe girmişse "sonraki kanun önceki kanunu ilga eder" ilkesi gereği kanun hükümsüz kalır.',
+        'Cumhurbaşkanlığı kararnamesi ile kanun çatıştığında hangi hükmün uygulanacağına Anayasa Mahkemesi değil Danıştay İdari Dava Daireleri Kurulu karar verir.',
+        'TBMM aynı konuda kanun çıkarsa bile Cumhurbaşkanlığı kararnamesi ayrıca yürürlükten kaldırılmadıkça geçerliliğini korur.',
+        'Olağan Cumhurbaşkanlığı kararnamesi ile yürürlükteki kanun maddeleri açıkça yürürlükten kaldırılabilir.',
+      ],
+      0,
+      '2709 m.104/17’nin son üç cümlesi normlar hiyerarşisini tereddütsüz biçimde kurar: (1) Kanunda açıkça düzenlenen konularda CBK çıkarılamaz; (2) CBK ile kanunlarda farklı hükümler bulunması hâlinde kanun hükümleri uygulanır; (3) TBMM’nin aynı konuda kanun çıkarması durumunda CBK hükümsüz hâle gelir. Dolayısıyla olağan CBK kanunun altındadır ve hiçbir kanunu ilga edemez.',
+      '2709 m.104/17'
+    ),
+    qKarma(
+      14,
+      4,
+      'İleri',
+      'Anayasa Mahkemesinin Cumhurbaşkanlığı kararnamelerine yönelik denetim yaklaşımında "konu bakımından yetki" incelemesi sırasıyla hangi ölçütleri içerir?',
+      [
+        'Düzenlemenin yürütme yetkisine ilişkin olup olmadığı, yasak hak alanlarına girip girmediği, münhasıran kanunla düzenlenmesi gereken bir konuya dokunup dokunmadığı ve kanunda açıkça düzenlenen bir konuda çıkarılıp çıkarılmadığı',
+        'Yalnızca Cumhurbaşkanının imzasını taşıyıp taşımadığı ve Resmî Gazete’de yayımlanıp yayımlanmadığı',
+        'Yalnızca CBK’nın bütçeye ek yük getirip getirmediği ve Sayıştay uygunluk bildiriminin bulunup bulunmadığı',
+        'Yalnızca düzenlemenin kamu yararına ve hizmet gereklerine uygun (yerinde) olup olmadığı',
+        'TBMM Genel Kurulunun önceden yetki kanunu çıkarıp çıkarmadığı',
+      ],
+      0,
+      '2017 sonrasında yetki kanunu kurumu (eski KHK rejimi) kaldırılmıştır. AYM, olağan CBK’ları denetlerken m.104/17’deki dörtlü yetki testini (konu bakımından yetki kuralları) uygular: (1) Yürütme yetkisine ilişkin olma, (2) 2. Kısım 1., 2. ve 4. bölümlerdeki haklara dokunmama, (3) Anayasada münhasıran kanunla düzenlenmesi öngörülen konuda olmama, (4) Kanunda açıkça düzenlenen konuda olmama. Bu dört koşuldan birini dahi ihlal eden CBK kuralını içerik (esas) denetimine geçmeden doğrudan konu yönünden yetkisizlik nedeniyle iptal eder.',
+      '2709 m.104/17, 148 · 6216 m.35–43'
+    ),
+    qKarma(
+      14,
+      5,
+      'Orta',
+      '2709 sayılı Anayasanın 106, 108, 118 ve 123. maddeleri birlikte incelendiğinde, Anayasada "doğrudan Cumhurbaşkanlığı kararnamesi ile düzenleneceği" belirtilen alanlar (mahfuz CBK alanları tartışması kapsamında açıkça CBK’ya bırakılan konular) arasında aşağıdakilerden hangisi yer alır?',
+      [
+        'Bakanlıkların kurulması ve kaldırılması, Devlet Denetleme Kurulunun işleyişi ile Millî Güvenlik Kurulu Genel Sekreterliğinin teşkilatı ve görevleri',
+        'Mahalli idarelerin kuruluş esasları ve organlarının görev/yetkileri',
+        'Hakimler ve Savcılar Kurulunun üye yapısı, seçimi ve daire çalışma usulleri',
+        'Yükseköğretim kurumlarının (üniversitelerin) kurulması ve akademik özerklik esasları',
+        'Kamulaştırma bedelinin hesaplanma usulleri ve ödeme takvimi',
+      ],
+      0,
+      '2709 Anayasasında doğrudan CBK ile düzenleneceği açıkça yazılı başlıca 4 konu vardır: (1) Bakanlıkların kurulması/kaldırılması, görev-yetki, merkez-taşra teşkilatları (m.106/son); (2) Üst kademe yöneticilerinin atanma usul ve esasları (m.104/9); (3) DDK’nın işleyişi, üyelerin görev süresi ve diğer özlük işleri (m.108/son); (4) MGK Genel Sekreterliğinin teşkilatı ve görevleri (m.118/son). Buna karşılık mahalli idareler (m.127), HSK (m.159), üniversite kuruluşu (m.130) ve kamulaştırma (m.46) kanunla düzenlenir.',
+      '2709 m.46, 104/9, 106/son, 108/son, 118/son, 127, 130, 159'
+    ),
+    qKarma(
+      14,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 124. maddesinde düzenlenen yönetmelik çıkarma yetkisi ve 1982 Anayasasındaki 2017 değişiklikleri ışığında aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanı, bakanlıklar ve kamu tüzelkişileri, kendi görev alanlarını ilgilendiren kanunların ve Cumhurbaşkanlığı kararnamelerinin uygulanmasını sağlamak üzere ve bunlara aykırı olmamak şartıyla yönetmelikler çıkarabilirler.',
+        'Hangi yönetmeliklerin Resmî Gazete’de yayımlanacağı kanunda belirtilir.',
+        '2017 değişikliği ile tüzük çıkarma yetkisi Anayasadan kaldırılmıştır.',
+        'Yönetmeliklerin yürürlüğe girebilmesi için mutlaka Resmî Gazete’de yayımlanmaları gerekir; Resmî Gazete’de yayımlanmayan hiçbir yönetmelik hukuk dünyasında hüküm doğurmaz.',
+        'Bakanlıkların çıkardığı yönetmeliklerin yargısal denetimi Danıştay’da veya görev alanına göre idari yargıda yapılır.',
+      ],
+      3,
+      '2709 m.124/2 gereğince "Hangi yönetmeliklerin Resmî Gazetede yayımlanacağı kanunda belirtilir" (3011 sayılı Resmî Gazetede Yayımlanacak Olan Yönetmelikler Hakkında Kanun). Dolayısıyla tüm yönetmeliklerin değil, yalnızca ülke çapında uygulanacak veya kanunla belirtilen yönetmeliklerin Resmî Gazete’de yayımlanması zorunludur; mahalli idareler veya kurum içi yönetmelikler uygun vasıtalarla (ilan tahtası, belediye bülteni, kurum sayfası vb.) duyurulur ve hüküm doğurur. Tüzük 2017’de kaldırılmıştır.',
+      '2709 m.124 · 3011 sy. Kanun · 2575 m.24'
+    ),
+    qKarma(
+      14,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 104. maddesi uyarınca Cumhurbaşkanının imzaladığı "Cumhurbaşkanlığı Kararnamesi" ile "Cumhurbaşkanı Kararı" arasındaki temel hukuki fark aşağıdakilerden hangisidir?',
+      [
+        'Cumhurbaşkanlığı kararnamesi Anayasadan doğrudan kaynaklanan genel, soyut ve objektif düzenleyici işlem olup norm denetimi Anayasa Mahkemesine aittir; Cumhurbaşkanı kararı ise çoğunlukla bireysel ya da ikincil uygulama işlemi niteliğinde olup idari yargı (Danıştay) denetimine tabidir.',
+        'Cumhurbaşkanı kararları Anayasa Mahkemesince denetlenirken Cumhurbaşkanlığı kararnameleri Danıştayda iptal davasına konu edilir.',
+        'Cumhurbaşkanı kararı TBMM’nin onayına sunulmadan yürürlüğe giremez; CBK ise onaya tabi değildir.',
+        'Cumhurbaşkanlığı kararnameleri yalnızca OHAL dönemlerinde çıkarılabilir; olağan dönemde yalnızca Cumhurbaşkanı kararı çıkarılabilir.',
+        'Her iki işlem de Resmî Gazete’de yayımlandıktan 45 gün sonra yürürlüğe girer.',
+      ],
+      0,
+      '2709 m.148/1 gereği CBK’ların şekil ve esas bakımından Anayasaya uygunluğu Anayasa Mahkemesi tarafından denetlenir (OHAL CBK’ları hariç). Buna karşılık Cumhurbaşkanı kararları (örneğin 3 CBK kapsamında atama kararları, üniversite kadro ihdasları, acele kamulaştırma kararları, özel af kararları) CBK veya yönetmelik niteliğinde olmayıp idari işlem niteliğindedir ve bunların ilk derece yargısal denetimi Danıştay (2575 m.24/1-a) tarafından yapılır.',
+      '2709 m.104, 148 · 2575 m.24/1-a'
+    ),
+    qKarma(
+      14,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 123. maddesinin 3. fıkrası ile 104. maddesinin 17. fıkrası birlikte yorumlandığında, kamu tüzelkişiliğinin kurulmasına ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Kamu tüzelkişiliği, kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulur; ancak mahalli idareler, üniversiteler ve kamu kurumu niteliğindeki meslek kuruluşları Anayasanın özel hükümleri uyarınca yalnızca kanunla kurulabilir.',
+        '2017 değişikliğinden sonra hiçbir kamu tüzelkişiliği TBMM tarafından kanunla kurulamaz; bu yetki münhasıran Cumhurbaşkanına geçmiştir.',
+        'Belediyeler ve il özel idareleri artık 123. maddeye dayanılarak Cumhurbaşkanlığı kararnamesi ile kurulabilmektedir.',
+        'Vakıf üniversiteleri Cumhurbaşkanlığı kararnamesiyle, devlet üniversiteleri ise kanunla kurulur.',
+        'Bakanlıklar birer ayrı kamu tüzelkişisi olarak CBK ile kurulurlar ve Hazineden tamamen bağımsız tüzelkişilik taşırlar.',
+      ],
+      0,
+      '2709 m.123/3 "Kamu tüzelkişiliği, kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulur" hükmünü taşır. Ancak m.104/17 gereğince Anayasada münhasıran kanunla düzenlenmesi/kurulması öngörülen alanlarda CBK çıkarılamaz: mahalli idareler (m.127), üniversiteler (m.130 — devlet ve vakıf üniversiteleri) ve kamu kurumu niteliğindeki meslek kuruluşları (m.135) özel anayasal hükümler gereği yalnız kanunla kurulabilir. Bakanlıkların ise ayrı kamu tüzelkişiliği yoktur; Devlet tüzelkişiliği içinde yer alırlar.',
+      '2709 m.104/17, 123/3, 127, 130, 135'
+    ),
+    qKarma(
+      14,
+      9,
+      'İleri',
+      '6216 sayılı Kanun ve 2709 sayılı Anayasanın 150–153. maddelerine göre, olağan bir Cumhurbaşkanlığı kararnamesine karşı Anayasa Mahkemesinde doğrudan (soyut norm denetimi yoluyla) iptal davası açma yetkisi ve süresi aşağıdakilerden hangisidir?',
+      [
+        'Resmî Gazete’de yayımlanmasından itibaren 60 gün içinde Cumhurbaşkanı, TBMM’de en fazla üyeye sahip iki siyasi parti grubu ve üye tamsayısının en az beşte biri (120) tutarındaki milletvekilleri tarafından açılabilir.',
+        'Yayımlanmasından itibaren 10 gün içinde yalnız Cumhurbaşkanı veya 120 milletvekili açabilir.',
+        'CBK’lara karşı şekil bakımından iptal davası açılması tamamen yasaklanmıştır.',
+        'Yayımlanmasından itibaren 60 gün içinde Danıştay Başsavcısı ve Yargıtay Cumhuriyet Başsavcısı da iptal davası açabilir.',
+        'Yayımlanmasından itibaren 30 gün içinde herhangi bir siyasi parti genel başkanı doğrudan iptal davası açabilir.',
+      ],
+      0,
+      '2709 m.148/1 ve m.150–151 uyarınca CBK’ların hem şekil hem esas bakımından Anayasaya aykırılığı iddiasıyla iptal davası açma hakkı, Resmî Gazete’de yayımlanmalarından başlayarak altmış gün içinde Cumhurbaşkanına, TBMM’de en fazla üyeye sahip iki siyasi parti grubuna ve TBMM üye tamsayısının en az beşte biri (120) tutarındaki milletvekillerine tanınmıştır (10 günlük şekil süresi yalnız kanunların şekil denetimi içindir).',
+      '2709 m.148, 150, 151 · 6216 m.35–37'
+    ),
+    qKarma(
+      14,
+      10,
+      'İleri',
+      'Bir bakanlık tarafından çıkarılan yönetmelikte, aynı konuda mevcut olan bir kanun hükmüne aykırı kısıtlamalar getirildiği tespit edilmiştir. Bu yönetmeliğin hukuki kaderi ile iptal davası açılabilecek merci aşağıdakilerden hangisidir?',
+      [
+        'Yönetmelik kanuna aykırı olamayacağından hukuka aykırıdır; bakanlıkça çıkarılan ülke çapında uygulanacak düzenleyici işlem olduğundan iptal davası ilk derece mahkemesi sıfatıyla Danıştayda açılır.',
+        'Bakanlık yönetmeliği Cumhurbaşkanlığı teşkilatına bağlı olduğu için iptal davası Anayasa Mahkemesinde açılır.',
+        'Yönetmelik yürürlükteki kanunu kendi görev alanı bakımından zımnen ilga eder.',
+        'İptal davası Ankara Bölge İdare Mahkemesinde ilk derece olarak görülür.',
+        'Yönetmelik hükümlerine karşı yalnız idari başvuru yapılabilir; yargı yolu kapalıdır.',
+      ],
+      0,
+      '2709 m.124/1 gereği yönetmelikler kanunların ve CBK’ların uygulanmasını sağlamak üzere ve bunlara aykırı olmamak şartıyla çıkarılır. 2575 sayılı Danıştay Kanunu m.24/1-c uyarınca "Bakanlıklar ile kamu kuruluşları veya kamu kurumu niteliğindeki meslek kuruluşlarınca çıkarılan ve ülke çapında uygulanacak düzenleyici işlemlere" karşı iptal davalarına ilk derece mahkemesi olarak Danıştay bakar.',
+      '2709 m.124, 125 · 2575 m.24/1-c'
+    ),
+    qKarma(
+      14,
+      11,
+      'Orta',
+      '2709 sayılı Anayasanın 104. maddesi uyarınca Cumhurbaşkanlığı kararnamesinin yürürlüğe girme zamanı ve Resmî Gazete’de yayımlanması hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanlığı kararnameleri Resmî Gazete’de yayımlanır ve kararnamede daha sonraki bir tarih belirlenmemişse yayımlandıkları gün yürürlüğe girer.',
+        'Cumhurbaşkanlığı kararnameleri Resmî Gazete’de yayımlandıktan 45 gün sonra kendiliğinden yürürlüğe girer.',
+        'Cumhurbaşkanlığı kararnamelerinin yürürlüğe girebilmesi için TBMM Başkanının karşı imzası zorunludur.',
+        'Olağan Cumhurbaşkanlığı kararnameleri Resmî Gazete’de yayımlandıkları gün TBMM onayına sunulmak zorundadır.',
+        'Cumhurbaşkanlığı kararnameleri gizli devlet sırrı gerekçesiyle Resmî Gazete’de yayımlanmadan da uygulanabilir.',
+      ],
+      0,
+      '2709 m.104/18-20 ve 10 sayılı Resmî Gazete Hakkında Cumhurbaşkanlığı Kararnamesi uyarınca CBK’lar Cumhurbaşkanınca imzalanarak Resmî Gazete’de yayımlanır ve kararnamede aksine (ileriki) bir tarih öngörülmemişse yayımlandıkları gün yürürlüğe girer (TBMM onayına tabi olan yalnız OHAL CBK’larıdır, olağan CBK’lar TBMM onayına sunulmaz). Karşı imza kuralı 2017 değişikliği ile kaldırılmıştır.',
+      '2709 m.104 · 10 CBK m.4, 7'
+    ),
+    qKarma(
+      14,
+      12,
+      'İleri',
+      '2709 sayılı Anayasanın 73. maddesi ve 104/17 maddesi ışığında, Cumhurbaşkanının vergi, resim, harç ve benzeri mali yükümlülükler üzerindeki düzenleme yetkisinin anayasal sınırı aşağıdakilerden hangisidir?',
+      [
+        'Vergi, resim, harç ve benzeri mali yükümlülükler Cumhurbaşkanlığı kararnamesiyle konulamaz, değiştirilemez veya kaldırılamaz; ancak kanunun belirttiği yukarı ve aşağı sınırlar içinde kalmak şartıyla muafiyet, istisna, indirim ve oranlarına ilişkin hükümlerde değişiklik yapma yetkisi Cumhurbaşkanına verilebilir.',
+        'Cumhurbaşkanı mali politikalarda tek yetkili olduğu için olağan CBK ile yeni vergi ihdas edebilir.',
+        'Cumhurbaşkanına kanunla belirlenen alt ve üst sınırlar dahilinde dahi oran değişikliği yapma yetkisi devredilemez.',
+        'Sadece gümrük vergileri değil, gelir ve kurumlar vergisi oranları da sınır gösterilmeksizin Cumhurbaşkanı tarafından serbestçe artırılabilir.',
+        'Vergi cezalarına ilişkin suç ve kabahatler yalnız yönetmelikle konulabilir.',
+      ],
+      0,
+      '2709 m.73/3-4 ile m.104/17 bir arada değerlendirildiğinde: vergi ödevi Siyasi Haklar ve Ödevler (4. Bölüm) içinde yer aldığından ve "kanunla konulur, değiştirilir veya kaldırılır" hükmü gereğince CBK ile yeni vergi konulamaz/kaldırılamaz. Ancak m.73/4’ün özel yetkisiyle kanunla belirlenen yukarı ve aşağı sınırlar içinde kalmak koşuluyla muafiyet, istisnalar, indirimler ve oranlarda değişiklik yapma yetkisi Cumhurbaşkanına (Cumhurbaşkanı kararı ile kullanılmak üzere) verilebilir.',
+      '2709 m.73/3-4, 104/17'
+    ),
+    qKarma(
+      14,
+      13,
+      'İleri',
+      '2709 sayılı Anayasada yer alan "kanunda açıkça düzenlenen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz" kuralı (m.104/17) uygulamada aşağıdaki hangi durumda ihlal edilmiş olur?',
+      [
+        '5393 sayılı Belediye Kanunu ile açıkça belirlenen belediye teşkilat birimlerinin kuruluş ve görev esaslarına ilişkin bir hususun, kanun değiştirilmeksizin olağan Cumhurbaşkanlığı kararnamesi ile yeniden ve farklı biçimde düzenlenmesi hâlinde',
+        'TBMM’nin hiç kanun çıkarmadığı ve Anayasanın münhasır kanun kaydı da öngörmediği bir yürütme alanında ilk kez CBK ile Cumhurbaşkanlığı politika kurulu teşkil edilmesi hâlinde',
+        'Bir bakanlığın taşra teşkilatının kurulması veya kaldırılması için CBK çıkarılması hâlinde',
+        'Millî Güvenlik Kurulu Genel Sekreterliğinin iç çalışma birimlerinin CBK ile düzenlenmesi hâlinde',
+        'Kanun ve CBK hükümlerinin uygulanmasını sağlamak amacıyla yönetmelik çıkarılması hâlinde',
+      ],
+      0,
+      '5393 sayılı Belediye Kanununda açıkça düzenlenmiş bir konunun (ve üstelik m.127 gereği mahalli idarelerin kuruluş ve görev/yetkilerinin kanunla düzenlenmesi zorunluluğuna rağmen) olağan CBK ile değiştirilmesi hem "münhasıran kanunla düzenlenme" hem de "kanunda açıkça düzenlenen konuda CBK çıkarılamama" yasaklarını açıkça ihlal eder. AYM bu gibi durumlarda CBK hükmünü konu yönünden yetkisizlik nedeniyle iptal etmektedir.',
+      '2709 m.104/17, 127'
+    ),
+    qKarma(
+      14,
+      14,
+      'İleri',
+      '2709 sayılı Anayasaya göre 1961 Anayasasındaki KHK (Kanun Hükmünde Kararname) sistemi ile 2017 değişikliği sonrası olağan Cumhurbaşkanlığı Kararnamesi (CBK) sistemini karşılaştıran aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Eski KHK rejimi TBMM’den önceden "yetki kanunu" alınmasını zorunlu kılarken, olağan CBK yetkisi doğrudan Anayasanın 104. maddesinden (asli/doğrudan yetki) doğar.',
+        'Eski KHK’lar Resmî Gazete’de yayımlandıkları gün TBMM onayına sunulurdu; olağan CBK’lar ise TBMM onayına sunulmaz.',
+        'Eski olağan KHK’lar mevcut kanunlarda değişiklik yapabilirken, olağan CBK’lar kanunda açıkça düzenlenen konularda çıkarılamaz ve kanunları değiştiremez.',
+        'Her iki hukuksal araçta da Anayasanın İkinci Kısmının 1., 2. ve 4. bölümlerindeki haklar olağan dönemlerde düzenlenemez.',
+        'Eski KHK’lar üzerinde Anayasa Mahkemesinin yargısal denetimi yokken, olağan CBK’lar Anayasa Mahkemesinin denetimine açılmıştır.',
+      ],
+      4,
+      'Eski KHK rejiminde de olağan KHK’lar Anayasa Mahkemesinin hem şekil hem esas (ve yetki kanununa uygunluk) denetimine tabiydi; yargısal denetimi kapalı olanlar yalnızca olağanüstü dönem (sıkıyönetim/OHAL) KHK’larıydı. Aynı şekilde bugün de olağan CBK’lar AYM denetimine tabi, OHAL CBK’ları ise m.148/1 gereği AYM denetimine kapalıdır. Diğer A–D seçeneklerindeki mukayese noktaları tamamen doğrudur.',
+      '2709 m.104/17, 119, 148'
+    ),
+    qKarma(
+      14,
+      15,
+      'İleri',
+      'İdare hukuku ile anayasa hukuku kesişiminde "isimsiz (adsız) düzenleyici işlemler" (yönerge, tebliğ, genelge, sirküler) hakkında 2709 m.124 ve Danıştay içtihadı çerçevesinde aşağıdaki yargılardan hangisi doğrudur?',
+      [
+        'Anayasada açıkça adları sayılmasa da idarenin genel düzenleme yetkisi kapsamında bakanlık ve kamu tüzelkişileri tebliğ, genelge ve yönerge çıkarabilir; ancak bunlar kanun, CBK ve yönetmelik hiyerarşisinin altında yer alır ve üçüncü kişilere yönelik hukuki sonuç doğuruyorsa idari yargı denetimine tabidir.',
+        'Anayasanın 124. maddesinde yalnızca yönetmelik adı geçtiği için idare hiçbir ad altında genelge veya tebliğ çıkaramaz.',
+        'Genelge ve tebliğler idarenin iç işlemi sayıldığı için içeriklerinde yurttaşlara yükümlülük getirseler dahi iptal davasına konu edilemezler.',
+        'Tebliğ ve genelgeler Anayasa Mahkemesinin soyut norm denetimine tabidir.',
+        'Cumhurbaşkanlığı genelgeleri normlar hiyerarşisinde kanunlarla eş değer güçtedir.',
+      ],
+      0,
+      '2709 m.124 yalnız "yönetmelik"i saymakla birlikte idarenin düzenleme yetkisi içinde tebliğ, genelge, yönerge gibi adsız düzenleyici işlemler de bulunur. Bunlar kanuna, CBK’ya ve yönetmeliğe aykırı olamaz (normlar hiyerarşisi). İç düzen işlemi (talimat) niteliğini aşarak ilgililerin hukukunu etkileyen genelge/tebliğlere karşı m.125 gereği idari yargıda (ülke çapındaysa Danıştayda) iptal davası açılabilir.',
+      '2709 m.124, 125 · 2575 m.24'
+    ),
+    qKarma(
+      14,
+      16,
+      'Orta',
+      '2709 sayılı Anayasanın 104. maddesi ve 10 sayılı Resmî Gazete Hakkında Cumhurbaşkanlığı Kararnamesi ışığında, Cumhurbaşkanlığı kararnamesi ile "Cumhurbaşkanı Kararı"nın TBMM’ye sunulma ve Resmî Gazete’de yayımlanma rejimine ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Olağan Cumhurbaşkanlığı kararnameleri Resmî Gazete’de yayımlanır ve TBMM onayına sunulmaz; ancak Cumhurbaşkanı kararlarının tamamı Resmî Gazete’de yayımlanmak zorunda olmayıp yayımlanacak olanlar mevzuatla belirlenir.',
+        'Cumhurbaşkanlığı kararnameleri yalnızca Elektronik Resmî Gazete’nin gizli arşivinde tutulur, kamuya açıklanmaz.',
+        'TBMM onayına sunulmayan tüm Cumhurbaşkanı kararları 3 ay sonunda kendiliğinden yürürlükten kalkar.',
+        'Cumhurbaşkanlığı kararnamelerinin altında mutlaka ilgili bakan ve TBMM Başkanının karşı imzası yer alır.',
+        'Yönetmeliklerin hiçbiri Resmî Gazete’de yayımlanmaz.',
+      ],
+      0,
+      '10 sayılı CBK m.2 uyarınca kanunlar, CBK’lar, TBMM İçtüzüğü, milletlerarası antlaşmalar ile Cumhurbaşkanınca yayımlanması uygun görülen/mevzuatta yayımlanması öngörülen Cumhurbaşkanı kararları ve yönetmelikler Resmî Gazete’de yayımlanır. Olağan CBK’lar TBMM onayına sunulmaz (3 ay içinde görüşülüp karara bağlanmayan OHAL CBK’larının yürürlükten kalkması ise yalnız m.119 kapsamındaki OHAL CBK’ları içindir).',
+      '2709 m.104, 119 · 10 CBK m.2, 4'
+    ),
+    qKarma(
+      14,
+      17,
+      'İleri',
+      '2709 sayılı Anayasada yer alan "kanunilik" ve "yürütmenin düzenleme yetkisi" ilkeleri birlikte incelendiğinde, hangi durumda TBMM kanunuyla yürütmeye bırakılan düzenleme alanı "yasama yetkisinin devredilmezliği (m.7)" ilkesine aykırılık oluşturur?',
+      [
+        'Kanunun temel ilkeleri belirlemeden, çerçeveyi çizmeden sınırları belirsiz ve sınırsız bir düzenleme alanını doğrudan yönetmeliğe veya idari makamlara devretmesi hâlinde',
+        'Kanunun temel kuralları, alt ve üst sınırları ile ölçütleri açıkça ortaya koyduktan sonra teknik uygulama ayrıntılarını yönetmeliğe bırakması hâlinde',
+        'Kanunun, vergi oranları konusunda yukarı ve aşağı sınırları açıkça göstererek bu sınırlar içinde değişiklik yapma yetkisini Cumhurbaşkanına vermesi hâlinde',
+        'Anayasanın 106/son maddesine dayanarak bakanlıkların merkez teşkilat birimlerinin Cumhurbaşkanlığı kararnamesiyle düzenlenmesi hâlinde',
+        'Üst kademe kamu yöneticilerinin atanma usul ve esaslarının 3 sayılı CBK ile düzenlenmesi hâlinde',
+      ],
+      0,
+      '2709 m.7 (Yasama yetkisinin devredilmezliği) uyarınca kanun koyucu temel ilkeleri belirlemeksizin, çerçeveyi çizmeksizin ve sınırsız şekilde takdir/düzenleme yetkisini yürütmeye veya idareye bırakamaz. AYM’nin köklü içtihadına göre kanunla temel esaslar ve çerçeve kurallar belirlendikten sonra uzmanlık ve teknik ayrıntıların yönetmeliğe bırakılması m.7’ye aykırı değildir; ancak çerçevesiz "açık çek" devri Anayasaya aykırıdır.',
+      '2709 m.7, 73/4, 104, 124'
+    ),
+    qKarma(
+      14,
+      18,
+      'İleri',
+      '1 sayılı Cumhurbaşkanlığı Kararnamesiyle kurulan veya yeniden yapılandırılan bir bakanlığın taşra teşkilatındaki bir il müdürlüğü hakkında sonradan TBMM tarafından yürürlüğe konulan bir kanunla farklı bir görev paylaşımı getirilmiştir. Bu durumda yürütme organı ve idari uygulayıcılar açısından geçerli hukuk kuralı ne olur?',
+      [
+        'TBMM’nin aynı konuda çıkardığı kanun nedeniyle 1 sayılı CBK’nın kanunla çatışan ilgili hükmü kendiliğinden hükümsüz hâle gelir ve sonraki tüm işlemlerde TBMM kanunu uygulanır.',
+        'Bakanlık taşra teşkilatı m.106/son ile CBK’ya bırakıldığı için TBMM’nin bu konuda çıkardığı kanun yok hükmündedir ve idare tarafından uygulanmaz.',
+        'CBK daha özel norm sayıldığı için genel kanun hükmüne rağmen taşrada CBK hükümleri uygulanmaya devam eder.',
+        'Hangi metnin uygulanacağına Vali il özelinde karar verir.',
+        'TBMM kanunu, Cumhurbaşkanınca uygun görülmedikçe CBK’yı etkilemez.',
+      ],
+      0,
+      '2709 m.104/17’nin son cümlesi son derece nettir: "Türkiye Büyük Millet Meclisinin aynı konuda kanun çıkarması durumunda, Cumhurbaşkanlığı kararnamesi hükümsüz hâle gelir." İdare (valilik, kaymakamlık, bakanlık taşra birimleri) hiçbir koşulda kanun hükmünü bırakıp CBK hükmünü uygulayamaz; anayasallık tartışması varsa (örneğin TBMM’nin m.106/son alanına girdiği iddiası) ancak yetkili mercilerce Anayasa Mahkemesine iptal davası açılabilir, yürürlükteki kanun ihmal edilemez.',
+      '2709 m.104/17, 106/son, 138'
+    ),
+    qKarma(
+      14,
+      19,
+      'İleri',
+      '2709 sayılı Anayasanın 124. maddesi ve 2575 sayılı Danıştay Kanunu m.24 birlikte değerlendirildiğinde, "Cumhurbaşkanı tarafından çıkarılan bir yönetmelik" ile "bir belediye meclisi tarafından çıkarılan ve yalnızca o ilçe/il sınırlarında uygulanan bir yönetmelik" hakkındaki yargısal denetim mercii aşağıdakilerden hangisidir?',
+      [
+        'Cumhurbaşkanı yönetmeliğinin ilk derece yargısal denetimi Danıştayda; belediye yönetmeliğinin ilk derece yargısal denetimi ise genel görevli idare mahkemesinde yapılır.',
+        'Her iki yönetmeliğin de yargısal denetimi Anayasa Mahkemesinde yapılır.',
+        'Her iki yönetmeliğin de ilk derece yargısal denetimi Danıştayda yapılır.',
+        'Cumhurbaşkanı yönetmeliği yargı denetimine kapalıdır; belediye yönetmeliği idare mahkemesinde denetlenir.',
+        'Belediye yönetmeliklerinin iptal davası doğrudan Sayıştayda görülür.',
+      ],
+      0,
+      '2575 sayılı Danıştay Kanunu m.24/1-a ve c gereğince Cumhurbaşkanı kararları ile ülke çapında uygulanacak düzenleyici işlemlere (Cumhurbaşkanı veya bakanlık yönetmelikleri) karşı açılacak iptal davalarında ilk derece mahkemesi Danıştaydır. Buna karşılık bir belediye veya il özel idaresi tarafından çıkarılan ve yalnızca o mahalli idare sınırlarında uygulanan yönetmelikler ülke çapında uygulanmadığından genel görevli yer itibariyle yetkili İdare Mahkemesinde dava edilir (2576 m.5).',
+      '2709 m.124, 125 · 2575 m.24 · 2576 m.5'
+    ),
+    qKarma(
+      14,
+      20,
+      'İleri',
+      'Anayasa Hukukunda Cumhurbaşkanlığı kararnamelerinin hukuki niteliğine ilişkin aşağıdaki değerlendirmelerden hangisi yanlıştır?',
+      [
+        'Olağan CBK’lar Anayasadan doğrudan kaynaklanan asli düzenleme yetkisiyle çıkarılsalar da normlar hiyerarşisinde kanunların altında yer alırlar.',
+        'Olağanüstü hâl CBK’ları ise m.119/6 uyarınca "kanun hükmünde" olup kanunların üzerinde ya da eşitinde etki doğurabilirler ve AYM denetimine tabi değildirler.',
+        'Her olağan CBK yürütme yetkisine ilişkin olmak ve kanunda açıkça düzenlenmemiş bir alana temas etmek zorundadır.',
+        'TBMM, bir konuda olağan CBK yürürlükteyken aynı konuda kanun çıkararak o alandaki CBK hükmünü hükümsüz hâle getirebilir.',
+        'Cumhurbaşkanı, olağan CBK ile Anayasanın 35. maddesindeki mülkiyet hakkına kamu yararı amacıyla sınırlama getirebilir.',
+      ],
+      4,
+      'Mülkiyet hakkı (m.35), 2709 Anayasasının İkinci Kısmının İkinci Bölümünde (Kişinin Hakları ve Ödevleri) yer alır. m.104/17 gereğince İkinci Bölümde yer alan hak ve ödevler olağan CBK ile düzenlenemez ve üstelik m.13 uyarınca temel hak ve hürriyetler yalnızca kanunla sınırlanabilir. A, B, C ve D şıklarındaki normlar hiyerarşisi ve CBK niteliği tespitleri tamamen doğrudur.',
+      '2709 m.13, 35, 104/17, 119/6, 148'
+    ),
+  ],
+};

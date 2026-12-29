@@ -1,0 +1,59 @@
+name: Otomatik VPS Guncelleme
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vps-deploy-main
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodlari GitHubdan Al
+        uses: actions/checkout@v4
+
+      - name: Gereksiz Dosyalari Temizle
+        run: |
+          rm -rf .git android dist node_modules public/assets/aistudio/image_*.png
+
+      - name: Dosyalari Sunucuya Gonder
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          source: "."
+          target: "/tmp/makamadogru_deploy"
+          rm: true
+
+      - name: Derle ve Uygulamayi Yeniden Baslat
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          script: |
+            set -euo pipefail
+            TARGET="/home/site-user/htdocs/makamadogru.popaholicstv.com"
+            mkdir -p "$TARGET"
+
+            # Keep server-side .env untouched while updating application files
+            cp -rf /tmp/makamadogru_deploy/* "$TARGET"/
+            rm -rf /tmp/makamadogru_deploy
+
+            cd "$TARGET"
+            npm install --legacy-peer-deps
+            npm run build
+
+            if pm2 describe makamadogru >/dev/null 2>&1; then
+              NODE_ENV=production pm2 restart makamadogru --update-env
+            else
+              NODE_ENV=production pm2 start "npx tsx server.ts" --name makamadogru
+            fi
+            pm2 save

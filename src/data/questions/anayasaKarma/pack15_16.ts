@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_15: AnayasaTestPack = {
+  id: 'anayasa-karma-15',
+  testNumber: 15,
+  title: 'Karma Test 15 · Üst Kademe Yöneticiler, DDK, MGK ve Olağanüstü Hâl Rejimi',
+  articleRange: '2709 m.108, 117–119 · 3 CBK · 5 CBK · 2935 · 584 · 6216',
+  focusSummary:
+    '3 sayılı CBK I ve II sayılı cetvel atamaları ve görev süreleri, 5 sayılı CBK DDK üye yapısı ile AYM iptal kararları (vakıf/kooperatif ve görevden uzaklaştırma), MGK bileşimi ve kararları, OHAL ilanı, 4 aylık uzatmalar ve OHAL CBK 3 aylık düşme kuralı.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      15,
+      1,
+      'İleri',
+      '3 sayılı Üst Kademe Kamu Yöneticileri ile Kamu Kurum ve Kuruluşlarında Atama Usûllerine Dair Cumhurbaşkanlığı Kararnamesine (güncel değişiklikler dahil) ve 2709 sayılı Anayasaya göre aşağıdakilerden hangisi yanlıştır?',
+      [
+        'I sayılı cetvelde yer alan üst kademe kamu yöneticilerinin görev süresi, atandıkları tarihte görevde bulunan Cumhurbaşkanının görev süresini geçemez; Cumhurbaşkanının görevi sona erdiğinde bunların görevi de yenisi atanıncaya kadar devam eder.',
+        'Valiler, bakan yardımcıları, Diyanet İşleri Başkanı, MİT Başkanı ve rektörler 3 sayılı CBK’nın I sayılı cetvelinde yer alır ve Cumhurbaşkanı kararıyla atanır.',
+        'Devlet üniversitelerinde rektör olabilmek için profesör olarak en az üç yıl görev yapmış olmak ve kendi fakülte öğretim üyelerinin oylamasından en yüksek oyu almak şarttır.',
+        'Kaymakamlar ve il emniyet müdürleri atama esasları bakımından 3 sayılı CBK kapsamındaki II sayılı cetvel çerçevesinde Cumhurbaşkanı kararıyla atanır.',
+        'Cumhurbaşkanı tarafından atanan bakan yardımcıları ve I sayılı cetveldeki yöneticiler, görev süreleri dolmadan da Cumhurbaşkanınca görevden alınabilirler.',
+      ],
+      2,
+      '3 sayılı CBK ve 2547 m.13’te yapılan güncel düzenlemeler ile AYM süreci sonrası rektör atanmasında "profesör olarak en az 3 yıl görev yapmış olma" ve öğretim üyelerinin oylaması şartları kaldırılmıştır; rektörler (devlet ve vakıf) YÖK tarafından önerilecek adaylar arasından (vakıflarda mütevelli heyet teklifi üzerine) profesör unvanına sahip olanlar arasından Cumhurbaşkanınca atanır. Diğer seçenekler (I ve II sayılı cetvelde Cumhurbaşkanı kararıyla atama ve görev süresi sınırı) doğrudur.',
+      '2709 m.104/9, 130 · 3 CBK m.2–4 · 2547 m.13'
+    ),
+    qKarma(
+      15,
+      2,
+      'İleri',
+      '2709 sayılı Anayasanın 108. maddesi ile 5 sayılı Devlet Denetleme Kurulu Hakkında Cumhurbaşkanlığı Kararnamesi (AYM’nin E.2021/113 ve E.2021/84 iptal kararları sonrası yürürlükteki hâli) birlikte incelendiğinde, DDK’nın yetki ve denetim alanına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Silahlı Kuvvetler 2017 değişikliği ile DDK’nın inceleme, araştırma ve denetleme alanına dahil edilmiştir; yargı organları ise kapsam dışındadır.',
+        'DDK, denetlediği kurumlarda görevli memurlar hakkında doğrudan ve nihai olarak görevden uzaklaştırma kararı verebilir.',
+        'DDK; vakıflar, kooperatifler, birlikler ve bunların kurduğu iştirakler üzerinde doğrudan idari soruşturma ve denetim yapma yetkisine sahiptir.',
+        'DDK kurul üyeleri Türkiye Büyük Millet Meclisi Genel Kurulu tarafından gizli oyla seçilir.',
+        'DDK’nın denetim sonucunda hazırladığı raporlar Resmî Gazete’de yayımlanır ve idari yargıda kesin icrai işlem sayılır.',
+      ],
+      0,
+      '2709 m.108 ile 2017 değişikliği sonrasında Türk Silahlı Kuvvetleri DDK kapsamına alınmış, "idari soruşturma" yetkisi eklenmiş, yalnızca "yargı organları" kapsam dışında bırakılmıştır. Ancak AYM’nin E.2021/84 kararında DDK denetçilerinin doğrudan "görevden uzaklaştırma" tedbiri alması iptal edildiğinden DDK görevden uzaklaştırmayı ancak yetkili makamlara önerebilir (5 CBK m.6). Ayrıca AYM E.2021/113 K.2024/29 kararıyla DDK’nın "vakıflar, kooperatifler ve birlikler" üzerindeki denetim yetkisi iptal edilmiştir.',
+      '2709 m.108 · 5 CBK m.1, 2, 6 · AYM 2021/84 & 2024/29'
+    ),
+    qKarma(
+      15,
+      3,
+      'Orta',
+      '5 sayılı Cumhurbaşkanlığı Kararnamesine göre Devlet Denetleme Kurulunun (DDK) üye yapısı ve üyelerin atanma nitelikleri aşağıdakilerden hangisinde doğru verilmiştir?',
+      [
+        'Başkan ve altı üyeden oluşur; dördünü Cumhurbaşkanı, üçünü TBMM seçer.',
+        'Başkan ve sekiz üyeden (toplam dokuz kişi) oluşur; üyeler en az on iki yıl devlet hizmetinde bulunmuş yükseköğrenim mezunları arasından Cumhurbaşkanınca atanır.',
+        'Başkan ve on iki üyeden oluşur; üyelerin en az yarısı Yargıtay ve Danıştay üyeleri arasından seçilir.',
+        'Başkanlığını Millî Savunma Bakanı yürütür ve kurul sekiz üyeden oluşur.',
+        'Üyelerin görev süresi on iki yıldır ve görev süresi dolmadan hiçbir nedenle görevden alınamazlar.',
+      ],
+      1,
+      '2709 m.108/3-4 ve 5 sayılı CBK m.2–4 uyarınca Devlet Denetleme Kurulu, bir Başkan ve sekiz üyeden (toplam 9 kurul üyesi) oluşur. Başkan ve üyeler en az 12 yıl devlet hizmetinde bulunmuş, yükseköğrenim görmüş, temayüz etmiş kişiler arasından Cumhurbaşkanı tarafından atanır. Yargı mensubu olma veya TBMM seçimi söz konusu değildir.',
+      '2709 m.108 · 5 CBK m.2, 3, 4'
+    ),
+    qKarma(
+      15,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 118. maddesi (2017 değişikliği sonrası yürürlükteki metni) ve 2945 sayılı Millî Güvenlik Kurulu ve Millî Güvenlik Kurulu Genel Sekreterliği Kanunu uyarınca Millî Güvenlik Kurulunun (MGK) bileşimi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Kurulun üyeleri arasında Hazine ve Maliye Bakanı ile MİT Başkanı da Anayasa gereği doğal üye olarak yer alır.',
+        'Jandarma Genel Komutanı hâlen MGK’nın anayasal doğal üyesidir.',
+        'Cumhurbaşkanının katılamadığı hâllerde Kurul mutlaka TBMM Başkanının başkanlığında toplanır.',
+        'Kurul; Cumhurbaşkanının başkanlığında, Cumhurbaşkanı yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanlarından oluşur; Jandarma Genel Komutanı 2017 değişikliği ile kurul üyeliğinden çıkarılmıştır.',
+        'Kurul, her ay olağan olarak toplanır ve aldığı kararlar bakanlıklar için doğrudan bağlayıcı hukuk normu niteliğindedir.',
+      ],
+      3,
+      '2709 m.118/1 uyarınca 2017 değişikliği ile Jandarma Genel Komutanı MGK üyeliğinden çıkarılmış, Başbakan yerine Cumhurbaşkanı yardımcıları getirilmiştir. Bakanlardan sadece Adalet, Millî Savunma, İçişleri ve Dışişleri Bakanları üyedir; askerî kanattan Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları üyedir. Cumhurbaşkanı katılamadığında Cumhurbaşkanı yardımcısı başkanlık eder. İki ayda bir toplanır ve kararları tavsiye niteliğindedir.',
+      '2709 m.118 · 2945 m.3, 5'
+    ),
+    qKarma(
+      15,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 119. maddesi ile 2935 sayılı Olağanüstü Hal Kanunu birlikte değerlendirildiğinde, olağanüstü hâl ilanı sebepleri ve süresine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Savaş, savaşı gerektirecek bir durumun başgöstermesi, seferberlik, ayaklanma, vatan veya Cumhuriyete karşı kuvvetli ve eylemli bir kalkışma, ülkenin ve milletin bölünmezliğini içten veya dıştan tehlikeye düşüren şiddet hareketlerinin yaygınlaşması hâllerinde OHAL ilan edilebilir.',
+        'Anayasal düzeni veya temel hak ve hürriyetleri ortadan kaldırmaya yönelik yaygın şiddet hareketlerinin ortaya çıkması, şiddet olayları nedeniyle kamu düzeninin ciddî şekilde bozulması, tabiî afet veya tehlikeli salgın hastalık ya da ağır ekonomik bunalım hâlleri de OHAL sebebidir.',
+        'Cumhurbaşkanı, yurdun tamamında veya bir bölgesinde, süresi altı ayı geçmemek üzere olağanüstü hâl ilan edebilir.',
+        '2017 Anayasa değişikliği sonrasında "sıkıyönetim" kurumu Anayasadan tamamen çıkarılmış olup tek olağanüstü yönetim usulü olarak olağanüstü hâl benimsenmiştir.',
+        'TBMM, Cumhurbaşkanının istemi üzerine olağanüstü hâli her defasında altı ayı geçmemek üzere uzatabilir.',
+      ],
+      4,
+      '2709 m.119/1-3 uyarınca Cumhurbaşkanı ilk ilanda en fazla 6 ay (yurdun tamamında veya bir bölgesinde) OHAL ilan edebilir. Ancak Cumhurbaşkanının istemi üzerine TBMM süreyi kısaltabilir, uzatabilir veya kaldırabilir; uzatma kararı ise her defasında "dört ayı" geçemez (6 ay değil!). Savaş hâllerinde ise bu dört aylık süre sınırı aranmaz. 2017 değişikliğiyle sıkıyönetim (m.122) tamamen kaldırılmıştır.',
+      '2709 m.119 · 2935 m.3'
+    ),
+    qKarma(
+      15,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 119. maddesi ve 584 sayılı TBMM İçtüzüğünün 126. maddesi birlikte incelendiğinde, Cumhurbaşkanının olağanüstü hâl ilan kararının TBMM onayına sunulması ve Meclis içindeki görüşme usulü hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanının OHAL ilan kararı yayımlandıktan itibaren yedi gün içinde TBMM onayına sunulur.',
+        'TBMM Genel Kurulunda OHAL süresinin kısaltılması veya kaldırılması yönünde önerge verebilmek için en az 120 milletvekilinin imzası gerekir.',
+        'Olağanüstü hâl ilanı kararı verildiği gün Resmî Gazete’de yayımlanır ve aynı gün TBMM’nin onayına sunulur; TBMM tatildeyse derhal toplantıya çağrılır.',
+        'TBMM Genel Kurulu, Cumhurbaşkanı tarafından ilan edilen OHAL’i hiçbir şekilde kaldıramaz; yalnızca süresini altı aya kadar uzatabilir.',
+        'OHAL ilan kararı TBMM tarafından reddedilse dahi altı aylık ilk süre doluncaya kadar yürürlükte kalmaya devam eder.',
+      ],
+      2,
+      '2709 m.119/2-3 gereğince OHAL ilan kararı verildiği gün Resmî Gazete’de yayımlanır ve aynı gün TBMM onayına sunulur; TBMM tatildeyse derhal toplantıya çağrılır. 584 sayılı İçtüzük m.126 uyarınca siyasi parti grupları veya en az yirmi milletvekili (120 değil) OHAL süresinin değiştirilmesine dair önerge verebilir. TBMM onaylamazsa/kaldırırsa OHAL o andan itibaren sona erer.',
+      '2709 m.119/2-3 · 584 m.126'
+    ),
+    qKarma(
+      15,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 119. ve 148. maddeleri ile 584 sayılı TBMM İçtüzüğünün 128. maddesi ışığında, olağanüstü hâl Cumhurbaşkanlığı kararnamelerinin (OHAL CBK) hukuki rejimi ve geçerlilik süresi hakkında aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'OHAL süresince Cumhurbaşkanı, 104. maddenin 17. fıkrasının ikinci cümlesinde belirtilen konu ve hak sınırlamalarına bağlı olmaksızın, olağanüstü hâlin gerekli kıldığı konularda kanun hükmünde Cumhurbaşkanlığı kararnamesi çıkarabilir.',
+        'OHAL CBK’larının şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla Resmî Gazete’de yayımlandıktan sonraki 60 gün içinde Anayasa Mahkemesinde iptal davası açılabilir.',
+        'OHAL CBK’ları Resmî Gazete’de yayımlanır ve aynı gün TBMM onayına sunulur.',
+        'Savaş ve mücbir sebepler dolayısıyla TBMM’nin toplanamaması hâli hariç olmak üzere, OHAL CBK’ları üç ay içinde TBMM’de görüşülüp karara bağlanmazsa kendiliğinden yürürlükten kalkar.',
+        '584 sayılı İçtüzük m.128’e göre OHAL CBK’ları komisyonlarda en geç bir ay içinde görüşülür ve kalan iki aylık sürede Genel Kurulda karara bağlanır.',
+      ],
+      1,
+      '2709 m.148/1 açıkça "Ancak, olağanüstü hallerde ve savaş hallerinde çıkarılan Cumhurbaşkanlığı kararnamelerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla, Anayasa Mahkemesinde dava açılamaz" hükmünü içerir. Bu nedenle B seçeneği yanlıştır. A, C, D ve E seçeneklerindeki 3 ay kuralı ve 584 m.128 komisyon/Genel Kurul süreleri doğrudur.',
+      '2709 m.119/6-7, 148/1 · 584 m.128'
+    ),
+    qKarma(
+      15,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 15. ve 119. maddeleri birlikte okunduğunda, olağanüstü hâllerde temel hak ve hürriyetlerin kullanılmasının durdurulmasında dahi asla dokunulamayacak "çekirdek haklar" arasında aşağıdakilerden hangisi yer almaz?',
+      [
+        'Savaş hukukuna uygun fiiller sonucu meydana gelen ölümler dışında kişinin yaşama hakkına, maddî ve manevî varlığının bütünlüğüne dokunulmaması',
+        'Kimsenin din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaması ve bunlardan dolayı suçlanamaması',
+        'Suç ve cezaların geçmişe yürütülememesi ve suçluluğu mahkeme kararıyla saptanıncaya kadar kimsenin suçlu sayılamaması (masumiyet karinesi)',
+        'Mülkiyet hakkının, toplantı ve gösteri yürüyüşü düzenleme hakkının ve yerleşme hürriyetinin hiçbir koşulda durdurulamaması',
+        'Milletlerarası hukuktan doğan yükümlülüklerin ihlal edilmemesi ve durumun gerektirdiği ölçüde davranılması (ölçülülük)',
+      ],
+      3,
+      '2709 m.15/2’deki çekirdek alan şu güvencelerden ibarettir: (1) Savaş hukukuna uygun fiiller hariç yaşama hakkı ve maddi/manevi varlık bütünlüğü; (2) Din, vicdan, düşünce ve kanaatleri açıklamaya zorlanamama/suçlanamama; (3) Suç ve cezaların geriye yürümemesi; (4) Masumiyet karinesi. Ayrıca m.15/1’de uluslararası hukuk yükümlülükleri ve ölçülülük şartı yer alır. Mülkiyet, toplantı ve yerleşme hürriyetleri ise ölçülülük ve uluslararası hukuk sınırında olağanüstü hâlde kısmen/tamamen durdurulabilir; çekirdek hak değildir.',
+      '2709 m.15, 119 · 2935 m.4'
+    ),
+    qKarma(
+      15,
+      9,
+      'Orta',
+      '2935 sayılı Olağanüstü Hal Kanunu ve 2709 sayılı Anayasanın 119. maddesi çerçevesinde, olağanüstü hâl ilanı sonrasında vatandaşlara yüklenebilecek para, mal ve çalışma yükümlülükleri hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Vatandaşlar için getirilecek para, mal ve çalışma yükümlülükleri ile olağanüstü hâl süresince uygulanacak tedbirlerin usulü 2935 sayılı Kanunda gösterildiği şekliyle (kanunla) düzenlenir; Anayasanın 18. maddesine göre de olağanüstü hâllerde vatandaşlardan istenebilecek hizmetler zorla çalıştırma sayılmaz.',
+        'Anayasanın 18. maddesindeki zorla çalıştırma yasağı olağanüstü hâllerde dahi vatandaşlardan çalışma yükümlülüğü istenmesine tamamen engeldir.',
+        'Vatandaşlara para ve mal yükümlülüğü yalnızca savaş hâlinde uygulanabilir; tabiî afet OHAL’inde hiçbir taşınır/taşınmaza el konulamaz.',
+        'OHAL döneminde illerde koordinasyon yetkisi yalnızca belediye başkanlarına geçer; valilerin tüm yetkileri askıya alınır.',
+        '2935 sayılı Kanun kapsamındaki yükümlülükler yalnız yabancı uyruklulara uygulanabilir.',
+      ],
+      0,
+      '2709 m.18/2 uyarınca "Memleket ihtiyaçlarının zorunlu kıldığı alanlarda öngörülen vatandaşlık ödevi niteliğindeki beden ve fikir çalışmaları, şekil ve şartları kanunla düzenlenmek üzere zorla çalıştırma sayılmaz." 2709 m.119/5 ve 2935 m.5–11 kapsamında tabiî afet, salgın veya diğer OHAL türlerinde para, mal ve çalışma yükümlülüklerinin sınırları ve usulü kanunla (2935) düzenlenir; illerde koordinasyon yetkisi valilere (gerektiğinde bölge valisine) aittir.',
+      '2709 m.18/2, 119/5 · 2935 m.5–11, 14'
+    ),
+    qKarma(
+      15,
+      10,
+      'İleri',
+      '2709 sayılı Anayasanın 118. maddesi ile 6 sayılı Cumhurbaşkanlığı Kararnamesinin Millî Güvenlik Kurulu Genel Sekreterliğine dair hükümleri birlikte incelendiğinde, MGK Genel Sekreterliğinin hukuki statüsü ve düzenlenme aracı hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'MGK Genel Sekreterliğinin görevleri ve iç teşkilatı yalnızca kanunla düzenlenebilir; bu alanda CBK çıkarılması yasaktır.',
+        'MGK Genel Sekreterliği TBMM Başkanlığına bağlı bir yasama denetim birimidir.',
+        'Millî Güvenlik Kurulu Genel Sekreterliğinin teşkilatı ve görevleri doğrudan Anayasanın 118/son fıkrası uyarınca Cumhurbaşkanlığı kararnamesi ile düzenlenir; Genel Sekreter 3 sayılı CBK kapsamındaki üst kademe yöneticisi olarak Cumhurbaşkanınca atanır.',
+        'MGK Genel Sekreteri mutlaka Genelkurmay Başkanı tarafından muvazzaf orgeneraller arasından atanır.',
+        'MGK Genel Sekreterliği tüm bakanlıklara ve valiliklere bağlayıcı icrai emir verme yetkisine sahiptir.',
+      ],
+      2,
+      '2709 m.118/son açıkça "Millî Güvenlik Kurulu Genel Sekreterliğinin teşkilatı ve görevleri Cumhurbaşkanlığı kararnamesi ile düzenlenir" hükmünü getirmiştir. 2003 sonrası sivil atama yolu da açılmış olup Genel Sekreter 3 sayılı CBK (I) sayılı cetvelde Cumhurbaşkanı kararıyla atanır ve görevde bulunan Cumhurbaşkanına bağlı olarak Kurulun sekretarya ve koordinasyon hizmetlerini yürütür; bakanlıklara/valiliklere icrai emir veremez.',
+      '2709 m.118/son · 3 CBK (I) Sayılı Cetvel · 6 CBK'
+    ),
+    qKarma(
+      15,
+      11,
+      'İleri',
+      '3 sayılı Cumhurbaşkanlığı Kararnamesinde düzenlenen "üst kademe kamu yöneticisi" atama şartları arasında aşağıdakilerden hangisi yer alır?',
+      [
+        'I sayılı cetveldeki tüm görevlere atanabilmek için mutlaka 657 sayılı Kanuna göre en az 15 yıl asaleten memurluk yapmış olmak',
+        'I sayılı cetveldeki görevlere atanabilmek için yükseköğrenim mezunu olmak, kamuda ve/veya sosyal güvenlik kurumlarına tabi olmak kaydıyla uluslararası kuruluşlar ile özel sektörde veya serbest olarak en az beş yıl çalışmış olmak (özel mevzuatta daha uzun süre arananlar saklı kalmak üzere) ve 657 m.48/A-1,4,5,6,7 şartlarını taşımak',
+        'II sayılı cetveldeki tüm yöneticilerin TBMM Plan ve Bütçe Komisyonundan onay alması',
+        'I sayılı cetveldeki yöneticilerin 35 yaşını doldurmamış olması',
+        'Söz konusu atamaların yapılabilmesi için Danıştay İdari İşler Kurulunun ön uygunluk görüşü vermesi',
+      ],
+      1,
+      '3 sayılı CBK m.3/1 uyarınca I sayılı cetveldeki üst kademe kamu yöneticiliklerine atanabilmek için (657 m.48 şartları yanında) yükseköğrenim mezunu olmak ve kamuda ve/veya özel sektörde/uluslararası kuruluşlarda/serbest olarak en az 5 yıl çalışmış olmak gerekir (özel şartları saklıdır). II sayılı cetvelde ise kamuda en az 5 yıl hizmet veya özel statüler aranır; CK-194 (2026) sonrası tüm I ve II sayılı cetvel atamaları Cumhurbaşkanı kararıyla yapılır, TBMM veya Danıştay onayı gerekmez.',
+      '3 CBK m.2, 3 · 657 m.48'
+    ),
+    qKarma(
+      15,
+      12,
+      'İleri',
+      '5 sayılı Devlet Denetleme Kurulu Hakkında Cumhurbaşkanlığı Kararnamesine ve Anayasa Mahkemesinin 2024 yılı iptal kararına göre, DDK’nın inceleme, araştırma, denetleme ve idari soruşturma yetkisi aşağıdaki kurumlardan hangisini kapsar?',
+      [
+        'Anayasa Mahkemesi, Yargıtay ve Danıştay dairelerinin yargısal kararları',
+        'TBMM Genel Sekreterliği ve yasama organının iç çalışmaları',
+        'Özel hukuk kooperatifleri ve birlikler (2024 AYM kararı sonrası)',
+        'Kamuya yararlı dernekler, kamu kurumu niteliğindeki meslek kuruluşları ve Türk Silahlı Kuvvetleri',
+        'İlçe sulh ceza hâkimliklerinin tutuklama kararları',
+      ],
+      3,
+      '2709 m.108/1’de DDK kapsamındaki kuruluşlar arasında tüm kamu kurum ve kuruluşları, kamu kurumu niteliğindeki meslek kuruluşları, işçi-işveren meslek kuruluşları, kamuya yararlı dernekler ve TSK (2017 eklemesi) sayılır. AYM’nin E.2021/113 K.2024/29 kararıyla 5 CBK’da sayılan "vakıflar, kooperatifler ve birlikler" ibareleri iptal edilmiştir. Yargı organları (m.108/2) ise anayasal olarak kapsam dışındadır.',
+      '2709 m.108 · 5 CBK m.1 · AYM E.2021/113 K.2024/29'
+    ),
+    qKarma(
+      15,
+      13,
+      'İleri',
+      'Bir ilde çıkan yaygın şiddet olayları nedeniyle Cumhurbaşkanı, yalnız o il sınırları içinde geçerli olmak üzere 4 aylık olağanüstü hâl ilan etmiştir. İlan kararı 10 Kasım tarihinde Resmî Gazete’de yayımlanmış ve aynı gün TBMM’ye sunulmuştur. TBMM’nin bu aşamadaki yetkilerine ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'TBMM, 4 aylık olağanüstü hâl süresini 2 aya indirebilir.',
+        'TBMM, Cumhurbaşkanının istemi üzerine bu süreyi her defasında en fazla 4 ay daha uzatabilir.',
+        'TBMM, ilde ilan edilen olağanüstü hâli tamamen kaldırabilir.',
+        'TBMM tatildeyse derhal toplantıya çağrılır.',
+        'TBMM’nin onaylamadığı bir OHAL ilan kararı yalnızca Cumhurbaşkanının ikinci kez göndermesi hâlinde yürürlüğe girebilir.',
+      ],
+      4,
+      '2709 m.119/2-3 gereğince TBMM olağanüstü hâl kararını onaylamazsa OHAL sona erer; Cumhurbaşkanının reddedilen OHAL ilan kararını TBMM’ye ikinci kez göndererek yürürlükte tutma veya TBMM iradesini aşma yetkisi yoktur. TBMM süreyi kısaltabilir, kaldırabilir veya Cumhurbaşkanının istemi üzerine her defasında 4 ayı geçmemek üzere uzatabilir.',
+      '2709 m.119/2-3 · 584 m.126'
+    ),
+    qKarma(
+      15,
+      14,
+      'İleri',
+      'Olağanüstü hâl döneminde çıkarılan bir OHAL Cumhurbaşkanlığı kararnamesi ile ilgili aşağıdaki hukuki değerlendirmelerden hangisi doğrudur?',
+      [
+        'OHAL CBK’sı ile 2709 sayılı Anayasanın 13. maddesindeki "yalnızca kanunla sınırlama" kuralına istisna olarak olağanüstü hâlin gerekli kıldığı konularda temel hak ve hürriyetler düzenlenebilir; ancak Anayasanın 15. maddesindeki çekirdek haklar ile ölçülülük ilkesi yine de aşılamaz.',
+        'OHAL CBK’sı ile 15. maddedeki yaşama hakkı ve suçların geriye yürümezliği ilkeleri dahi askıya alınabilir.',
+        'OHAL CBK’sının TBMM tarafından onaylanabilmesi için üye tamsayısının 2/3 çoğunluğu (400 oy) şarttır.',
+        'OHAL bittikten sonra dahi OHAL CBK’ları yürütme açısından süresiz bir dokunulmazlık kazanır ve TBMM kanunuyla değiştirilemez.',
+        'OHAL CBK’ları Resmî Gazete’de yayımlanmalarından sonraki 15 gün içinde TBMM’ye sunulur.',
+      ],
+      0,
+      '2709 m.119/6 açıkça "15. maddedeki ilkeler doğrultusunda" ve "olağanüstü hâlin gerekli kıldığı konularda" OHAL CBK’sı çıkarılabileceğini belirtir. Dolayısıyla m.104/17’deki 1., 2. ve 4. bölüm yasaklarına tabi olmasa bile m.15 çekirdek haklarına, uluslararası hukuk yükümlülüklerine ve ölçülülük ilkesine uymak zorundadır. RG’de yayımlandığı gün TBMM onayına sunulur; TBMM basit çoğunlukla onaylar/değiştirir/reddeder ve kanunlaştığında diğer kanunlar gibi her zaman değiştirilebilir.',
+      '2709 m.15, 119/6-7, 96 · 584 m.128'
+    ),
+    qKarma(
+      15,
+      15,
+      'Orta',
+      '2709 sayılı Anayasanın 117. maddesi ile 1 sayılı CBK’nın Millî Savunma Bakanlığı ve Genelkurmay Başkanlığına ilişkin hükümleri birlikte değerlendirildiğinde, "Başkomutanlık" ve "Genelkurmay Başkanı"nın konumu hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Genelkurmay Başkanı doğrudan Türkiye Büyük Millet Meclisi tarafından 4 yıllığına seçilir.',
+        'Genelkurmay Başkanı idari bakımdan doğrudan TBMM Başkanına bağlıdır.',
+        'Başkomutanlık TBMM’nin manevî varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur; Genelkurmay Başkanı Cumhurbaşkanınca atanır ve 1 sayılı CBK uyarınca Millî Savunma Bakanlığına bağlıdır.',
+        'Savaş hâlinde Başkomutanlık görevi yalnızca Millî Savunma Bakanı tarafından yerine getirilir.',
+        'Genelkurmay Başkanı ve Kuvvet Komutanları 2017 değişikliği ile Yüce Divan kapsamından çıkarılmıştır.',
+      ],
+      2,
+      '2709 m.117 ve 1 CBK m.338 uyarınca Başkomutanlık TBMM’nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur; savaşta Başkomutanlık görevini Cumhurbaşkanı namına Genelkurmay Başkanı yerine getirir. Genelkurmay Başkanı Cumhurbaşkanınca atanır ve 1 sayılı CBK kapsamında Millî Savunma Bakanlığına bağlı olarak görev yapar. Genelkurmay Başkanı ve Kuvvet Komutanları 2017 değişikliğiyle m.148/6 kapsamındaki Yüce Divan listesine eklenmiştir.',
+      '2709 m.117, 148/6 · 1 CBK m.338'
+    ),
+    qKarma(
+      15,
+      16,
+      'İleri',
+      '2935 sayılı Olağanüstü Hal Kanunu m.11–14 uyarınca, şiddet olaylarının yaygınlaşması ve kamu düzeninin ciddi şekilde bozulması sebebiyle ilan edilen olağanüstü hâlde "bölge valisi" veya "il valisi"ne tanınan tedbir yetkileri arasında aşağıdakilerden hangisi yer almaz?',
+      [
+        'Sokağa çıkma yasağı koymak veya belirli yerlerde ve saatlerde dolaşmayı sınırlamak',
+        'Silah ve mühimmat taşınmasını veya naklini yasaklamak',
+        'Ruhsatlı olsa bile her nevi silah ve mermilerin geçici olarak teslimini istemek',
+        'Mahkemelerin verdiği kesinleşmiş hapis cezalarını olağanüstü hâl süresince affetmek veya artırmak',
+        'Kapalı ve açık yerlerde yapılacak toplantı ve gösteri yürüyüşlerini yasaklamak, ertelemek veya izne bağlamak',
+      ],
+      3,
+      '2935 sayılı OHAL Kanunu m.11 uyarınca kamu düzeninin bozulması nedeniyle ilan edilen OHAL’de vali/bölge valisi sokağa çıkma yasağı, silah taşıma/teslim tedbirleri, toplantı/gösteri yürüyüşü yasaklama/erteleme ve basın/yayın tedbirleri alabilir. Ancak yargı organlarının verdiği kesinleşmiş mahkeme kararlarını değiştirmek, cezaları affetmek veya artırmak idarenin/valinin yetkisinde değildir (m.138 yargı bağımsızlığı).',
+      '2709 m.119, 138 · 2935 m.11, 14'
+    ),
+    qKarma(
+      15,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 108. maddesi ve 5 sayılı CBK ışığında, Devlet Denetleme Kurulu (DDK) tarafından yürütülen bir "idari soruşturma" sonrasında düzenlenecek rapor hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'DDK raporları kesinleşmiş mahkeme ilamı hükmünde olup doğrudan memurların memuriyetine son verir.',
+        'DDK raporları Cumhurbaşkanına sunulur; suç teşkil eden fiillere rastlandığında yetkili Cumhuriyet başsavcılığına veya disiplin mercilerine intikal ettirilmesi önerilir, ancak DDK kendiliğinden ceza davası açamaz ve disiplin cezası veremez.',
+        'DDK, raporlarını onaylanmak üzere doğrudan Sayıştay Genel Kuruluna gönderir.',
+        'DDK, inceleme yaptığı belediyenin belediye meclisini doğrudan feshetme yetkisine sahiptir.',
+        'DDK Başkanı suç gördüğü kamu görevlileri hakkında doğrudan tutuklama müzekkeresi düzenleyebilir.',
+      ],
+      1,
+      'DDK Anayasa m.108 ve 5 CBK kapsamında Cumhurbaşkanlığına bağlı bir inceleme, araştırma, denetleme ve idari soruşturma organıdır. Yargı yetkisi kullanamaz (tutuklama, ceza davası açma, belediye meclisi feshi yapamaz); idari soruşturma sonucunda düzenlediği raporları Cumhurbaşkanına sunar ve Cumhurbaşkanının onayıyla adli/idari/disiplin mercilerine gereği için gönderilir. Görevden uzaklaştırmayı dahi doğrudan yapamaz, yetkili makama önerebilir.',
+      '2709 m.108, 138 · 5 CBK m.6, 8'
+    ),
+    qKarma(
+      15,
+      18,
+      'İleri',
+      '3 sayılı Cumhurbaşkanlığı Kararnamesinde yer alan (II) sayılı cetveldeki kadro, pozisyon ve görevlere atanan yöneticiler (örneğin genel müdürler, defterdarlar, il müdürleri, kaymakamlar vb.) hakkında 2026 yılı CK-194 değişikliği sonrası geçerli atama usulü aşağıdakilerden hangisidir?',
+      [
+        'II sayılı cetveldeki tüm yöneticiler TBMM Genel Kurulunca gizli oyla seçilir.',
+        'II sayılı cetveldeki kadrolara atamalar münhasıran ilgili bakanın onayı ile yapılır; Cumhurbaşkanı kararı kesinlikle aranmaz.',
+        'II sayılı cetveldeki yöneticilerin görev süresi ömür boyudur; yaş haddi dışında hiçbir şekilde görevden alınamazlar.',
+        'II sayılı cetvelde yer alan kadro, pozisyon ve görevlere Cumhurbaşkanı kararıyla atama yapılır; bu cetveldeki görevlilerin nitelikleri ve atanmaları 3 sayılı CBK ile özel kanun hükümleri çerçevesinde düzenlenir.',
+        'Kaymakamlar 3 sayılı CBK kapsamında tamamen belediye meclislerinin oyuyla atanırlar.',
+      ],
+      3,
+      '3 sayılı CBK m.2 uyarınca (2026 CK-194 değişikliği sonrası) hem I sayılı cetveldeki hem de II sayılı cetveldeki kadro, pozisyon ve görevlere Cumhurbaşkanı kararıyla atama yapılır (önceki metinde II sayılı cetvelde "Cumhurbaşkanı onayı" ifadesi yer almaktaydı; 19/2/2026 tarihli 194 sayılı CK ile cetvellerin atama usulü Cumhurbaşkanı kararı şeklinde güncellenmiştir). Kaymakamların mesleğe alınması ve statüsü ise ayrıca 1700 sayılı Kanuna tabidir.',
+      '2709 m.104/9 · 3 CBK m.2 (CK-194/2026)'
+    ),
+    qKarma(
+      15,
+      19,
+      'İleri',
+      '2709 sayılı Anayasanın 119. maddesi uyarınca TBMM’de görüşülen bir OHAL Cumhurbaşkanlığı Kararnamesi üzerinde TBMM’nin sahip olduğu yetki ve sonucunda doğan hukuki statü aşağıdakilerden hangisidir?',
+      [
+        'TBMM, OHAL CBK’sı üzerinde hiçbir değişiklik yapamaz; yalnızca evet ya da hayır oyu verebilir.',
+        'TBMM tarafından onaylanarak kanunlaşan bir OHAL CBK’sına karşı dahi Anayasa Mahkemesinde şekil veya esas denetimi davası açılamaz.',
+        'TBMM, OHAL CBK’sını aynen onaylayabileceği gibi değiştirerek kabul edebilir veya reddedebilir; değiştirilerek veya aynen kabul edildiğinde onaylandığı tarihten itibaren kanun niteliğine kavuşur ve Resmî Gazete’de yayımlandıktan sonra Anayasa Mahkemesi denetimine tabi olur.',
+        'TBMM tarafından reddedilen bir OHAL CBK’sının yürürlükten kalkması için ayrıca 3 ay beklenmesi gerekir.',
+        'OHAL CBK’sı 6 ay içinde TBMM’de görüşülmezse kendiliğinden kanunlaşır.',
+      ],
+      2,
+      '2709 m.119/7 ve 584 m.128 uyarınca TBMM’de görüşülen OHAL CBK’sı aynen kabul edilebileceği gibi değiştirilerek de kabul edilebilir ya da reddedilebilir. Reddedilirse o anda yürürlükten kalkar. Kabul edilerek kanunlaştığı andan itibaren artık bir TBMM kanunu niteliği taşıdığından m.148/1 gereği diğer kanunlar gibi Anayasa Mahkemesinin yargısal denetimine (60 gün esas / 10 gün şekil ve somut norm) açılır.',
+      '2709 m.119/7, 148, 150 · 584 m.128'
+    ),
+    qKarma(
+      15,
+      20,
+      'Orta',
+      '2709 sayılı Anayasanın 118. maddesine göre Millî Güvenlik Kurulunun gündemi ve kararlarının hukuki niteliği hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Kurulun gündemi; Cumhurbaşkanı yardımcıları ve Genelkurmay Başkanının önerileri dikkate alınarak Cumhurbaşkanınca düzenlenir; Kurulun kararları tavsiye niteliğindedir.',
+        'Kurulun gündemi yalnızca Genelkurmay Başkanı tarafından tek başına belirlenir.',
+        'Kurul tarafından alınan kararlar doğrudan kanun hükmünde olup TBMM ve yargı organlarını bağlar.',
+        'Kurulun olağan toplantıları yılda bir kez Cumhurbaşkanının davetiyle yapılır.',
+        'Millî Güvenlik Kurulu, Bakanlar Kurulu sıfatıyla yönetmelik çıkarabilir.',
+      ],
+      0,
+      '2709 m.118/2-4 uyarınca Millî Güvenlik Kurulunun gündemi, Cumhurbaşkanı yardımcıları ve Genelkurmay Başkanının önerileri dikkate alınarak Cumhurbaşkanınca düzenlenir. Kurul Devletin millî güvenlik siyasetinin tayini, tespiti ve uygulanması ile ilgili alınan tavsiye kararlarını Cumhurbaşkanına bildirir; kararları bağlayıcı değil tavsiye niteliğindedir.',
+      '2709 m.118/2-4'
+    ),
+  ],
+};
+
+export const KARMA_PACK_16: AnayasaTestPack = {
+  id: 'anayasa-karma-16',
+  testNumber: 16,
+  title: 'Karma Test 16 · İdarenin Bütünlüğü, Yargı Denetimi, İller ve Kamu Görevlileri',
+  articleRange: '2709 m.123–129 · 5442 · 3 CBK · 657 · 4483',
+  focusSummary:
+    'Merkezden ve yerinden yönetim, hiyerarşi ve idari vesayet ayrımı, m.125 yargı denetiminin sınırı ve YD/YAŞ/HSK istisnaları, illerin idaresi ve yetki genişliği (vali vs kaymakam), m.128 toplu sözleşme, m.129 savunma/rücu ve 4483 soruşturma izni.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      16,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 123. maddesi ile 5442 sayılı İl İdaresi Kanunu ve 5393 sayılı Belediye Kanunu birlikte değerlendirildiğinde, "idarenin bütünlüğü"nü sağlayan hukuki araçlardan "hiyerarşi" ile "idari vesayet" arasındaki temel fark aşağıdakilerden hangisidir?',
+      [
+        'Hiyerarşi aynı kamu tüzelkişiliği içinde yer alan üst-ast ilişkisi olup kanuna gerek kalmaksızın genel ve olağan bir yetkiyken; idari vesayet merkezi idarenin yerinden yönetim kuruluşları üzerindeki denetim yetkisi olup ancak Anayasanın 127. maddesi çerçevesinde kanunla öngörülen hâllerde ve istisnai olarak kullanılabilir.',
+        'İdari vesayet yalnızca aynı bakanlık içindeki daire başkanları ile memurlar arasında uygulanır.',
+        'Hiyerarşi yetkisi içinde üst, astın işlemini yalnızca hukuka uygunluk açısından denetleyebilir; yerindelik denetimi yapamaz.',
+        'İdari vesayet yetkisi kapsamında merkezi idare, belediye başkanının yerine geçerek doğrudan belediye meclisi kararı alabilir.',
+        'Hem hiyerarşi hem de idari vesayet yetkisi yalnız mahkeme kararı ile kullanılabilir.',
+      ],
+      0,
+      'İdarenin bütünlüğü (m.123) merkezî idare içinde "hiyerarşi", merkezî idare ile yerinden yönetim kuruluşları arasında ise "idari vesayet" (m.127/5) araçlarıyla sağlanır. Hiyerarşi aynı tüzelkişilik (örneğin Devlet tüzelkişiliği: Bakan–Vali–Kaymakam) içinde olağan ve geneldir; hem hukukilik hem yerindelik denetimi ile emir verme yetkisini içerir. İdari vesayet ise iki ayrı kamu tüzelkişisi arasındaki (Devlet–Belediye, Bakanlık–Baro) istisnai ve kanundan doğan bir yetki olup dar yorumlanır; kural olarak ast yerine geçip işlem tesis etmeyi (ikame) içermez.',
+      '2709 m.123, 127/5 · 5442 m.9, 27 · 5393'
+    ),
+    qKarma(
+      16,
+      2,
+      'İleri',
+      '2709 sayılı Anayasanın 125. maddesinde yer alan "İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır" kuralının anayasal istisnaları ve 2010/2017 değişiklikleri sonrası yürürlükteki kapsamı incelendiğinde, aşağıdaki işlemlerden hangisine karşı yargı yolu kapalıdır?',
+      [
+        'Hâkimler ve Savcılar Kurulunun (HSK) meslekten çıkarma cezası dışındaki kararları ile Yüksek Askerî Şûranın (YAŞ) terfi işlemleri ve kadrosuzluk nedeniyle emekliye ayırma kararları',
+        'Cumhurbaşkanının tek başına yaptığı tüm atama ve görevden alma işlemleri',
+        'Memurlara verilen uyarma ve kınama disiplin cezaları',
+        'Yüksek Askerî Şûranın (YAŞ) disiplinsizlik sebebiyle Türk Silahlı Kuvvetlerinden ilişik kesme kararları',
+        'Kamu görevlilerinin görev yerinin değiştirilmesine ilişkin atama kararnameleri',
+      ],
+      0,
+      '2010 ve 2017 Anayasa değişiklikleriyle: (1) Cumhurbaşkanının tek başına yaptığı işlemlerin yargı denetimi dışı olması kaldırılmıştır; (2) Uyarma ve kınama dahil tüm disiplin cezaları yargı denetimine açılmıştır (m.129/3); (3) YAŞ’ın ilişik kesme kararları yargı denetimine açılmış, yalnız "terfi işlemleri ile kadrosuzluk nedeniyle emekliye ayırma" kararları yargı denetimi dışında bırakılmıştır (m.125/2); (4) HSK’nın yalnız "meslekten çıkarma cezasına ilişkin olanlar" dışındaki kararları yargı denetimi dışındadır (m.159/10). (Ayrıca tahkim şartı, YSK m.79, Sayıştay kesin hükümleri ve OHAL CBK’ları diğer anayasal istisnalardır.)',
+      '2709 m.125/2, 129/3, 159/10'
+    ),
+    qKarma(
+      16,
+      3,
+      'İleri',
+      '2709 sayılı Anayasanın 125. maddesi ve 2577 sayılı İdari Yargılama Usulü Kanunu m.27 birlikte değerlendirildiğinde, idari yargı mercilerinin yürütmenin durdurulması (YD) kararı verebilmesi ve yargı yetkisinin sınırı hakkında aşağıdakilerden hangisi yanlıştır?',
+      [
+        'İdari işlemin uygulanması hâlinde telafisi güç veya imkânsız zararların doğması ve idari işlemin açıkça hukuka aykırı olması şartlarının birlikte gerçekleşmesi durumunda, davalı idarenin savunması alındıktan sonra veya savunma süresi geçtikten sonra gerekçe göstererek yürütmenin durdurulmasına karar verilebilir.',
+        'Olağanüstü hâl, seferberlik ve savaş hâllerinde veya millî güvenlik, kamu düzeni, genel sağlık nedenleriyle kanunla yürütmenin durdurulması kararı verilmesi sınırlanabilir.',
+        'Yargı yetkisi, idari eylem ve işlemlerin hukuka uygunluğunun denetimi ile sınırlı olup hiçbir surette yerindelik denetimi şeklinde kullanılamaz.',
+        'İdare mahkemesi, idarenin takdir yetkisini ortadan kaldıracak biçimde idari eylem ve işlem niteliğinde karar verebilir.',
+        'İdare, kendi eylem ve işlemlerinden doğan zararı ödemekle yükümlüdür.',
+      ],
+      3,
+      '2709 m.125/4 açıkça "Yargı yetkisi, idarî eylem ve işlemlerin hukuka uygunluğunun denetimi ile sınırlı olup, hiçbir surette yerindelik denetimi şeklinde kullanılamaz. Yürütme görevinin kanunlarda gösterilen şekil ve esaslara uygun olarak yerine getirilmesini kısıtlayacak, idarî eylem ve işlem niteliğinde veya takdir yetkisini kaldıracak biçimde yargı kararı verilemez" hükmünü koyar. Dolayısıyla idari yargı idarenin yerine geçip işlem tesis edemez.',
+      '2709 m.125/4-7 · 2577 m.2, 27'
+    ),
+    qKarma(
+      16,
+      4,
+      'Orta',
+      '2709 sayılı Anayasanın 126. maddesi ve 5442 sayılı İl İdaresi Kanunu birlikte okunduğunda, "illerin idaresinin dayandığı anayasal esas" ve kaymakam–vali yetki farkı bakımından aşağıdakilerden hangisi doğrudur?',
+      [
+        'Kaymakam da tıpkı vali gibi Anayasanın 126. maddesi gereğince "yetki genişliği" ilkesine sahiptir ve merkezî idareye danışmadan ilçe düzeyinde genel emir çıkarabilir.',
+        'İllerin idaresi "yetki genişliği" esasına dayanır; Anayasa ve 5442 sayılı Kanun kapsamında yetki genişliği yalnız ilin başında bulunan valiye tanınmıştır, kaymakamın yetki genişliği yoktur.',
+        'Anayasanın 126. maddesi birden çok ili içine alan bölge idarelerinin (merkezi idare teşkilatının) kurulmasını kesin olarak yasaklamıştır.',
+        'İl sınırlarının değiştirilmesi veya yeni bir il kurulması 5442 sayılı Kanun yerine mutlaka Cumhurbaşkanlığı kararnamesiyle yapılır.',
+        'Vali yalnızca İçişleri Bakanlığının taşra temsilcisi olup diğer bakanlıkların il müdürlükleri üzerinde hiçbir yetkisi yoktur.',
+      ],
+      1,
+      '2709 m.126/2 "İllerin idaresi yetki genişliği esasına dayanır" der ve bu ilke 5442 sayılı Kanun m.4 ve m.9 gereği yalnız Vali tarafından kullanılır (kaymakamın yetki genişliği ve genel emir çıkarma yetkisi yoktur!). Ayrıca m.126/3 kamu hizmetlerinin görülmesinde verim ve uyum sağlamak amacıyla "birden çok ili içine alan merkezî idare teşkilatı kurulabilir" hükmünü taşır (Örn: Karayolları/DSİ Bölge Müdürlükleri). İl ve ilçe kurulması/kaldırılması 5442 m.2 uyarınca kanunla yapılır.',
+      '2709 m.126 · 5442 m.2, 4, 9, 27'
+    ),
+    qKarma(
+      16,
+      5,
+      'İleri',
+      '5442 sayılı İl İdaresi Kanunu ve 2709 sayılı Anayasanın 126. maddesi çerçevesinde, taşrada valinin hukuki statüsü ve yetkileri hakkında aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Vali, ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır.',
+        'Vali, ilde Devletin ve Cumhurbaşkanının ayrı ayrı temsilcisi olduğu gibi bakanların her birinin de münferit temsilcisidir.',
+        'Vali, il sınırları içinde bulunan genel ve özel bütün kolluk kuvvet ve teşkilatının amiridir.',
+        'Vali, 5442 m.11/C uyarınca il sınırları içinde huzur ve güvenliğin sağlanması için 15 güne kadar sınırlı bölgeye giriş-çıkış yasağı gibi kamu düzeni tedbirleri alabilir.',
+        'Vali, 3 sayılı CBK kapsamında I sayılı cetvelde yer alan ve istisnai memuriyet statüsüne sahip bir görevli olup Cumhurbaşkanı kararıyla atanır.',
+      ],
+      1,
+      '2017 Anayasa değişikliği ve 703 sayılı KHK (2018) sonrasında 5442 sayılı Kanunun 4. ve 9. maddeleri yeniden düzenlenmiştir: Buna göre eski "Devletin ve Hükümetin temsilcisi ve ayrı ayrı her bakanın mümessili" ifadesi kaldırılmış, yeni hüküm "Vali, ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır" (m.9) şeklini almıştır! Kaymakam ise ilçede Cumhurbaşkanının idari yürütme vasıtasıdır (temsilcisi değil! m.27). Diğer C, D ve E şıkları doğrudur.',
+      '2709 m.126 · 5442 m.4, 9, 11/C, 27 · 3 CBK (I) Sayılı Cetvel'
+    ),
+    qKarma(
+      16,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 128. ve 53. maddeleri ile 657 sayılı Devlet Memurları Kanunu ve 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu birlikte değerlendirildiğinde, kamu görevlilerinin statüsüne ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Memurların ve diğer kamu görevlilerinin nitelikleri, atanmaları, görev ve yetkileri, hakları ve yükümlülükleri, aylık ve ödenekleri ve diğer özlük işleri kanunla düzenlenir; ancak malî ve sosyal haklara ilişkin toplu sözleşme hükümleri saklıdır.',
+        'Kamu görevlilerinin tüm mali, sosyal ve disiplin hakları yalnızca Cumhurbaşkanlığı kararnamesi ile düzenlenir.',
+        'Toplu sözleşme görüşmelerinde uzlaşma sağlanamazsa Memur Sendikaları Konfederasyonu derhal genel grev kararı alabilir.',
+        'Kamu görevlileri hakkında Kamu Görevlileri Hakem Kurulunun vereceği kararlara karşı Danıştayda iptal davası açılabilir.',
+        'Devletin ve diğer kamu tüzelkişilerinin yürütmekle yükümlü oldukları asli ve sürekli kamu hizmetleri serbest sözleşmeli taşeron işçiler eliyle yürütülür.',
+      ],
+      0,
+      '2709 m.128/1-2 ve m.53/3-5 birlikte değerlendirildiğinde: Asli ve sürekli görevler memurlar ve diğer kamu görevlileri eliyle görülür. Özlük işleri kanunla düzenlenir (2010 eklemesiyle: "Ancak, malî ve sosyal haklara ilişkin toplu sözleşme hükümleri saklıdır" ve m.128/2’ye 2017’de eklenen üst kademe yöneticilerinin atanma usulünün CBK ile düzenlenmesi istisnaları hariç). Memurların grev hakkı yoktur (4688). Uyuşmazlıkta Kamu Görevlileri Hakem Kurulu kararı kesindir ve toplu sözleşme hükmündedir (m.53/5).',
+      '2709 m.53, 128 · 657 m.4 · 4688 m.28–34'
+    ),
+    qKarma(
+      16,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 129. maddesi ile 657 sayılı Devlet Memurları Kanununun disiplin rejimi (m.125–136) birlikte incelendiğinde, kamu görevlilerine uygulanacak disiplin cezalarına ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Memurlar ve diğer kamu görevlileri ile kamu kurumu niteliğindeki meslek kuruluşları ve bunların üst kuruluşları mensuplarına savunma hakkı tanınmadıkça disiplin cezası verilemez.',
+        '657 sayılı Kanun m.130’a göre memura savunma yapması için yedi günden az olmamak üzere süre verilmesi veya verilen süre içinde savunmasını yapmadığı takdirde savunma hakkından vazgeçmiş sayılacağının yazılı olarak bildirilmesi zorunludur.',
+        '2010 Anayasa değişikliğinden bu yana uyarma ve kınama cezaları dahil hiçbir disiplin kararı yargı denetimi dışında bırakılamaz.',
+        'Memurlara verilen uyarma ve kınama disiplin cezaları Anayasa m.129/3 gereğince hâlen yargı denetimi dışındadır; yalnızca aylıktan kesme ve üstü cezalara dava açılabilir.',
+        'Silahlı Kuvvetler mensupları hakkında disiplin işlemlerine ilişkin kanunla özel yargısal usuller ve istisnalar öngörülebilmesine karşın genel memurlar bakımından tüm disiplin cezaları idari yargıya tabidir.',
+      ],
+      3,
+      '2010 Anayasa değişikliği (5982 sayılı Kanun) ile 2709 m.129/3’te bulunan "Uyarma ve kınama cezalarıyla ilgili olanlar hariç" ibaresi tamamen kaldırılmıştır ve güncel metin "Disiplin kararları yargı denetimi dışında bırakılamaz" hükmünü taşır (yalnızca m.129/4’te Silahlı Kuvvetler mensupları ile hâkimler/savcılar hakkındaki özel hükümler saklı tutulmuştur). Savunma hakkı (m.129/2 ve 657 m.130) 7 günden az olmayan süre verilmesini şart koşar.',
+      '2709 m.129/2-4 · 657 m.125, 130, 135'
+    ),
+    qKarma(
+      16,
+      8,
+      'İleri',
+      'Bir ilçede görevli bir tapu memurunun görevini yerine getirirken yaptığı ağır ihmal (görev kusuru) nedeniyle bir vatandaşın 500.000 TL maddi zarara uğraması hâlinde, 2709 sayılı Anayasanın 129/5. maddesi ve 657 sayılı Kanunun 13. maddesi uyarınca izlenecek tazminat davası yolu aşağıdakilerden hangisidir?',
+      [
+        'Zarar gören vatandaş, tazminat davasını rücu edilmek kaydıyla yalnızca idareye (Devlete) karşı idari yargıda tam yargı davası olarak açabilir; doğrudan memurun şahsına karşı adli yargıda dava açamaz.',
+        'Vatandaş seçimlik hakka sahip olup dilerse doğrudan memura karşı asliye hukuk mahkemesinde, dilerse idareye karşı dava açabilir.',
+        'Zarar memurun ağır ihmalinden doğduğu için idarenin sorumluluğu kalkar; dava yalnız memura açılır.',
+        'Devlet ödediği tazminatı memurun kusuru oranında memura rücu etme hakkına sahip değildir.',
+        'Memurun görev kusurundan kaynaklanan tazminat davalarında Anayasa Mahkemesi görevlidir.',
+      ],
+      0,
+      '2709 m.129/5 "Memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve kanunun gösterdiği şekil ve şartlara uygun olarak, ancak idare aleyhine açılabilir" der (657 m.13 paraleldir). Bu hüküm, kamu görevlilerini görev sırasındaki hatalar nedeniyle doğrudan şahsi tazminat baskısından korurken mağdur vatandaşın güçlü bir borçluyla (idareyle) muhatap olmasını sağlar; idare ödediği tazminatı kusurlu memura rücu eder. (Yalnız görevden tamamen kopuk "kişisel kusur" hâllerinde adli yargıda memura doğrudan dava açılabilir.)',
+      '2709 m.129/5 · 657 m.13 · 2577 m.2'
+    ),
+    qKarma(
+      16,
+      9,
+      'İleri',
+      '2709 sayılı Anayasanın 129. maddesinin son fıkrası ile 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun birlikte incelendiğinde, bir ilçe özel idare veya bakanlık ilçe teşkilatı memuru ile o ilçenin kaymakamı hakkında görevleri sebebiyle işledikleri iddia edilen suçlardan dolayı soruşturma izni vermeye yetkili merciler aşağıdakilerden hangisinde doğru verilmiştir?',
+      [
+        'İlçede görevli memurlar hakkında Kaymakam; ilçe kaymakamı hakkında ise Vali soruşturma izni vermeye yetkilidir.',
+        'Hem ilçe memurları hem de ilçe kaymakamı hakkında soruşturma iznini İçişleri Bakanı verir.',
+        'İlçe kaymakamı hakkında soruşturma iznini ilçe Cumhuriyet başsavcısı verir.',
+        'İlçede görevli memurlar hakkında soruşturma iznini belediye başkanı verir.',
+        'İlçe kaymakamı hakkındaki soruşturma iznine karşı yapılan itirazlara sulh ceza hâkimliği bakar.',
+      ],
+      0,
+      '4483 sayılı Kanun m.3 uyarınca: (1) İlçede görevli memurlar ve diğer kamu görevlileri hakkında Kaymakam (3/a); (2) İlde ve merkez ilçede görevli memurlar ile ilçe kaymakamları hakkında Vali (3/b-c); (3) Bölge düzeyinde teşkilatlanan kurum memurları hakkında görev yaptıkları ilin Valisi (3/d); (4) Cumhurbaşkanı kararıyla atanan memurlar/üst düzey görevliler (örneğin valiler, bakanlık genel müdürleri vb.) hakkında Cumhurbaşkanı veya ilgili Bakan (3/e-f) soruşturma izni vermeye yetkilidir. İtiraz süresi tebliğden itibaren 10 gündür; itiraz mercii kaymakam izinlerinde Bölge İdare Mahkemesi, Bakan/CB/Vali/TBMM izinlerinde ise Danıştay İdari Dava (1.) Dairesidir (m.9).',
+      '2709 m.129/6 · 4483 m.3, 9'
+    ),
+    qKarma(
+      16,
+      10,
+      'Orta',
+      '2709 sayılı Anayasanın 125. maddesi uyarınca idari işlemlere karşı açılacak davalarda "dava açma süresi"nin başlangıcı hakkında anayasal kural aşağıdakilerden hangisidir?',
+      [
+        'İdari işlemlere karşı açılacak davalarda süre, yazılı bildirim tarihinden başlar.',
+        'Dava açma süresi işlemin kurum içinde imzalandığı tarihten itibaren işlemeye başlar.',
+        'İdari işlem ilgilinin kulağına haricen geldiği (ıttıla) tarihten itibaren süre kesin olarak başlar.',
+        'Anayasada tüm idari davalar için sabit 90 günlük bir hak düşürücü süre öngörülmüştür.',
+        'Yazılı bildirim yapılmamış olsa dahi işlem tarihinden itibaren 15 gün geçmekle dava hakkı düşer.',
+      ],
+      0,
+      '2709 m.125/3 açıkça "İdarî işlemlere karşı açılacak davalarda süre, yazılı bildirim tarihinden başlar" hükmünü taşımaktadır. Bu anayasal güvence sayesinde, bireylere yazılı tebligat veya ilan yapılmaksızın dava açma süresinin geçirilmesi engellenir (2577 m.7 uyarınca genel dava açma süresi Danıştay ve idare mahkemelerinde 60 gün, vergi mahkemelerinde 30 gündür; ancak özel kanunlarda daha kısa süreler bulunabilir).',
+      '2709 m.125/3 · 2577 m.7'
+    ),
+    qKarma(
+      16,
+      11,
+      'İleri',
+      '5442 sayılı İl İdaresi Kanunu ve 2709 sayılı Anayasanın 126. maddesi çerçevesinde, vali ile kaymakam arasındaki yetki ve hiyerarşi ilişkisi değerlendirildiğinde aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Vali, ildeki tüm ilçelerin genel idaresini gözetir ve ilçelerdeki kaymakamların hiyerarşik üstü konumundadır.',
+        'Vali genel emir (yönetmelik/genelge/emri) çıkarabilirken, kaymakamın ilçeye yönelik genel emir çıkarma yetkisi yoktur.',
+        'Kaymakam, valinin talimat ve emirlerini yürütmekle ödevlidir ve ilçe memurları üzerinde vali adına denetim yapar.',
+        'Kaymakam, doğrudan kendi imzasıyla yabancı devletlerin ilçedeki konsolosluklarıyla resmi diplomatik yazışma yapabilir.',
+        'Kaymakam, ilçedeki genel ve özel kolluk kuvvetlerinin amiri sıfatıyla asayiş tedbirlerini alır.',
+      ],
+      3,
+      '5442 sayılı Kanun m.9 uyarınca konsolosluklarla ve sınır ötesi yerel makamlarla resmi ilişkileri yürütme veya merkezi idareyle koordinasyon yetkisi ilde Valiye (ve Dışişleri Bakanlığı koordinasyonuna) aittir; kaymakamın doğrudan yabancı devlet temsilcilikleriyle diplomatik yazışma veya dış temsil yetkisi bulunmamaktadır. Ayrıca valinin "genel emir" çıkarma (m.9/Ç, m.66) ve yetki genişliği yetkisi varken kaymakamda yoktur.',
+      '2709 m.126 · 5442 m.9, 27–32, 66'
+    ),
+    qKarma(
+      16,
+      12,
+      'İleri',
+      '2709 sayılı Anayasanın 125. maddesi kapsamında 2010 Anayasa değişikliği ile eklenen "tahkim" istisnasına göre, hangi tür uyuşmazlıklarda kamu hizmetleriyle ilgili imtiyaz şartlaşma ve sözleşmelerinde doğacak anlaşmazlıkların çözümü için tahkim yolu öngörülebilir?',
+      [
+        'Kamu hizmetleriyle ilgili imtiyaz şartlaşma ve sözleşmelerinde bunlardan doğan uyuşmazlıkların millî veya milletlerarası tahkim yoluyla çözülmesi öngörülebilir; milletlerarası tahkime ancak yabancılık unsuru taşıyan uyuşmazlıklarda gidilebilir.',
+        'Hiçbir kamu hizmeti imtiyaz sözleşmesinde yerli veya yabancı tahkime izin verilemez; tüm sözleşmeler yalnız Danıştayda görülür.',
+        'Yabancılık unsuru taşımasa dahi yerli iki anonim şirket arasındaki belediye imtiyaz sözleşmesi doğrudan milletlerarası tahkime götürülebilir.',
+        'Tahkim kararlarına karşı Anayasa Mahkemesine zorunlu temyiz başvurusu yapılır.',
+        'Yalnızca yabancı yatırımcıların taraf olduğu iş sözleşmeleri m.125 kapsamında milletlerarası tahkim kapsamındadır.',
+      ],
+      0,
+      '2709 m.125/1’in ikinci ve üçüncü cümleleri uyarınca: "Kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerinde bunlardan doğan uyuşmazlıkların millî veya milletlerarası tahkim yoluyla çözülmesi öngörülebilir. Milletlerarası tahkime ancak yabancılık unsuru taşıyan uyuşmazlıklarda gidilebilir." 1999 değişikliğiyle giren bu hüküm, idari sözleşmelerde Danıştayın zorunlu yargı tekeline anayasal tahkim istisnası getirmiştir.',
+      '2709 m.125/1 · 4501 sy. Kanun · 2575 m.24'
+    ),
+    qKarma(
+      16,
+      13,
+      'İleri',
+      '2709 sayılı Anayasanın 129. maddesi ile 657 sayılı Devlet Memurları Kanununun "Memurların Ödev ve Sorumlulukları" hükümleri birlikte incelendiğinde, kamu görevlilerinin "kanunsuz emir" karşısındaki anayasal durumu (m.137) aşağıdakilerden hangisinde doğru verilmiştir?',
+      [
+        'Kamu hizmetlerinde çalışan kişi, üstünden aldığı emri Anayasa, kanun, CBK veya yönetmelik hükümlerine aykırı görürse yerine getirmez ve aykırılığı emri verene bildirir; ancak üstü emrinde ısrar eder ve emrini yazı ile yenilerse, konusu suç teşkil etmediği sürece emir yerine getirilir ve sorumluluk emri verene ait olur.',
+        'Üstü emrinde ısrar edip yazılı emir verirse konusu suç teşkil etse dahi memur bu emri mutlaka yerine getirmek zorundadır.',
+        'Memur hukuka aykırı gördüğü her emri üstünün yazılı ısrarı olsa bile hiçbir koşulda yerine getiremez.',
+        'Konusu suç teşkil eden emri yazılı emre güvenerek yerine getiren memur ceza sorumluluğundan tamamen kurtulur.',
+        'Askerî hizmetlerin görülmesinde dahi yazılı tekrar emri olmaksızın hiçbir emir derhal yerine getirilemez.',
+      ],
+      0,
+      '2709 m.137 ("Kanunsuz emir"): (1) Hukuka aykırı emir yerine getirilmez ve aykırılık bildirimle üstüne iletilir; (2) Üst emrinde ısrar eder ve bu emrini yazı ile yenilerse emir yerine getirilir, bu hâlde emri yerine getiren sorumlu olmaz (sorumluluk emri verene aittir); (3) Ancak "konusu suç teşkil eden emir, hiçbir suretle yerine getirilmez; yerine getiren kimse sorumluluktan kurtulamaz." (m.137/2); (4) Askerî hizmetlerde ve kamu düzeni/güvenliğinin korunmasında kanunla gösterilen istisnalar saklıdır.',
+      '2709 m.137 · 657 m.11'
+    ),
+    qKarma(
+      16,
+      14,
+      'İleri',
+      '4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun ile 2709 sayılı Anayasanın 129/6. maddesi kapsamında "soruşturma izni" mekanizmasının istisnası olan ve doğrudan Cumhuriyet savcısı tarafından izin alınmaksızın soruşturulan suç/durum aşağıdakilerden hangisidir?',
+      [
+        'Ağır cezayı gerektiren suçüstü hâlleri ile 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu kapsamındaki rüşvet, irtikâp ve zimmet gibi suçlar',
+        'Görev sırasında görevi kötüye kullanma ve görevi ihmal suçları',
+        'Kaymakamın ilçe encümeni toplantısında verdiği idari kararlar',
+        'Belediye başkanının imar ruhsatı verme yetkisini görev kapsamında kullanması',
+        'Valinin il sınırları içinde aldığı güvenlik tedbirlerine ilişkin kararlar',
+      ],
+      0,
+      '4483 sayılı Kanun m.2/3 gereğince "ağır cezayı gerektiren suçüstü hâlleri genel hükümlere tabidir" (izin alınmaz); ayrıca 3628 sayılı Kanun m.17 uyarınca rüşvet, irtikâp, zimmet, görev sırasında kaçakçılık gibi yolsuzluk suçları (müsteşar/vali/kaymakam gibi bazı üst görevliler hariç tutulmayan memurlar bakımından genel kural olarak 3628’e tabi ise de kaymakamlar dahil tüm memurlarda ağır cezalı suçüstü hâli ve 3628’in kapsamındaki rüşvet/zimmet suçları —vali/kaymakam hariç veya 3628 m.17 kapsamı— izin dışıdır). Görevi kötüye kullanma/ihmal gibi tipik görev suçları ise mutlaka 4483 izin usulüne tabidir.',
+      '2709 m.129/6 · 4483 m.2 · 3628 m.17'
+    ),
+    qKarma(
+      16,
+      15,
+      'Orta',
+      '2709 sayılı Anayasanın 123. maddesi ve İdare Hukukunun "kanuni idare ilkesi" çerçevesinde, aşağıdakilerden hangisi merkezi idare içinde yer almayan, Devlet tüzelkişiliği dışında ayrı bir kamu tüzelkişiliğine sahip "hizmet yerinden yönetim" kuruluşudur?',
+      [
+        'Radyo ve Televizyon Üst Kurulu (RTÜK) veya Türkiye Cumhuriyet Merkez Bankası (TCMB) gibi düzenleyici/kamu tüzelkişiliğini haiz kurumlar',
+        'İçişleri Bakanlığı İller İdaresi Genel Müdürlüğü',
+        'İlçe Kaymakamlıkları ve İlçe Emniyet Müdürlükleri',
+        'İl Valilikleri ve İl Nüfus ve Vatandaşlık Müdürlükleri',
+        'Hazine ve Maliye Bakanlığı taşra defterdarlıkları',
+      ],
+      0,
+      'Bakanlıklar, valilikler, kaymakamlıklar ve taşra il/ilçe müdürlüklerinin ayrı birer kamu tüzelkişiliği yoktur; bunlar Devlet tüzelkişiliği (merkezi idare) içinde yer alırlar. Buna karşılık RTÜK, BDDK, EPDK, SGK, YÖK, üniversiteler, TRT ve KİT’ler ayrı kamu tüzelkişiliğine sahip hizmet yerinden yönetim kuruluşlarıdır.',
+      '2709 m.123, 126, 130, 133'
+    ),
+    qKarma(
+      16,
+      16,
+      'İleri',
+      '2709 sayılı Anayasanın 128. maddesinin 3. fıkrası uyarınca "üst kademe yöneticilerinin yetiştirilme usul ve esasları" ile 3 sayılı CBK birlikte değerlendirildiğinde aşağıdakilerden hangisi doğrudur?',
+      [
+        'Üst kademe yöneticilerinin yetiştirilme usul ve esasları kanunla özel olarak düzenlenir (m.128/3); atanmalarına ilişkin usul ve esaslar ise 2017 değişikliği sonrası m.104/9 gereğince Cumhurbaşkanlığı kararnamesi (3 sayılı CBK) ile düzenlenir.',
+        'Üst kademe yöneticilerinin hem yetiştirilmeleri hem özlük hakları yalnız yönetmelikle düzenlenir.',
+        '2017 sonrasında Anayasanın 128. maddesinin tamamı yürürlükten kaldırılmıştır.',
+        'Üst kademe yöneticilerinin disiplin suçları hiçbir şekilde yargı denetimine tabi değildir.',
+        '657 sayılı Kanun kapsamındaki hiçbir memur üst kademe kamu yöneticisi olarak atanamaz.',
+      ],
+      0,
+      '2709 m.128/3 açıkça "Üst kademe yöneticilerinin yetiştirilme usul ve esasları, kanunla özel olarak düzenlenir" hükmünü taşırken; m.104/9 ve m.128/2’nin 2017 ek cümlesi "üst kademe kamu yöneticilerinin atanmalarına ilişkin usul ve esasları Cumhurbaşkanlığı kararnamesi ile düzenler" hükmünü koymuştur. Böylece yetiştirme kanunla, atama usulü 3 CBK ile düzenlenmektedir; ancak AYM içtihadına göre özlük ve mali haklar yine m.128/2 kapsamında kanunla düzenlenir.',
+      '2709 m.104/9, 128/2-3 · 3 CBK'
+    ),
+    qKarma(
+      16,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 125. maddesi uyarınca idarenin yargı kararlarını yerine getirme yükümlülüğü ve 2577 sayılı İYUK m.28 birlikte değerlendirildiğinde, bir idare mahkemesince verilen iptal veya yürütmenin durdurulması kararını kasten yerine getirmeyen idari makam ve kamu görevlisi hakkında ortaya çıkan hukuki sonuçlar nelerdir?',
+      [
+        'Danıştay, bölge idare mahkemeleri, idare ve vergi mahkemelerinin esasa ve yürütmenin durdurulmasına ilişkin kararlarının icaplarına göre idare, gecikmeksizin işlem tesis etmeye veya eylemde bulunmaya mecburdur; bu süre hiçbir şekilde kararın idareye tebliğinden başlayarak otuz günü geçemez; aksine davranış idarenin tazminat sorumluluğu yanında kararı yerine getirmeyen kamu görevlisine karşı da tazminat davası açılabilmesine yol açar.',
+        'İdare, mahkeme kararını beğenmezse üst idari amir onayıyla 1 yıl erteleyebilir.',
+        'Yürütmenin durdurulması kararları yalnız tavsiye niteliğinde olduğundan idareyi bağlamaz.',
+        'Mahkeme kararını yerine getirmeyen kamu görevlisi aleyhine Anayasanın 129/5. maddesi nedeniyle kesinlikle şahsi tazminat davası açılamaz.',
+        'İdari yargı kararlarının uygulanması için Cumhurbaşkanı onayı şarttır.',
+      ],
+      0,
+      '2709 m.138/4 (yargı kararlarına uyma zorunluluğu) ve 2577 sayılı İYUK m.28 uyarınca idare kararın tebliğinden itibaren en geç 30 gün içinde kararın gereğini yerine getirmek zorundadır. İYUK m.28/3-4’e göre kararları kasten yerine getirmeyen veya ağır kusuruyla uygulamayan kamu görevlisine karşı da (m.129/5’ten istisna olarak veya 28/4 özel hükmü gereği idare aleyhine açılabileceği gibi ilgili kamu görevlisi aleyhine de) tazminat davası açılabilir ve ceza sorumluluğu (görevi kötüye kullanma) doğar.',
+      '2709 m.125, 138/4 · 2577 m.28'
+    ),
+    qKarma(
+      16,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 70. maddesi ve 657 sayılı Devlet Memurları Kanununun 48. maddesi birlikte incelendiğinde, kamu hizmetine girme hakkına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Her Türk, kamu hizmetlerine girme hakkına sahiptir.',
+        'Hizmete alınmada, görevin gerektirdiği niteliklerden başka hiçbir ayırım gözetilemez.',
+        '657 sayılı Kanunun 48. maddesi gereğince kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm olanlar —af edilmiş olsalar dahi bazı katalog suçlarda olduğu gibi— memuriyete engel statüde değerlendirilir.',
+        'Kamu hizmetine girme hakkı Anayasanın Siyasi Haklar ve Ödevler bölümünde düzenlendiği için olağan Cumhurbaşkanlığı kararnamesi ile doğrudan sınırlandırılabilir.',
+        'Anayasada öngörülen bu hak, liyakat ilkesinin anayasal dayanağını oluşturur.',
+      ],
+      3,
+      'Kamu hizmetine girme hakkı (m.70), 2709 Anayasasının İkinci Kısmının Dördüncü Bölümünde (Siyasi Haklar ve Ödevler) yer alır. Hem m.13 (temel haklar yalnız kanunla sınırlanabilir) hem de m.104/17 (4. Bölümdeki siyasi haklar olağan CBK ile düzenlenemez) gereğince bu hak olağan CBK ile kesinlikle sınırlandırılamaz veya düzenlenemez!',
+      '2709 m.13, 70, 104/17 · 657 m.48'
+    ),
+    qKarma(
+      16,
+      19,
+      'İleri',
+      'Bir bakanlığın merkez teşkilatında görev yapan bir memur hakkında "devlet memurluğundan çıkarma" disiplin cezası uygulanması gündeme geldiğinde, 657 sayılı Kanun m.126 ve 2709 m.129 çerçevesinde bu cezayı vermeye yetkili merci ile savunma süresi aşağıdakilerden hangisidir?',
+      [
+        'Yetkili merci ilgili bakanlığın Yüksek Disiplin Kuruludur; memura yedi günden az olmamak üzere savunma süresi verilir ve Yüksek Disiplin Kurulunun dosya inceleme ve sözlü savunma/avukat hakları saklıdır.',
+        'Yetkili merci memurun doğrudan amiri olan şube müdürüdür; savunma süresi 24 saattir.',
+        'Devlet memurluğundan çıkarma cezasını yalnızca Vali verir.',
+        'Devlet memurluğundan çıkarma cezasına karşı idari yargıda dava açılamaz.',
+        'Devlet memurluğundan çıkarma cezası kesinleşmeden TBMM Dilekçe Komisyonunun onayına sunulur.',
+      ],
+      0,
+      '657 sayılı Kanun m.126/3 gereğince Devlet memurluğundan çıkarma cezası, amirlerin bu yoldaki isteği üzerine memurun bağlı bulunduğu kurumun Yüksek Disiplin Kurulu kararı ile verilir. m.129 ve 130 uyarınca savunma alınmadan (en az 7 gün süre verilmeden) disiplin cezası verilemez; Yüksek Disiplin Kurulunda ilgili memur soruşturma evrakını inceleme, tanık dinletme, sözlü veya vekil/avukat aracılığıyla savunma yapma hakkına sahiptir ve verilen karara karşı idari yargı yolu açıktır (2709 m.129/3).',
+      '2709 m.129/2-3 · 657 m.126, 129, 130'
+    ),
+    qKarma(
+      16,
+      20,
+      'İleri',
+      '2709 sayılı Anayasanın 123–129. maddeleri bütünü içinde değerlendirildiğinde, "merkezi idarenin başkent teşkilatında yer almayıp doğrudan Cumhurbaşkanlığına veya bakanlıklara bağlı ya da ilgili/ilişkili statüde bulunan ve kamu tüzelkişiliğine sahip olan bir düzenleyici ve denetleyici kurumun (örneğin EPDK veya BDDK)" işlemleri üzerindeki denetim türü aşağıdakilerden hangisidir?',
+      [
+        'Yargısal denetimi idari yargıda (2575 m.24 çerçevesinde ülke çapındaki düzenleyici işlemleri için Danıştayda, bireysel işlemleri için idare mahkemelerinde veya özel kanundaki mercide) yapılır; idari bütünlük içinde ilgili/ilişkili bakanlığın ise ancak kanun veya CBK ile öngörülen sınırlı idari vesayet/gözetim yetkisi söz konusu olabilir.',
+        'Düzenleyici ve denetleyici kurumlar tamamen Anayasa Mahkemesinin idari hiyerarşisine tabidir.',
+        'Bu kurumların hiçbir işlemine karşı dava açılamaz.',
+        'İlgili bakan bu kurumların kurul kararlarını hiyerarşi yetkisiyle her zaman re’sen iptal edip yerine yeni kurul kararı yazabilir.',
+        'Bu kurumlar belediyeler gibi seçilmiş organlara sahip mahalli idareler statüsündedir.',
+      ],
+      0,
+      'EPDK, BDDK, SPK, RTÜK, Rekabet Kurumu gibi düzenleyici ve denetleyici kurumlar ayrı kamu tüzelkişiliğine sahip "bağımsız idari otoriteler" (hizmet yerinden yönetim) statüsündedir. Ayrı tüzelkişilikleri ve bağımsızlıkları nedeniyle üzerlerinde klasik bakanlık "hiyerarşisi" değil, kanunla/CBK ile çerçevesi çizilen çok sınırlı bir "ilişkili bakanlık gözetimi/vesayeti" vardır (bakan kurul kararını hiyerarşiyle bozup yerine karar alamaz). İşlemleri m.125 gereği idari yargı denetimine tabidir.',
+      '2709 m.123, 125 · 2575 m.24'
+    ),
+  ],
+};

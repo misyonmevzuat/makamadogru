@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('7062', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_7062_P15_16: AnayasaTestPack[] = [
+  {
+    id: 'kanun-7062-test-15',
+    testNumber: 15,
+    title: 'Test 15 · YSK ve Seçim Hukukunda İleri Sentez',
+    articleRange: '7062 s. K. m. 1–20',
+    focusSummary: 'YSK kararlarının kesinliği, tam kanunsuzluk halleri, seçim takvimi ve uyuşmazlık çözüm yöntemleri.',
+    durationMinutes: 25,
+    questions: [
+      q(15, 1, 'Temel',
+        '7062 sayılı Kanun uyarınca seçimlerin başlamasından sonuçların kesinleşmesine kadar geçen süreçte YSK’nın rolü nedir?',
+        [
+          'Sadece istatistik toplamak',
+          'Seçimlerin Anayasa ve kanunlara uygun, dürüst, serbest ve adil bir şekilde yönetimini sağlamak ve denetlemek',
+          'Parti bütçelerini onaylamak',
+          'Belediye başkanlarına maaş bağlamak',
+          'Milletvekili rozeti takmak',
+        ],
+        1,
+        'Anayasa m.79 ve 7062 m.6 gereğince YSK seçimlerin genel yönetim ve denetimini yürütür.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(15, 2, 'Orta',
+        '7062 sayılı Kanun m.6 uyarınca YSK’nın aldığı bir kararın hukuki denetimi veya iptali için uluslararası yargı mercilerine (örn. AİHM) başvuru yapılabilir mi?',
+        [
+          'AİHM seçim uyuşmazlıklarında doğrudan YSK kararlarını iptal edebilir',
+          'YSK kararları ulusal yargı dışı olduğu için AİHM içtihadına göre kural olarak doğrudan YSK kararlarına karşı değil, seçim hakkı ihlali iddiasıyla bireysel başvuru bağlamında değerlendirilir (ancak AİHM’in doğrudan YSK kararını iptal etme yetkisi yoktur, ihlal kararı verebilir)',
+          'AİHM’e gitmek kesinlikle yasaktır',
+          'Uluslararası Adalet Divanı YSK’yı denetler',
+          'Interpol kararı bozar',
+        ],
+        1,
+        'AİHM, seçim haklarıyla ilgili devletin pozitif yükümlülükleri çerçevesinde ihlal kararları verebilir ancak ulusal seçim kararlarını doğrudan iptal edemez.',
+        'AİHM içtihadı; Anayasa m.79'
+      ),
+      q(15, 3, 'İleri',
+        '7062 sayılı Kanun m.7 uyarınca il seçim kurullarının kararları ile ilçe seçim kurullarının kararları arasındaki hiyerarşik ilişki nasıldır?',
+        [
+          'İlçe seçim kurulu il seçim kurulunun üstüdür',
+          'İl seçim kurulu, ilçe seçim kurullarının kararlarına karşı yapılan itirazları inceleyen denetim merciidir; il seçim kurulunun üstü ise YSK’dır',
+          'Arada hiyerarşi yoktur, bağımsızdırlar',
+          'İlçe seçim kurulu doğrudan YSK’ya bağlıdır, il kurulunu tanışmaz',
+          'Vali ilçe kurulunu denetler',
+        ],
+        1,
+        'Seçim kurullarında ilçe seçim kurulu kararlarına karşı il seçim kuruluna, il seçim kurulu kararlarına karşı YSK’ya itiraz edilir.',
+        '298 s. Kanun m.15–18; 7062 s. K.'
+      ),
+      q(15, 4, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK üyelerinin görev süresinin dolması halinde yerlerine kim seçilir?',
+        [
+          'Cumhurbaşkanı doğrudan atar',
+          'Yargıtay ve Danıştay genel kurullarınca yeni üyeler seçilir',
+          'TBMM başkanı belirler',
+          'Eski üyeler otomatik devam eder',
+          'Kaymakamlar oylama yapar',
+        ],
+        1,
+        'Üyelerin görev süresi dolduğunda ilgili yüksek mahkeme genel kurulu yeni üyeyi seçer.',
+        '7062 s. Kanun m.3'
+      ),
+      q(15, 5, 'Orta',
+        '7062 sayılı Kanun m.14 uyarınca SEÇSİS sistemi üzerinden yapılan veri aktarımında güvenlik açığı tespiti halinde yetkili birim hangisidir?',
+        [
+          'Belediye zabıtası',
+          'Bilgi İşlem Dairesi Başkanlığı ve Kurulun yetkilendirdiği uzmanlar',
+          'İçişleri Bakanlığı Basın Müşavirliği',
+          'PTT Genel Müdürlüğü',
+          'Milli Eğitim Bakanlığı',
+        ],
+        1,
+        'Bilişim güvenliği ve SEÇSİS denetimi Bilgi İşlem Dairesi Başkanlığınca yürütülür.',
+        '7062 s. Kanun m.14'
+      ),
+      q(15, 6, 'İleri',
+        '7062 sayılı Kanun uyarınca YSK kararlarına karşı "yargı yolu kapalıdır" kuralı Anayasa’nın hangi ilkesiyle doğrudan ilişkilidir?',
+        [
+          'Sosyal devlet ilkesi',
+          'Seçimlerin dürüstlüğü, çabukluğu, güvenliği ve idari/yargısal bütünlük ilkesi',
+          'Laiklik ilkesi',
+          'Vergi adaleti ilkesi',
+          'Yerinden yönetim ilkesi',
+        ],
+        1,
+        'YSK kararlarının kesinliği kuralı, seçimlerin gecikmeksizin ve güven içinde sonuçlandırılması amacına dayanır.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(15, 7, 'Temel',
+        '7062 sayılı Kanun m.9 uyarınca YSK Genel Sekreterinin atanma usulü nasıldır?',
+        [
+          'Cumhurbaşkanı kararnamesiyle',
+          'Yüksek Seçim Kurulu tarafından atanır',
+          'Adalet Bakanının doğrudan onayıyla',
+          'TBMM genel kurulunda oylamayla',
+          'Yargıtay başkanı tarafından',
+        ],
+        1,
+        'Genel Sekreter, YSK tarafından atanır.',
+        '7062 s. Kanun m.9'
+      ),
+      q(15, 8, 'Orta',
+        '7062 sayılı Kanun uyarınca il ve ilçe seçim kurullarında görev yapan hakimlerin siyasi partilerle ilişkisi konusunda hangi yasak geçerlidir?',
+        [
+          'Siyasi partilere üye olabilirler',
+          'Hakimler ve savcılar kanunu gereğince siyasi partilere üye olamaz, siyasi faaliyette bulunamazlar; seçim kurulu görevi yargısal bir görevdir',
+          'İstedikleri partiyi destekleyebilirler',
+          'Sadece iktidar partisinin üyesi olurlar',
+          'Belediye başkanıyla ortak şirket kurabilirler',
+        ],
+        1,
+        'Seçim kurulu başkanı olan hakimler, hakimlik teminatı ve tarafsızlığı kurallarına tabidir.',
+        'Anayasa m.139; 7062 s. Kanun'
+      ),
+      q(15, 9, 'İleri',
+        '7062 sayılı Kanun m.18 uyarınca YSK’nın taşınmaz edinimi ve bina yatırımları hangi mali denetime tabidir?',
+        [
+          'Denetime tabi değildir',
+          'Sayıştay ve kamu mali yönetimi kurallarına tabidir',
+          'Sadece Hazine ve Maliye Bakanlığı iç denetimi',
+          'Belediye meclisinin izni',
+          'Uluslararası bankaların denetimi',
+        ],
+        1,
+        'YSK’nın tüm mali ve idari işlemleri Sayıştay denetimine tabidir.',
+        '7062 s. Kanun m.18'
+      ),
+      q(15, 10, 'Temel',
+        '7062 sayılı Kanun m.1 uyarınca çıkarılan bu kanun toplam kaç maddeden oluşmaktadır (ana yapısı itibariyle)?',
+        [
+          '5 madde',
+          '20’yi aşkın madde ve geçici maddelerle YSK’nın tüm teşkilatını düzenler',
+          '500 madde',
+          '1000 madde',
+          'Tek madde',
+        ],
+        1,
+        '7062 sayılı Kanun YSK’nın teşkilatını ve çalışma esaslarını düzenleyen kapsamlı bir kanundur.',
+        '7062 s. Kanun m.1–20'
+      )
+    ]
+  },
+  {
+    id: 'kanun-7062-test-16',
+    testNumber: 16,
+    title: 'Test 16 · YSK Son Aşama ve Kaymakamlık Sınav Provası',
+    articleRange: '7062 s. K. Tamamı',
+    focusSummary: 'Kaymakamlık sınavı formatında zorluk seviyesi yüksek YSK vakaları ve hukuki incelemeler.',
+    durationMinutes: 25,
+    questions: [
+      q(16, 1, 'Temel',
+        '7062 sayılı Kanun m.6 uyarınca Yüksek Seçim Kurulunun kararlarına karşı idari yargıda (Danıştay veya İdare Mahkemeleri) iptal davası açılabilir mi?',
+        [
+          'Evet, 60 gün içinde Danıştayda açılabilir',
+          'Kesinlikle açılamaz; Anayasa m.79 gereğince YSK kararları aleyhine hiçbir yargı merciine başvurulamaz',
+          'Sadece belediye seçimleri için açılabilir',
+          'İçişleri Bakanlığı izin verirse açılır',
+          'Uyuşmazlık Mahkemesi iptal edebilir',
+        ],
+        1,
+        'Anayasa m.79 ve 7062 m.6 açık hükmü gereğince YSK kararları kesindir, idari yargı denetimi dışındadır.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(16, 2, 'Orta',
+        'Örnek Olay: Bir ilçede belediye meclisi üyesi seçilen bir kişinin adaylık başvurusunda sabıka kaydının sahte olduğu ve aslında seçilme yeterliliğine sahip olmadığı seçimden 3 ay sonra ortaya çıkmıştır. İlçe seçim kurulu "süre geçti, mazbata verildi" diyerek işlem yapmamıştır. Bu durumda YSK ne karar vermelidir?',
+        [
+          'Hiçbir şey yapamaz, mazbata kesinleşmiştir',
+          'Tam kanunsuzluk hali bulunduğundan, süre geçse dahi seçilme yeterliliği eksikliğini tespit ederek mazbatayı iptal eder',
+          'Seçimi yenilemek için halk oylaması yapar',
+          'Konuyu savcılığa bildirip bekler',
+          'Belediye başkanının kararına bırakır',
+        ],
+        1,
+        'Seçilme yeterliliğinin hiç bulunmaması tam kanunsuzluk oluşturduğundan YSK her zaman mazbatayı iptal edebilir.',
+        '7062 s. Kanun m.6; Anayasa m.79'
+      ),
+      q(16, 3, 'İleri',
+        '7062 sayılı Kanun m.3 uyarınca YSK asıl üyelerinin seçiminde Yargıtay ve Danıştay kontenjanlarının belirlenmesinde hangi yüksek mahkeme organı oy kullanır?',
+        [
+          'Yargıtay ve Danıştay Genel Kurulları',
+          'Sadece Başkanlar Kurulu',
+          'Yargıtay ve Danıştay daire başkanları',
+          'Yüksek Hakem Kurulu',
+          'Adalet Bakanlığı Yüksek Disiplin Kurulu',
+        ],
+        0,
+        'YSK asıl ve yedek üyeleri, Yargıtay ve Danıştay genel kurullarınca gizli oyla seçilir.',
+        '7062 s. Kanun m.3'
+      ),
+      q(16, 4, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK bütçesinin denetimi hangi dönemsellikte gerçekleştirilir?',
+        [
+          '10 yılda bir',
+          'Yıllık olarak Sayıştay denetimine tabidir',
+          'Denetim yapılmaz',
+          'Sadece seçim yıllarında denetlenir',
+          'Avrupa Birliği denetçilerince yapılır',
+        ],
+        1,
+        'YSK bütçesi her yıl Sayıştay denetimine tabidir.',
+        '7062 s. Kanun m.8'
+      ),
+      q(16, 5, 'Orta',
+        '7062 sayılı Kanun m.7 uyarınca il seçim kurulu başkanı ve üyelerinin görev süreleri ne kadardır?',
+        [
+          'Ömür boyu',
+          '2 yıl için kura ile belirlenirler',
+          '5 yıl',
+          'Seçim süresince sınırlıdır',
+          '10 yıl',
+        ],
+        1,
+        '7393 sayılı Kanun ve ilgili mevzuat uyarınca il/ilçe seçim kurulu başkan ve üyeleri ikişer yıllık süreler için kura ile görevlendirilir.',
+        '298 s. Kanun m.15–16; 7062 s. K.'
+      ),
+      q(16, 6, 'İleri',
+        '7062 sayılı Kanun m.6 uyarınca YSK tarafından verilen kararlara karşı direnme hakkı veya alt mahkemelerin YSK kararına uymama durumu söz konusu olabilir mi?',
+        [
+          'Evet, ilçe seçim kurulları YSK kararına direnebilir',
+          'Kesinlikle olamaz; YSK kararları tüm seçim kurulları, mahkemeler ve kamu kurumları için kesin ve bağlayıcıdır',
+          'Sadece Yargıtay YSK kararlarını bozabilir',
+          'Vali kararı uygularken değiştirebilir',
+          'Partiler karara karşı grev yapabilir',
+        ],
+        1,
+        'YSK kararları kesin olup tüm alt kurullar ve merciler için mutlak bağlayıcıdır.',
+        'Anayasa m.79; 7062 s. Kanun m.6'
+      ),
+      q(16, 7, 'Temel',
+        '7062 sayılı Kanun m.9 uyarınca YSK Genel Sekreterinin hukuki ve mali statüsü hangi kanun hükümlerine tabidir?',
+        [
+          'Özel şirket sözleşmeleri',
+          '657 sayılı Devlet Memurları Kanunu ve üst kademe kamu yöneticisi mevzuatı',
+          'İş Kanunu',
+          'Askeri Ceza Kanunu',
+          'Dernekler Kanunu',
+        ],
+        1,
+        'Genel Sekreter 657 sayılı Kanun ve ilgili üst kademe yöneticisi hükümlerine tabidir.',
+        '7062 s. Kanun m.9–10'
+      ),
+      q(16, 8, 'Orta',
+        '7062 sayılı Kanun m.12 uyarınca Yurtdışı Seçmen Kütüğünün oluşturulmasında hangi kurum verileri kritik önem taşır?',
+        [
+          'Milli İstihbarat Teşkilatı',
+          'Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü ve Dışişleri Bakanlığı konsolosluk kayıtları',
+          'Kültür ve Turizm Bakanlığı',
+          'Belediye zabıta müdürlükleri',
+          'Ticaret odaları',
+        ],
+        1,
+        'Yurtdışı seçmen kütüğü NVI ve dış temsilcilikler verileriyle YSK tarafından koordine edilir.',
+        '7062 s. Kanun m.12'
+      ),
+      q(16, 9, 'İleri',
+        '7062 sayılı Kanun ve 298 sayılı Kanun hükümleri göz önüne alındığında, bir sandıkta oy pusulalarının geçerliliği konusunda sandık kurulu üyeleri arasında anlaşmazlık çıkarsa karar nasıl alınır?',
+        [
+          'Sandık başkanı tek başına karar verir',
+          'Kurul salt çoğunlukla karar verir; eşitlik halinde başkanın bulunduğu taraf üstün sayılır',
+          'Oylar geçersiz sayılır ve yakılır',
+          'Kura çekilir',
+          'Polis memuru karar verir',
+        ],
+        1,
+        'Sandık kurulu kararları çoğunlukla alınır; eşitlikte başkanın oyu ağırlıklıdır.',
+        '298 s. Kanun m.19; 7062 s. Kanun'
+      ),
+      q(16, 10, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK’nın kararlarında imzası bulunan başkan ve üyelerin sorumluluğu açısından hangi yargılama usulü geçerlidir?',
+        [
+          'Genel adliye mahkemelerinde yargılanırlar',
+          'Yüksek mahkeme üyesi sıfatıyla Yargıtay dairelerinde yargılanırlar',
+          'Hiçbir sorumlulukları yoktur',
+          'Disiplin kurulu cezalandırır',
+          'TBMM Yüce Divan kurar',
+        ],
+        1,
+        'Yüksek mahkeme mensubu olduklarından yargılama usulleri Yargıtay nezdinde yürütülür.',
+        '7062 s. Kanun m.3, 16'
+      )
+    ]
+  }
+];

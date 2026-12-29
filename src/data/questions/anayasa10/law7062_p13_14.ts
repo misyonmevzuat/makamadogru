@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('7062', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_7062_P13_14: AnayasaTestPack[] = [
+  {
+    id: 'kanun-7062-test-13',
+    testNumber: 13,
+    title: 'Test 13 · YSK ve Seçim Güvenliği Uzmanlaşma',
+    articleRange: '7062 s. K. m. 1–20',
+    focusSummary: 'Seçim uzmanlığı, personel kariyer meslekleri, disiplin ve denetim usulleri.',
+    durationMinutes: 25,
+    questions: [
+      q(13, 1, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK bünyesinde istihdam edilen kariyer meslek unvanı hangisidir?',
+        [
+          'Seçim Uzmanı ve Seçim Uzman Yardımcısı',
+          'Kaymakam Adayı',
+          'Vergi Denetmeni',
+          'Adli Sicil Uzmanı',
+          'Sayıştay Denetçisi',
+        ],
+        0,
+        '7062 sayılı Kanun gereğince YSK merkez teşkilatında Seçim Uzmanı ve Uzman Yardımcısı kariyer meslek kadroları ihdas edilmiştir.',
+        '7062 s. Kanun m.9–10'
+      ),
+      q(13, 2, 'Orta',
+        '7062 sayılı Kanun uyarınca Seçim Uzman Yardımcılığına atanabilmek için aranan şartlar arasında hangisi yer almaz?',
+        [
+          'ÖSYM tarafından yapılan giriş sınavını kazanmak',
+          'Hukuk, Siyasal Bilgiler, İktisat, İşletme vb. fakültelerden mezun olmak',
+          'En az 10 yıl valilik yapmış olmak',
+          'Kamu Personel Seçme Sınavından (KPSS) yeterli puanı almış olmak',
+          'Güvenlik soruşturmasından olumlu geçmek',
+        ],
+        2,
+        'Seçim uzman yardımcılığına giriş şartları arasında fakülte mezuniyeti, KPSS ve kurum sınavı vardır; valilik şartı aranmaz.',
+        '7062 s. Kanun m.10'
+      ),
+      q(13, 3, 'İleri',
+        '7062 sayılı Kanun m.10 uyarınca Seçim Uzman Yardımcılarının uzmanlığa atanabilmesi için gerekli olan tez ve yeterlilik sınavı süreci nasıldır?',
+        [
+          'Tezsiz doğrudan atanırlar',
+          'En az 3 yıl çalıştıktan sonra hazırlayacakları tez jüri önünde savunulur ve yeterlilik sınavında başarılı olunur',
+          'Sadece 1 yıl staj yeterlidir',
+          'Yurtdışı doktora şarttır',
+          'Sınavsız doğrudan kıdemle atanırlar',
+        ],
+        1,
+        'Kariyer mesleklerde genel kural olan 3 yıllık staj, tez hazırlama ve yeterlilik sınavı başarı şartı YSK uzmanlığı için de geçerlidir.',
+        '7062 s. Kanun m.10'
+      ),
+      q(13, 4, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK personelinin disiplin amirleri kimlerdir?',
+        [
+          'Sadece İçişleri Bakanı',
+          'Genel Sekreter, Başkan ve Kurul kararları çerçevesinde ilgili disiplin amirleridir',
+          'Belediye başkanı',
+          'Emniyet Genel Müdürü',
+          'Adalet Komisyonu Başkanı',
+        ],
+        1,
+        '657 sayılı Kanun ve 7062 sayılı Kanun hükümleri uyarınca YSK idari teşkilatındaki disiplin amirliği Genel Sekreter ve Başkanlıkça yürütülür.',
+        '7062 s. Kanun m.9–10'
+      ),
+      q(13, 5, 'Orta',
+        '7062 sayılı Kanun m.14 uyarınca SEÇSİS veri tabanının güvenliği ve dışarıdan gelebilecek siber saldırılara karşı korunması görevi hangi birime aittir?',
+        [
+          'Bilgi İşlem Dairesi Başkanlığı ve ilgili güvenlik birimleri',
+          'Turizm Bakanlığı',
+          'Özel yazılım şirketleri',
+          'Belediye IT birimi',
+          'PTT Genel Müdürlüğü',
+        ],
+        0,
+        'SEÇSİS’in donanım, yazılım ve veri güvenliği Bilgi İşlem Dairesi Başkanlığınca titizlikle korunur.',
+        '7062 s. Kanun m.14'
+      ),
+      q(13, 6, 'İleri',
+        '7062 sayılı Kanun ve Anayasa m.79 uyarınca YSK’nın kararlarında oy çokluğu veya oy birliği sağlanamadığı durumlarda oylama nasıl sonuçlanır?',
+        [
+          'Kurul başkanı oylamaya katılmaz',
+          'Üye tamsayısının salt çoğunluğu veya katılanların salt çoğunluğu kuralı uygulanır; eşitlik halinde başkanın bulunduğu taraf kazanır',
+          'Kura çekilerek karar verilir',
+          'Oylama ertesi güne ertelenir',
+          'En kıdemli hakimin oyu iki sayılır',
+          ],
+        1,
+        'Karar yeter sayısı katılanların salt çoğunluğudur; eşitlik halinde başkanın oyu ağırlık taşır.',
+        '7062 s. Kanun m.5'
+      ),
+      q(13, 7, 'Temel',
+        '7062 sayılı Kanun m.16 uyarınca YSK üyelerine karşı işlenen suçlarda hangi mahkemeler görevlidir?',
+        [
+          'Asliye Ceza Mahkemesi',
+          'Yargıtayın ilgili ceza dairesi (görevleriyle ilgili suçlarda birinci derece mahkemesi sıfatıyla Yargıtay)',
+          'Sulh Ceza Hakimliği',
+          'Ağır Ceza Mahkemesi',
+          'Yüce Divan sıfatıyla Anayasa Mahkemesi',
+        ],
+        1,
+        'Yüksek mahkeme üyesi sıfatını taşıyan YSK üyelerinin görev suçlarında yargılama mercii Yargıtay ilgili daireleridir.',
+        '7062 s. Kanun m.3, 16'
+      ),
+      q(13, 8, 'Orta',
+        '7062 sayılı Kanun m.17 uyarınca YSK’nın yıllık faaliyet raporunun kamuoyuna duyurulması ve şeffaflık ilkeleri nasıldır?',
+        [
+          'Hiçbir rapor yayınlanmaz, gizlidir',
+          'Faaliyet raporları TBMM’ye sunulur ve şeffaflık ilkesi gereği kurumun resmi web sitesinde yayımlanır',
+          'Sadece Resmi Gazete’nin ekinde çıkar',
+          'Uluslararası basına verilir',
+          'Valiliklerce ilan tahtasına asılır',
+        ],
+        1,
+        'YSK faaliyetleri şeffaflık ve hesap verebilirlik ilkeleri çerçevesinde raporlanarak kamuoyu ve yetkili organlarla paylaşılır.',
+        '7062 s. Kanun m.17'
+      ),
+      q(13, 9, 'İleri',
+        '7062 sayılı Kanun ve 298 sayılı Kanun hükümleri birlikte ele alındığında, seçimlerin başlamasından bitimine kadar sandık çevresinde düzeni koruma yetkisi kime aittir?',
+        [
+          'Sandık kurulu başkanına',
+          'Belediye zabıtasına',
+          'Parti müşahitlerine',
+          'Mahalle muhtarına',
+          'Sokak bekçilerine',
+        ],
+        0,
+        '298 s. Kanun m.82 ve 7062 m.6 uyarınca sandık çevresinde düzeni sağlama ve kolluk gücü çağrılmasını isteme yetkisi sandık kurulu başkanına aittir.',
+        '298 s. Kanun m.82; 7062 s. K.'
+      ),
+      q(13, 10, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK’nın merkez teşkilatında kaç tane daire başkanlığı kurulabileceği ne şekilde belirlenmiştir?',
+        [
+          'Kanunda sadece 2 daire sabittir',
+          'Kanuni çerçevede ve Kurul kararlarıyla hizmetin gereklerine göre ihtiyaç duyulan daire başkanlıkları oluşturulur',
+          'Her ile bir daire düşer',
+          'Sadece 10 daire vardır',
+          'Cumhurbaşkanlığı kararnamesiyle 50 daire şarttır',
+        ],
+        1,
+        'YSK, idari yapılanmasını 7062 s. Kanun m.9 çerçevesinde hizmet gereklerine göre daire başkanlıklarıyla yapılandırır.',
+        '7062 s. Kanun m.9'
+      )
+    ]
+  },
+  {
+    id: 'kanun-7062-test-14',
+    testNumber: 14,
+    title: 'Test 14 · YSK Seçim Uyuşmazlıkları ve Pratik Sentez',
+    articleRange: '7062 s. K. & 298 s. K.',
+    focusSummary: 'Sandık kurulları, ilçe/il seçim kurulları ve YSK arasında görev dağılımı ve örnek olaylar.',
+    durationMinutes: 25,
+    questions: [
+      q(14, 1, 'Temel',
+        '7062 sayılı Kanun uyarınca il seçim kurulunun kararlarına karşı yapılacak itirazların süresi ve mercii kimdir?',
+        [
+          '1 ay içinde Anayasa Mahkemesine',
+          'İl seçim kurulu kararlarının ilanından itibaren genellikle iki gün içinde doğrudan Yüksek Seçim Kuruluna',
+          '6 ay içinde Danıştaya',
+          '15 gün içinde Asliye Hukuk Mahkemesine',
+          'Süre sınırı yoktur, her zaman',
+        ],
+        1,
+        'İl seçim kurulu kararlarına karşı 2 gün içinde YSK’ya itiraz edilebilir.',
+        '298 s. Kanun m.128; 7062 s. Kanun'
+      ),
+      q(14, 2, 'Orta',
+        'Örnek Olay: Bir milletvekili genel seçiminde, ilçe seçim kurulu bir sandıkta sayım döküm tutanağının kayıp olduğunu görünce sandık kurulu başkanını çağırarak oyları yeniden saymak istemiştir. Bu işlem 7062 ve 298 sayılı Kanuna uygun mudur?',
+        [
+          'Hayır, sandık oyları kaybolduysa asla sayılamaz',
+          'Evet, 298 m.135 ve 7062 m.6 uyarınca maddi hata veya kayıp tutanak hallerinde ilçe seçim kurulu sandık tutanaklarını ve oyları usulüne göre yeniden sayabilir veya düzeltebilir',
+          'Sadece YSK sayabilir, ilçe seçim kurulunun yetkisi yoktur',
+          'Belediye başkanı sayım yapar',
+          'Seçim iptal edilir',
+        ],
+        1,
+        'İlçe seçim kurulları tutanaklardaki maddi hataları ve eksiklikleri yasal usullerle düzelttirme ve yeniden sayım yaptırma yetkisine sahiptir.',
+        '298 s. Kanun m.135; 7062 s. K.'
+      ),
+      q(14, 3, 'İleri',
+        '7062 sayılı Kanun m.6 uyarınca YSK’nın verdiği kararlara karşı maddi hata sebebiyle "tashih (düzeltme)" istenebilir mi?',
+        [
+          'Hayır, YSK kararlarında maddi hata bile olsa asla düzeltme istenemez',
+          'Evet, kararlarda açık maddi hata veya hesap hatası varsa YSK re’sen veya başvuru üzerine kararını tashih edebilir',
+          'Sadece Cumhurbaşkanı düzeltme isteyebilir',
+          'Danıştay kararı tashih eder',
+          'Yargıtay başsavcısı düzeltir',
+        ],
+        1,
+        'Yargı kararlarında olduğu gibi YSK da açık maddi hataları re’sen veya başvuru üzerine düzeltebilir.',
+        '7062 s. Kanun m.6; HMK'
+      ),
+      q(14, 4, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK bütçesinin harcama yetkilisi kimdir?',
+        [
+          'Maliye Bakanı',
+          'Yüksek Seçim Kurulu Başkanı veya yetki devri yaptığı Genel Sekreter',
+          'TBMM Sayıştay Komisyonu Başkanı',
+          'Anayasa Mahkemesi Başkanı',
+          'Başbakanlık Müsteşarı',
+        ],
+        1,
+        'Kamu Mali Yönetimi ve Kontrol Kanunu (5018) ve 7062 m.8 uyarınca YSK bütçesinin harcama yetkilisi Kurul Başkanı veya yetkilendirdiği Genel Sekreterdir.',
+        '5018 s. K.; 7062 s. Kanun m.8'
+      ),
+      q(14, 5, 'Orta',
+        '7062 sayılı Kanun uyarınca YSK’nın merkez teşkilatında araştırmacı ve uzman yardımcısı olarak çalışanların atama ve özlük haklarında hangi kanun esastır?',
+        [
+          'İş Kanunu',
+          '657 sayılı Devlet Memurları Kanunu ve 7062 sayılı Kanun hükümleri',
+          'Askeri Personel Kanunu',
+          'Belediye Kanunu',
+          'Dernekler Kanunu',
+        ],
+        1,
+        'YSK personeli 657 sayılı Kanuna tabi devlet memurudur.',
+        '7062 s. Kanun m.10'
+      ),
+      q(14, 6, 'İleri',
+        '7062 sayılı Kanun m.7 uyarınca il seçim kurulunun oluşumunda asıl üye olan hakimin mazereti nedeniyle katılamaması durumunda hangi usul uygulanır?',
+        [
+          'Toplantı yapılamaz ve seçim durur',
+          'Yedek hakim üyeler sırasıyla toplantıya katılır ve kurul tamamlanır',
+          'Vali toplantıya başkanlık eder',
+          'Belediye başkanı oy kullanır',
+          'Kura yeniden çekilir',
+        ],
+        1,
+        'İl ve ilçe seçim kurullarında asıl üyelerin katılamadığı durumlarda yedek üyeler görevi devralır.',
+        '298 s. Kanun m.15–16; 7062 s. K.'
+      ),
+      q(14, 7, 'Temel',
+        '7062 sayılı Kanun m.6 gereğince YSK’nın toplantılarına katılan üyelerin çekimser (oy vermeme) hakkı var mıdır?',
+        [
+          'Evet, dilerlerse çekimser kalabilirler',
+          'Hayır, yargı kararlarında çekimser oy kural olarak kabul edilmez; üyeler kabul veya ret yönünde oy kullanmak zorundadır',
+          'Sadece başkan çekimser kalabilir',
+          'Yedek üyeler çekimser kalabilir',
+          'Oylama yapılmaz',
+        ],
+        1,
+        'Yargı kurullarında çekimser oy kullanılmaz; her üye olumlu veya olumsuz oy vermek zorundadır.',
+        '7062 s. Kanun m.5'
+      ),
+      q(14, 8, 'Orta',
+        '7062 sayılı Kanun m.11 uyarınca Seçmen Kütüğü verilerinin gizliliği ve korunması konusunda hangisi doğrudur?',
+        [
+          'Veriler internette herkese açık olarak ilan edilir',
+          'Kişisel verilerin korunması kanunu ve seçim mevzuatı çerçevesinde veriler korunur, sadece kanuni yetkililere ve partilere amaçları doğrultusunda verilir',
+          'Hiç kimse göremez',
+          'Muhtarlıklar dilediği gibi satabilir',
+          'Yabancı devletlerle paylaşılır',
+        ],
+        1,
+        'Seçmen kütüğü verileri KVKK ve 7062 m.11–13 kurallarına göre korunur ve paylaşılır.',
+        '7062 s. Kanun m.11–13; KVKK'
+      ),
+      q(14, 9, 'İleri',
+        '7062 sayılı Kanun ve ilgili mevzuat uyarınca, sandık kurullarının oluşturulmasında kamu görevlilerinin bulunamaması halinde hangi usule başvurulur?',
+        [
+          'Sandık kurulmaz, oylar iptal edilir',
+          'İlçe seçim kurulu başkanı, o çevre seçmenleri arasından okur-yazar kişileri sandık kuruluna üye olarak atayabilir',
+          'Askerler sandık kurar',
+          'Belediye meclis üyeleri sandık başkanı olur',
+          'Yabancı uyruklular görevlendirilir',
+        ],
+        1,
+        'Kamu görevlisi bulunamaması istisnai durumunda ilçe seçim kurulu başkanı seçmenler arasından üye görevlendirebilir.',
+        '298 s. Kanun m.22–23; 7062 s. K.'
+      ),
+      q(14, 10, 'Temel',
+        '7062 sayılı Kanun uyarınca YSK’nın kararlarında imza prosedürü nasıldır?',
+        [
+          'Sadece Başkan imzalar, diğer üyelerin imzası aranmaz',
+          'Karara katılan Başkan ve üyeler ile kararı yazan raportör/sekreter imza eder',
+          'Herkes mühür basar',
+          'Sadece Genel Sekreter imzalar',
+          'İmza gerekmez, sözlü okunur',
+        ],
+        1,
+        'YSK kararları toplantıya katılan Başkan ve üyeler tarafından imzalanır.',
+        '7062 s. Kanun m.5–6'
+      )
+    ]
+  }
+];

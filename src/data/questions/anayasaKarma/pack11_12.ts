@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_11: AnayasaTestPack = {
+  id: 'anayasa-karma-11',
+  testNumber: 11,
+  title: 'Karma Test 11 · Kanun Yapım Süreci, Veto/Geri Gönderme ve TBMM Görevleri',
+  articleRange: '2709 m.87–92 · 584 · 244 · 6216',
+  focusSummary:
+    'Kanun teklif etme ve geri alma, reddedilen tekliflerde 1 tam yıl yasağı, değişiklik önergesi sınırları, temel kanun usulü, genel/özel af 3/5 nisabı, Cumhurbaşkanının 15 günlük yayımlama/iade yetkisi ve savaş/TSK izinleri.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      11,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 88. ve 89. maddeleri ile 584 sayılı TBMM İçtüzüğünün 74–81. maddeleri birlikte incelendiğinde, kanunların teklif edilmesi ve Cumhurbaşkanı tarafından bir daha görüşülmek üzere TBMM’ye geri gönderilmesi sürecine ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Kanun teklif etmeye yalnız milletvekilleri yetkilidir; Cumhurbaşkanı tarafından kısmen veya tamamen bir daha görüşülmek üzere 15 gün içinde geri gönderilen kanunu TBMM üye tamsayısının salt çoğunluğu (301) ile aynen kabul ederse kanun Cumhurbaşkanınca yayımlanır.',
+        '2017 Anayasa değişikliğinden sonra dahi Cumhurbaşkanı yardımcıları ve bakanlar TBMM’ye doğrudan kanun tasarısı sunabilmektedir.',
+        'Cumhurbaşkanının geri gönderdiği kanunu Meclis yeniden kabul etmek için mutlaka üye tamsayısının 3/5 (360) çoğunluğu ile oylama yapmak zorundadır.',
+        'TBMM, Cumhurbaşkanınca kısmen uygun bulunmayan bir kanunun sadece uygun bulunmayan maddelerini hiçbir şekilde görüşemez; kanunun tümü mutlaka yeniden yazılır.',
+        'Cumhurbaşkanı tarafından geri gönderilen bir kanunun üzerinde Meclis değişiklik yaparsa Cumhurbaşkanı bu değişikliği ikinci kez geri gönderemez.',
+      ],
+      0,
+      '2709 m.88 ile 2017 Anayasa değişikliği sonrasında kanun tasarısı kurumu kaldırılmış, yalnızca milletvekillerine kanun teklif etme yetkisi bırakılmıştır (bütçe kanun teklifi hariç m.161). m.89/2-3 gereğince Cumhurbaşkanı 15 gün içinde yayımlar veya geri gönderir; TBMM geri gönderilen kanunu üye tamsayısının salt çoğunluğu (301) ile aynen kabul ederse kanun Cumhurbaşkanınca yayımlanır; Meclis değişiklik yaparsa CB yeniden geri gönderebilir. 584 m.81 uyarınca kısmen geri gönderilenlerde Genel Kurul sadece uygun bulunmayan maddelerin görüşülmesine karar verebilir.',
+      '2709 m.88, 89 · 584 m.35, 74, 81'
+    ),
+    qKarma(
+      11,
+      2,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 75. ve 76. maddeleri uyarınca bir kanun teklifinin geri alınması ve TBMM tarafından reddedilen bir kanun teklifinin yeniden verilebilmesiyle ilgili aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Teklif sahibi, verilen kanun teklifini gündeme alınmadan evvel Genel Kurula bilgi verilmek şartıyla geri alabilir.',
+        'Teklif gündeme alınmışsa geri alınması için Genel Kurulun karar vermesi gerekir.',
+        'Gündeme alınmadan önce geri alınan teklifi başka bir milletvekili veya esas komisyon üzerine alırsa görüşmeye devam olunur.',
+        'TBMM tarafından reddedilmiş olan kanun teklifleri, red tarihinden itibaren bir tam yıl geçmedikçe TBMM’nin aynı yasama dönemi içinde yeniden verilemez.',
+        'Bir kanun teklifinin maddelerine geçilmesi reddedilse dahi bu durum teklifin reddi sayılmaz; ertesi hafta aynı teklif yeniden sunulabilir.',
+      ],
+      4,
+      '584 m.81/5 uyarınca "Maddelerine geçilmesi veya tümü kabul edilmeyen kanun teklifleri, Genel Kurulca reddedilmiş olur." m.76 gereğince de TBMM tarafından reddedilmiş olan kanun teklifleri, red tarihinden itibaren bir tam yıl geçmedikçe aynı yasama dönemi içinde yeniden verilemez.',
+      '584 m.75, 76, 80, 81'
+    ),
+    qKarma(
+      11,
+      3,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 87. ve 91. maddeleri birlikte değerlendirildiğinde Genel Kurulda kanun teklifleri görüşülürken "değişiklik önergesi" verilme sayıları ve esaslarına ilişkin aşağıdaki yargılardan hangisi yanlıştır?',
+      [
+        'Olağan kanun tekliflerinde Anayasaya aykırılık önergeleri dâhil her madde için milletvekilleri tarafından en fazla 7 önerge verilebilir.',
+        '91. madde kapsamında "temel kanun" olarak bölümler hâlinde görüşülmesine karar verilen kanun tekliflerinde, Anayasaya aykırılık önergeleri dâhil madde üzerinde en fazla 2 önerge verilebilir.',
+        'Temel kanunlarda her bölüm en çok 30 maddeyi geçmemek kaydıyla belirlenir ve bölümler üzerindeki soru-cevap süresi 15 dakika ile sınırlıdır.',
+        'Teklifin görüşülmesine başlandıktan sonra verilecek değişiklik önergelerinde en az 5 milletvekilinin imzası bulunmadıkça önerge işleme konulmaz.',
+        'Değişiklik önergeleri şarta bağlı olsa veya görüşülmekte olan teklifin konusu dışındaki sair kanunlarda ek değişiklik getirse dahi Başkanlıkça doğrudan oylamaya sunulur.',
+      ],
+      4,
+      '584 m.87 uyarınca görüşülmekte olan teklifin konusu olmayan sair kanunlarda ek ve değişiklik getiren yeni bir kanun teklifi niteliğindeki değişiklik önergeleri ile açık olmayan ve şarta bağlı önergeler işleme konulmaz! Diğer seçeneklerdeki 7 önerge (olağan), 2 önerge (temel kanun), 30 madde/15 dk sınırı ve 5 imza kuralları doğrudur.',
+      '584 m.87, 91'
+    ),
+    qKarma(
+      11,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 87. maddesi ve 584 sayılı TBMM İçtüzüğünün 92. maddesi birlikte incelendiğinde "genel ve özel af ilânı" hakkında aşağıdaki kurallardan hangisi doğrudur?',
+      [
+        'Genel veya özel af ilanına karar verebilmek için TBMM üye tamsayısının beşte üç (360) çoğunluğunun kararı şarttır; gerekli 3/5 çoğunluk hem afla ilgili maddelerde hem de kanunun tümünün oylamasında ayrı ayrı aranır ve af ilanını içeren bir değişiklik önergesi kabul edilirse bu önerge açık oylamayla tekrarlanır.',
+        'Genel af için 360, özel af için ise yalnızca 301 milletvekilinin oyu yeterlidir.',
+        'Cumhurbaşkanı çıkaracağı olağan Cumhurbaşkanlığı Kararnamesiyle genel veya özel af ilan edebilir.',
+        'Genel ve özel af kanun tekliflerinin tümü mutlaka gizli oyla oylanır.',
+        'Münhasıran orman suçları için TBMM üye tamsayısının 2/3 çoğunluğuyla (400) genel af çıkarılabilir.',
+      ],
+      0,
+      '2709 m.87 ve 584 m.92 uyarınca hem genel hem özel af ilanı TBMM üye tamsayısının 3/5 (360) çoğunluğunun kararıyla mümkündür. 584 m.92 uyarınca gerekli çoğunluk afla ilgili maddelerde ve tümünün oylamasında ayrı ayrı aranır; af içeren değişiklik önergesi kabul edilirse 3/5 çoğunluğun tespiti için oylama açık oylama suretiyle tekrarlanır. 2709 m.169 gereği münhasıran orman suçları için genel/özel af çıkarılamaz.',
+      '2709 m.87, 169 · 584 m.92'
+    ),
+    qKarma(
+      11,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 92. maddesi ve 584 sayılı TBMM İçtüzüğünün 129–130. maddeleri birlikte değerlendirildiğinde "savaş hali ilanı ve Türk Silahlı Kuvvetlerinin kullanılması"na ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Milletlerarası hukukun meşru saydığı hallerde savaş hali ilanına ve TSK’nın yabancı ülkelere gönderilmesine veya yabancı silahlı kuvvetlerin Türkiye’de bulunmasına izin verme yetkisi TBMM’ye aittir.',
+        'TBMM tatilde veya ara vermede iken ülkenin ani bir silahlı saldırıya uğraması ve bu sebeple silahlı kuvvet kullanılmasına derhal karar verilmesinin kaçınılmaz olması hâlinde Cumhurbaşkanı da TSK’nın kullanılmasına karar verebilir.',
+        'Cumhurbaşkanı ani silahlı saldırı nedeniyle TSK’nın kullanılmasına karar verdiğinde derhal Türkiye Büyük Millet Meclisini toplantıya çağırır.',
+        'Savaş hali ilanı ve TSK’nın yabancı ülkeye gönderilmesi kararlarını Cumhurbaşkanı uygular.',
+        'TSK’nın yabancı ülkelere gönderilmesine ilişkin karar TBMM’nin normal bir kanun teklifi prosedürüyle çıkarılır ve Anayasa Mahkemesi tarafından esas bakımından iptal edilebilir.',
+      ],
+      4,
+      '2709 m.92 kapsamında verilen savaş hali ilanı ve TSK gönderme/kabul izinleri kanun değil parlamento kararı (TBMM kararı) niteliğindedir; Anayasa Mahkemesinin norm denetimine (m.148) tabi değildir.',
+      '2709 m.92, 148 · 584 m.129, 130'
+    ),
+    qKarma(
+      11,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 89. maddesi uyarınca Cumhurbaşkanının bir kanunu "yayımlaması veya bir daha görüşülmek üzere geri göndermesi" rejimine ilişkin olarak aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanı, TBMM’ce kabul edilen kanunları 15 gün içinde yayımlar.',
+        'Cumhurbaşkanı yayımlanmasını kısmen veya tamamen uygun bulmadığı kanunları, bir daha görüşülmek üzere, bu hususta gösterdiği gerekçe ile birlikte aynı 15 gün içinde TBMM’ye geri gönderir.',
+        'Cumhurbaşkanı bütçe kanununu da kısmen uygun bulmazsa 15 gün içinde TBMM’ye geri gönderebilir.',
+        'Geri gönderilen kanunu TBMM üye tamsayısının salt çoğunluğu (301) ile aynen kabul ederse kanun Cumhurbaşkanınca yayımlanır.',
+        'Meclis, geri gönderilen kanunda yeni bir değişiklik yaparsa, Cumhurbaşkanı değiştirilen kanunu tekrar Meclise geri gönderebilir.',
+      ],
+      2,
+      '2709 m.89/2’nin parantez içi açık hükmüne göre Cumhurbaşkanı "(Bütçe kanunları hariç)" yayımlanmasını uygun bulmadığı kanunları geri gönderebilir. Yani Cumhurbaşkanı bütçe kanununu TBMM’ye geri gönderemez (veto edemez)!',
+      '2709 m.89, 161'
+    ),
+    qKarma(
+      11,
+      7,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 85, 88 ve 89. maddeleri uyarınca bir kanun teklifinin Genel Kurulda görüşülmesi sırasında komisyonun yetkilerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Esas komisyon, teklifin tümünün, belli bir veya birkaç maddesinin komisyona geri verilmesini bir defaya mahsus olmak üzere isteyebilir ve bu istem görüşülmeksizin yerine getirilir.',
+        'Teklifin tümünün oylanmasından önce, belli bir maddesinin Genel Kurulda yeniden görüşülmesini gerekçeli bir önerge ile esas komisyon bir defaya mahsus olmak üzere isteyebilir.',
+        'Kanun teklifinin tümünün oylanmasından önce metinde yazılış veya sıra bakımından bozukluk ya da maddi hata olduğu ileri sürülürse ve esas komisyon bu görüşe katılırsa metin esas komisyona geri verilir.',
+        'Genel Kurulda komisyonun katılmadığı fakat Genel Kurulun kabul ettiği bir değişiklik önergesi ve ilgili maddeyi komisyon geri isteyebilir.',
+        'Anayasa değişikliği görüşmelerinde de esas komisyonun teklifin belli bir maddesinin Genel Kurulda yeniden görüşülmesini 89. madde uyarınca istemesi mümkündür.',
+      ],
+      4,
+      '584 m.89/son açık hükmü uyarınca "Anayasa değişikliği görüşmelerinde bu madde hükmü (Genel Kurulda yeniden görüşme istemi) uygulanmaz."',
+      '584 m.85, 87, 88, 89'
+    ),
+    qKarma(
+      11,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 87. maddesi ve ilgili kanunlar birlikte değerlendirildiğinde aşağıdakilerden hangisi Türkiye Büyük Millet Meclisinin "kanun" biçiminde değil "parlamento kararı (TBMM kararı)" biçiminde tesis ettiği işlemlerden biridir?',
+      [
+        'Milletlerarası antlaşmaların onaylanmasını uygun bulma',
+        'Para basılmasına karar verme',
+        'Genel ve özel af ilanına karar verme',
+        'Seçimlerin yenilenmesine ve savaş hali ilanına karar verme',
+        'Merkezî yönetim bütçe ve kesin hesap tekliflerini kabul etme',
+      ],
+      3,
+      '2709 m.87, m.90, m.92, m.116 ve m.161 çerçevesinde; bütçe, kesin hesap, genel/özel af, antlaşmaların onaylanmasını uygun bulma ve (öğretide/uygulamada banknot ihraç limiti dahil) para basılması kanunla yapılırken; seçimlerin yenilenmesi (m.116), savaş hali ilanı ve TSK gönderme (m.92), TBMM İçtüzüğü, dokunulmazlığın kaldırılması ve üyeliğin düşmesi TBMM kararı (parlamento kararı) niteliğindedir.',
+      '2709 m.87, 90, 92, 116, 161'
+    ),
+    qKarma(
+      11,
+      9,
+      'Orta',
+      '584 sayılı TBMM İçtüzüğünün 84. maddesi uyarınca Genel Kurulda bir kanun teklifinin maddeleri görüşülürken verilen değişiklik önergelerinin oylanma sırasıyla ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'Teklifin belli bir maddesinin Anayasaya aykırı olduğu gerekçesiyle reddini isteyen önergeler, diğer değişiklik önergelerinden önce oylanır.',
+        'En fazla imza taşıyan önerge hangi konuda olursa olsun ilk olarak oylanır.',
+        'Önergeler yalnızca komisyon başkanının sözlü seçtiği sıraya göre oylanır.',
+        'Anayasaya aykırılık önergeleri madde kabul edildikten sonra en son oylanır.',
+        'Önergelerin oylanma sırasını her oturumda en genç milletvekili belirler.',
+      ],
+      0,
+      '584 m.84 uyarınca bir kanun teklifinin Genel Kuruldaki görüşülmesi sırasında teklifin belli bir maddesinin Anayasaya aykırı olduğu gerekçesiyle reddini isteyen önergeler, diğer önergelerden önce oylanır. Genel olarak değişiklik önergeleri aykırılık sırasına göre okunup işleme konur (m.87).',
+      '584 m.84, 87'
+    ),
+    qKarma(
+      11,
+      10,
+      'İleri',
+      '2709 sayılı Anayasa m.88/2 ve m.148/2 ile 6216 sayılı Kanun m.36 birlikte incelendiğinde, bir kanunun son oylamasının TBMM Genel Kurulunda Anayasada öngörülen karar yeter sayısının (örneğin en az 151 oy veya nitelikli çoğunluğun) altında bir oyla kabul edilerek yayımlanması hâlinde başvurulacak yargısal denetim yolu hangisidir?',
+      [
+        'Kanunun şekil bakımından Anayasaya aykırılığı iddiasıyla, Resmî Gazetede yayımından itibaren 10 gün içinde Cumhurbaşkanı veya TBMM üyelerinin beşte biri tarafından Anayasa Mahkemesinde iptal davası açılabilir.',
+        'Yalnızca en fazla üyeye sahip iki siyasi parti grubu 60 gün içinde iptal davası açabilir.',
+        'Bu kanuna karşı herhangi bir mahkemede somut norm denetimi (itiraz yolu) ile şekil bozukluğu ileri sürülebilir.',
+        'Yürürlüğe giren kanunun son oylama eksikliği yalnızca Danıştay İdari Dava Daireleri Kurulunda iptal edilir.',
+        'Cumhurbaşkanı kanunu yayımladıktan sonra şekil bakımından iptal davası açma hakkı kesin olarak düşer.',
+      ],
+      0,
+      '2709 m.148/2 uyarınca kanunların şekil bakımından denetlenmesi son oylamanın öngörülen çoğunlukla yapılıp yapılmadığı hususu ile sınırlıdır. Şekil bozukluğuna dayalı iptal davası yalnızca Cumhurbaşkanı veya TBMM üyelerinin 1/5’i (120 MV) tarafından yayımından itibaren 10 gün içinde açılabilir (parti grupları açamaz; itiraz yoluyla şekil bozukluğu ileri sürülemez). Cumhurbaşkanının kanunu yayımlamış olması da şekil veya esas davası açmasına engel değildir.',
+      '2709 m.148/2, 150, 151 · 6216 m.36, 37'
+    ),
+    qKarma(
+      11,
+      11,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 81. maddesinin dokuzuncu fıkrası (1200 sayılı Karar değişikliği) uyarınca Genel Kurulda bir kanun teklifinin maddeleri ve tümü hakkında yapılacak konuşma süreleri ile soru-cevap sürelerine ilişkin aşağıdaki bilgilerden hangisi yanlıştır?',
+      [
+        'Teklifin tümünün görüşülmesinden sonra 20 dakika komisyonla soru ve cevap işlemi yapılır.',
+        'Maddeler üzerinde soru ve cevap süresi 10 dakikadır.',
+        'Aksi Danışma Kurulunun teklifiyle kararlaştırılmamışsa teklifin tümü hakkında siyasi parti grupları ve komisyon adına konuşmalar 20’şer, üyeler adına konuşmalar 10’ar dakikadır.',
+        'Maddeler hakkında konuşma süreleri tümü üzerindeki konuşma sürelerinin yarısı kadardır (gruplar/komisyon 10’ar, üyeler 5’er dakika).',
+        'Teklifin tümü üzerinde yapılan görüşmelerde soru-cevap işlemi yalnızca Cumhurbaşkanı yardımcılarıyla karşılıklı sözlü tartışma biçiminde yapılır.',
+      ],
+      4,
+      '584 m.81/1-b ve 1200 sayılı Karar değişiklikleri uyarınca yürütme ("Hükümet") metinden çıkarıldığından, kanun teklifinin tümünün ve maddelerinin görüşülmesinde soru ve cevap işlemi "komisyonla" yapılır (tümünde 20 dakika, maddelerde 10 dakika).',
+      '584 m.81 (1200 S. Karar)'
+    ),
+    qKarma(
+      11,
+      12,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 90. maddesi ile 2709 sayılı Anayasa m.90 birlikte değerlendirildiğinde onaylanması TBMM’nin uygun bulma kanununa bağlı olan milletlerarası antlaşmaların yasalaşma usulüne ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Onaylanması kanunla uygun bulunmaya bağlı olan antlaşmalar Cumhurbaşkanınca genel gerekçesiyle TBMM Başkanlığına sunulur; Başkan gelen kâğıtlar listesinde yayımlar ve bunun üzerine milletvekilleri tarafından onaylanmasının uygun bulunduğuna dair kanun teklifi verilir.',
+        'Cumhurbaşkanı uygun bulma kanunu teklifini doğrudan kendisi imzalayıp Dışişleri Komisyonuna havale eder.',
+        'Milletlerarası antlaşmaların uygun bulunması hakkındaki kanun teklifleri Genel Kurulda gizli oyla oylanır.',
+        'TBMM onaylanmasını uygun bulduğu antlaşma metnindeki maddeleri değiştirerek yeni metni karşı devlete dikte eder.',
+        'Milletlerarası antlaşmaların onaylanmasının uygun bulunmasına dair teklifler Anayasa Mahkemesi onayından geçmeden Genel Kurula inemez.',
+      ],
+      0,
+      '584 m.90 (1200 S. Karar değişikliği) uyarınca Cumhurbaşkanı antlaşmayı genel gerekçesiyle TBMM Başkanlığına sunar; Başkan gelen kâğıtlar listesinde yayımlar ve milletvekilleri tarafından onaylanmasının uygun bulunduğuna dair kanun teklifi verilir. m.142 uyarınca uygun bulma kanun tekliflerinin tümü Genel Kurulda "açık oylama" ile oylanır.',
+      '2709 m.90 · 584 m.90, 142 · 244 m.2'
+    ),
+    qKarma(
+      11,
+      13,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 82. maddesi uyarınca Genel Kurulda "komisyon metninin önergelerden önce oylanması" usulü hangi şartla uygulanabilir?',
+      [
+        'Bir madde hakkında birçok önerge verilip madde önergelerle birlikte komisyona geri alındıktan sonra komisyonun kabul ettiği metnin önergelerden önce ve açık oyla oylanmasını komisyon üye tamsayısının salt çoğunluğuyla isterse, Genel Kurulda önergelerden önce komisyon metni oylanır ve kabul edilirse önergeler reddedilmiş sayılır.',
+        'Tek bir milletvekilinin sözlü istemi üzerine komisyon metni gizli oyla öncelikle oylanır.',
+        'Komisyon başkanı kendi şahsi kararıyla tüm önergeleri oylamadan kaldırabilir.',
+        'Yalnızca bütçe kanunu görüşmelerinde komisyon metni oylanabilir.',
+        'Önerge sahiplerine açık oylamadan önce konuşma hakkı hiçbir şekilde tanınmaz.',
+      ],
+      0,
+      '584 m.82 uyarınca komisyon, kabul ettiği metnin önergelerden önce ve açık oyla oylanmasını "üye tamsayısının salt çoğunluğuyla" isterse Genel Kurulda önergelerden önce komisyon metni oylanır (öncesinde önerge sahiplerinin 5’er dakika konuşma hakkı vardır); bu metin kabul edilirse önergeler reddedilmiş ve madde kabul edilmiş sayılır.',
+      '584 m.82'
+    ),
+    qKarma(
+      11,
+      14,
+      'İleri',
+      '2709 sayılı Anayasanın 89. maddesi ile 10 sayılı Resmî Gazete Hakkında CBK hükümleri birlikte değerlendirildiğinde bir kanun metninin Cumhurbaşkanınca kısmen geri gönderilmesinde yaşanan hukuki sonuçlara ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanı kanunun yalnız uygun bulmadığı maddelerini belirterek tümünü iade edebilir; uygun bulmadığı maddeler dışındaki maddeleri ise onaylayıp kısmen yürürlüğe sokabilir mi? Hayır — 2709 m.89/2 uyarınca Cumhurbaşkanı kısmen uygun bulmama durumunda dahi kanunun tamamını değil tümünü TBMM’ye geri gönderir; TBMM sadece uygun bulunmayan maddeleri görüşebilse de kanunun tümünün oylaması her halde yapılır.',
+        'TBMM yalnızca uygun bulunmayan maddeleri görüşmeye karar verirse dahi, 584 m.81 uyarınca kanunun tümünün oylaması her halde yapılır.',
+        'Cumhurbaşkanı tarafından geri gönderilen kanun yeni yasama döneminin başlamasına kadar sonuçlandırılamazsa 584 m.77 uyarınca hükümsüz sayılır.',
+        'Geri gönderilen kanunun uygun bulunmayan maddesini aynen kabul etmek için TBMM üye tamsayısının salt çoğunluğu (301) şarttır; 301 sağlanamazsa oylanan madde reddedilmiş sayılır.',
+        'Cumhurbaşkanı kısmen uygun bulmadığı kanunun uygun bulduğu maddelerini hemen Resmî Gazetede yayımlayıp yürürlüğe koyar, yalnız veto ettiği maddeleri TBMM’ye gönderir.',
+      ],
+      4,
+      '2709 m.89/2’ye göre Cumhurbaşkanı kısmen uygun bulmasa dahi kanunu bir bütün olarak (yayımlamadan!) geri gönderir; yani uygun bulduğu kısımları tek başına yayımlayıp kısmen yürürlüğe koyamaz (bu yetki 1982 Anayasasında yoktur, yalnız Anayasa değişikliklerinde kısmen halkoylaması da olmaz, tüm kanun gider). TBMM’de sadece uygun bulunmayan maddeler görüşülse dahi 584 m.81 gereği kanunun tümünün oylaması her halde yapılır ve tümü/maddeler için 301 (üye tamsayısının salt çoğunluğu) aranır.',
+      '2709 m.89 · 584 m.35, 77, 81'
+    ),
+    qKarma(
+      11,
+      15,
+      'İleri',
+      '2709 sayılı Anayasanın 87. maddesinde sayılan TBMM’nin görev ve yetkileri ile ilgili olarak 2017 Anayasa değişikliği sonrasında yürürlükten kaldırılan veya değişen yetkiler düşünüldüğünde aşağıdakilerden hangisi artık TBMM’nin görev ve yetkileri arasında yer almaz?',
+      [
+        'Bakanlar Kurulunu ve bakanları denetlemek ve Bakanlar Kuruluna belli konularda kanun hükmünde kararname çıkarma yetkisi vermek',
+        'Kanun koymak, değiştirmek ve kaldırmak',
+        'Bütçe ve kesinhesap kanun tekliflerini görüşmek ve kabul etmek',
+        'Genel ve özel af ilanına karar vermek',
+        'Milletlerarası antlaşmaların onaylanmasını uygun bulmak',
+      ],
+      0,
+      '2017 Anayasa değişikliği (6771 sy. Kanun) ile parlamenter sisteme özgü "Bakanlar Kurulunu ve bakanları denetlemek, güvensizlik oyuyla düşürmek ve Bakanlar Kuruluna KHK çıkarma yetkisi vermek" yetkileri Anayasanın 87. maddesinden tamamen çıkarılmıştır.',
+      '2709 m.87 (6771 sy. Kanun değişikliği)'
+    ),
+    qKarma(
+      11,
+      16,
+      'Orta',
+      '584 sayılı TBMM İçtüzüğünün 74. maddesi uyarınca bir milletvekilince verilen kanun teklifinin usul şartları bakımından eksik olması hâlinde tamamlattırma yetkisi kime aittir?',
+      [
+        'Teklifin havale edildiği komisyonlara',
+        'Cumhurbaşkanlığı Hukuk ve Mevzuat Genel Müdürlüğüne',
+        'Yargıtay Cumhuriyet Başsavcılığına',
+        'Anayasa Mahkemesi Raportörlüğüne',
+        'Danıştay Genel Sekreterliğine',
+      ],
+      0,
+      '584 m.74/3 uyarınca "Komisyonlar, şartlarına uymayan kanun tekliflerini, sahiplerine tamamlatmaya yetkilidirler." Teklifler gerekçesiyle birlikte Başkanlığa verilir ve Başkanlıkça komisyonlara doğrudan doğruya havale edilir.',
+      '584 m.74'
+    ),
+    qKarma(
+      11,
+      17,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 35. maddesinin üçüncü fıkrası ile 81. maddesi birlikte değerlendirildiğinde bir kanun teklifi hakkında esas komisyon raporunun hazırlanması ve genel kurulda oylanmasına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Komisyonlar kendilerine havale edilen kanun tekliflerini aynen veya değiştirerek kabul ya da reddedebilir, birbirleriyle ilgili gördüklerini birleştirerek görüşebilirler; ancak kanun teklifi edemez ve kanun tekliflerini bölerek ayrı ayrı metinler halinde Genel Kurula sunamazlar.',
+        'Esas komisyon kendine havale edilen bir teklifi beğenmezse onun yerine tamamen başka bir konuda yeni bir kanun teklifi yazabilir.',
+        'Esas komisyon bir kanun teklifini ikiye bölerek yarısını bu ay, diğer yarısını gelecek yıl ayrı teklif olarak Genel Kurula sunabilir.',
+        'Tali komisyonun raporunu vermemesi hâlinde esas komisyon hiçbir zaman rapor hazırlayamaz ve Genel Kurula sevk edemez.',
+        'Komisyonların reddettiği bir kanun teklifi raporu Genel Kurula hiç sunulmaz ve oylanmaz.',
+      ],
+      0,
+      '584 m.35/1-2 uyarınca komisyonlar teklifleri aynen/değiştirerek kabul veya reddedebilir ve ilgili gördüklerini birleştirebilirler; ancak kendileri kanun teklif edemez ve kanun tekliflerini bölerek ayrı ayrı metinler halinde Genel Kurula sunamazlar. Ayrıca m.23/5 gereği tali komisyonun süresi içinde görüş bildirmemesi esas komisyonun rapor hazırlamasına engel değildir; m.80 gereği ret raporu da Genel Kurul oylamasına sunulur.',
+      '584 m.23, 35, 80'
+    ),
+    qKarma(
+      11,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 89. maddesi ve 10 sayılı Resmî Gazete Hakkında CBK ile Anayasa Mahkemesi uygulaması birlikte düşünüldüğünde, TBMM Genel Kurulunda 10 Mayıs’ta kabul edilen bir kanun hakkında Cumhurbaşkanının tutumuna ilişkin aşağıdaki tarihlerden ve işlemlerden hangisi Anayasaya aykırıdır?',
+      [
+        'Cumhurbaşkanının 20 Mayıs’ta kanunun tümünü gerekçeli olarak TBMM’ye geri göndermesi',
+        'Cumhurbaşkanının 18 Mayıs’ta kanunu Resmî Gazetede yayımlaması',
+        'TBMM’nin geri gönderilen kanunu 28 Mayıs’ta 310 milletvekilinin kabul oyuyla aynen kabul etmesi üzerine Cumhurbaşkanının kanunu yayımlaması',
+        'Cumhurbaşkanının 22 Mayıs’ta kanunun 4. maddesini uygun bulmadığını belirterek kanunu kısmen (yalnız 1–3. maddelerini) Resmî Gazetede yayımlayıp 4. maddeyi TBMM’ye iade etmesi',
+        'TBMM’nin geri gönderilen kanunu 305 oyla değiştirmesi üzerine Cumhurbaşkanının değiştirilen kanunu tekrar TBMM’ye geri göndermesi',
+      ],
+      3,
+      '2709 m.89/2 uyarınca Cumhurbaşkanı kanunun bir kısmını uygun bulmasa dahi kanunu bir bütün olarak (yayımlamaksızın) geri gönderir; kısmen yayımlayıp yalnızca uygun bulmadığı maddeyi geri gönderemez (kısmi yayımlama yetkisi yoktur). 301+ oyla aynen kabulde yayımlamak zorundadır; Meclis değişiklik yaparsa CB yeniden geri gönderebilir.',
+      '2709 m.89'
+    ),
+    qKarma(
+      11,
+      19,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 91. maddesi uyarınca "temel kanun" olarak bölümler halinde görüşülmesine karar verilebilecek kanun tekliflerinin özellikleri ve karar alma süreciyle ilgili aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Bir hukuk dalını sistematik olarak bütünüyle veya kapsamlı şekilde değiştirecek genel ilkeleri içermesi gerekir.',
+        'Kişisel veya toplumsal yaşamın büyük bir bölümünü ilgilendirmesi ve kendi alanındaki özel kanunların dayandığı temel kavramları göstermesi gerekir.',
+        'İçtüzüğü bütünüyle veya kapsamlı olarak değiştiren veya yürürlüğe koyan teklifler de bu usulle görüşülebilir.',
+        'Temel kanun olarak görüşülmesine esas komisyonun veya grupların teklifi, Danışma Kurulunun oybirliği ile önerisi (ya da oybirliği sağlanamazsa siyasi parti gruplarının önerisi) üzerine Genel Kurulca karar verilir.',
+        'Temel kanunlarda bölümler maddeler okunmaksızın görüşülür ve bölümdeki bütün maddeler tek seferde paket halinde topluca oylanır.',
+      ],
+      4,
+      '584 m.91/a uyarınca temel kanunlarda "bölümler, maddeler okunmaksızın maddenin görüşülmesindeki usule göre ayrı ayrı görüşülür ve bölümdeki maddeler ayrı ayrı oylanır." Yani maddeler topluca tek seferde değil, ayrı ayrı oylanır!',
+      '584 m.91'
+    ),
+    qKarma(
+      11,
+      20,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 85. maddesinde düzenlenen "Tetkik Kurulu"nun görevi aşağıdakilerden hangisidir?',
+      [
+        'Kanun tekliflerini Anayasa dili ve kanun yazılış tekniği bakımından incelemek ve komisyonlara danışmanlık yapmak',
+        'Milletvekillerinin dokunulmazlık dosyalarında tanıkları yeminli olarak dinlemek',
+        'Siyasi partilerin kesinhesaplarını Sayıştay adına denetlemek',
+        'Cumhurbaşkanı yardımcılarının ceza soruşturmalarında iddianame düzenlemek',
+        'Yüksek Seçim Kurulunun kesin seçim sonuçlarını iptal etmek',
+      ],
+      0,
+      '584 m.85/1 uyarınca "Meclis Başkanlığı kanun tekliflerini Anayasa dili, kanun yazılış tekniği bakımından incelemekle görevli yeteri kadar uzmandan kurulu bir heyet teşkil eder. Bu heyet komisyonlara danışmanlık yapar."',
+      '584 m.85'
+    ),
+  ],
+};
+
+export const KARMA_PACK_12: AnayasaTestPack = {
+  id: 'anayasa-karma-12',
+  testNumber: 12,
+  title: 'Karma Test 12 · TBMM Bilgi Edinme-Denetim Yolları, Bütçe ve Kesin Hesap',
+  articleRange: '2709 m.98–100, 161–164 · 584 · 5018 · 6085',
+  focusSummary:
+    '2017 sonrası TBMM denetim yolları (yazılı soru, genel görüşme, Meclis araştırması, Meclis soruşturması), süreler/nisaplar, 5018/2709 bütçe takvimi, geçici bütçe ve Sayıştay Genel Uygunluk Bildirimi.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      12,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 98. maddesi (2017 değişikliği) ile 584 sayılı TBMM İçtüzüğünün 96–106. maddeleri birlikte değerlendirildiğinde TBMM’nin bilgi edinme ve denetim yollarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'TBMM; Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru yollarıyla bilgi edinme ve denetleme yetkisini kullanır.',
+        '2017 Anayasa değişikliği ve 2018 İçtüzük uyumu ile sözlü soru ve gensoru kurumları yürürlükten kaldırılmıştır.',
+        'Yazılı soru; Cumhurbaşkanı yardımcılarına veya bakanlara yazılı olarak sorulur ve en geç 15 gün içinde cevaplandırılır.',
+        'Yazılı soru önergesi yalnızca bir milletvekili tarafından imzalanır ve önergeye belge eklenemez.',
+        'Yazılı soru önergesi doğrudan Cumhurbaşkanının kendisine de yöneltilebilir ve Cumhurbaşkanı cevaplamazsa güvenoyu gündeme gelir.',
+      ],
+      4,
+      '2709 m.98/5 ve 584 m.96, 99 uyarınca yazılı soru "Cumhurbaşkanı yardımcıları ve bakanlara" sorulur (Cumhurbaşkanına yazılı soru sorulmaz ve güvenoyu kurumu 2017’de kaldırılmıştır!). Sözlü soru ve gensoru da kaldırılmıştır.',
+      '2709 m.98 · 584 m.96–99, 106'
+    ),
+    qKarma(
+      12,
+      2,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 104. ve 105. maddeleri ile 2709 sayılı Anayasanın 98. maddesi çerçevesinde "Meclis araştırması"na ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Meclis araştırması, belli bir konuda bilgi edinmek için yapılan incelemeden ibarettir ve siyasi parti grupları veya en az 20 milletvekili tarafından istenebilir.',
+        'Meclis Araştırma Komisyonu araştırmasını 3 ay içinde bitiremezse komisyona 1 aylık kesin süre verilir.',
+        'Devlet sırları ile ticari sırlar Meclis araştırması kapsamının dışında kalır.',
+        'Meclis Araştırma Komisyonu bakanlıklardan, mahalli idarelerden, üniversitelerden, KİT’lerden ve kamu yararına çalışan derneklerden bilgi istemek ve buralarda inceleme yapmak yetkisine sahiptir.',
+        'Meclis Araştırma Komisyonu yargı organlarının verdiği kesinleşmiş hükümleri bozma ve yargı organlarından derdest dosyalardaki gizli tanık ifadelerini inceleyip değiştirme yetkisine sahiptir.',
+      ],
+      4,
+      '2709 m.98, m.138 ve 584 m.104–105 uyarınca Meclis araştırması yalnızca bilgi edinmeye yöneliktir; yargı yetkisine müdahale edemez, kesinleşmiş veya derdest yargı kararlarını değiştiremez. Ayrıca Devlet sırları ile ticari sırlar Meclis araştırması kapsamı dışındadır.',
+      '2709 m.98, 138 · 584 m.102, 104, 105'
+    ),
+    qKarma(
+      12,
+      3,
+      'İleri',
+      '2709 sayılı Anayasanın 106. maddesi ile 584 sayılı TBMM İçtüzüğünün 107–113. maddeleri birlikte incelendiğinde görevde bulunan veya görevinden ayrılmış Cumhurbaşkanı yardımcıları ve bakanlar hakkında "Meclis soruşturması" sürecindeki yeter sayılar ve süreler bakımından aşağıdakilerden hangisi doğrudur?',
+      [
+        'Görevleriyle ilgili suç işledikleri iddiasıyla TBMM üye tamsayısının salt çoğunluğunun (301) vereceği önergeyle soruşturma açılması istenebilir; önerge en geç 1 ay içinde görüşülür ve üye tamsayısının beşte üçünün (360) gizli oyuyla soruşturma açılmasına karar verilir; Yüce Divana sevk kararı ise üye tamsayısının üçte ikisinin (400) gizli oyuyla alınır.',
+        'Önerge vermek için 120 milletvekili, soruşturma açmak için 301 oy, Yüce Divana sevk için ise 360 oy gerekir.',
+        'Soruşturma komisyonu yalnızca Anayasa Mahkemesi raportörlerinden oluşturulur ve çalışmalarını halka açık yürütür.',
+        'Soruşturma komisyonu raporunu 4 ayda verir ve 2 ay ek süre alabilir.',
+        'Yüce Divana sevk kararı verilirse dosya en geç 30 gün içinde Yargıtaya gönderilir.',
+      ],
+      0,
+      '2709 m.106/5–7 ve 584 m.107–112 uyarınca Meclis soruşturmasında tam üçlü eşik şöyledir: Önerge = üye tamsayısının salt çoğunluğu (301); 1 ay içinde görüşme -> Soruşturma açılması = 3/5 (360) gizli oy; 15 kişilik komisyon (3 kat adaydan ad çekme; 2 ay + 1 ay kesin süre); Rapor 10 günde dağıtılır ve 10 günde görüşülür -> Yüce Divana sevk = 2/3 (400) gizli oy (dosya en geç 7 gün içinde AYM’ye gönderilir).',
+      '2709 m.106 · 584 m.107–112'
+    ),
+    qKarma(
+      12,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 105. maddesi ile 584 sayılı TBMM İçtüzüğünün 114. maddesi uyarınca Cumhurbaşkanının cezai sorumluluğu nedeniyle hakkında Meclis soruşturması açılmasına ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Görevde bulunan veya görevden ayrılmış olan Cumhurbaşkanı hakkında, bir suç işlediği iddiasıyla TBMM üye tamsayısının salt çoğunluğunun (301) vereceği önergeyle soruşturma açılması istenebilir.',
+        'Önerge en geç 1 ay içinde görüşülür ve üye tamsayısının 3/5’inin (360) gizli oyuyla soruşturma açılmasına karar verilebilir.',
+        'Soruşturma açılmasına karar verilirse her siyasi partinin güçleri oranında vereceği 3 kat aday arasından ad çekmeyle 15 kişilik komisyon kurulur; raporunu 2 ay (+1 ay kesin) içinde sunar.',
+        'Rapor dağıtımından itibaren 10 gün içinde Genel Kurulda görüşülür ve üye tamsayısının 2/3’ünün (400) gizli oyuyla Yüce Divana sevk kararı alınabilir.',
+        'Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı, TBMM seçimlerinin yenilenmesine karar vererek Yüce Divan yargılamasını durdurabilir.',
+      ],
+      4,
+      '2709 m.105/4 açık hükmü uyarınca "Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı, seçim kararı alamaz!" Yani Meclis 3/5 oyla soruşturma açtığı andan itibaren Cumhurbaşkanının 116. maddedeki seçimleri yenileme yetkisi anayasal olarak kilitlenir.',
+      '2709 m.105 · 584 m.114'
+    ),
+    qKarma(
+      12,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 161. maddesi ile 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu birlikte değerlendirildiğinde merkezî yönetim bütçe kanun teklifinin hazırlanması, Meclise sunulması ve komisyon aşamasına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Cumhurbaşkanı bütçe kanun teklifini, malî yılbaşından en az yetmişbeş gün önce Türkiye Büyük Millet Meclisine sunar.',
+        'Bütçe teklifi Bütçe Komisyonunda (Plan ve Bütçe Komisyonunda) görüşülür; komisyon 55 gün içinde kabul ettiği metni Genel Kurulda görüşülmek üzere sunar.',
+        'Bütçe Komisyonunun 55 gün içinde kabul edeceği metin Genel Kurulda görüşülür ve malî yılbaşına kadar karara bağlanır.',
+        'Genel Kurulda üyeler gider artırıcı veya gelir azaltıcı önerge verebilirler ve bu önergeler salt çoğunlukla doğrudan bütçeye eklenir.',
+        'Bütçe kanununun süresinde yürürlüğe konulamaması hâlinde geçici bütçe kanunu çıkarılır.',
+      ],
+      3,
+      '2709 m.161/6 uyarınca "Türkiye Büyük Millet Meclisi üyeleri, Genel Kurulda kamu idare bütçeleri hakkında gider artırıcı veya gelir azaltıcı önerilerde bulunamazlar." (Ancak komisyon aşamasında böyle bir yasak yoktur, yasak Genel Kurul içindir!). Diğer süreler (75 gün önce CB sunar, 55 gün komisyon, mali yılbaşına kadar Genel Kurul) doğrudur.',
+      '2709 m.161 · 5018 m.18, 19'
+    ),
+    qKarma(
+      12,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 161. maddesinin dördüncü fıkrası (2017 değişikliği) uyarınca bütçe kanununun mali yılbaşına kadar yürürlüğe konulamaması ve geçici bütçe kanununun da çıkarılamaması hâlinde uygulanacak "bütçe yürütme mekanizması" aşağıdakilerden hangisidir?',
+      [
+        'Yeni bütçe kanunu kabul edilinceye kadar bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır.',
+        'Bütçe çıkmadığı için tüm kamu harcamaları ve memur maaş ödemeleri 3 ay süreyle durdurulur.',
+        'Cumhurbaşkanı tek başına çıkardığı bir Cumhurbaşkanlığı Kararnamesiyle yeni bir bütçe kanunu ilan eder.',
+        'Sayıştay Genel Kurulu önceki yıl bütçesini yarıya indirerek yürürlüğe koyar.',
+        'TBMM seçimleri 60 gün içinde otomatik olarak yenilenir.',
+      ],
+      0,
+      '2709 m.161/4 uyarınca "Bütçe kanununun süresinde yürürlüğe konulamaması halinde, geçici bütçe kanunu çıkarılır. Geçici bütçe kanununun da çıkarılamaması durumunda, yeni bütçe kanunu kabul edilinceye kadar bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır." Bu hüküm 2017 Anayasa değişikliği ile bütçe kilitlenmesini önlemek için getirilmiştir.',
+      '2709 m.161/4 · 5018 m.19'
+    ),
+    qKarma(
+      12,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 161. maddesi ile 5018 sayılı Kanun kapsamında "Bütçe Komisyonu (Plan ve Bütçe Komisyonu)"nun yapısına ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Plan ve Bütçe Komisyonu ile Kamu İktisadi Teşebbüsleri Komisyonu üyelerinin sayısı diğer komisyonlardan farklı olarak Danışma Kurulu değil 584 sayılı İçtüzük ve özel kanunlarla düzenlenmiştir; 2017 öncesi Anayasada yer alan "Bütçe Komisyonu 40 üyeden oluşur ve en az 25’i iktidar grubuna aittir" kuralı 2017 Anayasa değişikliğiyle Anayasadan çıkarılmıştır.',
+        '2709 sayılı Anayasanın 162. maddesinde hâlen Bütçe Komisyonunun 40 üyeden oluşacağı ve 25 üyenin iktidar partisine ait olacağı açıkça yazılıdır.',
+        'Bütçe Komisyonu üyelerinin yarısını Cumhurbaşkanı dışarıdan atar.',
+        'Bütçe Komisyonu bütçe teklifini en geç 15 gün içinde sonuçlandırmak zorundadır.',
+        'Bütçe kanunu Genel Kurulda gizli oyla kabul edilir.',
+      ],
+      0,
+      '2017 Anayasa değişikliği (6771 sy. Kanun) ile eski 162. maddedeki 40 üye / 25 iktidar üyesi kuralı yürürlükten kaldırılmış, bütçe hükümleri tek çatı olarak m.161’de düzenlenmiştir! Bütçe kanunu 584 m.142 gereği açık oyla oylanır.',
+      '2709 m.161 · 584 m.20, 142'
+    ),
+    qKarma(
+      12,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 164. maddesi ve 6085 sayılı Sayıştay Kanunu ile 5018 sayılı Kanun birlikte incelendiğinde "kesin hesap kanun teklifi" ve "Genel Uygunluk Bildirimi" süreçleriyle ilgili aşağıdaki sürelerden hangisi doğrudur?',
+      [
+        'Kesin hesap kanun teklifi ilgili olduğu malî yılın sonundan başlayarak en geç altı ay sonra Cumhurbaşkanı tarafından TBMM’ye sunulur; Sayıştay genel uygunluk bildirimini, ilişkin olduğu kesin hesap kanun teklifinin verilmesinden başlayarak en geç yetmişbeş gün içinde TBMM’ye sunar.',
+        'Kesin hesap teklifi malî yılın bitiminden itibaren 15 ay içinde TBMM’ye verilir; Sayıştay genel uygunluk bildirimini 1 yıl içinde sunar.',
+        'Kesin hesap kanun teklifini Sayıştay Başkanı hazırlar ve 60 gün içinde Cumhurbaşkanına sunar.',
+        'Kesin hesap kanun teklifi TBMM’ye verildikten sonra yeni yıl bütçe teklifinden ayrı bir takvimde, her yıl Şubat ayında oylanır.',
+        'Sayıştay’ın genel uygunluk bildirimi vermesi üzerine TBMM’nin ayrıca kesin hesabı onama veya denetleme yetkisi kalmaz.',
+      ],
+      0,
+      '2709 m.164 uyarınca merkezî yönetim kesin hesap kanun teklifleri, kanunda daha kısa bir süre kabul edilmemiş ise, ilgili olduğu malî yılın sonundan başlayarak en geç altı ay sonra Cumhurbaşkanı tarafından TBMM’ye sunulur. Sayıştay genel uygunluk bildirimini, kesin hesap kanun teklifinin verilmesinden başlayarak en geç 75 gün içinde TBMM’ye sunar; kesin hesap teklifi yeni yıl bütçe teklifiyle birlikte Bütçe Komisyonunca görüşülür ve Genel Kurula sunulur.',
+      '2709 m.164 · 5018 m.42 · 6085 m.43'
+    ),
+    qKarma(
+      12,
+      9,
+      'Orta',
+      '584 sayılı TBMM İçtüzüğünün 101–103. maddeleri uyarınca "genel görüşme" kurumuna ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Genel görüşme, toplumu ve Devlet faaliyetlerini ilgilendiren belli bir konunun TBMM Genel Kurulunda görüşülmesidir.',
+        'Genel görüşme açılması siyasi parti grupları veya en az 20 milletvekili tarafından Başkanlıktan bir önergeyle istenebilir.',
+        'Genel görüşme açılıp açılmamasına Genel Kurul işaret oyuyla karar verir.',
+        'Genel görüşme açılmasına karar verilirse, genel görüşmenin başlayacağı gün karar verilmesinden itibaren 48 saatten önce ve 7 tam günden sonra olamaz.',
+        'Genel görüşme sonucunda Genel Kurul, ilgili bakanı güvensizlik oyuyla görevden düşürebilir.',
+      ],
+      4,
+      'Genel görüşme bir bilgi edinme ve müzakere yoludur; sonunda herhangi bir yaptırım veya güvenoyu/güvensizlik oyu sonucuna bağlanmaz. Diğer seçeneklerdeki 20 MV/parti grubu istemi, işaret oyu ve 48 saat–7 tam gün kuralı 584 m.101–103 ile birebir uyumludur.',
+      '2709 m.98 · 584 m.101, 102, 103'
+    ),
+    qKarma(
+      12,
+      10,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 97, 99 ve 100. maddeleri uyarınca yazılı soruların kabul edilmeyeceği hâller ve başkanlıktan sorulara ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Başka bir kaynaktan kolayca öğrenilmesi mümkün olan konular ile tek amacı istişare sağlamaktan ibaret konular yazılı soru olarak Başkanlıkça kabul edilmez; Meclis Başkanının ve Başkanlık Divanının TBMM faaliyetleriyle ilgili görevleri hakkında ise Başkan veya görevlendireceği başkanvekillerince cevaplandırılmak üzere Başkanlıktan yazılı soru sorulabilir.',
+        'Milletvekilleri kişisel görüşlerini ve uzun hukuki belgeleri eklediği yazılı soru önergelerini bakanlara yöneltebilirler.',
+        'Tatil ve ara verme dönemlerinde yazılı soruların Başkanlıkça havale işlemi hiç yapılamaz.',
+        'Yazılı soru süresi içinde cevaplandırılmazsa bakan hakkında otomatik olarak Meclis soruşturması açılır.',
+        'Başkanlıktan sorular Genel Kurulda her hafta 1 saat sözlü olarak cevaplanır.',
+      ],
+      0,
+      '584 m.96, 97, 99, 100 uyarınca kısa, gerekçesiz, kişisel görüşsüz ve belgesiz yazılı soru önergeleri verilir; başka kaynaktan kolayca öğrenilebilen ve salt istişare amaçlı konular kabul edilmez (m.97). Tatil ve ara vermede havale yapılsa da 15 günlük süre tatil/ara vermeden sonra başlar; süresinde cevaplanmazsa gelen kâğıtlar listesinde ilan edilir (m.99). Başkanlıktan yalnızca yazılı soru sorulabilir (m.100).',
+      '584 m.96, 97, 99, 100'
+    ),
+    qKarma(
+      12,
+      11,
+      'İleri',
+      '2709 sayılı Anayasanın 161. maddesinin beşinci fıkrası ile 5018 sayılı Kanun kapsamında bütçe kanununa konulabilecek ve konulamayacak hükümlerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Bütçe kanununa, bütçe ile ilgili hükümler dışında hiçbir hüküm konulamaz.',
+        'Merkezî yönetim bütçesiyle verilen ödenek, harcanabilecek miktarın sınırını gösterir ve harcanabilecek miktar sınırının Cumhurbaşkanlığı Kararnamesiyle aşılabileceğine dair bütçe kanununa hüküm konulamaz.',
+        'Bütçe kanununda mevcut kanunları kalıcı olarak değiştiren torba yasa niteliğindeki hükümlere yer verilmesi Anayasa m.161’e aykırıdır.',
+        'Bütçe kanunuyla verilen ödenek üstü harcama yetkisinin Cumhurbaşkanı kararnamesiyle sınırsız artırılabileceği Anayasada kabul edilmiştir.',
+        'Merkezî yönetim kapsamındaki kamu idarelerinin gelir ve giderleri bütçe kanunu çerçevesinde yürütülür.',
+      ],
+      3,
+      '2709 m.161/5 uyarınca "Merkezî yönetim bütçesiyle verilen ödenek, harcanabilecek miktarın sınırını gösterir. Harcanabilecek miktar sınırının Cumhurbaşkanlığı Kararnamesiyle aşılabileceğine dair bütçe kanununa hüküm konulamaz." Ayrıca m.161/8 gereği bütçe kanununa bütçe ile ilgili hükümler dışında hiçbir hüküm konulamaz.',
+      '2709 m.161/5, 8 · 5018 m.20'
+    ),
+    qKarma(
+      12,
+      12,
+      'İleri',
+      '2709 sayılı Anayasanın 105. ve 106. maddeleri ile 584 sayılı TBMM İçtüzüğünün 113–114. maddeleri birlikte incelendiğinde hem Cumhurbaşkanı hem de Cumhurbaşkanı yardımcısı veya bakanlar hakkında açılan Meclis soruşturmalarında "siyasi parti grupları" ve "Yüce Divan sonucu"na dair aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Siyasi parti gruplarında Meclis soruşturmasıyla ilgili görüşme yapılamaz ve karar alınamaz; ancak komisyon üyelikleri için aday tespiti amacıyla seçim yapılabilir.',
+        'Cumhurbaşkanı veya bakan hakkında Yüce Divana sevk kararı alınması durumunda dahi, oylama sonucundan bağımsız olarak görevleri derhal sona erer mi? Hayır — 2709 m.106/9 ve m.105/5 gereği yalnız Yüce Divanda seçilmeye engel bir suçtan mahkûm edilen Cumhurbaşkanının, Cumhurbaşkanı yardımcısının veya bakanın görevi sona erer; sevk anında görev sona ermez.',
+        'Komisyonun Yüce Divana sevk etmeme yönündeki raporunun reddi, ancak Yüce Divana sevke dair verilen ve sevk kararının hangi ceza hükmüne dayanacağını gösteren bir önergenin kabulüyle mümkün olur.',
+        'Soruşturma komisyonu çalışmaları gizlidir ve bu komisyona kendi üyeleri dışındaki milletvekilleri katılamaz.',
+        'Cumhurbaşkanı yardımcısı hakkında Meclis soruşturması sonucunda Yüce Divana sevk kararı verildiğinde kişinin görevi o gün otomatik olarak sona erer.',
+      ],
+      4,
+      '2709 m.106/9 ("Yüce Divanda seçilmeye engel bir suçtan mahkûm edilen Cumhurbaşkanı yardımcısı veya bakanın görevi sona erer") ve m.105/5 uyarınca görevin sona ermesi Yüce Divana sevk kararında değil, Yüce Divanda seçilmeye engel bir suçtan "mahkûmiyet" halinde gerçekleşir (2017 değişikliği öncesi parlamenter sistemde Bakanın Yüce Divana sevkiyle bakanlık düşerdi, 2017 sonrası bu kural değişmiştir!).',
+      '2709 m.100, 105/5, 106/9 · 584 m.110–114'
+    ),
+    qKarma(
+      12,
+      13,
+      'İleri',
+      '2709 sayılı Anayasanın 163. maddesi ve 5018 sayılı Kanunun 19. maddesi uyarınca bütçelerde ödenek aktarımı ve değişiklik yapılması usulü aşağıdakilerden hangisidir?',
+      [
+        'Merkezî yönetim bütçesi ile verilen ödeneklerin toplam tutarını veya bütçeler arası aktarmaları değiştiren işlemler, Anayasa m.163 uyarınca ancak kanunla yapılabilir; ödenek sınırının CBK ile aşılması mümkün değildir.',
+        'Bütçelerde ödenek değişikliği ve ek ödenek verme yetkisi doğrudan Cumhurbaşkanlığı Kararnamesine bırakılmıştır.',
+        'Sayıştay, TBMM’ye sormadan bakanlık bütçeleri arasında ödenek aktarımı yapabilir.',
+        'Plan ve Bütçe Komisyonu Genel Kurul oylaması olmadan ek bütçe kanunu çıkarabilir.',
+        'Geçici bütçe kanunları Genel Kurulda gizli oyla ve 2/3 çoğunlukla kabul edilir.',
+      ],
+      0,
+      '2709 m.161/5 ve m.163 uyarınca bütçelerle verilen ödenekler yalnızca kanunla artırılabilir veya bütçeler arası aktarmaya konu edilebilir; harcanabilecek miktar sınırının CBK ile aşılabileceğine dair hüküm dahi bütçe kanununa konulamaz. (Yalnız 5018 m.21 kapsamındaki kurum içi belirli sınırlı aktarmalar kanuni izne dayalıdır).',
+      '2709 m.161, 163 · 5018 m.21'
+    ),
+    qKarma(
+      12,
+      14,
+      'İleri',
+      '2709 sayılı Anayasanın 164. maddesi ve 6085 sayılı Sayıştay Kanunu çerçevesinde TBMM adına yapılan mali denetime ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Sayıştay, merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının bütün gelir ve giderleri ile mallarını Türkiye Büyük Millet Meclisi adına denetlemekle görevlidir.',
+        'Mahalli idarelerin hesap ve işlemlerinin denetimi ve kesin hükme bağlanması da Sayıştay tarafından yapılır.',
+        'Sayıştay’ın kesin hükümleri hakkında ilgililer yazılı bildirim tarihinden itibaren 15 gün içinde bir kereye mahsus olmak üzere karar düzeltilmesi isteminde bulunabilirler.',
+        'Sayıştay kararlarına karşı idari yargı yoluna başvurulamaz.',
+        'Sayıştay denetimine tabi olan idari makamların gizli nitelikteki Devlet mallarına ilişkin hesapları da Sayıştay tarafından değil TBMM Dilekçe Komisyonunca kesin hükme bağlanır.',
+      ],
+      4,
+      '2709 m.160/2’ye göre TSK elindeki Devlet mallarının TBMM adına denetlenmesi usulü bile millî savunma hizmetlerinin gerektirdiği gizlilik esaslarına uygun olarak "kanunla" Sayıştay çerçevesinde düzenlenir (6085 sy. Kanun uyarınca gizlilik kaydıyla denetlenir); TBMM Dilekçe Komisyonu kesin hüküm vermez.',
+      '2709 m.160, 164 · 6085 m.4, 54'
+    ),
+    qKarma(
+      12,
+      15,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 107–114. maddeleri uyarınca Meclis soruşturması önergesi ile Meclis araştırması önergesinin karşılaştırılması bakımından aşağıdakilerden hangisi doğrudur?',
+      [
+        'Meclis araştırması önergesi siyasi parti grupları veya en az 20 milletvekilince verilebilir ve görüşmeler işaretle oylamayla sonuçlanırken; Meclis soruşturması önergesi için TBMM üye tamsayısının salt çoğunluğu (301) gerekir, siyasi parti grupları önerge veremez ve oylamalar gizli oyla yapılır.',
+        'Her iki önerge türü de en az 20 milletvekiliyle verilebilir ve gizli oyla oylanır.',
+        'Meclis soruşturması komisyonu 3 ay + 1 ay sürede, Meclis araştırması komisyonu ise 2 ay + 1 ay sürede rapor verir.',
+        'Meclis araştırması yalnız yürütmenin cezai sorumluluğunu tespit edip Yüce Divana sevk etmek için açılır.',
+        'Meclis soruşturması önergesi için 120 milletvekilinin imzası yeterlidir.',
+      ],
+      0,
+      'Karşılaştırma: Meclis araştırması 20 MV veya parti grubunca istenir, komisyon süresi 3 ay + 1 aydır, işaret oyuyla karar verilir. Meclis soruşturması ise yalnız üye tamsayısının salt çoğunluğu (301 MV) imzasıyla verilir (parti grupları önerge veremez, görüşemez), komisyon süresi 2 ay + 1 aydır ve açılması (360) ile Yüce Divana sevki (400) gizli oyla yapılır.',
+      '2709 m.98, 100, 105, 106 · 584 m.102–114'
+    ),
+    qKarma(
+      12,
+      16,
+      'Orta',
+      '2709 sayılı Anayasa m.165 ve 3346 sayılı Kanun kapsamında Kamu İktisadi Teşebbüslerinin (KİT) TBMM tarafından denetimine ilişkin esaslar hangi kurum ve komisyon aracılığıyla yürütülür?',
+      [
+        'TBMM Kamu İktisadi Teşebbüsleri Komisyonu ve Sayıştay denetim raporları çerçevesinde',
+        'Kamu Denetçiliği Kurumu Genel Kurulu tarafından',
+        'TİHEK ve Rekabet Kurulu ortak toplantısıyla',
+        'Yüksek Seçim Kurulu Denetim Dairesince',
+        'Yargıtay Hukuk Genel Kurulu tarafından',
+      ],
+      0,
+      '2709 m.165 ve 3346 sayılı Kanun ile 584 m.20 uyarınca sermayesinin yarısından fazlası doğrudan doğruya veya dolaylı olarak Devlete ait olan kamu kuruluş ve ortaklıklarının TBMM’ce denetlenmesi esasları kanunla (3346) düzenlenir; bu görev Sayıştay raporlarıyla birlikte TBMM KİT Komisyonu eliyle yürütülür.',
+      '2709 m.165 · 3346 m.1 · 584 m.20'
+    ),
+    qKarma(
+      12,
+      17,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 114. maddesinin ikinci fıkrası uyarınca Cumhurbaşkanı hakkında bir suç işlediği iddiasıyla verilen Meclis soruşturması önergesinin Genel Kurul gündemine alınma ve görüşülme takvimi nasıldır?',
+      [
+        'Önerge derhal TBMM’nin bilgisine sunulur, soruşturulması istenen Cumhurbaşkanına bildirilir, bilgisine sunulmasından başlayarak 7 gün sonraki birleşimin gündemine alınır ve her durumda en geç 1 ay içinde görüşülür.',
+        'Önerge Başkanlığa verildiği gün hiç beklenmeden aynı oturumda gizli oyla karara bağlanır.',
+        'Önerge öncelikle Anayasa Mahkemesi Başkanlık Divanının ön iznine gönderilir ve 60 gün beklenir.',
+        'Önerge yalnızca tatil döneminden sonraki ilk yasama yılında görüşülebilir.',
+        'Cumhurbaşkanı Genel Kurul veya komisyon aşamalarında hiçbir şekilde yazılı savunma gönderemez.',
+      ],
+      0,
+      '584 m.114/2’ye göre "Meclis, önergeyi her durumda en geç bir ay içinde görüşür. Bu önerge derhal Türkiye Büyük Millet Meclisinin bilgisine sunulur; soruşturulması istenen Cumhurbaşkanına bildirilir ve Türkiye Büyük Millet Meclisinin bilgisine sunulmasından başlayarak yedi gün sonraki birleşimin gündemine alınır." Ayrıca m.114/11 uyarınca Cumhurbaşkanı isterse savunmasını yazılı olarak da gönderebilir ve bu savunma Genel Kurulda aynen okunur.',
+      '2709 m.105 · 584 m.114'
+    ),
+    qKarma(
+      12,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 164. maddesi ve 5018 sayılı Kanun kapsamında bir yasama yılı sonunda kesin hesap kanun teklifi ve genel uygunluk bildiriminin Meclise sunulmuş olmasına rağmen, ilgili bakanlık hesaplarında hukuka aykırılık tespit eden Sayıştay ile vergi/mali sorumluluk konusunda inceleme yapan Danıştay arasında karar uyuşmazlığı doğmuştur. Anayasanın 160. maddesi gereğince hangi yargı/denetim organının kararı esas alınır?',
+      [
+        'Vergi, benzeri mali yükümlülükler ve ödevler hakkında Danıştay ile Sayıştay kararları arasındaki uyuşmazlıklarda Danıştay kararları esas alınır.',
+        'Her türlü uyuşmazlıkta mutlaka Sayıştay Genel Kurulu kararı esas alınır.',
+        'Uyuşmazlığı TBMM Hesapları İnceleme Komisyonu nihai olarak çözer.',
+        'Karar uyuşmazlığı Yüksek Seçim Kurulunca karara bağlanır.',
+        'Vergi uyuşmazlıklarında Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı kesin karar verir.',
+      ],
+      0,
+      '2709 m.160/3’ün açık hükmü: "Vergi, benzeri mali yükümlülükler ve ödevler hakkında Danıştay ile Sayıştay kararları arasındaki uyuşmazlıklarda Danıştay kararları esas alınır."',
+      '2709 m.160/3 · 6085 m.52'
+    ),
+    qKarma(
+      12,
+      19,
+      'İleri',
+      '2709 sayılı Anayasanın 161. maddesi ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun "bütçe türleri ve kapsamı" hükümleri birlikte değerlendirildiğinde aşağıdakilerden hangisi 5018 sayılı Kanuna ekli cetvellerde yer alan "merkezî yönetim bütçesi" kapsamındaki idarelerden biri değildir?',
+      [
+        'Belediyeler ve il özel idareleri (mahallî idareler)',
+        'Genel bütçe kapsamındaki kamu idareleri (I sayılı cetvel — TBMM, Cumhurbaşkanlığı, Bakanlıklar, Yüksek Mahkemeler vb.)',
+        'Özel bütçeli idareler (II sayılı cetvel — Üniversiteler, YÖK, KDK, TÜBİTAK vb.)',
+        'Düzenleyici ve denetleyici kurumlar (III sayılı cetvel — RTÜK, BDDK, EPDK, KVKK vb.)',
+        'Sayıştay ve Anayasa Mahkemesi bütçeleri (I sayılı cetvel)',
+      ],
+      0,
+      '5018 sayılı Kanun m.12 uyarınca Merkezî Yönetim Bütçesi I sayılı cetvel (Genel Bütçe), II sayılı cetvel (Özel Bütçeli İdareler) ve III sayılı cetvelden (Düzenleyici ve Denetleyici Kurumlar) oluşur. Mahallî idareler (belediyeler, il özel idareleri ve bunların birlikleri) ile Sosyal Güvenlik Kurumları (IV sayılı cetvel) merkezî yönetim bütçesi dışındadır.',
+      '2709 m.161 · 5018 m.12'
+    ),
+    qKarma(
+      12,
+      20,
+      'İleri',
+      'Bir milletvekili Genel Kurulda bütçe kanun teklifinin tümü ve maddeleri görüşülürken kendi ilindeki bir hastanenin yapımı için bütçeye 500 milyon TL yeni ödenek eklenmesine dair değişiklik önergesi sunmuş ve ayrıca bütçe kanununun tümünün oylamasında gizli oylama yapılmasını teklif etmiştir. 2709 m.161 ve 584 m.142, 147 ışığında TBMM Başkanlığının tutumu ne olmalıdır?',
+      [
+        'Her iki istemi de reddetmelidir; çünkü Anayasa m.161/6 gereğince Genel Kurulda üyeler gider artırıcı öneride bulunamaz ve İçtüzük m.142–147 uyarınca bütçe kanununun oylanması zorunlu olarak açık oyla yapılır, gizli oylama yapılamaz.',
+        'Gider artırıcı önergeyi oylamaya sunmalı ancak gizli oylama talebini kabul etmelidir.',
+        'Her iki istemi de 20 milletvekili imzası varsa Genel Kurulun takdirine bırakmalıdır.',
+        'Bütçe önergelerini yalnız KİT Komisyonuna havale etmelidir.',
+        'Milletvekiline gider artırıcı önerge verdiği için Meclisten geçici çıkarma cezası vermelidir.',
+      ],
+      0,
+      '2709 m.161/6 gereği Genel Kurulda üyeler gider artırıcı veya gelir azaltıcı önerge veremezler. Ayrıca 584 m.142 bütçe kanununun açık oylamaya tabi olduğunu belirtir ve m.147/1 gereği açık oylamanın zorunlu olduğu hallerde gizli oylama yapılamaz!',
+      '2709 m.161/6 · 584 m.142, 147'
+    ),
+  ],
+};

@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2893', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2893_P05_06: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2893-test-05',
+    testNumber: 5,
+    title: 'Test 05 · Türk Bayrağı Kanunu Yasaklar ve Sınırlamalar (m. 7)',
+    articleRange: '2893 s. K. m. 7',
+    focusSummary: 'Yırtık, sökük, yamalı, kirli bayrak yasağı; elbise, masa örtüsü, yer örtüsü yapılması ve siyasi parti amblemlerinde kullanım yasağı.',
+    durationMinutes: 25,
+    questions: [
+      q(5, 1, 'Temel',
+        '2893 sayılı Kanun m.7 uyarınca yırtık, sökük, yamalı, delik, kirli, soluk veya buruşuk Türk Bayrağının kullanılması yasak mıdır?',
+        [
+          'Evet, bu durumda olan bayrakların kullanılması kesinlikle yasaktır',
+          'Serbesttir, istenildiği gibi kullanılabilir',
+          'Sadece evde kullanılabilir',
+          'Yırtık bayraklar tamir edilip asılır',
+          'Kanun bu konuda hüküm içermez',
+        ],
+        0,
+        '2893 m.7 gereğince yırtık, kirli, soluk ve buruşuk bayrakların kullanılması yasaktır.',
+        '2893 s. Kanun m.7'
+      ),
+      q(5, 2, 'Orta',
+        '2893 sayılı Kanun m.7 uyarınca Türk Bayrağının elbise, üniforma veya kıyafet olarak dikilmesi ve giyilmesi yasal mıdır?',
+        [
+          'Kesinlikle yasaktır; Türk Bayrağı elbise veya kıyafet yapılması yasaktır',
+          'Serbesttir, her türlü kıyafet dikilebilir',
+          'Sadece sporcular giyebilir',
+          'Yalnızca askerler giyebilir',
+          'Özel izinle giyilir',
+        ],
+        0,
+        'Bayrağın elbise, mont veya benzeri giysi olarak yapılması ve giyilmesi yasaktır.',
+        '2893 s. Kanun m.7'
+      ),
+      q(5, 3, 'İleri',
+        '2893 sayılı Kanun m.7 uyarınca Türk Bayrağının masa örtüsü, yer örtüsü veya oturma minderi olarak serilmesi / kullanılması hukuken nasıl değerlendirilir?',
+        [
+          'Kesinlikle yasaktır (resmi yemin masaları ve makam masaları hariç, genel kullanımda masa veya yer örtüsü yapılamaz)',
+          'Her evde masa örtüsü olabilir',
+          'Piknikte yer örtüsü olarak serilebilir',
+          'Serbesttir',
+          'Sadece restoranlarda kullanılır',
+        ],
+        0,
+        'Bayrak masa örtüsü veya yer örtüsü yapılamaz (resmi yemin masaları istisnadır).',
+        '2893 s. Kanun m.7'
+      ),
+      q(5, 4, 'Temel',
+        '2893 sayılı Kanun m.7 uyarınca siyasi partilerin, derneklerin, sendika veya ticari kuruluşların amblem, flama ve logolarında Türk Bayrağının fon veya esas olarak kullanılması yasal mıdır?',
+        [
+          'Kesinlikle yasaktır; siyasi parti ve derneklerin amblem/flamalarında Türk Bayrağı kullanılamaz',
+          'Serbesttir, dileyen parti bayrağı amblemine koyabilir',
+          'Sadece iktidar partisi kullanabilir',
+          'İçişleri bakanı izin verirse kullanılır',
+          'Ticari markalarda serbesttir',
+        ],
+        0,
+        'Siyasi parti ve dernek amblem/flamalarında Türk Bayrağının kullanılması 2893 m.7 ile yasaklanmıştır.',
+        '2893 s. Kanun m.7'
+      ),
+      q(5, 5, 'Orta',
+        '2893 sayılı Kanun m.7 uyarınca Türk Bayrağına saygısızlıkta bulunmak, yırtmak, yakmak veya kirletmek hangi kanun kapsamında suç teşkil eder?',
+        [
+          'Türk Ceza Kanunu (TCK m.300: Devletin egemenlik alametlerini aşağılama suçu)',
+          'Sadece Kabahatler Kanunu',
+          'İş Kanunu',
+          'Tüketici Kanunu',
+          'Suç teşkil etmez',
+        ],
+        0,
+        'Bayrağı yakma, yırtma ve aşağılama fiilleri TCK m.300 kapsamında ağır hapis cezası gerektiren suçtur.',
+        '2893 s. Kanun m.7, 8; TCK m.300'
+      ),
+      q(5, 6, 'İleri',
+        '2893 sayılı Kanun m.7 uyarınca bayrağın amblem veya fon olarak ticari ürünlerde (ambalaj, poşet vb.) izinsiz kullanılması yasak mıdır?',
+        [
+          'Evet, ticari kuruluşların amblemlerinde veya fonlarında kullanılması yasaktır',
+          'Serbesttir, ticareti canlandırır',
+          'Sadece Türk malı logolarında kullanılır',
+          'Para ödenirse serbesttir',
+          'Belediye izin verirse kullanılır',
+        ],
+        0,
+        'Ticari kuruluşların amblem ve fonlarında Türk Bayrağının kullanılması yasaktır.',
+        '2893 s. Kanun m.7'
+      ),
+      q(5, 7, 'Temel',
+        '2893 sayılı Kanun m.7 uyarınca resmi yemin törenlerinde masa üzerine Türk Bayrağı serilmesi hukuka uygun mudur?',
+        [
+          'Evet, resmi yemin masaları ve protokol masalarında kanuni usullere uygun olarak Türk Bayrağı serilebilir',
+          'Asla serilemez',
+          'Sadece okul masalarına serilir',
+          'Yasak kapsamındadır',
+          'Vali izin verirse serilir',
+        ],
+        0,
+        'Resmi yemin ve protokol masaları bu yasağın istisnaları arasındadır (serilebilir).',
+        '2893 s. Kanun m.7; Tüzük'
+      ),
+      q(5, 8, 'Orta',
+        '2893 sayılı Kanun m.7 uyarınca kullanılamayacak duruma gelen (yıpranan) Türk Bayraklarının imha edilmesi veya bertaraf edilmesi usulü nasıldır?',
+        [
+          'Tüzükte gösterilen usullere göre (saygıyla yakılmaksızın veya özel yöntemlerle) imha edilir',
+          'Çöp bidonuna atılır',
+          'Yırtılıp sokağa atılır',
+          'Satılır',
+          'Halı yapılır',
+        ],
+        0,
+        'Yıpranan bayraklar tüzükteki saygı kurallarına uygun olarak imha edilir.',
+        '2893 s. Kanun m.7; Tüzük'
+      ),
+      q(5, 9, 'Temel',
+        '2893 sayılı Kanun m.7 uyarınca bayrağın üzerine herhangi bir yazı, resim veya amblem basılması yasak mıdır?',
+        [
+          'Evet; kanunda belirtilen resmi şekil ve ölçüler dışında bayrağın üzerine harf, sayı, resim veya logo basılması yasaktır',
+          'Dileyen dilediği yazıyı yazabilir',
+          'Sadece şirket isimleri yazılır',
+          'Reklam sloganı yazılabilir',
+          'Serbesttir',
+        ],
+        0,
+        'Bayrağın üzerine resmi cetvel dışı yazı, resim veya reklam konulması yasaktır.',
+        '2893 s. Kanun m.2, 7'
+      ),
+      q(5, 10, 'İleri',
+        '2893 sayılı Kanun m.7 uyarınca spor müsabakalarında taraftarların bayrağı kaşkol, atkı veya bandana olarak boyunlarına takması kanuni açıdan nasıl değerlendirilir?',
+        [
+          'Kıyafet/giysi yasağı kapsamında değerlendirilebilir; ancak taraftarların bayrağı omuzlarına pelerin gibi örtmesi veya elde sallaması saygı kurallarına uygun olmak şartıyla gelenekselleşmiştir (ancak elbise/pantolon gibi dikilmesi yasaktır)',
+          'Tamamen suçtur',
+          'Her türlü kıyafet serbesttir',
+          'Sadece futbolcular takabilir',
+          'Polis gözaltına alır',
+        ],
+        0,
+        'Bayrağın elbise/pantolon gibi dikilmesi yasaktır; omuzlara pelerin gibi alınması veya elde taşınması saygı çerçevesinde kabul görür.',
+        '2893 s. Kanun m.7'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2893-test-06',
+    testNumber: 6,
+    title: 'Test 06 · Türk Bayrağı Kanunu Cezalar ve İdari Yaptırımlar (m. 8)',
+    articleRange: '2893 s. K. m. 8',
+    focusSummary: 'İdari para cezaları, yetkili mülki amir (vali/kaymakam) cezalandırma yetkisi ve TCK m.300 adli yargı ayrımı.',
+    durationMinutes: 25,
+    questions: [
+      q(6, 1, 'Temel',
+        '2893 sayılı Kanun m.8 uyarınca Kanun hükümlerine ve yasaklarına (örn. yırtık bayrak asma, ticari kullanım) aykırı hareket edenlere verilecek yaptırım nedir?',
+        [
+          'Mahalli en büyük mülki amir (vali veya kaymakam) tarafından idari para cezası verilir',
+          'Doğrudan idam cezası',
+          'Müebbet hapis cezası',
+          'Belediye encümeni kınaması',
+          'Hiçbir yaptırımı yoktur',
+        ],
+        0,
+        '2893 m.8 gereğince kabahat niteliğindeki aykırılıklara mahallin en büyük mülki amiri tarafından idari para cezası verilir.',
+        '2893 s. Kanun m.8'
+      ),
+      q(6, 2, 'Orta',
+        '2893 sayılı Kanun m.8 uyarınca idari para cezası vermeye yetkili makam kimdir?',
+        [
+          'Mahallin en büyük mülki amiri (Vali veya Kaymakam)',
+          'Cumhuriyet Başsavcısı',
+          'Asliye Ceza Hakimi',
+          'Belediye Başkanı',
+          'Okul müdürü',
+        ],
+        0,
+        '2893 m.8 açıkça mülki amiri (vali/kaymakam) yetkili kılmaktadır.',
+        '2893 s. Kanun m.8'
+      ),
+      q(6, 3, 'İleri',
+        '2893 sayılı Kanun m.8 ile Türk Ceza Kanunu (TCK) m.300 arasındaki temel sınır ve ayrım nedir?',
+        [
+          '2893 m.8 kabahat niteliğindeki (yırtık bayrak asma, izinsiz kullanım vb.) fiillere idari para cezası verir; TCK m.300 ise bayrağı alenen yırtma, yakma veya aşağılama gibi ağır suçlara hapis cezası öngörür',
+          'İkisi de aynı cezayı verir',
+          'TCK m.300’ü kaymakam uygular',
+          '2893 m.8 hapis cezası verir',
+          'Hiçbir fark yoktur',
+        ],
+        0,
+        'Kabahatler mülki amirce idari para cezasıyla, TCK m.300 ise adli mahkemelerce hapis cezasıyla cezalandırılır.',
+        '2893 s. Kanun m.8; TCK m.300'
+      ),
+      q(6, 4, 'Temel',
+        '2893 sayılı Kanun m.8 uyarınca verilen idari para cezalarına karşı hangi yargı merciine itiraz edilebilir?',
+        [
+          'Sulh Ceza Hakimliğine',
+          'İdare Mahkemesine',
+          'Yargıtaya',
+          'Anayasa Mahkemesine',
+          'Danıştaya',
+        ],
+        0,
+        'Kabahatler Kanunu uyarınca idari para cezalarına karşı Sulh Ceza Hakimliğine itiraz edilir.',
+        '5326 s. Kabahatler Kanunu m.27; 2893 s. K.'
+      ),
+      q(6, 5, 'Orta',
+        '2893 sayılı Kanun m.8 uyarınca verilen idari para cezaları hangi bütçeye gelir kaydedilir?',
+        [
+          'Genel bütçeye (Hazineye)',
+          'Belediye bütçesine',
+          'Valilik özel idaresine',
+          'Kızılay derneğine',
+          'Okul aile birliğine',
+        ],
+        0,
+        'İdari para cezaları genel bütçeye gelir kaydedilir.',
+        'Kabahatler Kanunu; 2893 s. K.'
+      ),
+      q(6, 6, 'İleri',
+        '2893 sayılı Kanun m.8 ve Kabahatler Kanunu hükümleri göz önüne alındığında, idari para cezasında zamanaşımı süresi nedir?',
+        [
+          'Kabahatler Kanunundaki genel zamanaşımı süreleri uygulanır',
+          'Zamanaşımı yoktur, ömür boyu aranır',
+          '10 yıldır',
+          '24 saattir',
+          '1 haftadır',
+        ],
+        0,
+        'İdari para cezalarında Kabahatler Kanunundaki genel soruşturma ve tahsil zamanaşımı kuralları geçerlidir.',
+        'Kabahatler Kanunu m.20; 2893 s. K.'
+      ),
+      q(6, 7, 'Temel',
+        '2893 sayılı Kanun m.8 uyarınca mülki amir tarafından ceza kesilmeden önce ilgiliye savunma hakkı tanınır mı?',
+        [
+          'Evet, Kabahatler Kanunu gereğince idari yaptırım kararından önce savunma hakkı tanınır',
+          'Savunma hakkı kesinlikle yoktur',
+          'Sadece avukat savunma yapar',
+          'Savunma 1 yıl sonra alınır',
+          'Yazılı savunma yasaktır',
+        ],
+        0,
+        'İdari yaptırım kararlarından önce ilgiliye savunma hakkı verilmesi hukuki dinlenilme hakkının gereğidir.',
+        'Kabahatler Kanunu m.26; Anayasa m.36'
+      ),
+      q(6, 8, 'Orta',
+        '2893 sayılı Kanun m.8 kapsamında bir ticari işletmenin bayrağı amblem olarak kullandığı tespit edilirse kaymakamlık ne yapar?',
+        [
+          'İdari para cezası verir ve aykırılığın giderilmesini (kaldırılmasını) ister',
+          'İşletmeyi dinamitle patlatır',
+          'Müdürünü mahkemeye atar',
+          'Hiçbir şey yapamaz',
+          'İşletmeye el koyar',
+        ],
+        0,
+        'Mülki amir idari para cezası keser ve aykırı durumun ortadan kaldırılmasını sağlar.',
+        '2893 s. Kanun m.8'
+      ),
+      q(6, 9, 'Temel',
+        '2893 sayılı Kanun m.8 uyarınca idari para cezaları her yıl yeniden değerleme oranına göre artırılır mı?',
+        [
+          'Evet, Vergi Usul Kanunu hükümleri uyarınca her yıl yeniden değerleme oranında artırılır',
+          'Asla artırılamaz, kanundaki rakam sabittir',
+          'Sadece TBMM kararıyla 10 yılda bir artar',
+          'Enflasyon etkilemez',
+          'Vali dilediği gibi belirler',
+        ],
+        0,
+        'İdari para cezaları her yıl yeniden değerleme oranına göre güncellenir.',
+        'Kabahatler Kanunu; Vergi Usul Kanunu Mükerrer m.298'
+      ),
+      q(6, 10, 'İleri',
+        '2893 sayılı Kanun m.8 ve TCK m.300 hükümleri birlikte düşünüldüğünde, bayrağa yönelik saldırılarda hem idari para cezası hem hapis cezası aynı anda verilebilir mi?',
+        [
+          'Eğer fiil hem kabahat hem ağır suç (TCK m.300) oluşturuyorsa adli yargıda hapis cezası uygulanır; aynı fiilden ötürü mükerrer ceza verilmez (suçun unsurlarına göre adli yargı önceliklidir)',
+          'İkisi de aynı anda kesilir',
+          'Sadece para cezası verilir',
+          'Hapis cezası alanlar para cezası ödemez',
+          'İki ceza birleştirilir',
+        ],
+        0,
+        'Adli suç (TCK m.300) oluştuğu hallerde adli yargılama yapılır; kabahat ve suç ayrımı esastır.',
+        '2893 s. Kanun m.8; TCK m.300'
+      )
+    ]
+  }
+];

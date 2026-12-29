@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2935', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2935_P05_06: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2935-test-05',
+    testNumber: 5,
+    title: 'Test 05 · OHAL Cumhurbaşkanlığı Kararnameleri (CBK) ve Hukuki Rejimi',
+    articleRange: 'Anayasa m. 119/6–7 & 2935 s. K.',
+    focusSummary: 'OHAL CBK çıkarma yetkisi, aynı gün TBMM onayı, 3 ay içinde görüşülme şartı ve AYM denetimi dışı olma durumu.',
+    durationMinutes: 25,
+    questions: [
+      q(5, 1, 'Temel',
+        '2935 sayılı Kanun ve Anayasa m.119/6 uyarınca olağanüstü hal süresince çıkarılan Cumhurbaşkanlığı Kararnamelerinin (OHAL CBK) hukuki dayanağı nedir?',
+        [
+          'Normal dönem CBK’ları ile tamamen aynıdır',
+          'Doğrudan Anayasa m.119 ve 2935 sayılı Kanun hükümlerine dayanır; OHAL’in gerekli kıldığı konularda çıkarılır',
+          'TBMM’nin özel izniyle çıkarılır',
+          'Uluslararası anlaşmalardan yetki alır',
+          'Valilik kararlarıyla çıkarılır',
+        ],
+        1,
+        'OHAL CBK’ları Anayasa m.119/6 ve OHAL Kanununa dayanarak çıkarılır.',
+        'Anayasa m.119; 2935 s. Kanun'
+      ),
+      q(5, 2, 'Orta',
+        '2935 sayılı Kanun ve Anayasa m.119/7 uyarınca OHAL CBK’ları Resmi Gazete’de yayımlandığı gün nerede görüşülmek üzere sunulur?',
+        [
+          'Anayasa Mahkemesine',
+          'Türkiye Büyük Millet Meclisine',
+          'Danıştay Genel Kuruluna',
+          'Sayıştaya',
+          'Milli Güvenlik Kuruluna',
+        ],
+        1,
+        'Anayasa m.119/7 gereğince OHAL CBK’ları aynı gün Resmi Gazete’de yayımlanır ve aynı gün TBMM’nin onayına sunulur.',
+        'Anayasa m.119; 2935 s. Kanun'
+      ),
+      q(5, 3, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.119/7 uyarınca TBMM’ye sunulan OHAL CBK’larının ne kadar sürede görüşülüp karara bağlanması gerekir?',
+        [
+          '1 ay içinde',
+          'Savaş ve mücbir sebepler dışında en geç 3 ay içinde TBMM’de görüşülüp karara bağlanmazsa kendiliğinden yürürlükten kalkar',
+          '1 yıl içinde',
+          'Süre sınırsızdır',
+          'OHAL bitene kadar bekler',
+        ],
+        1,
+        'Anayasa m.119/7 gereğince 3 ay içinde TBMM’de görüşülmeyen OHAL CBK’ları kendiliğinden yürürlükten kalkar.',
+        'Anayasa m.119; 2935 s. Kanun'
+      ),
+      q(5, 4, 'Temel',
+        '2935 sayılı Kanun ve Anayasa m.148 uyarınca OHAL CBK’larına karşı Anayasa Mahkemesinde şekil veya esas bakımından iptal davası açılabilir mi?',
+        [
+          'Evet, her an Anayasa Mahkemesinde iptal davası açılabilir',
+          'Hayır, Anayasa m.148/1 açık hükmü gereğince OHAL Cumhurbaşkanlığı Kararnamelerine karşı Anayasa Mahkemesinde iptal davası açılamaz',
+          'Sadece CHP dava açabilir',
+          'Danıştay iptal davası açabilir',
+          'Yargıtay başsavcısı dava açar',
+        ],
+        1,
+        'Anayasa m.148/1 uyarınca OHAL CBK’larına karşı AYM’de şekil veya esas bakımından iptal davası açılamaz.',
+        'Anayasa m.148; 2935 s. Kanun'
+      ),
+      q(5, 5, 'Orta',
+        '2935 sayılı Kanun ve Anayasa m.119/6 uyarınca OHAL CBK’ları ile Anayasa’nın m.15’deki çekirdek haklar dışındaki temel hak ve hürriyetler düzenlenebilir mi?',
+        [
+          'Hayır, hiçbir temel hak düzenlenemez',
+          'Evet, OHAL’in gerekli kıldığı konularda çekirdek haklar hariç temel hak ve siyasi haklar OHAL CBK ile düzenlenebilir',
+          'Sadece ekonomik haklar düzenlenir',
+          'Sadece yabancıların hakları düzenlenir',
+          'Meclis kanunu olmadan asla düzenlenemez',
+        ],
+        1,
+        'OHAL CBK’ları ile çekirdek haklar dışındaki temel hak ve hürriyetler OHAL süresiyle sınırlı olmak kaydıyla düzenlenebilir.',
+        'Anayasa m.119, 15; 2935 s. K.'
+      ),
+      q(5, 6, 'İleri',
+        '2935 sayılı Kanun ve Anayasa hükümleri çerçevesinde normal dönem kanunları ile OHAL CBK’ları arasında bir çatışma çıkarsa hangisi öncelikli uygulanır?',
+        [
+          'Normal kanun her zaman önceliklidir',
+          'OHAL süresince ve OHAL konusuyla sınırlı olmak kaydıyla OHAL CBK hükümleri uygulanır',
+          'İkisi de iptal olur',
+          'Danıştay karar verir',
+          'Cumhurbaşkanı kura çeker',
+        ],
+        1,
+        'OHAL CBK’ları çıkarıldıkları alan ve süre itibariyle o dönemdeki kanun hükümlerine göre öncelikli veya istisnai hüküm doğurur.',
+        'Anayasa m.119; 2935 s. Kanun'
+      ),
+      q(5, 7, 'Temel',
+        '2935 sayılı Kanun uyarınca OHAL bittikten sonra OHAL döneminde çıkarılan kararnamelerin hukuki akıbeti ne olur?',
+        [
+          'Ömür boyu yürürlükte kalırlar',
+          'OHAL’in kalkmasıyla birlikte OHAL CBK’ları da kural olarak yürürlükten kalkar (veya TBMM kanunlaştırırsa kanun hükmünü alır)',
+          'Otomatik olarak Anayasa maddesi olurlar',
+          'Yeniden oylanırlar',
+          'Valiler tarafından iptal edilirler',
+        ],
+        1,
+        'OHAL CBK’ları OHAL’in gerekli kıldığı durumlar için çıkarıldığından OHAL’in sona ermesiyle hükümden düşer (Meclis’çe kanunlaştırılanlar hariç).',
+        '2935 s. Kanun; Anayasa m.119'
+      ),
+      q(5, 8, 'Orta',
+        '2935 sayılı Kanun m.11 ve CBK ilişkisi çerçevesinde temel hakların sınırlanmasında kanunilik ilkesi OHAL döneminde nasıl esnetilir?',
+        [
+          'Kanunilik ilkesi tamamen ortadan kalkar, her şey yasaklanır',
+          'OHAL süresince kanuni yetkiye dayanarak çıkarılan CBK ve idari işlemlerle ölçülülük ilkesi çerçevesinde sınırlama yapılabilir',
+          'Sadece mahkemeler sınırlama yapar',
+          'Belediyeler karar alır',
+          'Sınırlama yapılamaz',
+        ],
+        1,
+        'OHAL döneminde kanuni yetkiye dayanan CBK’lar ile hak sınırlamaları anayasal sınırlar içinde yapılabilir.',
+        'Anayasa m.15, 119; 2935 s. K.'
+      ),
+      q(5, 9, 'Temel',
+        '2935 sayılı Kanun uyarınca TBMM’nin OHAL CBK’larını 3 ay içinde görüşüp reddetmesi durumunda kararname ne zaman yürürlükten kalkar?',
+        [
+          '10 yıl sonra',
+          'TBMM’nin reddettiği tarihten itibaren yürürlükten kalkar',
+          'Hiçbir zaman kalkmaz',
+          'Geriye dönük 5 yıl iptal olur',
+          'Cumhurbaşkanı veto eder',
+        ],
+        1,
+        'TBMM tarafından reddedilen OHAL CBK’ları ret kararının Resmi Gazete’de yayımıyla veya TBMM karar tarihinden itibaren yürürlükten kalkar.',
+        'Anayasa m.119; 2935 s. Kanun'
+      ),
+      q(5, 10, 'İleri',
+        '2935 sayılı Kanun ve Anayasa m.148 uyarınca, OHAL CBK’larının "şekil ve esas bakımından Anayasaya aykırılığı" iddiasının AYM tarafından incelenememesinin temel anayasal gerekçesi nedir?',
+        [
+          'AYM üyelerinin tatilde olması',
+          'Anayasa m.148 kuralının açıkça OHAL CBK’larını yargı denetimi dışındakiler arasına koymuş olması',
+          'Kararnamelerin çok gizli olması',
+          'Uluslararası mahkemelerin yasaklaması',
+          'Meclis başkanı istemediği için',
+        ],
+        1,
+        'Anayasa koyucu OHAL CBK’larına karşı AYM’de iptal davası yolunu bilinçli olarak kapatmıştır (Anayasa m.148/1).',
+        'Anayasa m.148; 2935 s. Kanun'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2935-test-06',
+    testNumber: 6,
+    title: 'Test 06 · Koordinasyon, Valilik Yetkileri ve Kolluk Yardımı',
+    articleRange: '2935 s. K. m. 12–14 & 703 KHK uyarlamaları',
+    focusSummary: '703 KHK sonrası yürütme ve vali koordinasyonu, kolluk kuvvetleri yardımı ve askeri birliklerin görevlendirilmesi.',
+    durationMinutes: 25,
+    questions: [
+      q(6, 1, 'Temel',
+        '2935 sayılı Kanun m.12 ve 703 sayılı KHK değişiklikleri sonrasında OHAL koordinasyonu ve yürütmesi kimin gözetiminde yürütülür?',
+        [
+          'Başbakanlık ve Bakanlar Kurulu',
+          'Cumhurbaşkanı ve illerde Valiler',
+          'Genelkurmay Başkanı ve Bölge Komutanı',
+          'TBMM Başkanı',
+          'Anayasa Mahkemesi Başkanı',
+        ],
+        1,
+        '2017 reformları ve 703 s. KHK ile Başbakanlık ve Bakanlar Kurulu kaldırıldığından OHAL yürütmesi Cumhurbaşkanı ve Valiler tarafından yürütülür.',
+        '2935 s. Kanun m.12; 703 s. KHK'
+      ),
+      q(6, 2, 'Orta',
+        '2935 sayılı Kanun m.13 uyarınca birden fazla ilde OHAL ilan edilmesi durumunda iller arası koordinasyon nasıl sağlanır?',
+        [
+          'İller kendi başınadır',
+          'Cumhurbaşkanınca görevlendirilecek koordinatör vali veya valiler eliyle koordinasyon sağlanır',
+          'En yaşlı vali liderlik eder',
+          'Belediyeler birliği başkanı koordine eder',
+          'Jandarma Genel Komutanı yönetir',
+        ],
+        1,
+        'Birden fazla ili kapsayan OHAL durumlarında Cumhurbaşkanınca koordinatör vali görevlendirilebilir.',
+        '2935 s. Kanun m.13'
+      ),
+      q(6, 3, 'İleri',
+        '2935 sayılı Kanun m.21 ve m.22 uyarınca OHAL bölgesinde mülki amirin (valinin) askeri birliklerden yardım istemesi usulü nasıldır?',
+        [
+          'Askeri birlikler valinin emrine giremez',
+          'Vali gerek gördüğünde garnizon komutanından / askeri birliklerden yardım ister; askeri birlikler bu talebi derhal yerine getirir',
+          'Yardım için Cumhurbaşkanından izin şarttır',
+          'Askerler sadece savaşta yardım eder',
+          'Vali askere emir veremez',
+        ],
+        1,
+        'OHAL m.21 gereğince vali kamu düzenini sağlamak için askeri birliklerden yardım isteyebilir ve askeri makamlar bu görevi yapar.',
+        '2935 s. Kanun m.21–22'
+      ),
+      q(6, 4, 'Temel',
+        '2935 sayılı Kanun m.14 uyarınca OHAL süresince kamu kurum ve kuruluşlarının valilik emrinde çalıştırılması kuralı nedir?',
+        [
+          'Kurumlar valilik emrine girmeyi reddedebilir',
+          'Tüm kamu kurum ve kuruluşları, kamu görevlileri vali tarafından verilecek OHAL ile ilgili görevleri derhal yapmakla yükümlüdür',
+          'Sadece belediyeler katılır',
+          'Üniversiteler muaftır',
+          'Sadece polisler çalışır',
+        ],
+        1,
+        'OHAL’de bütün kamu kurumları ve personeli mülki amirin koordine edici emrinde çalışmak zorundadır.',
+        '2935 s. Kanun m.14'
+      ),
+      q(6, 5, 'Orta',
+        '2935 sayılı Kanun m.15 uyarınca OHAL bölgesindeki haberleşme ve postane hizmetlerinin denetimi nasıl yapılır?',
+        [
+          'Haberleşme asla denetlenemez',
+          'Valilik veya yetkili makamlar kamu düzeni için postane, telgraf ve telekomünikasyon haberleşmesini denetleyebilir, geciktirebilir veya durdurabilir',
+          'Sadece Ulaştırma Bakanı dinleyebilir',
+          'Uluslararası şirketler karar verir',
+          'Gizlilik esastır, dokunulamaz',
+        ],
+        1,
+        'OHAL m.15 uyarınca kamu düzeni amacıyla haberleşme araçları üzerinde denetim ve kısıtlama yapılabilir.',
+        '2935 s. Kanun m.15'
+      ),
+      q(6, 6, 'İleri',
+        '2935 sayılı Kanun uyarınca OHAL valisinin aldığı tedbirlere karşı diğer kamu görevlilerinin veya idarelerin tavrı ne olmalıdır?',
+        [
+          'Valinin kararlarına uymayabilirler',
+          'Valinin aldığı tüm tedbir ve kararları derhal uygulamak ve desteklemek zorundadırlar',
+          'Kararları mahkemeye taşıyabilirler',
+          'Sadece kendi bakanlıklarından emir alırlar',
+          'Kararlar tavsiye niteliğindedir',
+        ],
+        1,
+        'OHAL valisinin emir ve kararları bölgedeki tüm idari ve kolluk birimleri için kesinlikle bağlayıcıdır.',
+        '2935 s. Kanun m.12–14'
+      ),
+      q(6, 7, 'Temel',
+        '2935 sayılı Kanun m.16 uyarınca OHAL ilan edilen bölgede basın ve yayın organlarına yönelik geçici durdurma kararı kim tarafından verilir?',
+        [
+          'Mahalle muhtarı',
+          'Vali / mülki amir veya yetkili makam',
+          'Basın Konseyi',
+          'Gazeteciler cemiyeti',
+          'Radyo ve Televizyon Üst Kurulu başkanı',
+        ],
+        1,
+        'Basın ve yayın faaliyetlerinin kamu düzenini bozması halinde valilikçe durdurma tedbirleri alınabilir.',
+        '2935 s. Kanun m.16'
+      ),
+      q(6, 8, 'Orta',
+        '2935 sayılı Kanun m.17 uyarınca OHAL bölgesinde toplantı ve gösteri yürüyüşleri yasaklanabilir mi?',
+        [
+          'Hayır, gösteri hakkı sınırsızdır',
+          'Evet, valilik kararıyla kapalı ve açık alanda toplantı ve gösteri yürüyüşleri yasaklanabilir, ertelenebilir veya izne bağlayabilir',
+          'Sadece stadyumlarda yapılabilir',
+          'Sadece gece yapılabilir',
+          'Belediye başkanı izin verirse yapılır',
+        ],
+        1,
+        'OHAL m.17 ve 11 uyarınca toplantı ve gösteri yürüyüşleri mülki amirce yasaklanabilir veya izne bağlanabilir.',
+        '2935 s. Kanun m.17'
+      ),
+      q(6, 9, 'Temel',
+        '2935 sayılı Kanun m.18 uyarınca OHAL bölgesindeki hastane, sağlık kurumları ve acil yardım hizmetlerinin koordinasyonu kime aittir?',
+        [
+          'Sadece özel hastanelere',
+          'Valiliğe ve İl Sağlık Müdürlüğüne',
+          'Kızılay genel merkezine',
+          'Uluslararası Kızılhaç örgütüne',
+          'Belediye zabıtasına',
+        ],
+        1,
+        'Sağlık ve acil yardım hizmetleri vali koordinasyonunda eksiksiz yürütülür.',
+        '2935 s. Kanun m.18'
+      ),
+      q(6, 10, 'İleri',
+        '2935 sayılı Kanun m.19 ve m.20 hükümleri uyarınca OHAL bölgesinde ulaşım yollarının (karayolu, demiryolu, havayolu) denetimi ve kısıtlanması yetkisi kime aittir?',
+        [
+          'Ulaştırma şirketlerine',
+          'Valiliğe ve askeri/mülki makamlara',
+          'Sürücüler derneğine',
+          'Mahalli muhtarlıklara',
+          'Turizm acentelerine',
+        ],
+        1,
+        'Ulaşım yollarının kontrolü ve seyahat kısıtlamaları mülki amirler ve yetkili makamlarca yürütülür.',
+        '2935 s. Kanun m.19–20'
+      )
+    ]
+  }
+];

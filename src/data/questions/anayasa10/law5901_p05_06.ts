@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('5901', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_5901_P05_06: AnayasaTestPack[] = [
+  {
+    id: 'kanun-5901-test-05',
+    testNumber: 5,
+    title: 'Test 05 · Türk Vatandaşlığından Çıkma İzni ve Usulü',
+    articleRange: '5901 s. K. m. 25–27',
+    focusSummary: 'Çıkma izni şartları (ergin olma, yabancı vatandaşlık kazanma/belirtisi, suç/askerlik engeli yok), İçişleri Bakanlığı izni ve belge teslimi anı.',
+    durationMinutes: 25,
+    questions: [
+      q(5, 1, 'Temel',
+        '5901 sayılı Kanun m.25 uyarınca Türk vatandaşlığından çıkma izni verebilecek yetkili makam hangisidir?',
+        [
+          'İçişleri Bakanlığı',
+          'Cumhurbaşkanı',
+          'Anayasa Mahkemesi',
+          'TBMM',
+          'Asliye Hukuk Mahkemesi',
+        ],
+        0,
+        '5901 m.25 gereğince Türk vatandaşlığından çıkma izni verme yetkisi İçişleri Bakanlığına aittir.',
+        '5901 s. Kanun m.25'
+      ),
+      q(5, 2, 'Orta',
+        '5901 sayılı Kanun m.25 uyarınca vatandaşlıktan çıkma izni alabilmek için aranan temel şartlar arasında hangisi yer almaz?',
+        [
+          'Ergin ve ayırt etme gücüne sahip olmak',
+          'Yabancı bir devlet vatandaşlığını kazanmış olmak veya kazanacağına ilişkin yeterli belirti bulunmak',
+          'Herhangi bir suçtan aranmıyor veya asker kaçakçısı olmamak',
+          'Türkiye’de en az 30 yıl emlak sahibi olmak',
+          'Mali ve cezai tahdidin bulunmaması',
+        ],
+        3,
+        'Çıkma izni için erginlik, yabancı vatandaşlık belirtisi ve askerlik/suç engeli olmama şartı vardır; emlak sahibi olma şartı yoktur.',
+        '5901 s. Kanun m.25'
+      ),
+      q(5, 3, 'İleri',
+        '5901 sayılı Kanun m.27 uyarınca Türk vatandaşlığından çıkma belgesi ilgiliye ne zaman teslim edilir ve vatandaşlık hangi an kaybolur?',
+        [
+          'Çıkma belgesinin ilgiliye imza karşılığı teslim edildiği tarihte kaybedilir',
+          'İçişleri Bakanı imzaladığı an',
+          'Resmi Gazete’de yayımlandığı an',
+          'Yabancı pasaportu aldığı an',
+          '1 yıl sonra',
+        ],
+        0,
+        '5901 m.27 gereğince çıkma belgesinin imza karşılığı teslimi tarihinde Türk vatandaşlığı kaybedilir.',
+        '5901 s. Kanun m.27'
+      ),
+      q(5, 4, 'Temel',
+        '5901 sayılı Kanun m.26 uyarınca çıkma izin belgesi alan kişi yabancı vatandaşlığı kazanamazsa ne olur?',
+        [
+          'Çıkma belgesi hükümsüz kalır; kişi Türk vatandaşlığını korur',
+          'Vatansız kalır',
+          'Otomatik olarak başka ülke vatandaşı olur',
+          'Sınır dışı edilir',
+          'Hapis cezası alir',
+        ],
+        0,
+        'Yabancı vatandaşlık kazanılamazsa çıkma belgesi hukuken sonuç doğurmaz ve kişi Türk vatandaşlığını korur.',
+        '5901 s. Kanun m.26'
+      ),
+      q(5, 5, 'Orta',
+        '5901 sayılı Kanun uyarınca askerlik hizmetini yapmakta olan veya asker kaçağı durumunda olan bir kişi Türk vatandaşlığından çıkma izni alabilir mi?',
+        [
+          'Hayır, askerlik ödevi veya suç/tahdit nedeniyle çıkma izni verilmez',
+          'Evet, dilediği an çıkabilir',
+          'Sadece para öderse çıkabilir',
+          'Askerlik süresi yarıya inerse çıkabilir',
+          'Cumhurbaşkanı izin verirse çıkar',
+        ],
+        0,
+        'Askerlik hizmeti veya adli tahdit bulunanlara çıkma izni verilmez.',
+        '5901 s. Kanun m.25'
+      ),
+      q(5, 6, 'İleri',
+        '5901 sayılı Kanun m.27 ve Mavi Kart ilişkisi çerçevesinde çıkma izniyle Türk vatandaşlığını kaybeden kişilerin çocuklarına bu çıkma işlemi etki eder mi?',
+        [
+          'Çıkma işlemi kural olarak kişiseldir; ancak velinin talebi ve muvafakatiyle çocukların da birlikte çıkması sağlanabilir',
+          'Çocuklar otomatik olarak vatandaşlıktan çıkar',
+          'Çocuklar 18 yaşına kadar etkilenmez',
+          'Çocuklar zorunlu sınır dışı edilir',
+          'Mahkeme kararı şarttır',
+        ],
+        0,
+        'Çıkma işlemi şahsidir; velinin talebi ile çocuklar da işlemde yer alabilir.',
+        '5901 s. Kanun m.27'
+      ),
+      q(5, 7, 'Temel',
+        '5901 sayılı Kanun m.25 uyarınca çıkma izni başvurusunda bulunan kişinin malî sorumlulukları (vergi, borç vb.) varsa ne yapılır?',
+        [
+          'Mali ve cezai tahdidi bulunanlara çıkma izni verilmez; borçların tasfiyesi veya teminata bağlanması aranır',
+          'Borçlar silinir',
+          'Borçlar devlete kalır',
+          'Borçlar yabancı ülkeye devredilir',
+          'Hiçbir etkisi yoktur',
+        ],
+        0,
+        'Mali ve cezai tahkikat veya borç engeli olanlara çıkma izni verilmez.',
+        '5901 s. Kanun m.25'
+      ),
+      q(5, 8, 'Orta',
+        '5901 sayılı Kanun m.27 uyarınca çıkma belgesini teslim alan kişinin Türk vatandaşlığından çıkmasıyla birlikte nüfus kütüklerindeki kaydı ne olur?',
+        [
+          'Vatandaşlıktan çıkma şerhi düşülerek kapatılır / yabancı kütüğüne aktarılır',
+          'Tüm geçmişi silinir',
+          'Nüfustan tamamen silinir',
+          'Hiçbir işlem yapılmaz',
+          'Hapis cezası kaydedilir',
+        ],
+        0,
+        'Nüfus kayıtlarında vatandaşlıktan çıkma işlemi tescil edilir.',
+        '5901 s. Kanun m.27'
+      ),
+      q(5, 9, 'Temel',
+        '5901 sayılı Kanun m.25 uyarınca çıkma izni almak isteyen kişinin ergin olması şartı ne anlama gelir?',
+        [
+          'Medeni kanuna göre reşit (18 yaşını doldurmuş veya kaza-i rüşt kararı almış) olması',
+          '15 yaşını bitirmiş olması',
+          'Üniversite mezunu olması',
+          'Çalışıyor olması',
+          'Evli olması',
+        ],
+        0,
+        'Erginlik 18 yaşın ikmali veya yasal reşit olma halleridir.',
+        '5901 s. Kanun m.25'
+      ),
+      q(5, 10, 'İleri',
+        '5901 sayılı Kanun m.25–27 hükümleri uyarınca çıkma izni ile vatandaşlıktan ayrılan bir kişi sonradan pişman olursa yeniden Türk vatandaşlığını nasıl alabilir?',
+        [
+          'İkamet şartı aranmaksızın İçişleri Bakanlığı kararıyla (m.13 yeniden kazanma) geri dönebilir',
+          'Asla geri dönemez',
+          'Yeniden 5 yıl ikamet etmek zorundadır',
+          'Sadece TBMM kararıyla dönebilir',
+          'Cumhurbaşkanlığı sınavına girmelidir',
+        ],
+        0,
+        'Çıkma ile ayrılanlar m.13 gereğince ikamet şartı aranmaksızın yeniden vatandaşlığa başvurabilirler.',
+        '5901 s. Kanun m.13, 27'
+      )
+    ]
+  },
+  {
+    id: 'kanun-5901-test-06',
+    testNumber: 6,
+    title: 'Test 06 · Türk Vatandaşlığının Kaybettirilmesi ve İptali',
+    articleRange: '5901 s. K. m. 29–35',
+    focusSummary: 'Kaybettirme (Cumhurbaşkanı kararı, yabancı hizmetinde kalma, kaçaklık), iptal (yalan beyan/gizleme) ve eş/çocuklara etkisi.',
+    durationMinutes: 25,
+    questions: [
+      q(6, 1, 'Temel',
+        '5901 sayılı Kanun m.29 uyarınca Türk vatandaşlığının "kaybettirilmesi" kararı hangi makam tarafından verilir?',
+        [
+          'Cumhurbaşkanı kararı ile',
+          'İçişleri Bakanlığı',
+          'Anayasa Mahkemesi',
+          'Yargıtay Cumhuriyet Başsavcılığı',
+          'Valilik',
+        ],
+        0,
+        '5901 m.29 uyarınca kaybettirme kararı Cumhurbaşkanı kararıyla alınır.',
+        '5901 s. Kanun m.29'
+      ),
+      q(6, 2, 'Orta',
+        '5901 sayılı Kanun m.29 gereğince hangi halde bir kişiye kaybettirme kararı uygulanabilir?',
+        [
+          'Yabancı devlet hizmetinde (izinsiz) çalışıp uyarılmasına rağmen 3 ay içinde bu görevi bırakmayanlar veya savaş halinde yabancı hizmetinde kalanlar',
+          'Vergisini 1 gün geç ödeyenler',
+          'Trafik kuralı ihlal edenler',
+          'Yurtdışına tatile gidenler',
+          'Belediye seçimlerinde oy kullanmayanlar',
+        ],
+        0,
+        'İzinsiz yabancı devlet hizmetinde çalışma ve uyarılara rağmen bırakmama halleri kaybettirme sebebidir.',
+        '5901 s. Kanun m.29'
+      ),
+      q(6, 3, 'İleri',
+        '5901 sayılı Kanun m.31 uyarınca Türk vatandaşlığının "iptal" edilmesi hangi gerekçeyle ve kim tarafından yapılır?',
+        [
+          'Yalan beyan veya önemli hususları gizleme sonucunda vatandaşlığı kazandığının tespiti halinde, kararı veren makam (İçişleri Bakanlığı veya CB) tarafından iptal edilir',
+          'Vergi borcu ödenmezse mahkeme iptal eder',
+          'Askerlik yapılmazsa TBMM iptal eder',
+          'Yurtdışına taşınırsa valilik iptal eder',
+          'Seçimle gelen başkan iptal eder',
+        ],
+        0,
+        'Yalan beyan ve hileli gizleme ile kazanılan vatandaşlık iptal edilir.',
+        '5901 s. Kanun m.31'
+      ),
+      q(6, 4, 'Temel',
+        '5901 sayılı Kanun m.32 uyarınca kaybettirme kararı kişinin eşine ve çocuklarına etki eder mi?',
+        [
+          'Hayır, kaybettirme kararları kişiseldir; eş ve çocuklara etki etmez',
+          'Evet, tüm aile vatandaşlıktan çıkarılır',
+          'Sadece erkek çocuklar etkilenir',
+          'Eşler otomatik sınır dışı edilir',
+          'Çocuklar vatansız kalır',
+        ],
+        0,
+        '5901 m.32 gereğince kaybettirme ve çıkma kişiseldir; eş ve çocuklara etki etmez.',
+        '5901 s. Kanun m.32'
+      ),
+      q(6, 5, 'Orta',
+        '5901 sayılı Kanun m.32 uyarınca "iptal" kararı (yalan beyanla kazanma), vatandaşlığı sonradan kazanan kişinin eşine ve çocuklarına etki eder mi?',
+        [
+          'İptal kararı, o kişiden dolayı vatandaşlık kazanan eş ve çocukları hakkında da hüküm doğurur (iptal edilir)',
+          'Asla etki etmez',
+          'Sadece eş etkilenir, çocuklar etkilenmez',
+          'Çocuklar reşitse etkilenir',
+          'Mahkeme kararıyla eş korunur',
+        ],
+        0,
+        'Vatandaşlığı iptal edilen kişinin bu yolla vatandaşlık kazandırmış olduğu eş ve çocuklarının da vatandaşlığı iptal edilir.',
+        '5901 s. Kanun m.32'
+      ),
+      q(6, 6, 'İleri',
+        '5901 sayılı Kanun m.29 uyarınca kaybettirme kararının Resmi Gazete’de yayımlanması hukuki sonuç doğurur mu?',
+        [
+          'Evet, kaybettirme kararları Resmi Gazete’de yayımlandığı tarihten itibaren hüküm ifade eder',
+          'Resmi Gazete şart değildir',
+          'Sadece ilgiliye mektup gönderilir',
+          '1 yıl sonra yürürlüğe girer',
+          'Valilik panosuna asılır',
+        ],
+        0,
+        'Kaybettirme kararları Resmi Gazete’de yayımıyla yürürlüğe girer.',
+        '5901 s. Kanun m.29'
+      ),
+      q(6, 7, 'Temel',
+        '5901 sayılı Kanun m.31 uyarınca iptal kararına karşı idari yargıda dava açma süresi kime ve ne zaman başlar?',
+        [
+          'İlgiliye tebliğ tarihinden itibaren İYUK hükümlerine göre (60 gün içinde) İdare Mahkemesinde',
+          '10 yıl sonra başlar',
+          'Dava açılamaz',
+          'Sadece Yargıtaya başvurulur',
+          'Anayasa Mahkemesine doğrudan gidilir',
+        ],
+        0,
+        'İptal işlemlerine karşı tebliğden itibaren 60 gün içinde idari yargıda iptal davası açılabilir.',
+        '5901 s. Kanun m.31; İYUK'
+      ),
+      q(6, 8, 'Orta',
+        '5901 sayılı Kanun m.29 kapsamında yurtdışında işlenen ağır suçlar (örneğin vatan hainliği, terör) nedeniyle soruşturmadan kaçan ve Türkiye’ye dönmeyen kişilere kaybettirme uygulanabilir mi?',
+        [
+          'Evet, usulüne uygun çağrıya rağmen 3 ay içinde yurda dönmeyenler hakkında kaybettirme kararı verilebilir',
+          'Asla verilemez',
+          'Sadece para cezası verilir',
+          'Türkiye’de gıyaben yargılanıp beraat ederler',
+          'Pasaportları yenilenir',
+        ],
+        0,
+        'Yurtiçi çağrıya uymayan kaçaklar hakkında kaybettirme hükümleri işletilebilir.',
+        '5901 s. Kanun m.29'
+      ),
+      q(6, 9, 'Temel',
+        '5901 sayılı Kanun m.35 uyarınca vatandaşlığı kaybeden kişilerin mallarına ve haklarına ne yapılır?',
+        [
+          'Vatandaşlığı kaybedenlerin tasfiye ve tasfiye sonrası hakları genel hükümlere ve kanunlara göre yürütülür',
+          'Tüm mallarına devlet el koyar',
+          'Malları yakılır',
+          'Hiçbir hakları kalmaz, borçları silinir',
+          'Hazineye hibe edilir',
+        ],
+        0,
+        'Vatandaşlığı kaybedenlerin mülkiyet hakları genel medeni hukuk ve mülkiyet koruması ilkelerine tabidir.',
+        '5901 s. Kanun m.35'
+      ),
+      q(6, 10, 'İleri',
+        '5901 sayılı Kanun m.29–32 hükümleri bir bütün olarak incelendiğinde, "kaybettirme" ile "iptal" arasındaki temel fark nedir?',
+        [
+          'Kaybettirme sonradan suç/yabancı hizmeti işleyenlere CB kararıyla uygulanır; iptal ise başlangıçtaki yalan beyan/gizleme nedeniyle kararı veren makamca uygulanır',
+          'İkisi de aynı şeydir',
+          'İptali TBMM yapar',
+          'Kaybettirme mahkeme kararıdır',
+          'İptal eşlere asla etki etmez',
+        ],
+        0,
+        'Kaybettirme sonradan gerçekleşen fiillere, iptal ise ilk andaki hileli/yalan duruma dayanır.',
+        '5901 s. Kanun m.29, 31'
+      )
+    ]
+  }
+];

@@ -1,0 +1,296 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qAnayasaLaw } from './helpers';
+
+const q = (
+  testNo: number,
+  num: number,
+  difficulty: 'Temel' | 'Orta' | 'İleri',
+  stem: string,
+  options: [string, string, string, string, string],
+  correctIndex: 0 | 1 | 2 | 3 | 4,
+  explanation: string,
+  legalBasis: string
+) => qAnayasaLaw('2893', testNo, num, difficulty, stem, options, correctIndex, explanation, legalBasis);
+
+export const LAW_2893_P07_08: AnayasaTestPack[] = [
+  {
+    id: 'kanun-2893-test-07',
+    testNumber: 7,
+    title: 'Test 07 · Türk Bayrağı Kanunu Tüzük ve Yönetmelik Yetkisi',
+    articleRange: '2893 s. K. m. 9',
+    focusSummary: 'Cumhurbaşkanınca çıkarılacak Tüzük ve Yönetmelik hükümleri, bayrağın konulacağı yerler ve uygulama detayları.',
+    durationMinutes: 25,
+    questions: [
+      q(7, 1, 'Temel',
+        '2893 sayılı Kanun m.9 uyarınca Türk Bayrağı Kanunu’nun uygulanmasını göstermek üzere çıkarılacak tüzük ve yönetmelikleri çıkarma yetkisi kime aittir?',
+        [
+          'Cumhurbaşkanına',
+          'İçişleri Bakanlığına',
+          'Milli Eğitim Bakanlığına',
+          'TBMM Başkanlığına',
+          'Valiliklere',
+        ],
+        0,
+        '2893 m.9 gereğince kanunun uygulanmasına ilişkin tüzük ve yönetmelikler Cumhurbaşkanınca çıkarılır.',
+        '2893 s. Kanun m.9'
+      ),
+      q(7, 2, 'Orta',
+        '2893 sayılı Kanun m.9 ve Tüzük hükümlerine göre Türk Bayrağının resmi dairelerde asılacağı yerler neresidir?',
+        [
+          'Binanın en şeref yeri, açık alanlarda en uygun yüksek direk ve makam odaları',
+          'Sadece arşiv odası',
+          'Bahçenin otoparkı',
+          'Bodrum katı',
+          'Çatı arası',
+        ],
+        0,
+        'Tüzük hükümlerine göre bayrak binaların en şeref yerine ve makam odalarına asılır.',
+        '2893 s. Kanun m.9; Türk Bayrağı Tüzüğü'
+      ),
+      q(7, 3, 'İleri',
+        '2893 sayılı Kanun m.9 ve Tüzük uyarınca uluslararası toplantılarda veya konferanslarda Türk Bayrağının konumlandırılması nasıl yapılır?',
+        [
+          'Protokol kurallarına ve uluslararası antlaşma/tüzük hükümlerine göre en şerefeli konuma yerleştirilir',
+          'En arkaya saklanır',
+          'Yabancı bayrakların altına konur',
+          'Tüzükte buna ilişkin kural yoktur',
+          'Sadece masanın altına konur',
+        ],
+        0,
+        'Uluslararası toplantılarda da protokole ve Tüzüğe göre en şerefli konuma bayrak yerleştirilir.',
+        '2893 s. Kanun m.9; Tüzük'
+      ),
+      q(7, 4, 'Temel',
+        '2893 sayılı Kanun m.9 uyarınca Türk Bayrağı Tüzüğü’nün değiştirilmesi veya yürürlüğe konulması hangi usulle olur?',
+        [
+          'Cumhurbaşkanı kararıyla',
+          'Bakanlar kurulu kararnamesiyle',
+          'Meclis kanunuyla',
+          'Valilik genelgesiyle',
+          'Belediye encümeni kararıyla',
+        ],
+        0,
+        'Tüzük ve yönetmelikler Cumhurbaşkanı tarafından çıkarılır.',
+        '2893 s. Kanun m.9'
+      ),
+      q(7, 5, 'Orta',
+        '2893 sayılı Kanun m.9 ve ilgili mevzuat uyarınca okullarda bayrak sevgisinin aşılanması ve tören usulleri kimler tarafından denetlenir?',
+        [
+          'Milli Eğitim Bakanlığı ve mülki amirler',
+          'Sadece spor bakanlığı',
+          'Emniyet genel müdürlüğü',
+          'Belediye zabıtası',
+          'Muhtarlar',
+        ],
+        0,
+        'Okullarda bayrak törenleri MEB denetiminde yönetmeliklere göre yapılır.',
+        '2893 s. Kanun m.9; MEB mevzuatı'
+      ),
+      q(7, 6, 'İleri',
+        '2893 sayılı Kanun m.9 uyarınca çıkarılan Türk Bayrağı Tüzüğü’nde yer alan kuralların bağlayıcılığı nedir?',
+        [
+          'Tüm resmi daireler, askeri birlikler, gerçek ve tüzel kişiler için zorunlu ve bağlayıcıdır',
+          'Sadece tavsiye niteliğindedir',
+          'Sadece okullar uymak zorundadır',
+          'Özel şirketler muaftır',
+          'İsteyen dilediği gibi uyar',
+        ],
+        0,
+        'Tüzük kuralları ülke genelinde tüm kurum ve kişiler için mutlak bağlayıcıdır.',
+        '2893 s. Kanun m.9'
+      ),
+      q(7, 7, 'Temel',
+        '2893 sayılı Kanun m.9 ve Tüzük uyarınca gemilerde ve deniz araçlarında Türk Bayrağı çekme zorunluluğu hangi esaslara tabidir?',
+        [
+          'Türk bayrağı taşıyan Türk gemileri deniz hukukuna ve tüzüğe uygun olarak bayrak çekmek zorundadır',
+          'Denizde bayrak çekmek isteğe bağlıdır',
+          'Sadece savaş gemileri bayrak çeker',
+          'Yabancı bayraklar da Türk sularında serbestçe çekilir',
+          'Kural yoktur',
+        ],
+        0,
+        'Deniz araçlarında bayrak çekme usulleri tüzük ve denizcilik kanunlarıyla düzenlenmiştir.',
+        '2893 s. Kanun m.9; Denizcilik Mevzuatı'
+      ),
+      q(7, 8, 'Orta',
+        '2893 sayılı Kanun m.9 uyarınca Türk Bayrağı Tüzüğü’nde bayrağın ölçüleri, rengi ve tonu dışındaki detaylar (örn. direk boyu oranları) nasıl düzenlenmiştir?',
+        [
+          'Tüzüğe ekli cetvellerde ve maddelerde detaylı olarak gösterilmiştir',
+          'Tamamen valilerin takdirine bırakılmıştır',
+          'Her kurum kendi belirler',
+          'Standart yoktur',
+          'Sadece başkentte uygulanır',
+        ],
+        0,
+        'Tüzükte direk boyları, bayrak ebatları ve kullanım yerleri detaylı cetvellerle düzenlenmiştir.',
+        '2893 s. Kanun m.9; Tüzük'
+      ),
+      q(7, 9, 'Temel',
+        '2893 sayılı Kanun m.9 kapsamında Türk Bayrağı Kanunu’nun yürürlük tarihi nedir?',
+        [
+          'Kanunun yayımlandığı tarihten itibaren (22/9/1983 tarihli ve 2893 sayılı Kanun)',
+          '1923 yılında yürürlüğe girmiştir',
+          '2000 yılında çıkmıştır',
+          'Yürürlük tarihi yoktur',
+          'Sadece kışın geçerlidir',
+        ],
+        0,
+        '2893 sayılı Kanun 1983 yılında kabul edilerek Resmi Gazete’de yayımlanıp yürürlüğe girmiştir.',
+        '2893 s. Kanun'
+      ),
+      q(7, 10, 'İleri',
+        '2893 sayılı Kanun m.1–9 hükümleri bir bütün olarak değerlendirildiğinde, bu kanunun Türk hukukundaki yeri nedir?',
+        [
+          'Devletin en temel egemenlik alameti olan Türk Bayrağının saygınlığını, şeklini ve kullanım kurallarını koruyan temel kanundur',
+          'Vergi yasasıdır',
+          'Belediye kurma kanunudur',
+          'Askeri ceza yasasıdır',
+          'Seçim yasasıdır',
+        ],
+        0,
+        '2893 sayılı Kanun Türk Bayrağının korunmasını ve saygınlığını güvence altına alan kurucu kanundur.',
+        '2893 s. Kanun m.1–9'
+      )
+    ]
+  },
+  {
+    id: 'kanun-2893-test-08',
+    testNumber: 8,
+    title: 'Test 08 · Türk Bayrağı Kanunu Pratik Sentez',
+    articleRange: '2893 s. K. Tamamı',
+    focusSummary: 'Bayrak çekme, yarıya indirme, yasaklar, mülki amir cezaları ve TCK m.300 ilişkisi.',
+    durationMinutes: 25,
+    questions: [
+      q(8, 1, 'Temel',
+        '2893 sayılı Kanun m.2 uyarınca Türk Bayrağının rengi ve sembolü nedir?',
+        [
+          'Al renk üzerine beyaz ay ve yıldız',
+          'Mavi renk üzerine sarı yıldız',
+          'Yeşil renk üzerine beyaz ay',
+          'Siyah renk üzerine kırmızı ay',
+          'Beyaz renk üzerine siyah yıldız',
+        ],
+        0,
+        'Türk Bayrağı al zemin üzerine beyaz ay ve yıldızdan oluşur.',
+        '2893 s. Kanun m.2'
+      ),
+      q(8, 2, 'Orta',
+        '2893 sayılı Kanun m.3 uyarınca kamu kurumlarında bayrağın çekilme ve indirilme saatleri nasıldır?',
+        [
+          'Güneş doğuşunda çekilir, batışında indirilir',
+          '24 saat kalır',
+          'Gece yarısı çekilir',
+          'Sadece hafta içi',
+          'İsteğe bağlıdır',
+        ],
+        0,
+        'Gündüz çekilir, gün batımında indirilir (gece aydınlatılanlar hariç).',
+        '2893 s. Kanun m.3'
+      ),
+      q(8, 3, 'İleri',
+        '2893 sayılı Kanun m.4 uyarınca TBMM binasında bayrak 10 Kasım’da yarıya çekilir mi?',
+        [
+          'Asla çekilmez; TBMM’de bayrak hiçbir zaman yarıya indirilmez',
+          'Her millî yasta yarıya çekilir',
+          'Sadece gece yarısı çekilir',
+          'Vali talimatıyla indirilir',
+          'Sadece 29 Ekim’de iner',
+        ],
+        0,
+        'TBMM bayrağı hiçbir zaman yarıya çekilmez.',
+        '2893 s. Kanun m.4'
+      ),
+      q(8, 4, 'Temel',
+        '2893 sayılı Kanun m.6 uyarınca kimlerin tabutuna Türk Bayrağı örtülebilir?',
+        [
+          'Şehitler, askerler, polisler ve Tüzükte belirtilen devlet erkanı',
+          'Herkesin tabutuna örtülebilir',
+          'Sadece yabancılara',
+          'Hiç kimseye örtülemez',
+          'Sadece zenginlere',
+        ],
+        0,
+        'Tabuta bayrak örtme hakkı şehitler, askerler, polisler ve protokol listesindekilere mahsustur.',
+        '2893 s. Kanun m.6'
+      ),
+      q(8, 5, 'Orta',
+        '2893 sayılı Kanun m.7 uyarınca yırtık, sökük veya kirli bayrak kullanmanın hukuki sonucu nedir?',
+        [
+          'Yasak olup mülki amir tarafından idari para cezası verilir',
+          'Ödül verilir',
+          'Suç teşkil etmez',
+          'Sadece yıkanır',
+          'Belediye başkanı af eder',
+        ],
+        0,
+        'Yırtık/kirli bayrak kullanımı yasaktır ve mülki amirce idari para cezası uygulanır.',
+        '2893 s. Kanun m.7, 8'
+      ),
+      q(8, 6, 'İleri',
+        '2893 sayılı Kanun m.8 uyarınca idari para cezası vermeye yetkili makam kimdir?',
+        [
+          'Mahallin en büyük mülki amiri (Vali veya Kaymakam)',
+          'Asliye Ceza Hakimi',
+          'Cumhuriyet Başsavcısı',
+          'Belediye Meclisi',
+          'İçişleri Bakanı',
+        ],
+        0,
+        'İdari para cezası vermeye mülki amir yetkilidir.',
+        '2893 s. Kanun m.8'
+      ),
+      q(8, 7, 'Temel',
+        '2893 sayılı Kanun m.7 uyarınca Türk Bayrağının siyasi parti ambleminde kullanılması yasal mıdır?',
+        [
+          'Kesinlikle yasaktır',
+          'Serbesttir',
+          'Sadece iktidar partisinedir',
+          'İzinle serbesttir',
+          'Yalnızca seçimde serbesttir',
+        ],
+        0,
+        'Siyasi parti amblem ve flamalarında Türk Bayrağı kullanılamaz.',
+        '2893 s. Kanun m.7'
+      ),
+      q(8, 8, 'Orta',
+        '2893 sayılı Kanun m.3 uyarınca gece gönderde kalacak bayraklar için aranan şart nedir?',
+        [
+          'İyice aydınlatılması zorunludur',
+          'Aydınlatma şart değildir',
+          'Karanlıkta kalması yasaldır',
+          'Sadece yazın kalır',
+          'Bekçi el feneri tutar',
+        ],
+        0,
+        'Gece gönderde kalacak bayrakların aydınlatılması şarttır.',
+        '2893 s. Kanun m.3'
+      ),
+      q(8, 9, 'Temel',
+        '2893 sayılı Kanun m.4 uyarınca millî yas ilan etme yetkisi hangi makama aittir?',
+        [
+          'Cumhurbaşkanı',
+          'TBMM',
+          'İçişleri Bakanı',
+          'Valilikler',
+          'Diyanet İşleri',
+        ],
+        0,
+        'Millî yas ilan yetkisi Cumhurbaşkanına aittir.',
+        '2893 s. Kanun m.4'
+      ),
+      q(8, 10, 'İleri',
+        '2893 sayılı Kanun m.7 ve TCK m.300 ilişkisi çerçevesinde bayrağı alenen aşağılama veya yakma fiilinin yaptırımı nedir?',
+        [
+          'Adli mahkemelerde hapis cezası (TCK m.300)',
+          'Sadece idari para cezası',
+          'Kınama cezası',
+          'Yurtdışı yasağı',
+          'Ceza verilmez',
+        ],
+        0,
+        'Bayrağı aşağılama ve yakma fiilleri TCK m.300 kapsamında ağır hapis cezası gerektirir.',
+        '2893 s. Kanun m.7, 8; TCK m.300'
+      )
+    ]
+  }
+];

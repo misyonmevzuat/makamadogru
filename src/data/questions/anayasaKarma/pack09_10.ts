@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_09: AnayasaTestPack = {
+  id: 'anayasa-karma-09',
+  testNumber: 9,
+  title: 'Karma Test 9 · TBMM Kuruluşu, Toplanma/Tatil ve İçtüzük İşleyişi',
+  articleRange: '2709 m.75–97 · 584',
+  focusSummary:
+    'Yasama yılı ve tatil/ara verme rejimleri, olağanüstü toplantı çağrısı, Başkanlık Divanı oluşumu ve oy hakkı, komisyonların 45/10 günlük inceleme süreleri, kapalı oturumlar ve TBMM İçtüzüğünün AYM denetimi.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      9,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 93. maddesi ve 584 sayılı TBMM İçtüzüğünün 1–7. maddeleri birlikte incelendiğinde Türkiye Büyük Millet Meclisinin toplanma, tatil ve olağanüstü toplantıya çağrılma rejimine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'TBMM her yıl Ekim ayının ilk günü kendiliğinden toplanır; yasama yılı 1 Ekim’de başlar ve 30 Eylül’de sona erer.',
+        'Meclis, bir yasama yılında en çok üç ay tatil yapabilir ve aksi kararlaştırılmadıkça 1 Temmuz’da tatile girer.',
+        'Ara verme veya tatil sırasında TBMM doğrudan doğruya veya Cumhurbaşkanının talebi üzerine Meclis Başkanı tarafından ya da üyelerin beşte birinin (120 MV) yazılı istemi üzerine toplantıya çağrılır.',
+        'Üyelerin beşte birinin istemi üzerine Meclis Başkanı, en geç 7 gün içinde Meclisi olağanüstü toplantıya çağırmak zorundadır.',
+        'Tatil veya ara verme sırasında Meclis Başkanının toplantıya çağırabilmesi için mutlaka Cumhurbaşkanının yazılı onayı şarttır.',
+      ],
+      4,
+      '2709 m.93 ve 584 m.7 uyarınca Meclis Başkanı, ara verme veya tatil sırasında doğrudan doğruya (re’sen) ya da üyelerin beşte birinin (120 MV) yazılı istemi üzerine (en geç 7 gün içinde) Meclisi toplantıya çağırır; ayrıca Cumhurbaşkanı da doğrudan doğruya Meclisi toplantıya çağırabilir. Meclis Başkanının re’sen çağrısı için Cumhurbaşkanının onayına gerek yoktur.',
+      '2709 m.93 · 584 m.1, 4, 5, 6, 7'
+    ),
+    qKarma(
+      9,
+      2,
+      'İleri',
+      '2709 sayılı Anayasanın 94. maddesi ile 584 sayılı TBMM İçtüzüğünün 9–12. maddeleri birlikte değerlendirildiğinde TBMM Başkanlık Divanının kuruluşu, görev süresi ve Meclis Başkanı seçimine ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Başkanlık Divanı 1 Başkan, 4 Başkanvekili, 7 Kâtip Üye ve 3 İdare Amirinden oluşur; bir yasama döneminde iki seçim yapılır, ilk seçilenlerin görev süresi 2 yıl, ikinci devre seçilenlerin görev süresi ise o yasama döneminin sonuna kadardır (3 yıl).',
+        'TBMM Başkanı seçiminde tüm turlarda yalnızca üye tamsayısının üçte iki çoğunluğu (400) aranır.',
+        'Siyasi parti grupları Meclis Başkanlığı için ortak veya grup adayı gösterebilirler.',
+        'Başkanlık Divanı üyeleri komisyonlarda da görev alarak oylamalara katılabilirler.',
+        'Meclis Başkanı her oylamada oyunu açıkça kullanarak eşitliği bozar.',
+      ],
+      0,
+      '2709 m.94 ve 584 m.9–12, 21, 64 uyarınca Başkanlık Divanı toplam 15 kişiden (1 Başkan, 4 Başkanvekili, 7 Kâtip üye, 3 İdare Amiri) oluşur; görev süreleri ilk devre 2 yıl, ikinci devre yasama döneminin sonuna kadardır. Parti grupları Başkanlık için aday gösteremez, Başkanlık Divanı üyeleri komisyonlarda görev alamaz ve TBMM Başkanı oy kullanamaz.',
+      '2709 m.94 · 584 m.9–12, 21, 64'
+    ),
+    qKarma(
+      9,
+      3,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 10. maddesi ve 2709 sayılı Anayasanın 94. maddesi uyarınca TBMM Başkanlığı için yapılan gizli oylamanın aşamalarına ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Aday gösterme, Meclisin toplandığı günden itibaren 5 gün içinde Başkanlık Divanına bildirilir.',
+        'Başkan seçimi, aday gösterme süresinin bitiminden itibaren 5 gün içinde tamamlanır.',
+        'İlk iki oylamada üye tamsayısının üçte iki (400) çoğunluğu aranır.',
+        'Üçüncü oylamada üye tamsayısının salt çoğunluğu (301) aranır; salt çoğunluk sağlanamazsa dördüncü oylamaya geçilir.',
+        'Dördüncü oylamada seçilebilmek için yeniden üye tamsayısının üçte iki çoğunluğu aranır; sağlanamazsa TBMM seçimleri yenilenir.',
+      ],
+      4,
+      '2709 m.94/5 uyarınca üçüncü oylamada üye tamsayısının salt çoğunluğu (301) sağlanamazsa, bu oylamada en çok oy almış bulunan iki aday için dördüncü oylama yapılır ve "dördüncü oylamada en fazla oy alan üye, Başkan seçilmiş olur."',
+      '2709 m.94 · 584 m.10'
+    ),
+    qKarma(
+      9,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 96. maddesi ve 584 sayılı TBMM İçtüzüğünün 57 ve 139–148. maddeleri birlikte incelendiğinde Genel Kurulun toplanma ve karar yeter sayıları ile gizli oylamadaki oy renklerinin anlamı hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'TBMM toplantı yeter sayısı üye tamsayısının yarısı olan 300’dür; karar yeter sayısı ise en az 100’dür.',
+        'TBMM, üye tamsayısının en az üçte biri (200) ile toplanır ve Anayasada başkaca bir hüküm yoksa toplantıya katılanların salt çoğunluğu ile karar verir; ancak karar yeter sayısı hiçbir şekilde üye tamsayısının dörtte birinin bir fazlasından (151) az olamaz. Gizli oylamada beyaz yuvarlak olumlu, yeşil çekimser, kırmızı olumsuz oy anlamına gelir.',
+        'Gizli oylamada kırmızı yuvarlak kabul, beyaz ret, yeşil çekimser anlamına gelir.',
+        'Toplantı yeter sayısı Genel Kurul açıldıktan sonra bir daha hiçbir aşamada yoklama konusu yapılamaz.',
+        'Açık oylama yalnızca bütçe kanunu görüşmelerinde değil her türlü komisyon seçiminde de mutlak zorunludur.',
+      ],
+      1,
+      '2709 m.96 ve 584 m.57, 139, 148 uyarınca TBMM üye tamsayısının 1/3’ü (200) ile toplanır; karar yeter sayısı katılanların salt çoğunluğudur ancak hiçbir şekilde 151’den (üye tamsayısının 1/4’ünün 1 fazlası) az olamaz. Gizli oylamada beyaz = kabul, yeşil = çekimser, kırmızı = rettir.',
+      '2709 m.96 · 584 m.57, 139, 148'
+    ),
+    qKarma(
+      9,
+      5,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 27, 36, 37 ve 38. maddeleri uyarınca Meclis ihtisas komisyonlarının çalışma usullerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Komisyonlarda toplantı yeter sayısı üye tamsayısının üçte biri (1/3), karar yeter sayısı ise toplantıya katılanların salt çoğunluğudur.',
+        'Komisyonlar kendilerine havale edilen işleri havale/dağıtım tarihinden itibaren ancak 48 saat geçtikten sonra görüşebilir.',
+        'Esas komisyon kendisine havale edilen kanun tekliflerini en geç 45 gün içinde, tali komisyon ise 10 gün (müracaatta en çok 10 gün ek süre) içinde sonuçlandırır.',
+        'Komisyonlar kendilerine havale edilen tekliflerin ilk önce Anayasanın metin ve ruhuna aykırı olup olmadığını incelemekle yükümlüdürler.',
+        'Bir kanun teklifinin komisyonda 45 gün içinde görüşülmemesi hâlinde teklif kendiliğinden hükümsüz (kadük) hale gelir ve aynı yasama döneminde yeniden verilemez.',
+      ],
+      4,
+      '584 m.37 uyarınca esas komisyon teklifi 45 gün içinde sonuçlandırmazsa teklif kadük olmaz; bu sürenin bitiminde teklifin doğrudan Genel Kurul gündemine alınmasını teklif sahipleri isteyebilirler (her hafta Salı günü bir tane olmak üzere; bir milletvekili bir yasama yılında birden fazla istemde bulunamaz).',
+      '584 m.27, 36, 37, 38'
+    ),
+    qKarma(
+      9,
+      6,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 77. maddesi ile 2709 sayılı Anayasa birlikte değerlendirildiğinde bir yasama döneminin sona ermesi hâlinde Meclis gündemindeki işlerin "kadük (hükümsüz) olması"na ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Bir yasama döneminde sonuçlandırılamamış olan kanun teklifleri hükümsüz sayılır; ancak TBMM üyeleri bu kanun tekliflerini yenileyebilirler.',
+        'Yasama dönemi başında, önceki dönemde verilmiş yazılı soru, Meclis araştırması ve genel görüşme önergeleri hükümsüz sayılır.',
+        'Cumhurbaşkanınca bir daha görüşülmek üzere geri gönderilen kanunlar da yasama dönemi sonunda sonuçlanmamışsa hükümsüz sayılır.',
+        'Bir yasama döneminde sonuçlandırılamamış olan yürürlükteki kanun hükmünde kararnameler hükümsüz sayılmaz ve bunlar hakkında kanun teklifleri hakkındaki hükümler uygulanır.',
+        'Cumhurbaşkanınca bir daha görüşülmek üzere geri gönderilen kanunlar yasama dönemi sonunda hiçbir zaman hükümsüz sayılmaz; yeni yasama döneminde eski haliyle otomatik oylanır.',
+      ],
+      4,
+      '584 m.77/2’nin 9/10/2018 tarihli 1200 sayılı TBMM Kararıyla değişik açık hükmüne göre: "Yasama dönemi başında, önceki dönemde verilmiş yazılı soru, Meclis araştırması, genel görüşme önergeleri ve Cumhurbaşkanınca bir daha görüşülmek üzere geri gönderilen kanunlar hükümsüz sayılır." Öte yandan yürürlükteki eski KHK’ler hükümsüz sayılmaz (m.77/3).',
+      '584 m.77 (1200 S. Karar)'
+    ),
+    qKarma(
+      9,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 97. maddesi ve 584 sayılı TBMM İçtüzüğünün 70–71. maddeleri birlikte incelendiğinde TBMM Genel Kurulunun kapalı oturumları ve tutanaklarının yayımlanmasına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Genel Kurul, bir siyasi parti grubunun yahut 20 milletvekilinin yazılı istemi üzerine işaret oyuyla kapalı oturum yapabilir; kapalı oturum tutanakları ve özetleri kapalı oturum tarihinden itibaren 10 yıl geçtikten sonra yayımlanabilir.',
+        'Kapalı oturum yalnızca Cumhurbaşkanının yazılı talebiyle yapılabilir ve tutanaklar hiçbir zaman yayımlanamaz.',
+        'Kapalı oturum önergesi verildikten sonra da basın mensupları ve dinleyiciler gerekçe konuşmalarını salonda dinlemeye devam ederler.',
+        'Kapalı oturum tutanaklarının daha erken veya daha geç yayımlanmasına Anayasa Mahkemesi Genel Kurulu karar verir.',
+        'Kapalı oturum yapılması için üye tamsayısının 2/3 (400) çoğunluğunun gizli oyu gereklidir.',
+      ],
+      0,
+      '584 m.70–71 ve 2709 m.97 uyarınca TBMM Genel Kurulu, bir siyasi parti grubunun yahut 20 milletvekilinin yazılı istemi üzerine salon boşaltılıp gerekçe dinlendikten sonra işaret oyuyla kapalı oturuma geçebilir. Kapalı oturum tutanakları ve özetleri kapalı oturum tarihinden itibaren 10 yıl geçtikten sonra yayımlanabilir (ancak Genel Kurul Danışma Kurulunun teklifi üzerine işaret oyuyla bunların daha önce veya daha sonra yayımlanmasına karar verebilir).',
+      '2709 m.97 · 584 m.70, 71'
+    ),
+    qKarma(
+      9,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 95. ve 148. maddeleri ile 584 sayılı TBMM İçtüzüğünün 181. maddesi birlikte değerlendirildiğinde TBMM İçtüzüğünün hukuki niteliği ve yargısal denetimi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'TBMM İçtüzüğü bir parlamento kararı niteliğinde olmasına karşın Anayasada açıkça sayıldığı için şekil ve esas bakımından 60 gün içinde Anayasa Mahkemesinin iptal davasına konu edilebilir.',
+        'TBMM İçtüzüğü bir parlamento kararı olduğundan Anayasa Mahkemesinde iptal davasına konu edilemez.',
+        'İçtüzük yalnızca itiraz (somut norm denetimi) yoluyla Anayasa Mahkemesine taşınabilir.',
+        'İçtüzük değişikliği teklifleri Cumhurbaşkanı tarafından hazırlanıp Meclise sunulur ve Cumhurbaşkanının onaylamasıyla yürürlüğe girer.',
+        'TBMM İçtüzüğünün şekil bakımından iptal davası yalnızca yayımından itibaren 10 gün içinde açılabilir.',
+      ],
+      0,
+      '2709 m.148 ve m.150–151 uyarınca kural olarak parlamento kararları AYM denetimine tabi değildir; ancak üç istisnadan biri TBMM İçtüzüğüdür (diğerleri dokunulmazlığın kaldırılması ve üyeliğin düşmesi). İçtüzük ve değişiklikleri Resmî Gazetede yayımından itibaren 60 gün içinde şekil ve esas bakımından iptal davasına konu edilebilir (Cumhurbaşkanı, en fazla üyeye sahip iki siyasi parti grubu veya 1/5 MV). İçtüzük değişikliği CB onayına tabi değildir (m.181).',
+      '2709 m.95, 148, 150, 151 · 584 m.181 · 6216 m.35, 37'
+    ),
+    qKarma(
+      9,
+      9,
+      'Orta',
+      '584 sayılı TBMM İçtüzüğünün 19. maddesi uyarınca Danışma Kurulunun kuruluşu ve karar alamaması hâlinde uygulanacak usulle ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'Danışma Kurulu, TBMM Başkanı veya görevlendireceği başkanvekili başkanlığında siyasi parti grup başkanları veya başkanvekillerinden kurulur; ilk çağrıda toplanamaz veya oybirliğiyle öneri yapamazsa Meclis Başkanı veya siyasi parti grupları istemlerini doğrudan Genel Kurula sunabilir.',
+        'Danışma Kurulunda kararlar oyçokluğu ile alınır ve siyasi parti grubu bulunmayan bağımsız milletvekilleri mutlaka kurula üyedir.',
+        'Danışma Kurulunun toplantıya çağrılması yalnızca Cumhurbaşkanı yardımcısının iznine bağlıdır.',
+        'Danışma Kurulunda öneri reddedilirse aynı konuda Genel Kurula grup önerisi sunulamaz.',
+        'Danışma Kurulu önerileri Genel Kurulda mutlaka gizli oyla karara bağlanır.',
+      ],
+      0,
+      '584 m.19 uyarınca Danışma Kurulu TBMM Başkanı (veya görevlendireceği başkanvekili) başkanlığında siyasi parti grup başkanları veya başkanvekillerinden oluşur ve oybirliğiyle karar alır. İlk çağrıda toplanamaz veya oybirliğiyle tespit/teklif yapamazsa Meclis Başkanı veya siyasi parti grupları ayrı ayrı istemlerini doğrudan Genel Kurula sunabilirler; Genel Kurul işaret oyuyla karar verir.',
+      '584 m.19'
+    ),
+    qKarma(
+      9,
+      10,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 156–163. maddeleri ile Anayasa Mahkemesinin 17/10/2018 tarihli ve E:2017/162, K:2018/100 sayılı kararı birlikte incelendiğinde milletvekillerine verilen disiplin cezaları ve mali kesintilerle ilgili aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Milletvekillerine verilebilecek disiplin cezaları uyarma, kınama ve Meclisten geçici olarak çıkarmadır.',
+        'Uyarma cezası verme yetkisi Başkana; kınama ve geçici çıkarma cezaları ise Başkanın teklifi üzerine görüşmesiz işaret oyuyla Genel Kurula aittir.',
+        'Meclisten geçici olarak çıkarma cezası en çok 3 birleşim için verilir ve bu süre içinde ilgili milletvekili Genel Kurul, komisyon, Başkanlık Divanı ve Danışma Kurulu çalışmalarına katılamaz.',
+        'Kınama cezasına çarptırılan milletvekilinin bir aylık ödenek ve yolluğunun üçte biri kesilir.',
+        'Meclisten geçici olarak çıkarma cezası alan milletvekilinin bir aylık ödenek ve yolluğunun tamamı her durumda kesin olarak kesilir ve kürsüden açıkça af dilese dahi izleyen birleşimlere katılamaz.',
+      ],
+      4,
+      '584 m.162–163 uyarınca geçici olarak Meclisten çıkarma cezasına çarptırılan milletvekilinin bir aylık ödenek ve yolluğunun "üçte ikisi" kesilir (tamamı değil! Ayrıca AYM E:2017/162 K:2018/100 kararıyla idari yapıya aykırı tanımlamalar yapma fiili yönünden ödenek kesintisini iptal etmiştir). Üstelik geçici çıkarma cezasına uğrayan milletvekili izin alıp kürsüden açıkça af dilerse izleyen birleşimden itibaren Meclise girme hakkını kazanır (m.163/4).',
+      '584 m.156–163 (AYM 2018/100)'
+    ),
+    qKarma(
+      9,
+      11,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 3. maddesi ve 2709 sayılı Anayasa m.81 ile m.106 birlikte değerlendirildiğinde TBMM’nin seçim sonrası ilk toplantısı ve andiçme usulüne ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'TBMM Genel Kurulu, milletvekili genel seçimi kesin sonuçlarının YSK tarafından ilanını takip eden üçüncü gün saat 14.00’te çağrısız olarak toplanır.',
+        'Yasama döneminin birinci birleşiminin ilk oturumundan başlayarak Başkan seçilinceye kadar en yaşlı milletvekili Geçici Başkanlık görevini, en genç altı milletvekili de geçici Kâtip Üyelik görevini yapar.',
+        'Andiçmekten imtina eden milletvekilleri, milletvekili sıfatından kaynaklanan haklardan yararlanamazlar.',
+        'Cumhurbaşkanı yardımcıları ve bakanlar da atandıkları tarihten sonra yapılan ilk birleşimde TBMM önünde ant içerler.',
+        'Ara seçimde milletvekili seçilenlerin ant içmelerine gerek olmaksızın doğrudan Genel Kurulda oy kullanma hakları başlar.',
+      ],
+      4,
+      '584 m.3/4 uyarınca "Andiçme töreninde bulunmayan milletvekilleri veya ara seçimde milletvekili seçilenler, katıldıkları ilk birleşimin başında andiçerler." Andiçmekten imtina eden milletvekilleri milletvekili sıfatından kaynaklanan haklardan yararlanamazlar.',
+      '2709 m.81, 106 · 584 m.3, 8'
+    ),
+    qKarma(
+      9,
+      12,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 11. ve 12. maddeleri uyarınca Başkanlık Divanındaki görev dağılımı ve boşalma hâlinde uygulanacak esaslara ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Başkanvekilliklerinden ikisi TBMM üye tamsayısının salt çoğunluğuna sahip siyasi parti grubuna ait olmak üzere parti gruplarının oranına göre dağıtılır; mensup olduğu siyasi parti ile üyelik bağı sona eren veya grup kurma hakkını kaybeden partiye mensup üyenin Başkanlık Divanındaki görevi kendiliğinden sona erer.',
+        'TBMM Başkanlığında boşalma hâlinde yeni Başkan seçilinceye kadar Cumhurbaşkanı yardımcısı Geçici Meclis Başkanlığı görevini yürütür.',
+        'Bir siyasi parti grubu kurma hakkını kaybeden partiye mensup kâtip üyenin Divan üyeliği yasama döneminin sonuna kadar devam eder.',
+        'Meclis Başkanvekilleri yalnızca kendi partilerine mensup milletvekillerinin konuşacağı birleşimleri yönetir.',
+        'Başkanlık Divanı toplantılarında üye tamsayısının üçte biri ile karar alınabilir.',
+      ],
+      0,
+      '584 m.11–13 uyarınca Başkanlıkta boşalma halinde en yaşlı Başkanvekili Geçici Başkanlık yapar; mensup olduğu partiyle üyelik bağı sona eren veya grup kurma hakkını kaybeden parti mensubu üyenin Başkanlık Divanındaki (ve komisyondaki) görevi kendiliğinden sona erer. Başkanlık Divanının toplantı yeter sayısı üye tamsayısının, karar yeter sayısı ise hazır bulunanların salt çoğunluğudur.',
+      '584 m.11, 12, 13, 22'
+    ),
+    qKarma(
+      9,
+      13,
+      'İleri',
+      '2709 sayılı Anayasa ve 584 sayılı TBMM İçtüzüğünün 183. maddesi birlikte incelendiğinde İçtüzükte yer alan sürelerin "tatil ve ara verme sırasında" işlemesi bakımından aşağıdaki kuraldan hangisi doğrudur?',
+      [
+        'İçtüzükte gösterilen süreler, aksi Anayasa, kanun veya İçtüzükte belirtilmedikçe tatil ve ara verme sırasında işlemez.',
+        'İçtüzükte öngörülen bütün süreler (yazılı soru, komisyon inceleme vb.) tatil ve ara verme dönemlerinde de kesintisiz işlemeye devam eder.',
+        'Cumhurbaşkanının 15 günlük kanunları yayımlama/geri gönderme süresi Meclis tatildeyken durur.',
+        'TBMM’de yazılı soru önergesinin 15 günlük cevaplama süresi tatilde de işlemeye devam eder ve sürenin tatilde dolması hâlinde ihlal ilan edilir.',
+        'Yüce Divana sevk kararının 7 gün içinde AYM’ye gönderilme süresi tatil nedeniyle otomatik olarak 3 ay uzar.',
+      ],
+      0,
+      '584 m.183’e göre "Bu İçtüzükte gösterilen süreler, aksi Anayasa, kanun veya İçtüzükte belirtilmedikçe, tatil ve araverme sırasında işlemez." Örneğin m.99’da da yazılı soruların tatil ve ara vermede havale edilse bile 15 günlük cevap süresinin tatil ve ara vermeden sonra başlayacağı açıkça yazılıdır. Buna karşılık Anayasa m.89’daki Cumhurbaşkanının 15 günlük süresi Anayasa süresidir, Meclis tatilinden etkilenmez.',
+      '2709 m.89 · 584 m.99, 183'
+    ),
+    qKarma(
+      9,
+      14,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 142. maddesi (1200 sayılı Karar değişikliği dahil) uyarınca aşağıdaki kanun tekliflerinden hangisinin Genel Kurulda oylanmasında "açık oylama" yapılması zorunlu değildir?',
+      [
+        'Anayasanın 175. maddesi kapsamındaki Anayasa değişikliği tekliflerinin oylanması',
+        'Merkezî yönetim bütçe kanun teklifleri ve kesinhesap kanun teklifleri',
+        'Vergi, resim ve harçlar konulmasına, kaldırılmasına, eksiltilmesine veya artırılmasına dair kanun tekliflerinin tümü',
+        'Milletlerarası antlaşmaların onaylanmasının uygun bulunmasına dair kanun tekliflerinin tümü',
+        'Uzun vadeli kalkınma planının tümünün oylanması',
+      ],
+      0,
+      '584 m.142 uyarınca bütçe, ek ödenek, ödenek aktarma, geçici bütçe, vergi-resim-harç teklifleri, kesin hesap, milletlerarası antlaşmaların uygun bulunması teklifleri ve uzun vadeli kalkınma planının tümünün oylanması açık oylama ile yapılır. Anayasa değişiklikleri ise 2709 m.175 gereği mutlaka "gizli oylama" ile oylanır!',
+      '2709 m.175 · 584 m.94, 142, 147'
+    ),
+    qKarma(
+      9,
+      15,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 164–170. maddeleri çerçevesinde TBMM binasında kolluk yetkisi ve Meclis içi düzenin sağlanmasına ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'TBMM Başkanı, Meclise ait bina, bahçe ve arsaların iç ve dış güvenliğiyle ilgili tertip ve tedbirleri almakla yükümlüdür ve güvenlik için tahsis edilen kuvvet ancak Başkanın emri altındadır.',
+        'TBMM bina, bahçe, arsa ve eklerine emniyet görevlileri ve Başkanın istemiyle çağrılan güvenlik kuvvetleri dışında silahla girmek yasaktır.',
+        'TBMM bina, bahçe ve arsaları içinde milletvekili olmayan bir kimse savcılığın kendiliğinden kovuşturma açabileceği bir suç işlerse sanık hemen savcılığa teslim edilir.',
+        'Dinleyiciler görüşmelerde kabul veya ret yönünde alkış veya sözle düşüncelerini ortaya koyarlarsa görevliler tarafından hemen dışarı çıkarılırlar.',
+        'TBMM İçtüzüğüne göre milletvekillerinden biri Meclis binası içinde suç işlediğinde doğrudan Meclis İdare Amirinin kararıyla tutuklanarak cezaevine gönderilir.',
+      ],
+      4,
+      '584 m.170/son uyarınca Türkiye Büyük Millet Meclisi üyelerinin Meclis içinde suç işlemeleri halinde Anayasanın 83. maddesindeki (yasama dokunulmazlığı/sorumsuzluğu) hükümlere göre işlem yapılır; İdare Amirinin tutuklama yetkisi yoktur.',
+      '2709 m.83 · 584 m.164, 165, 169, 170'
+    ),
+    qKarma(
+      9,
+      16,
+      'Orta',
+      '584 sayılı TBMM İçtüzüğünün 54. maddesi uyarınca resmî tatile rastlamadığı takdirde Türkiye Büyük Millet Meclisi Genel Kurulunun olağan çalışma gün ve saatleri aşağıdakilerden hangisidir?',
+      [
+        'Salı günü saat 15.00’ten 21.00’e, Çarşamba ve Perşembe günleri saat 14.00’ten 21.00’e kadar',
+        'Pazartesi, Salı ve Cuma günleri saat 09.00’dan 17.00’ye kadar',
+        'Salı ve Cuma günleri saat 10.00’dan 18.00’e kadar',
+        'Yalnızca Çarşamba ve Perşembe günleri saat 13.00’ten 20.00’ye kadar',
+        'Haftanın yedi günü kesintisiz 14.00’ten 22.00’ye kadar',
+      ],
+      0,
+      '584 m.54 uyarınca resmî tatile rastlamadığı takdirde TBMM Genel Kurulu Salı günü saat 15.00’ten 21.00’e, Çarşamba ve Perşembe günleri saat 14.00’ten 21.00’e kadar toplanır (Danışma Kurulunun teklifi üzerine Genel Kurulca değiştirilebilir).',
+      '584 m.54'
+    ),
+    qKarma(
+      9,
+      17,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 143. ve 147. maddeleri birlikte incelendiğinde açık ve gizli oylama istemlerinin Genel Kurulda işleme konulma şartlarıyla ilgili aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Anayasa, kanunlar ve İçtüzük gereğince işaret oyuna yahut gizli oya başvurulması zorunlu olmayan hallerde açık oylama yapılması en az 20 milletvekilinin yazılı istemine bağlıdır.',
+        'Açık oylama isteminde bulunan en az 20 milletvekilinden biri oy kullanmazsa yapılan oylama işaret oyu niteliğinde işlem görür.',
+        'Anayasa veya kanun gereğince açık oylamanın zorunlu bulunduğu hâllerde (örneğin bütçe kanunu veya antlaşma onay kanunu) dahi 20 milletvekili önerge verirse gizli oylama yapılır.',
+        'Gizli oylama yapılabilmesinin yasak olmadığı diğer hallerde 20 milletvekilinin önergesi üzerine Genel Kurul görüşmesiz işaret oyuyla gizli oylama kararı alabilir.',
+        'Açık oylama önergesi oylamaya geçilmeden önce Başkanlığa verilmiş olmalıdır.',
+      ],
+      2,
+      '584 m.147/1 uyarınca "Anayasa veya kanun gereğince açık oylamanın zorunlu bulunduğu hallerde veya İçtüzüğün işaret oyuyle hallinin zorunlu olduğunu belirttiği konularda yahut açık oylamanın İçtüzük uyarınca istem üzerine yapıldığı hallerde, gizli oylama yapılmaz."',
+      '584 m.142, 143, 147'
+    ),
+    qKarma(
+      9,
+      18,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 52. ve 62. maddeleri (1200 sayılı Karar değişikliği dahil) birlikte değerlendirildiğinde komisyon raporlarının Genel Kurulda bekletilme süresi ve yürütmenin Genel Kuruldaki temsili hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Genel Kurula sevk edilen bir komisyon raporu aksine karar alınmadıkça dağıtımından itibaren 48 saat geçmeden görüşülemez; Cumhurbaşkanı yardımcıları ve bakanlar bütçe/kesinhesap görüşmelerine ve Anayasa m.119 (OHAL) hâllerinde Meclis Başkanının daveti üzerine bilgilendirme yapmak için Genel Kurula katılabilirler.',
+        'Komisyon raporları Genel Kurula dağıtıldığı dakika derhal görüşülür; 48 saat bekleme kuralı yoktur.',
+        '2018 İçtüzük değişikliğinden sonra Cumhurbaşkanı yardımcıları ve bakanların bütçe görüşmelerinde dahi Genel Kurul oturumlarına katılması tamamen yasaklanmıştır.',
+        'Sayıştay Başkanı hiçbir koşulda Genel Kurulda açıklama yapamaz.',
+        'Genel Kurulda komisyon raporunun bekletilme süresinin kısaltılmasına yalnızca Danışma Kurulunun tek taraflı emriyle karar verilir.',
+      ],
+      0,
+      '584 m.52 uyarınca Genel Kurula sevk edilen komisyon raporu aksine karar alınmadıkça dağıtımından itibaren 48 saat geçmeden görüşülemez. m.62 uyarınca Yürütme adına Cumhurbaşkanı yardımcıları ve bakanlar bütçe sunuşuna, bütçe ve kesinhesap görüşmelerine katılabilir, ayrıca OHAL’de Meclis Başkanının daveti üzerine bilgilendirme amacıyla Genel Kurulda bulunabilirler; Sayıştay Başkanı da gerektiğinde açıklama yapabilir.',
+      '584 m.52, 62'
+    ),
+    qKarma(
+      9,
+      19,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 6. maddesi ile 2709 sayılı Anayasa m.93 birlikte değerlendirildiğinde TBMM’nin "ara verme" kararıyla ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'Ara verme, TBMM’nin 15 günü geçmemek üzere çalışmalarını ertelemesidir ve Danışma Kurulunun görüşü alındıktan sonra Genel Kurulca oylanması suretiyle karar verilir.',
+        'Ara verme süresi her yasama yılında en fazla 3 aydır.',
+        'Ara verme kararı ancak Cumhurbaşkanı kararnamesiyle alınabilir.',
+        'Ara verme sırasında TBMM hiçbir nedenle olağanüstü toplantıya çağrılamaz.',
+        'Ara verme kararları her zaman 360 (3/5) oyla alınır.',
+      ],
+      0,
+      '2709 m.93/2 ve 584 m.6 uyarınca ara verme, TBMM’nin 15 günü geçmemek üzere çalışmalarını ertelemesidir; Danışma Kurulunun görüşü alındıktan sonra Genel Kurulun salt çoğunlukla (işaret oyuyla) oylamasıyla karar verilir. Ara verme sırasında da m.93/3 ve İçtüzük m.7 uyarınca olağanüstü toplantı çağrısı yapılabilir.',
+      '2709 m.93 · 584 m.5, 6, 7'
+    ),
+    qKarma(
+      9,
+      20,
+      'İleri',
+      'TBMM Başkanlık Divanının kendi inisiyatifiyle bir milletvekilinin yasama dokunulmazlığına dair dosyayı ele alma veya Meclis bünyesindeki malî harcamaları denetleme mekanizmaları 584 sayılı İçtüzük çerçevesinde incelendiğinde aşağıdakilerden hangisi doğrudur?',
+      [
+        'TBMM bütçesi İdare Amirleri tarafından hazırlanıp Başkanlığa sunulur, Başkanlık Divanınca son şeklini alır; harcamaların vize ve denetimini ise TBMM Hesaplarını İnceleme Komisyonu yürütür.',
+        'TBMM’nin iç harcamalarını vize etme görevi münhasıran Hazine ve Maliye Bakanlığı müfettişlerine aittir.',
+        'TBMM Başkanlık Divanı üyeleri, Hesapları İnceleme Komisyonunda da eşzamanlı üye olarak görev yapabilir.',
+        'TBMM’nin geçen yıl bütçesinin kesinhesabı Genel Kurulda gizli oyla reddedilirse İçişleri Bakanı görevden düşer.',
+        'İdare Amirleri yalnızca yabancı diplomatların ağırlanmasından sorumlu olup bütçe ve kolluk işlerinde yetkileri yoktur.',
+      ],
+      0,
+      '584 m.17 ve m.176–180 uyarınca TBMM bütçesi İdare Amirlerince hazırlanıp Başkanlığa sunulur, Başkanlık Divanınca son şeklini alır. Harcama öncesi vize ve yılda en az 6 defa saymanlık denetimi TBMM Hesaplarını İnceleme Komisyonu tarafından yapılır (m.177–178). Başkanlık Divanı üyeleri komisyonlarda görev alamaz (m.21).',
+      '584 m.17, 21, 176–180'
+    ),
+  ],
+};
+
+export const KARMA_PACK_10: AnayasaTestPack = {
+  id: 'anayasa-karma-10',
+  testNumber: 10,
+  title: 'Karma Test 10 · Milletvekilliği Statüsü, Yasama Sorumsuzluğu/Dokunulmazlığı ve Üyeliğin Düşmesi',
+  articleRange: '2709 m.80–85 · 3069 · 584 · 6216',
+  focusSummary:
+    'Milletin temsili ve andiçme, 3069 sayılı Kanun kapsamında bağdaşmayan işler, yasama sorumsuzluğu ile dokunulmazlığının farkları, 584 m.131–138 usulü ve AYM’ye 7 günde iptal başvurusu.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      10,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 83. maddesi ve 584 sayılı TBMM İçtüzüğünün 131–134. maddeleri birlikte incelendiğinde "yasama sorumsuzluğu" (mutlak dokunulmazlık) ile "yasama dokunulmazlığı" (nispi dokunulmazlık) arasındaki farklara ilişkin aşağıdaki yargılardan hangisi yanlıştır?',
+      [
+        'Yasama sorumsuzluğu Meclis çalışmalarındaki oy, söz ve düşünceleri kapsar ve sürekli (ömür boyu) olup Meclis kararıyla dahi kaldırılamaz; ancak ceza sorumluluğundan korurken haksız fiilden doğan hukuk (tazminat) davalarına mutlak engel olmaz mı değil — AYM/Yargıtay ayrımında yasama sorumsuzluğu hem ceza hem tazminat sorumluluğundan muafiyet sağlar, fakat bu fıkranın aksine yasama dokunulmazlığı yalnız ceza soruşturma/kovuşturmalarına yöneliktir ve hukuk davalarını kapsamaz.',
+        'Seçimden önce veya sonra suç işlediği ileri sürülen bir milletvekili, Meclisin kararı olmadıkça tutulamaz, sorguya çekilemez, tutuklanamaz ve yargılanamaz.',
+        'Ağır cezayı gerektiren suçüstü hâli ile seçimden önce soruşturmasına başlanılmış olmak kaydıyla Anayasanın 14. maddesindeki durumlar yasama dokunulmazlığı kapsamı dışındadır.',
+        'Milletvekilinin dokunulmazlığının kaldırılmasını bizzat kendisinin istemesi, Meclis kararı olmaksızın dokunulmazlığın kalkması için yeterlidir.',
+        'Yasama dokunulmazlığına sahip bir milletvekili hakkında verilen ve seçimden önce veya sonra verilmiş bir ceza hükmünün yerine getirilmesi üyelik sıfatının sona ermesine bırakılır ve üyelik süresince zamanaşımı işlemez.',
+      ],
+      3,
+      '584 m.134/son açık hükmü uyarınca "Dokunulmazlığının kaldırılmasını üyenin bizzat istemesi yeterli değildir." Dokunulmazlığın kaldırılmasına mutlaka Karma Komisyon süreci sonunda TBMM Genel Kurulu karar vermelidir. Ayrıca yasama sorumsuzluğu m.83/1 gereği ceza ve tazminat sorumluluğundan sürekli korur (Meclis kararıyla dahi kaldırılamaz; yalnız kürsü dışı tekrarı Meclisçe yasaklanmamışsa kapsamdadır); yasama dokunulmazlığı ise geçicidir, hukuk davalarını kapsamaz ve Meclis kararıyla kaldırılabilir.',
+      '2709 m.83 · 584 m.131–134'
+    ),
+    qKarma(
+      10,
+      2,
+      'İleri',
+      '2709 sayılı Anayasanın 85. maddesi, 584 sayılı TBMM İçtüzüğünün 135–138. maddeleri ve 6216 sayılı Kanunun 53. maddesi birlikte değerlendirildiğinde milletvekilliğinin düşmesi veya dokunulmazlığın kaldırılması kararlarının yargısal denetimine ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin 84/1, 84/3 veya 84/4 fıkralarına göre düşmesine karar verilmesi hâlinde, karar tarihinden başlayarak 7 gün içinde ilgili milletvekili veya başka bir milletvekili Anayasa Mahkemesine iptal istemiyle başvurabilir.',
+        'Anayasa Mahkemesi bu iptal istemini 15 gün içinde kesin karara bağlar.',
+        'İstifa eden milletvekilinin istifa yazısının gerçekliği Başkanlık Divanınca 7 gün içinde incelenip tespit edildikten sonra üyeliğinin düşmesine Genel Kurulca görüşmesiz karar verilir.',
+        'Milletvekilliğine seçilmeye engel bir suçtan dolayı kesin hüküm giyen milletvekilinin üyeliği, Genel Kurulda gizli oyla yapılacak oylamada üye tamsayısının salt çoğunluğu (301) sağlandığı takdirde düşer.',
+        'Devamsızlık (1 ayda izinsiz/özürsüz toplam 5 birleşim günü katılmama) nedeniyle üyeliğin düşmesi kararı TBMM Genel Kurulunca üye tamsayısının salt çoğunluğu (301) ile alınır.',
+      ],
+      3,
+      '2709 m.84/2 ve 584 m.136/2 uyarınca kesin hüküm giyme veya kısıtlanma hâlinde milletvekilliğinin düşmesi için oylama yapılmaz; "kesinleşmiş mahkeme kararının Genel Kurulun bilgisine sunulmasıyla" üyelik sıfatı kendiliğinden sona erer (ve bu halde AYM’ye m.85 iptal başvurusu yolu da yoktur; m.85 yalnız m.83 dokunulmazlık kaldırma ile m.84/1, 3, 4 hâllerine karşı açılabilir!).',
+      '2709 m.84, 85 · 584 m.135–138 · 6216 m.53'
+    ),
+    qKarma(
+      10,
+      3,
+      'İleri',
+      '2709 sayılı Anayasanın 82. maddesi ile 3069 sayılı Türkiye Büyük Millet Meclisi Üyeliği ile Bağdaşmayan İşler Hakkında Kanun birlikte değerlendirildiğinde bir milletvekilinin görev ve yasaklarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'TBMM üyeleri, Devlet ve diğer kamu tüzelkişilerinde ve bunlara bağlı kuruluşlarda; Devletin veya diğer kamu tüzelkişilerinin doğrudan doğruya ya da dolaylı olarak katıldığı teşebbüs ve ortaklıklarda yönetim ve denetim kurulu üyesi olamazlar.',
+        'Milletvekilleri, yürütme organının teklif, inha, atama veya onamasına bağlı resmî veya özel herhangi bir işle görevlendirilemezler.',
+        'Bir milletvekili, yürütemeyeceği bir görevi sürdürmekte ısrar ederse durumu Başkanlık Divanınca incelenerek Karma Komisyona gönderilir ve Genel Kurulda gizli oyla üyeliğin düşmesine karar verilebilir.',
+        'Bir milletvekili belli bir konuda ve 6 ayı aşmamak üzere Cumhurbaşkanı tarafından geçici olarak dahi görevlendirilirse üyeliği derhal ve otomatik olarak sona erer.',
+        'Cumhurbaşkanı yardımcısı veya bakan olarak atanan milletvekillerinin TBMM üyeliği sona erer.',
+      ],
+      3,
+      '2709 m.82/2 ve 3069 sayılı Kanun m.4 uyarınca bir milletvekilinin belli bir konuda ve 6 ayı aşmamak üzere Cumhurbaşkanınca (eskiden Bakanlar Kurulu) verilecek geçici bir görevi kabul etmesi, ancak "Türkiye Büyük Millet Meclisinin kararına" bağlıdır! Yani Meclis kararıyla 6 ayı geçmemek üzere geçici görev kabul edilebilir, bu durumda üyeliği düşmez. Ayrıca m.106/4 gereği CB yardımcısı veya bakan olarak atanan milletvekillerinin üyeliği sona erer.',
+      '2709 m.82, 84/3, 106/4 · 3069 m.2, 4 · 584 m.137'
+    ),
+    qKarma(
+      10,
+      4,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 131–133. maddeleri uyarınca bir milletvekilinin yasama dokunulmazlığının kaldırılması istemiyle Meclis Başkanlığına gelen fezlekenin incelenme aşamalarına ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Fezleke Başkanlıkça Anayasa ve Adalet komisyonları üyelerinden kurulu Karma Komisyona havale edilir.',
+        'Karma Komisyon başkanı, dosyayı incelemek üzere ad çekme suretiyle 5 üyeli bir Hazırlık Komisyonu teşkil eder.',
+        'Hazırlık Komisyonu bütün kâğıtları inceler, gerekirse ilgili milletvekilini dinler; ancak tanık dinleyemez ve raporunu göreve başlamasından itibaren en geç 1 ayda verir.',
+        'Karma Komisyon raporu kovuşturmanın dönem sonuna bırakılması (ertelenmesi) yönünde ise Genel Kurulda okunur ve 10 gün içinde yazılı itiraz edilmezse kesinleşir.',
+        'Karma Komisyon kovuşturmanın ertelenmesine karar verip bu karar kesinleşmiş olsa dahi, milletvekili bir sonraki seçimde yeniden milletvekili seçilirse ertelenen kovuşturma otomatik olarak başlar.',
+      ],
+      4,
+      '584 m.133/son uyarınca "Kovuşturma ertelenmiş ve bu karar Genel Kurulca kaldırılmamış ise, dönem yenilenmiş olsa bile milletvekilliği sıfatı devam ettiği sürece ilgili hakkında kovuşturma yapılamaz." (Yani yeniden seçilen milletvekilinin dokunulmazlığı kesintisiz devam ettiği için erteleme de sürer).',
+      '2709 m.83 · 584 m.131, 132, 133'
+    ),
+    qKarma(
+      10,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 106. maddesinin dördüncü fıkrası ve 584 sayılı TBMM İçtüzüğünün 131–134. maddeleri birlikte incelendiğinde, TBMM dışından veya içinden atanan "Cumhurbaşkanı yardımcıları ve bakanların" dokunulmazlık rejimi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Cumhurbaşkanı yardımcıları ve bakanlar, görevleriyle ilgili olmayan suçlarda yasama dokunulmazlığına ilişkin hükümlerden yararlanırlar; dokunulmazlıklarının kaldırılması istemleri de Anayasa ve Adalet komisyonları üyelerinden kurulu Karma Komisyona havale edilir.',
+        'Cumhurbaşkanı yardımcıları ve bakanların hiçbir suç bakımından dokunulmazlıkları yoktur; Cumhuriyet savcısı her zaman doğrudan dava açabilir.',
+        'Cumhurbaşkanı yardımcısı veya bakanın görevle ilgili olmayan bir suçu nedeniyle dokunulmazlığının kaldırılmasına yalnızca Cumhurbaşkanı tek başına karar verir.',
+        'Cumhurbaşkanı yardımcıları yasama sorumsuzluğundan da ömür boyu yararlanırlar, ancak Meclis soruşturmasına tabi tutulamazlar.',
+        'Bakan atanan bir milletvekili bakanlığı süresince Meclis Genel Kurulundaki oylamalara milletvekili sıfatıyla katılmaya devam eder.',
+      ],
+      0,
+      '2709 m.106/10 ("Cumhurbaşkanı yardımcıları ve bakanlar, görevleriyle ilgili olmayan suçlarda yasama dokunulmazlığına ilişkin hükümlerden yararlanır") ve 584 m.131 (9/10/2018-1200 S.Karar değişikliği) uyarınca görevleriyle ilgili olmayan suçlarda dokunulmazlığın kaldırılması istemi TBMM Anayasa-Adalet Karma Komisyonuna havale edilir. Görevle ilgili suçlarda ise m.106/5–9 gereği Meclis soruşturması / Yüce Divan usulü uygulanır.',
+      '2709 m.83, 106/4, 106/10 · 584 m.131–135'
+    ),
+    qKarma(
+      10,
+      6,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 137. ve 138. maddeleri uyarınca milletvekilliği ile bağdaşmayan görevde ısrar veya devamsızlık nedeniyle üyeliğin düşürülmesi sürecindeki ortak ve farklı kurallara ilişkin aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Her iki halde de ilk tespiti Başkanlık Divanı yapar ve konuyu Anayasa ve Adalet Komisyonları üyelerinden kurulu Karma Komisyona gönderir.',
+        'Her iki halde de ilgili milletvekili isterse Karma Komisyonda ve Genel Kurulda kendisini savunur veya bir üyeye savundurur; son söz her halde savunmanındır.',
+        'Her iki halde de Genel Kuruldaki oylama, Karma Komisyon raporu üzerindeki görüşmelerin tamamlanmasından itibaren 24 saat geçmeden yapılamaz.',
+        'Bağdaşmayan görevde ısrarda Genel Kurul gizli oyla karar verirken, devamsızlıkta üyeliğin düşmesi için üye tamsayısının salt çoğunluğu (301) aranır.',
+        'Her iki halde de Genel Kurulca verilen düşme kararına karşı yalnızca Cumhurbaşkanı Anayasa Mahkemesine başvurabilir; ilgili milletvekilinin başvuru hakkı yoktur.',
+      ],
+      4,
+      '2709 m.85 uyarınca 84. maddenin birinci, üçüncü veya dördüncü fıkralarına göre milletvekilliğinin düşmesine karar verilmesi hâlinde, karar tarihinden başlayarak 7 gün içinde "ilgili milletvekili veya diğer bir milletvekili", kararın Anayasaya, kanuna veya İçtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir (Cumhurbaşkanının değil milletvekillerinin hakkıdır!).',
+      '2709 m.84, 85 · 584 m.137, 138'
+    ),
+    qKarma(
+      10,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 80. ve 81. maddeleri birlikte değerlendirildiğinde "milletin temsili" ilkesi ve "andıçme" kurumunun sonuçlarına ilişkin aşağıdaki yargılardan hangisi doğrudur?',
+      [
+        'TBMM üyeleri, seçildikleri bölgeyi veya kendilerini seçenleri değil bütün Milleti temsil ederler ve bu nedenle emredici vekâlet yasağı geçerlidir; seçim öncesi partisine boş istifa dilekçesi veya taahhütname verilmesi hukuken geçersizdir.',
+        'Bir milletvekili yalnızca kendisini seçen ilin seçmenlerinin yazılı talimatlarına uymak zorundadır.',
+        'Siyasi parti grubunun Genel Kurulda alacağı grup kararına aykırı oy kullanan milletvekilinin milletvekilliği YSK tarafından düşürülür.',
+        'Seçildikten sonra partisinden istifa eden milletvekilinin milletvekilliği Anayasa m.84 gereği kendiliğinden sona erer.',
+        'Milletvekili seçilen kişi yemin etmese dahi milletvekilliği özlük ve yasama haklarının tümünden ilk gün yararlanır.',
+      ],
+      0,
+      '2709 m.80’e göre TBMM üyeleri seçildikleri bölgeyi veya kendilerini seçenleri değil bütün Milleti temsil ederler (emredici vekâlet yasağı); dolayısıyla seçmenlerin/partilerin hukuken bağlayıcı oy talimatı veya milletvekilini geri çağırma yetkisi yoktur. Parti değiştirmek veya partiden istifa etmek de milletvekilliğini düşürmez.',
+      '2709 m.80, 81, 84 · 584 m.3'
+    ),
+    qKarma(
+      10,
+      8,
+      'İleri',
+      '2709 sayılı Anayasanın 83. maddesinin birinci fıkrası uyarınca bir milletvekilinin TBMM Genel Kurulu kürsüsünde yaptığı konuşmayı sonradan Meclis dışındaki bir açık hava mitinginde aynen tekrarlaması hakkında aşağıdaki hükümlerden hangisi doğrudur?',
+      [
+        'Meclis Başkanı veya Başkanlık Divanının önerisi üzerine Genel Kurul bu konuşmanın Meclis dışında tekrarlanıp açıktan açığa yayımlanmamasını kararlaştırmadıkça, milletvekilinin Meclisteki söz ve düşüncelerini dışarıda tekrarlaması ve açığa vurması da yasama sorumsuzluğu kapsamındadır.',
+        'Meclis dışında söylenen hiçbir söz hiçbir durumda yasama sorumsuzluğu kapsamında koruma göremez.',
+        'Meclisteki konuşmanın dışarıda tekrarlanmasının yasaklanması kararı Yargıtay Ceza Genel Kurulunca verilir.',
+        'Sorumsuzluk kapsamında olmayan suçlamalarda dahi milletvekili ömür boyu dokunulmazlığa sahiptir.',
+        'Genel Kurulun aldığı tekrarlamama yasağı kararı, milletvekilinin Meclis içindeki konuşmasını da sonradan suç hâline getirir.',
+      ],
+      0,
+      '2709 m.83/1 ikinci cümle: "Bunları Meclis dışında tekrarlamak ve açığa vurmaktan dolayı da sorumlu tutulamazlar, meğerki o oturumdaki Başkanlık Divanının teklifi üzerine Meclisçe başka bir karar alınmış olsun." Yani Başkanlık Divanının teklifi üzerine Meclisçe aksi karar alınmadıkça dışarıda tekrar ve yayma da mutlak sorumsuzluk içindedir.',
+      '2709 m.83/1'
+    ),
+    qKarma(
+      10,
+      9,
+      'Orta',
+      '2709 sayılı Anayasanın 86. maddesi ve 3671 sayılı TBMM Üyelerinin Ödenek, Yolluk ve Emekliliklerine Dair Kanun birlikte incelendiğinde milletvekillerinin mali haklarına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'TBMM üyelerinin ödenek, yolluk ve emeklilik işlemleri kanunla düzenlenir; ödeneğin aylık tutarı en yüksek Devlet memurunun almakta olduğu miktarı, yolluk da ödenek miktarının yarısını aşamaz.',
+        'Milletvekilleri ödenek ve yolluklarını kendileri Genel Kurulun salt çoğunluk kararıyla sınırsız olarak belirlerler.',
+        'Ödenek ve yollukların en çok 6 aylık tutarı peşin olarak ödenebilir.',
+        'Milletvekillerinin ödenek miktarının tespitinde asgari ücretin iki katı esas alınır.',
+        'Milletvekillerine her yasama yılında en fazla 3 aylık ödenek verilir, tatil aylarında ödenek kesilir.',
+      ],
+      0,
+      '2709 m.86 uyarınca TBMM üyelerinin ödenek, yolluk ve emeklilik işlemleri kanunla düzenlenir; ödeneğin aylık tutarı en yüksek Devlet memurunun almakta olduğu miktarı, yolluk da ödenek miktarının yarısını aşamaz. Ödenek ve yollukların en çok 3 aylık tutarı peşin ödenebilir.',
+      '2709 m.86 · 3671 m.1'
+    ),
+    qKarma(
+      10,
+      10,
+      'İleri',
+      'Bir milletvekili hakkında seçimden önce başlanmış bir ceza kovuşturması nedeniyle ağır ceza mahkemesinde yargılama sürerken kişi milletvekili seçilmiş ve YSK tutanağını almıştır. 2709 sayılı Anayasa m.83 ve AYM/Yargıtay uygulaması birlikte düşünüldüğünde aşağıdakilerden hangisi doğrudur?',
+      [
+        'Ağır cezayı gerektiren suçüstü hali veya seçimden önce soruşturmasına başlanılmış Anayasa m.14 kapsamındaki durumlar söz konusu değilse, mahkeme yargılamayı durdurur; ceza hükmünün veya kovuşturmanın devamı dokunulmazlığın kaldırılmasına veya üyelik sıfatının sona ermesine bırakılır ve bu sürede zamanaşımı işlemez.',
+        'Seçimden önce açılmış ceza davaları hiçbir durumda yasama dokunulmazlığından etkilenmez; yargılamaya kesintisiz devam edilir.',
+        'Mahkeme, sanığın milletvekili seçilmesi üzerine davayı doğrudan beraatle sonuçlandırır.',
+        'Milletvekilinin dokunulmazlık süresi boyunca dava zamanaşımı işlemeye devam eder.',
+        'Yasama dokunulmazlığı kapsamındaki istisnada Anayasa m.14 soruşturmasının seçimden sonra başlamış olması da yeterlidir.',
+      ],
+      0,
+      '2709 m.83/2–4’e göre seçimden önce veya sonra suç işlediği ileri sürülen MV Meclis kararı olmadıkça yargılanamaz. Seçimden önce başlanmış soruşturma/kovuşturmalarda (m.83/2’deki iki istisna: ağır cezalı suçüstü ve seçimden önce soruşturmasına başlanılmış m.14 durumları hariç) kovuşturma ve hükmün yerine getirilmesi üyelik sonuna bırakılır ve üyelik süresince zamanaşımı işlemez.',
+      '2709 m.83/2–4'
+    ),
+    qKarma(
+      10,
+      11,
+      'İleri',
+      '3069 sayılı Türkiye Büyük Millet Meclisi Üyeliği ile Bağdaşmayan İşler Hakkında Kanun ve 2709 sayılı Anayasa m.82 kapsamında bir milletvekilinin aşağıdaki faaliyetlerden hangisini yürütmesi üyelikle bağdaşmazlık oluşturur?',
+      [
+        'Kamu yararına çalışan bir derneğin yönetim kurulunda görev almak ve bu görev nedeniyle yüksek huzur hakkı ve ücret almak',
+        'Devlete veya kamu tüzel kişilerine ait olmayan özel bir tarım işletmesinin mülkiyetine sahip olmak',
+        'Kendi seçildiği seçim çevresinde ikamet etmek',
+        'TBMM ihtisas komisyonlarından birinin başkanlığını yürütmek',
+        'Partisinin büyük kongresinde delege olarak konuşma yapmak',
+      ],
+      0,
+      '2709 m.82/1 uyarınca TBMM üyeleri "kamu yararına çalışan dernekler ile Devletten yardım sağlayan ve vergi muafiyeti olan vakıflar, kamu kurumu niteliğindeki meslek kuruluşları ile sendikalar ve bunların üst kuruluşlarının ve katıldıkları teşebbüs veya ortaklıkların yönetim ve denetim kurullarında görev alamazlar, vekili olamazlar, herhangi bir taahhüt işini doğrudan veya dolaylı olarak üstlenemezler, temsilcilik ve hakemlik yapamazlar."',
+      '2709 m.82 · 3069 m.2, 3'
+    ),
+    qKarma(
+      10,
+      12,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 135. ve 138. maddeleri ile 153. maddesi birlikte incelendiğinde milletvekillerinin Meclis çalışmalarına katılmamasının (devamsızlığın) mali yaptırımı ile üyeliğin düşmesi yaptırımı arasındaki ayrım aşağıdakilerden hangisidir?',
+      [
+        'Bir ay içinde özürsüz veya izinsiz olarak toplam 5 birleşim günü katılmama Başkanlık Divanı tespiti, Karma Komisyon incelemesi ve Genel Kurulun üye tamsayısının salt çoğunluğu (301) kararıyla üyeliğin düşmesine yol açarken; bir yasama yılı içinde izinsiz ve özürsüz toplam 45 birleşimden fazla yok sayılan milletvekilinin yolluklarının 3 aylığı kesilir.',
+        'Bir yasama yılı içinde 5 birleşime katılmayan milletvekilinin yalnızca 1 günlük ödeneği kesilir; üyelik düşmez.',
+        'Bir ay içinde 3 birleşime katılmayan milletvekilinin üyeliği Başkanlık Divanının tek taraflı kararıyla derhal düşer.',
+        'Devamsızlıktan üyeliğin düşmesi için Genel Kurulda yalnızca katılanların basit çoğunluğu yeterlidir.',
+        '45 birleşimden fazla devamsızlıkta milletvekilinin yalnız pasaportu iptal edilir.',
+      ],
+      0,
+      '2709 m.84/4 ve 584 m.138 uyarınca 1 ay içinde özürsüz/izinsiz toplam 5 birleşim günü katılmama halinde üyeliğin düşmesine üye tamsayısının salt çoğunluğuyla (301) karar verilebilir. Öte yandan 584 m.153 uyarınca bir yasama yılı içinde izinsiz ve özürsüz toplam 45 birleşimden fazla yok sayılan milletvekilinin yolluklarının üç aylığı kesilir.',
+      '2709 m.84/4 · 584 m.138, 151, 153'
+    ),
+    qKarma(
+      10,
+      13,
+      'İleri',
+      '2709 sayılı Anayasanın 83. ve 85. maddeleri uyarınca bir milletvekilinin dokunulmazlığının Genel Kurulca kaldırılması kararı Resmî Gazetede yayımlanmadan dahi mevcut iken, başka bir milletvekili AYM’ye iptal başvurusunda bulunmuştur. 6216 sayılı Kanun m.53 ve 2709 m.85 birlikte değerlendirildiğinde aşağıdakilerden hangisi doğrudur?',
+      [
+        'Karar tarihinden başlayarak 7 gün içinde ilgili milletvekili veya başka bir milletvekili iptal istemiyle AYM’ye başvurabilir; AYM 15 gün içinde kesin karara bağlar ve AYM kararına göre kararın şekil, Anayasa, kanun veya İçtüzüğe aykırılığı denetlenir.',
+        'Dokunulmazlığın kaldırılmasına karşı yalnızca dokunulmazlığı kaldırılan milletvekilinin bizzat kendisi başvurabilir; başka bir milletvekili başvuramaz.',
+        'Başvuru süresi kararın Resmî Gazetede yayımından itibaren 60 gündür.',
+        'AYM bu incelemeyi en geç 5 ay içinde tamamlar.',
+        'Dokunulmazlığın kaldırılması kararının iptali için başvuru Danıştay İdari Dava Daireleri Kuruluna yapılır.',
+      ],
+      0,
+      '2709 m.85 ve 6216 m.53 uyarınca dokunulmazlığın kaldırılması veya üyeliğin düşmesi (84/1, 3, 4) kararlarına karşı, karar tarihinden başlayarak 7 gün içinde "ilgili milletvekili veya diğer bir milletvekili" Anayasa, kanun veya İçtüzüğe aykırılık iddiasıyla AYM’ye iptal istemiyle başvurabilir; AYM 15 gün içinde kesin karara bağlar.',
+      '2709 m.85 · 6216 m.53'
+    ),
+    qKarma(
+      10,
+      14,
+      'İleri',
+      'Bir milletvekilinin görev ve sıfatını kötüye kullanarak özel hukuk kişilerine karşı borcunu ödememesi üzerine alacaklı tarafından icra takibi başlatılmış ve hakkında ticaret mahkemesinde alacak davası açılmıştır. Milletvekili, yasama dokunulmazlığına sahip olduğu gerekçesiyle hukuk davasının da durdurulmasını talep etmiştir. 2709 m.83 ışığında mahkemenin vereceği hukuki karar nedir?',
+      [
+        'Yasama dokunulmazlığı yalnızca ceza soruşturma ve kovuşturmaları (tutulma, sorguya çekilme, tutuklanma ve ceza yargılaması) için koruma sağlar; hukuk davalarını ve icra takiplerini kapsamaz. Dolayısıyla alacak davasının görülmesine devam edilir.',
+        'Yasama dokunulmazlığı tüm hukuk ve icra davalarını da dönem sonuna kadar durdurur.',
+        'Hukuk davasına devam edebilmek için TBMM Genel Kurulunun salt çoğunlukla izin vermesi şarttır.',
+        'Alacak davası otomatik olarak Anayasa Mahkemesi Yüce Divan sıfatına devredilir.',
+        'Milletvekilinin ödenek ve yollukları hiçbir yargı borcu için dahi muhatap kılınamaz ve dava açılamaz.',
+      ],
+      0,
+      '2709 m.83/2 uyarınca yasama dokunulmazlığı ceza muhakemesi işlemlerini (tutulma, sorguya çekilme, tutuklanma ve yargılanma) kapsar; özel hukuk (tazminat, alacak, boşanma vb.) davaları ile icra takiplerini engellemez. (Hatta tazminat davalarında sorumsuzluk olan m.83/1 dışındaki özel ilişkilerden doğan borçlar dava edilebilir).',
+      '2709 m.83/2'
+    ),
+    qKarma(
+      10,
+      15,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 131. ve 132. maddeleri uyarınca Karma Komisyon ve Hazırlık Komisyonunun oluşumu ve başkanı hakkında aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Karma Komisyon, Anayasa ve Adalet komisyonları üyelerinden kurulur ve başkanı, başkanvekili, sözcüsü ve kâtibi Anayasa Komisyonunun Başkanı, Başkanvekili, Sözcüsü ve Kâtibidir; Hazırlık Komisyonu ise ad çekmeyle 5 üyeden oluşturulur ve kendi başkanını gizli oyla seçer.',
+        'Karma Komisyona TBMM’nin en yaşlı üyesi başkanlık eder; Hazırlık Komisyonu ise 15 üyeden oluşur.',
+        'Hazırlık Komisyonu dokunulmazlık dosyasında şüphelilerin ve mağdurların tüm tanıklarını zorla getirip yeminle dinler.',
+        'Karma Komisyonun başkanı her zaman Adalet Komisyonu Başkanıdır.',
+        'Hazırlık Komisyonu raporunu en geç 3 ayda, Karma Komisyon ise 6 ayda verir.',
+      ],
+      0,
+      '584 m.131–132 uyarınca Karma Komisyon Anayasa ve Adalet komisyonları üyelerinden oluşur ve yönetimi (Başkan, Başkanvekili, Sözcü, Kâtip) Anayasa Komisyonunun yöneticileridir. Karma Komisyon başkanı her partinin vereceği üyeler arasından ad çekmeyle 5 üyeli Hazırlık Komisyonunu kurar; Hazırlık Komisyonu tanık dinleyemez ve raporunu 1 ayda verir; Karma Komisyon da raporu 1 ayda sonuçlandırır.',
+      '584 m.131, 132'
+    ),
+    qKarma(
+      10,
+      16,
+      'Orta',
+      '2709 sayılı Anayasanın 84. maddesi ve 584 sayılı İçtüzüğün 135–138. maddeleri birlikte incelendiğinde aşağıdaki milletvekilliğinin düşmesi hallerinden hangisinde TBMM Genel Kurulunda herhangi bir oylama yapılmaz?',
+      [
+        'Milletvekilliğine seçilmeye engel bir suçtan dolayı kesin hüküm giyme veya kısıtlanma hâlinin Genel Kurulun bilgisine sunulması',
+        'Milletvekilinin TBMM üyeliğinden yazılı olarak istifa etmesi',
+        'Milletvekilinin 82. maddeye aykırı bağdaşmayan bir görevi sürdürmekte ısrar etmesi',
+        'Milletvekilinin Meclis çalışmalarına özürsüz veya izinsiz olarak 1 ay içinde toplam 5 birleşim günü katılmaması',
+        'Karma Komisyonun devamsızlık raporunun Genel Kurulda görüşülmesi',
+      ],
+      0,
+      '2709 m.84/2 ve 584 m.136/2 uyarınca kesin hüküm giyme veya kısıtlanma hâlinde üyeliğin düşmesi, "bu husustaki kesin mahkeme kararının Genel Kurula bildirilmesiyle" (oylamasız!) gerçekleşir. İstifa (görüşmesiz oylama, katılanların salt çoğunluğu), bağdaşmayan görevde ısrar (gizli oylama) ve devamsızlık (üye tamsayısının salt çoğunluğu) ise Genel Kurul kararı gerektirir.',
+      '2709 m.84 · 584 m.135–138'
+    ),
+    qKarma(
+      10,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 84. ve 106. maddeleri birlikte değerlendirildiğinde bir milletvekilinin Cumhurbaşkanı yardımcısı veya bakan olarak atanması hâlinde aşağıdakilerden hangisi gerçekleşir?',
+      [
+        'Milletvekilliği sıfatı atandığı/göreve başladığı anda sona erer ve bakanlık/CB yardımcılığı görevi sona erdiğinde dahi eski milletvekilliği sıfatı geri dönmez.',
+        'Milletvekilliği bakanlık süresince yalnızca askıya alınır; bakanlıktan ayrılırsa Meclisteki koltuğuna geri döner.',
+        'Bakan olan milletvekili hem bakanlık görevini yürütür hem de Meclis komisyonlarında ve Genel Kurulda oy kullanmaya devam eder.',
+        'Milletvekilinin bakan olabilmesi için önce partisinden ve Meclisten gizli oyla onay alması gerekir.',
+        'Milletvekilinin Cumhurbaşkanı yardımcısı atanması yasama dokunulmazlığı kapsamından tamamen çıkarılmasına neden olur.',
+      ],
+      0,
+      '2709 m.106/4 ("Türkiye Büyük Millet Meclisi üyeleri, Cumhurbaşkanı yardımcısı veya bakan olarak atanırlarsa üyelikleri sona erer") ve 584 m.135/2 uyarınca sert kuvvetler ayrılığı gereği yürütmede görev alan milletvekilinin yasama üyeliği tamamen sona erer (askıda kalmaz); görevleri bittiğinde de milletvekilliğine geri dönemezler.',
+      '2709 m.106/4 · 584 m.135/2'
+    ),
+    qKarma(
+      10,
+      18,
+      'İleri',
+      'Bir milletvekili hakkında TBMM Genel Kurulu tarafından 10 Haziran günü devamsızlık nedeniyle milletvekilliğinin düşmesine karar verilmiştir. Aynı partiden başka bir milletvekili bu kararın İçtüzük m.138’deki 24 saat bekleme kuralına aykırı biçimde görüşmelerin bittiği gün hemen oylandığı gerekçesiyle Anayasa Mahkemesine iptal başvurusunda bulunmuştur. 2709 m.85 ve 584 m.138 ışığında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Başvuru karar tarihinden itibaren 7 gün içinde (en geç 17 Haziran’a kadar) yapılabilir; Karma Komisyon raporu üzerindeki görüşmelerin tamamlanmasından itibaren 24 saat geçmeden yapılan oylama İçtüzüğe açıkça aykırı olduğu için AYM 15 gün içinde iptal kararı verebilir.',
+        'Başka bir milletvekilinin iptal davası açma yetkisi yoktur; yalnızca üyeliği düşen kişi başvurabilir.',
+        '24 saat bekleme süresi yalnız istifa oylamalarında geçerlidir, devamsızlıkta uygulanmaz.',
+        'AYM İçtüzüğe aykırılığı denetleyemez, yalnızca Anayasaya aykırılığı inceler.',
+        'Üyeliğin düşmesi kararının iptali için 60 gün içinde Danıştaya başvurulması gerekir.',
+      ],
+      0,
+      '2709 m.85’e göre kararın "Anayasaya, kanuna veya İçtüzüğe aykırılığı iddiasıyla" ilgili milletvekili veya diğer bir milletvekili karar tarihinden başlayarak 7 gün içinde AYM’ye başvurabilir; AYM 15 gün içinde kesin karara bağlar. 584 m.138/4 uyarınca devamsızlıkta (ve m.137 bağdaşmayan görevde) oylama Karma Komisyon raporu üzerindeki görüşmelerin tamamlanmasından itibaren 24 saat geçmeden yapılamaz!',
+      '2709 m.84, 85 · 584 m.137, 138 · 6216 m.53'
+    ),
+    qKarma(
+      10,
+      19,
+      'İleri',
+      '584 sayılı TBMM İçtüzüğünün 174. ve 175. maddeleri ile 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu birlikte değerlendirildiğinde milletvekillerinin mal bildirimi yükümlülüğüne ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Milletvekilleri Meclise katıldıkları ilk günlerde hal tercümesi varakası ile birlikte kanunlar gereğince vermeleri gereken mal bildirimini TBMM Başkanlığına verirler.',
+        'Milletvekilleri yasama dokunulmazlığı kapsamında oldukları için mal bildiriminden tamamen muaftırlar.',
+        'Mal bildirimi her yıl yalnızca ilgili ilçe kaymakamlığına teslim edilir.',
+        'Hal tercümesi varakası ve mal bildirimi vermeyen milletvekilinin üyeliği ilk hafta kendiliğinden düşer.',
+        'Milletvekillerinin mal bildirimleri İçtüzük gereği mutlaka seçimden bir yıl önce Yüksek Seçim Kuruluna verilir.',
+      ],
+      0,
+      '584 m.174/son ve 3628 sayılı Kanun m.8 uyarınca TBMM üyeleri göreve başladıkları tarihi izleyen bir ay içinde (ve değişikliklerde/görev bitiminde) mal bildirimlerini TBMM Başkanlığına verirler; ayrıca Meclise katıldıkları ilk günlerde hal tercümesi varakası sunarlar.',
+      '584 m.174 · 3628 m.6, 8'
+    ),
+    qKarma(
+      10,
+      20,
+      'İleri',
+      'Bir milletvekilinin Meclis dışında görev yaptığı sırada işlediği iddia edilen hakaret suçundan dolayı Cumhuriyet savcısı doğrudan iddianame düzenlemiş ve asliye ceza mahkemesi davayı kabul ederek milletvekiline yakalama emri çıkarmıştır. 2709 sayılı Anayasa m.83 ışığında bu yargısal işlemin hukuki durumu nedir?',
+      [
+        'Hakaret suçu ağır cezayı gerektiren suçüstü hali olmadığı ve seçimden önce soruşturmasına başlanılmış Anayasa m.14 kapsamına girmediği için, TBMM tarafından dokunulmazlığı kaldırılmadıkça milletvekilinin yakalanması, sorguya çekilmesi ve ceza mahkemesince yargılanması Anayasa m.83/2’ye aykırıdır; durma kararı verilmelidir.',
+        'Meclis dışında işlenen tüm suçlarda yasama dokunulmazlığı geçersiz olduğundan yakalama kararı hukuka uygundur.',
+        'Hakaret suçu Anayasanın 14. maddesi kapsamında mutlak istisna oluşturduğundan yargılamaya hemen devam edilir.',
+        'Milletvekili yalnızca görevdeki bakanların izniyle yargılanabilir.',
+        'Asliye ceza mahkemesi doğrudan Anayasa Mahkemesinden dokunulmazlığın kaldırılmasını ister.',
+      ],
+      0,
+      '2709 m.83/2 gereğince seçimden önce veya sonra suç işlediği ileri sürülen milletvekili (Meclis içi/dışı ayrımı olmaksızın) ağır cezayı gerektiren suçüstü hali ve seçimden önce soruşturmasına başlanılmış m.14 durumları dışında Meclisin kararı olmadıkça tutulamaz, sorguya çekilemez, tutuklanamaz ve yargılanamaz.',
+      '2709 m.83/2 · 5271 m.223'
+    ),
+  ],
+};

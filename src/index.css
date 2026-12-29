@@ -1,0 +1,228 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.flip-card-scene {
+  perspective: 1200px;
+}
+
+.flip-card-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  width: 100%;
+  max-width: 100%;
+}
+
+.flip-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  grid-column: 1 / 1;
+  grid-row: 1 / 1;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Crisp 1px perimeter line + outer neon ambient glow for question & test cards */
+.neon-card-sky {
+  border: 1px solid rgba(14, 165, 233, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.14),
+    0 0 15px -3px rgba(14, 165, 233, 0.28),
+    0 0 28px -8px rgba(6, 182, 212, 0.20);
+  transition: border-color 0.2s ease, box-shadow 0.25s ease, background-color 0.2s ease;
+}
+
+.dark .neon-card-sky {
+  border-color: rgba(56, 189, 248, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.20),
+    0 0 18px -2px rgba(56, 189, 248, 0.36),
+    0 0 36px -6px rgba(34, 211, 238, 0.24);
+}
+
+.neon-card-sky-interactive:hover {
+  border-color: rgba(2, 132, 199, 0.92);
+  box-shadow:
+    0 0 0 1px rgba(14, 165, 233, 0.26),
+    0 0 22px -2px rgba(14, 165, 233, 0.42),
+    0 0 40px -6px rgba(6, 182, 212, 0.28);
+}
+
+.dark .neon-card-sky-interactive:hover {
+  border-color: rgba(125, 211, 252, 0.92);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.34),
+    0 0 24px -1px rgba(56, 189, 248, 0.50),
+    0 0 46px -4px rgba(34, 211, 238, 0.32);
+}
+
+.neon-card-emerald {
+  border: 1px solid rgba(16, 185, 129, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(52, 211, 153, 0.14),
+    0 0 15px -3px rgba(16, 185, 129, 0.26),
+    0 0 28px -8px rgba(20, 184, 166, 0.18);
+  transition: border-color 0.2s ease, box-shadow 0.25s ease, background-color 0.2s ease;
+}
+
+.dark .neon-card-emerald {
+  border-color: rgba(52, 211, 153, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(52, 211, 153, 0.20),
+    0 0 18px -2px rgba(52, 211, 153, 0.34),
+    0 0 36px -6px rgba(45, 212, 191, 0.22);
+}
+
+.neon-card-emerald-interactive:hover {
+  border-color: rgba(5, 150, 105, 0.92);
+  box-shadow:
+    0 0 0 1px rgba(16, 185, 129, 0.26),
+    0 0 22px -2px rgba(16, 185, 129, 0.40),
+    0 0 40px -6px rgba(20, 184, 166, 0.26);
+}
+
+.dark .neon-card-emerald-interactive:hover {
+  border-color: rgba(110, 231, 183, 0.92);
+  box-shadow:
+    0 0 0 1px rgba(52, 211, 153, 0.34),
+    0 0 24px -1px rgba(52, 211, 153, 0.48),
+    0 0 46px -4px rgba(45, 212, 191, 0.30);
+}
+
+.neon-card-amber {
+  border: 1px solid rgba(245, 158, 11, 0.74);
+  box-shadow:
+    0 0 0 1px rgba(251, 191, 36, 0.14),
+    0 0 15px -3px rgba(245, 158, 11, 0.26),
+    0 0 28px -8px rgba(249, 115, 22, 0.18);
+  transition: border-color 0.2s ease, box-shadow 0.25s ease, background-color 0.2s ease;
+}
+
+.dark .neon-card-amber {
+  border-color: rgba(251, 191, 36, 0.68);
+  box-shadow:
+    0 0 0 1px rgba(251, 191, 36, 0.18),
+    0 0 18px -2px rgba(251, 191, 36, 0.32),
+    0 0 36px -6px rgba(245, 158, 11, 0.22);
+}
+
+.neon-card-amber-interactive:hover {
+  border-color: rgba(217, 119, 6, 0.92);
+  box-shadow:
+    0 0 0 1px rgba(245, 158, 11, 0.26),
+    0 0 22px -2px rgba(245, 158, 11, 0.40),
+    0 0 40px -6px rgba(249, 115, 22, 0.26);
+}
+
+.dark .neon-card-amber-interactive:hover {
+  border-color: rgba(252, 211, 77, 0.90);
+  box-shadow:
+    0 0 0 1px rgba(251, 191, 36, 0.32),
+    0 0 24px -1px rgba(251, 191, 36, 0.46),
+    0 0 46px -4px rgba(245, 158, 11, 0.28);
+}
+
+.neon-card-rose {
+  border: 1px solid rgba(244, 63, 94, 0.70);
+  box-shadow:
+    0 0 0 1px rgba(251, 113, 133, 0.14),
+    0 0 15px -3px rgba(244, 63, 94, 0.24),
+    0 0 28px -8px rgba(236, 72, 153, 0.16);
+  transition: border-color 0.2s ease, box-shadow 0.25s ease, background-color 0.2s ease;
+}
+
+.dark .neon-card-rose {
+  border-color: rgba(251, 113, 133, 0.68);
+  box-shadow:
+    0 0 0 1px rgba(251, 113, 133, 0.18),
+    0 0 18px -2px rgba(251, 113, 133, 0.32),
+    0 0 36px -6px rgba(244, 63, 94, 0.20);
+}
+
+.neon-card-rose-interactive:hover {
+  border-color: rgba(225, 29, 72, 0.92);
+  box-shadow:
+    0 0 0 1px rgba(244, 63, 94, 0.24),
+    0 0 22px -2px rgba(244, 63, 94, 0.38),
+    0 0 40px -6px rgba(236, 72, 153, 0.24);
+}
+
+.dark .neon-card-rose-interactive:hover {
+  border-color: rgba(253, 164, 175, 0.90);
+  box-shadow:
+    0 0 0 1px rgba(251, 113, 133, 0.32),
+    0 0 24px -1px rgba(251, 113, 133, 0.46),
+    0 0 46px -4px rgba(244, 63, 94, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

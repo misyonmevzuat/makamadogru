@@ -1,0 +1,666 @@
+import { AnayasaTestPack } from '../../../types/exam';
+import { qKarma } from './helpers';
+
+export const KARMA_PACK_05: AnayasaTestPack = {
+  id: 'anayasa-karma-05',
+  testNumber: 5,
+  title: 'Karma Test 5 · Türk Vatandaşlığı ve Anayasal Statü Çıkarımları',
+  articleRange: '2709 m.66 · 5901 · 6458',
+  focusSummary:
+    'Soy bağı ve doğum yeriyle kazanım, genel/istisnai/evlenme ve seçme hakkıyla vatandaşlık, çıkma, kaybettirme ve vatandaşlıktan çıkarma işlemlerinde yetkili makamlar ile yargı yolu.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      5,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 66. maddesi ile 5901 sayılı Türk Vatandaşlığı Kanunu birlikte incelendiğinde, doğumla Türk vatandaşlığının kazanılmasına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Türkiye içinde veya dışında Türk vatandaşı ana veya babadan evlilik birliği içinde doğan çocuk Türk vatandaşıdır.',
+        'Türk vatandaşı ana ve yabancı babadan evlilik birliği dışında doğan çocuk doğrudan Türk vatandaşı olur.',
+        'Türk vatandaşı baba ve yabancı anadan evlilik birliği dışında doğan çocuk, soy bağı kurulmasını sağlayan usul ve esasların yerine getirilmesi hâlinde Türk vatandaşlığını kazanır.',
+        'Türkiye’de doğan ve yabancı ana ve babasından dolayı doğumla herhangi bir ülkenin vatandaşlığını kazanamayan çocuk, doğumundan itibaren Türk vatandaşıdır.',
+        'Türkiye’de bulunmuş çocuk, aksine bir delil varsa dahi mutlak karine gereği hiçbir durumda yabancı ülke vatandaşı sayılamaz.',
+      ],
+      4,
+      '5901 sayılı Kanun m.8/2 uyarınca "Türkiye’de bulunmuş çocuk, aksi sabit olmadıkça Türkiye’de doğmuş sayılır." Bu durum adi bir karinedir; aksi ispatlanırsa yabancı ülke vatandaşlığı gündeme gelebilir. Diğer tüm seçenekler 2709 m.66 ve 5901 m.7–8’e uygundur.',
+      '2709 m.66 · 5901 m.7, 8'
+    ),
+    qKarma(
+      5,
+      2,
+      'İleri',
+      '5901 sayılı Türk Vatandaşlığı Kanunu ve 2709 sayılı Anayasa m.66 çerçevesinde Türk vatandaşlığının "yetkili makam kararı" ile sonradan kazanılması usulüne göre aşağıdaki makam eşleştirmelerinden hangisi doğrudur?',
+      [
+        'Genel yolla kazanmada Cumhurbaşkanı; istisnai yolla kazanmada İçişleri Bakanlığı',
+        'Genel yolla kazanmada İçişleri Bakanlığı; istisnai yolla (m.12) kazanmada İçişleri Bakanlığının teklifi üzerine Cumhurbaşkanı',
+        'Evlenme yoluyla kazanmada Valilik İl Nüfus Kurulu; genel yolla kazanmada Adalet Bakanlığı',
+        'Tüm sonradan kazanma yollarında münhasıran TBMM İçişleri Komisyonu',
+        'İstisnai yolla kazanmada Anayasa Mahkemesi; evlat edinilme yoluyla kazanmada Danıştay',
+      ],
+      1,
+      '5901 sayılı Kanun m.11, m.12, m.16 ve m.19’a göre genel yolla, yeniden kazanma (ikamet şartsız) ve evlenme yoluyla kazanmada yetkili makam İçişleri Bakanlığıdır; m.12’deki istisnai hallerde ise İçişleri Bakanlığının teklifi üzerine Cumhurbaşkanı kararıyla Türk vatandaşlığı kazanılır.',
+      '2709 m.66 · 5901 m.11, 12, 16, 19'
+    ),
+    qKarma(
+      5,
+      3,
+      'İleri',
+      'Türkiye’de kesintisiz ikamet eden bir yabancı genel yolla Türk vatandaşlığını kazanmak için başvuruda bulunmuştur. 5901 sayılı Kanunun 11. maddesi uyarınca aranan şartlardan hangisi yanlıştır?',
+      [
+        'Başvuru tarihinden geriye doğru Türkiye’de kesintisiz 5 yıl ikamet etmiş olmak',
+        'Türkiye’de yerleşmeye karar verdiğini davranışları ile teyit etmek',
+        'Yeteri kadar Türkçe konuşabilmek',
+        'Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hâli bulunmamak',
+        'Sonradan Türk vatandaşlığını kazanabilmek için en az 5 yıl bir Türk vatandaşıyla evli kalmış olmak',
+      ],
+      4,
+      'Genel yolla Türk vatandaşlığının kazanılmasında (5901 m.11) evlilik şartı aranmaz; bu yol erginlik, 5 yıl kesintisiz ikamet, yerleşme iradesi, genel sağlık, iyi ahlak, yeteri kadar Türkçe konuşabilme, gelir/meslek sahibi olma ve millî güvenlik/kamu düzeni engeli bulunmama şartlarına bağlıdır.',
+      '5901 m.11'
+    ),
+    qKarma(
+      5,
+      4,
+      'İleri',
+      'Bir Türk vatandaşı ile evlenen yabancı uyruklu bir kişi evlenme yoluyla Türk vatandaşlığını kazanmak istemektedir. 5901 sayılı Kanunun 16. maddesi uyarınca bu başvuruya ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Evlilik, doğrudan ve kendiliğinden Türk vatandaşlığını kazandırmaz.',
+        'Başvuru için bir Türk vatandaşı ile en az 3 yıldan beri evli olmak ve evliliğin devam ediyor olması gerekir.',
+        'Eşlerin aile birliği içinde yaşaması ile millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hâlin bulunmaması şarttır.',
+        'Başvurudan sonra Türk vatandaşı eşin ölümü nedeniyle evliliğin sona ermesi hâlinde dahi aile birliği içinde yaşama şartı aranmaya devam eder ve başvuru mutlaka reddedilir.',
+        'Evlenme ile Türk vatandaşlığını kazanan kişinin, evliliğin butlanına karar verilmesi hâlinde evlenmede iyiniyetli olması şartıyla Türk vatandaşlığı muhafaza edilir.',
+      ],
+      3,
+      '5901 sayılı Kanun m.16/2 uyarınca başvurudan sonra Türk vatandaşı eşin ölümü nedeniyle evliliğin sona ermesi hâlinde aile birliği içinde yaşama şartı aranmaz. Butlan halinde iyiniyetli eş vatandaşlığını muhafaza eder (m.16/3).',
+      '5901 m.16'
+    ),
+    qKarma(
+      5,
+      5,
+      'İleri',
+      '2709 sayılı Anayasa m.66/3-4 ile 5901 sayılı Türk Vatandaşlığı Kanunu birlikte incelendiğinde Türk vatandaşlığının kaybına ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Hiçbir Türk, vatana bağlılıkla bağdaşmayan bir eylemde bulunmadıkça vatandaşlıktan çıkarılamaz ve vatandaşlıktan çıkarma ile ilgili karar ve işlemlere karşı yargı yolu kapatılamaz.',
+        'Vatandaşlıktan çıkarılma kararı Cumhurbaşkanınca verildiği için bu karara karşı idari yargı yolu Anayasa m.125 gereği kapalıdır.',
+        'Kendi isteğiyle vatandaşlıktan çıkmak isteyen kişi, çıkma izin belgesini imzaladığı anda değil valiliğe başvurduğu gün vatandaşlığını kaybeder.',
+        'Yalan beyanla vatandaşlık kazanan kişinin vatandaşlık kararının iptali yalnızca asliye hukuk mahkemesi kararıyla yapılır.',
+        'Ana ve babasına bağlı olarak iradesi dışında Türk vatandaşlığını kaybeden çocuk ergin olmasından itibaren 10 yıl içinde seçme hakkıyla vatandaşlığı yeniden kazanabilir.',
+      ],
+      0,
+      '2709 m.66/3-4: Hiçbir Türk, vatana bağlılıkla bağdaşmayan bir eylemde bulunmadıkça vatandaşlıktan çıkarılamaz; çıkarma karar ve işlemlerine karşı yargı yolu kapatılamaz. Çıkma belgesinin teslim alındığı anda vatandaşlık kaybedilir (5901 m.27); iptal kararı kararı veren makamca alınır (m.31); seçme hakkı ergin olmasından itibaren 3 yıl içindedir (m.21).',
+      '2709 m.66 · 5901 m.21, 27, 29, 31'
+    ),
+    qKarma(
+      5,
+      6,
+      'İleri',
+      '5901 sayılı Kanunun 29. maddesinin ikinci fıkrasında düzenlenen, terör veya devletin güvenliğine karşı suçlar nedeniyle hakkında soruşturma veya kovuşturma yürütülüp yurt dışında bulunan kişinin "yurda dön" ilanına uymaması nedeniyle vatandaşlıktan çıkarılması (kaybettirme) süreciyle ilgili aşağıdakilerden hangisi doğrudur?',
+      [
+        'İlan tarihinden itibaren 6 ay içinde yurda dönmeyenler TBMM kararıyla vatandaşlıktan çıkarılır.',
+        'Resmî Gazetede yapılan "yurda dön" ilanına rağmen 3 ay içinde yurda dönmemeleri halinde, bu kişilerin Türk vatandaşlığı Adalet Bakanlığının bildirimi, İçişleri Bakanlığının teklifi üzerine Cumhurbaşkanı kararı ile kaybettirilebilir.',
+        'Bu kararın muhatabı olan kişi, karar verildikten sonra Anayasanın 66. maddesi uyarınca hiçbir mahkemeye başvuramaz.',
+        'Yalnızca Cumhuriyet başsavcılığının doğrudan kararıyla vatandaşlıktan çıkarma gerçekleşir.',
+        'Vatandaşlıktan çıkarma kararı ilgilinin çocuklarının ve eşinin vatandaşlığını da otomatik olarak kaybettirir.',
+      ],
+      1,
+      '5901 m.29/2 gereğince TCK m.302, 309–315 ve TMK kapsamındaki suçlardan soruşturma/kovuşturma yürütülen ve yurt dışında bulunup ulaşılamayan kişiler hakkında Resmî Gazetede yayımlanan "yurda dön" ilanına rağmen 3 ay içinde yurda dönmezlerse Adalet Bakanlığının bildirimi, İçişleri Bakanlığının teklifi üzerine Cumhurbaşkanı kararıyla vatandaşlık kaybettirilebilir. Yargı yolu 2709 m.66 gereği açıktır ve kaybettirme şahsidir (m.30).',
+      '2709 m.66 · 5901 m.29/2, 30'
+    ),
+    qKarma(
+      5,
+      7,
+      'Orta',
+      '5901 sayılı Kanun m.25 ve m.27 uyarınca Türk vatandaşlığından "çıkma" izni alabilme şartları ve hukuki sonuçları bakımından aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Ergin ve ayırt etme gücüne sahip olmak gerekir.',
+        'Yabancı bir devlet vatandaşlığını kazanmış olmak veya kazanacağına ilişkin inandırıcı belirtiler bulunmak gerekir.',
+        'Herhangi bir suç veya askerlik hizmeti nedeniyle aranan kişilerden olmamak ve hakkında herhangi bir mali ve cezai tahdit bulunmamak gerekir.',
+        'Çıkma izni vermekle yetkili makam İçişleri Bakanlığıdır.',
+        'Çıkma belgesini teslim alarak Türk vatandaşlığını kaybeden kişi, Mavi Kart haklarından hiçbir koşulda yararlanamaz.',
+      ],
+      4,
+      '5901 sayılı Kanun m.28 uyarınca doğumla Türk vatandaşı olup da çıkma izni almak suretiyle Türk vatandaşlığını kaybedenler ve üçüncü dereceye kadar altsoyları (Mavi Kart hamilleri), istisnai kamu hakları dışında Türk vatandaşlarına tanınan haklardan yararlanmaya devam ederler.',
+      '5901 m.25, 27, 28'
+    ),
+    qKarma(
+      5,
+      8,
+      'İleri',
+      'Doğumla Türk vatandaşı olup çıkma izni alarak Türk vatandaşlığını kaybeden ve "Mavi Kart" sahibi olan bir kişi, Türkiye’de aşağıdaki haklardan hangisinden yararlanamaz?',
+      [
+        'Türkiye’de taşınmaz edinme ve miras hakkı',
+        'Süresiz ikamet ve çalışma hakkı',
+        'Belediye veya milletvekili seçimlerinde oy kullanma ve aday olma hakkı',
+        'Sosyal güvenlik bakımından kazanılmış hakların korunması',
+        'Seyahat özgürlüğü çerçevesinde Türkiye’ye giriş ve ikamet',
+      ],
+      2,
+      '5901 sayılı Kanun m.28/2’ye göre Mavi Kartlıların seçme ve seçilme, muafen araç veya ev eşyası ithal etme ve askerlik hizmeti yapma hak/yükümlülüğü yoktur; ayrıca bir kadroya dayalı ve kamu hukuku rejimine tabi olarak asli ve sürekli kamu hizmeti görevlerinde bulunamazlar.',
+      '2709 m.67, 70 · 5901 m.28'
+    ),
+    qKarma(
+      5,
+      9,
+      'İleri',
+      'Bir Türk vatandaşı tarafından evlat edinilen yabancı uyruklu çocuk hakkında 5901 sayılı Kanun m.17 ve 2709 sayılı Anayasa m.66 birlikte değerlendirildiğinde aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Evlat edinilen kişi 25 yaşında dahi olsa evlat edinme kararıyla doğrudan Türk vatandaşlığını kazanır.',
+        'Evlat edinilen ergin olmayan çocuğun Türk vatandaşlığını kazanabilmesi için Türkiye’de en az 5 yıl ikamet etmiş olması şarttır.',
+        'Bir Türk vatandaşı tarafından evlat edinilen ergin olmayan kişi, millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hâli bulunmamak şartıyla, karar tarihinden itibaren Türk vatandaşlığını kazanabilir.',
+        'Evlat edinmeyle vatandaşlık kazanma kararı yalnızca İl Özel İdaresi Encümeni kararıyla verilir.',
+        'Evlatlık bağı kurulduğu anda yabancı çocuğun kendi ülke vatandaşlığını kaybetmesi Anayasanın 66. maddesi gereği mutlak zorunluluktur.',
+      ],
+      2,
+      '5901 sayılı Kanun m.17 uyarınca bir Türk vatandaşı tarafından evlat edinilen "ergin olmayan" kişi, millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak şartıyla, karar tarihinden itibaren Türk vatandaşlığını kazanabilir. 5 yıl ikamet şartı aranmaz; ergin kişiler evlat edinmeyle vatandaşlık kazanamaz.',
+      '2709 m.66 · 5901 m.17'
+    ),
+    qKarma(
+      5,
+      10,
+      'İleri',
+      '2709 sayılı Anayasa m.66 ve 5901 sayılı Kanun m.10 ile m.20 hükümleri birlikte değerlendirildiğinde, Türk vatandaşlığının yetkili makam kararıyla kazanılmasında idarenin takdir yetkisi hakkında aşağıdakilerden hangisi doğrudur?',
+      [
+        'Kanunda aranan şartların tamamını taşımak, başvuru sahibine vatandaşlığın kazanılmasında idareye karşı mutlaka kabul edilme zorunluluğu doğuran mutlak bir hak sağlar; idare hiçbir şekilde ret kararı veremez.',
+        '5901 sayılı Kanunun 10. maddesi uyarınca Türk vatandaşlığını kazanmak isteyen bir yabancı, bu Kanunda belirtilen şartları taşısa dahi vatandaşlığın kazanılmasında idarenin takdir yetkisi vardır; ancak bu takdir yetkisi Anayasa m.125 gereği yargı denetimine tabidir.',
+        'İdare, yetkili makam kararıyla vatandaşlık kazanma başvurusunu reddederse bu işleme karşı Anayasa m.125 gereğince idari yargıda dava açılamaz.',
+        'İdare 60 gün içinde cevap vermezse yabancı otomatik olarak Türk vatandaşı sayılır.',
+        'Yetkili makam kararıyla vatandaşlık başvurularında yalnızca ilçe nüfus müdürü tek başına ret kararı verir ve karar kesindir.',
+      ],
+      1,
+      '5901 sayılı Kanun m.10 uyarınca Türk vatandaşlığını kazanmak isteyen bir yabancı, Kanunda belirtilen şartları taşısa dahi yetkili makam kararıyla kazanmada idare mutlak olarak bağlı yetkili değildir (takdir yetkisi vardır). Ancak 2709 m.125 uyarınca idarenin her türlü işlemine karşı yargı yolu açık olduğundan, ret kararına karşı idari yargıda iptal davası açılabilir ve takdir yetkisinin hukuka/kamu yararına uygun kullanılıp kullanılmadığı denetlenir.',
+      '2709 m.66, 125 · 5901 m.10 · 2577 m.2'
+    ),
+    qKarma(
+      5,
+      11,
+      'İleri',
+      '5901 sayılı Kanunun 31. maddesi kapsamında Türk vatandaşlığının kazanılmasına ilişkin bir kararın "iptali" ile 29. maddesi kapsamında Türk vatandaşlığının "kaybettirilmesi" arasındaki hukuki farka ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Vatandaşlığı kazanma kararı ilgilinin yalan beyanı veya önemli hususları gizlemesi sonucu verildiyse kararı veren makam tarafından iptal edilir ve iptal kararı kişiye bağlı olarak vatandaşlığı kazanan eş ve çocuklar hakkında da uygulanır; kaybettirme ise şahsidir, eş ve çocuklara etki etmez.',
+        'İptal kararı yalnız kişiye etki ederken kaybettirme kararı kişinin tüm altsoyunu otomatik olarak vatansız bırakır.',
+        'Her iki işlemde de karar mutlaka İl Vatandaşlık İnceleme Komisyonunca kesin olarak verilir.',
+        'Vatandaşlıktan kaybettirme kararı Resmî Gazetede yayımlanmazken iptal kararı yalnız muhtarlıkta ilan edilir.',
+        'Hem iptal hem de kaybettirme kararlarına karşı Anayasa m.66 gereği Danıştayda dava açılamaz.',
+      ],
+      0,
+      '5901 m.30–33 uyarınca: İptal (m.31), vatandaşlığı kazanma kararının yalan beyan veya önemli hususların gizlenmesi üzerine verilmesi halinde kararı veren makamca geri alınmasıdır ve m.32 gereği kişiye bağlı olarak vatandaşlığı kazanan eş ve çocuklar hakkında da uygulanır. Kaybettirme ise (m.29) m.30 gereği şahsidir, ilgilinin eş ve çocuklarına etki etmez.',
+      '2709 m.66 · 5901 m.29, 30, 31, 32'
+    ),
+    qKarma(
+      5,
+      12,
+      'İleri',
+      '5901 sayılı Türk Vatandaşlığı Kanunu uyarınca "genel olarak Türk vatandaşlığının kazanılması" kapsamında ikamet süresinin hesaplanmasına ilişkin olarak;\nI. Kesintisiz 5 yıl ikamet süresi içinde toplam 12 ayı geçmemek üzere Türkiye dışında bulunulan süreler kesinti sayılmaz.\nII. Yalnızca turistik amaçlı ikamet izinleriyle Türkiye’de geçirilen süreler ikamet süresinin hesabında geçerli sayılır.\nIII. Yabancı, ikamet süresi içinde Türkiye dışında toplam 15 ay kalmış olsa dahi hiçbir durumda ikameti kesilmiş sayılmaz.\nyargılarından hangileri doğrudur?',
+      [
+        'Yalnız I',
+        'I ve II',
+        'I ve III',
+        'II ve III',
+        'I, II ve III',
+      ],
+      0,
+      '5901 sayılı Kanun m.15 uyarınca bir yabancı için aranan ikamet süresi içinde toplam 12 ayı geçmemek üzere Türkiye dışında bulunulan süreler ikamet süresini kesmez (I doğru). 12 ayı aşan dışarıda bulunma süreyi keser (III yanlış). Öğrenim, tedavi, turistik gibi yerleşme niyeti taşımayan ikamet izinleri kanuni ikamet süresinin hesabında dikkate alınmaz (II yanlış).',
+      '5901 m.11, 15'
+    ),
+    qKarma(
+      5,
+      13,
+      'Orta',
+      '2709 sayılı Anayasa m.66 ve 5901 sayılı Kanun m.43–44 uyarınca "çok vatandaşlık" (çifte vatandaşlık) kurumuna ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Herhangi bir nedenle yabancı bir devlet vatandaşlığını kazanan Türk vatandaşlarının bu durumlarına ilişkin belgeleri ibraz etmeleri üzerine nüfus aile kütüklerine çok vatandaşlık şerhi işlenir.',
+        '5901 sayılı Kanun çok vatandaşlığı yasaklamamış, bildirim ve kütüğe tescil esasını benimsemiştir.',
+        'Türk vatandaşlığının yanında yabancı bir devlet vatandaşlığına da sahip olan kişi Türkiye’deki kamu yükümlülüklerinden kendiliğinden muaf sayılır.',
+        'Türk vatandaşı olup yabancı bir devlet hizmetinde izinsiz veya gönüllü askerlik hizmetinde bulunanlar hakkında 29. madde kapsamında kaybettirme gündeme gelebilir.',
+        'Nüfus kayıtlarında çok vatandaşlığa sahip olduğu tespit edilen kişilerin Türkiye’deki hukuki statüleri bakımından Türk vatandaşlığı esastır.',
+      ],
+      2,
+      '5901 m.44 ve 5718 sayılı MÖHUK m.4 uyarınca birden fazla devlet vatandaşlığına sahip bulunan Türk vatandaşları bakımından Türkiye’de Türk hukuku ve Türk vatandaşlığı esas alınır; kişi çifte vatandaş olduğu için kamu yükümlülüklerinden muaf olmaz.',
+      '2709 m.66 · 5901 m.29, 44 · 5718 m.4'
+    ),
+    qKarma(
+      5,
+      14,
+      'İleri',
+      '5901 sayılı Türk Vatandaşlığı Kanunu ile 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu birlikte değerlendirildiğinde "sınır dışı etme" işlemine ilişkin aşağıdaki yargılardan hangisi doğrudur?',
+      [
+        'Sonradan Türk vatandaşlığını kazanan kişi, valilik kararıyla her zaman sınır dışı edilebilir.',
+        '2709 sayılı Anayasanın 23. maddesi gereği Türk vatandaşı sınır dışı edilemez; yabancıların sınır dışı edilmesi ise 6458 sayılı Kanun kapsamında valiliklerce karar altına alınır ve karara karşı 7 gün içinde idare mahkemesine başvurulabilir.',
+        'Yabancıların sınır dışı edilme kararlarına karşı idare mahkemesine başvuru yürütmeyi kendiliğinden durdurmaz.',
+        'Sınır dışı edilen yabancı yalnızca Anayasa Mahkemesine bireysel başvuruda bulunabilir; idare mahkemesi görevli değildir.',
+        'Vatansız kişi statüsü belgesine sahip hiç kimse Türkiye’de ikamet izni alamaz.',
+      ],
+      1,
+      '2709 m.23/son uyarınca vatandaş sınır dışı edilemez ve yurda girme hakkından yoksun bırakılamaz. Yabancılar bakımından 6458 m.53 gereğince valilikçe verilen sınır dışı etme kararına karşı tebliğden itibaren 7 gün içinde idare mahkemesine başvurulabilir; dava açılması hâlinde sınır dışı etme işlemi yargılama sonuçlanıncaya kadar uygulanmaz.',
+      '2709 m.23 · 6458 m.53, 54'
+    ),
+    qKarma(
+      5,
+      15,
+      'İleri',
+      '5901 sayılı Kanunun 12. maddesinde düzenlenen "istisnai olarak Türk vatandaşlığının kazanılması" yolunun kullanılabilmesi için ilgili yabancıda aşağıdaki şartlardan hangisinin bulunması mutlaka aranır?',
+      [
+        'Türkiye’de kesintisiz 5 yıl ikamet etmiş olması',
+        'Türkçeyi akıcı şekilde okuyup yazabilmesi',
+        'Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hâlinin bulunmaması',
+        'En az 3 yıldan beri bir Türk vatandaşıyla evli olması',
+        'Türkiye’deki herhangi bir üniversiteden lisans diploması almış olması',
+      ],
+      2,
+      '5901 m.12 gereğince istisnai hallerde genel ikamet veya Türkçe bilme şartı aranmaz; ancak "millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak" şartı zorunludur.',
+      '5901 m.12'
+    ),
+    qKarma(
+      5,
+      16,
+      'İleri',
+      '5901 sayılı Kanun m.13 ve m.14 kapsamında "Türk vatandaşlığının yeniden kazanılması"na ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Çıkma izni almak suretiyle Türk vatandaşlığını kaybedenler, millî güvenlik bakımından engel teşkil edecek bir hali bulunmamak şartıyla ikamet şartı aranmaksızın İçişleri Bakanlığı kararıyla Türk vatandaşlığını yeniden kazanabilirler.',
+        '29. madde uyarınca vatandaşlığı kaybettirilenler ikamet şartı aranmaksızın kaymakamlık kararıyla yeniden Türk vatandaşlığına alınır.',
+        'Ana veya babalarına bağlı olarak 21. madde kapsamında seçme hakkını kullanma süresini kaçıranlar da belirli şartlarla ikamet şartına tabi olarak yeniden kazanma başvurusunda bulunabilir.',
+        'İkamet şartına bağlı olmaksızın yeniden kazanma talebinde İçişleri Bakanlığı, ikamet şartına bağlı yeniden kazanmada da millî güvenlik yönünden engel olmama şartı değerlendirilir.',
+        'Yeniden kazanma başvurusu işlemleri yurt içinde yerleşim yerinin bulunduğu valiliğe, yurt dışında dış temsilciliklere yapılır.',
+      ],
+      1,
+      '5901 m.13 uyarınca çıkma izni alarak kaybedenler ikamet şartı aranmaksızın İçişleri Bakanlığı kararıyla yeniden kazanabilirler. Buna karşın m.14 uyarınca m.29 kapsamında vatandaşlığı kaybettirilenlerin yeniden Türk vatandaşlığını kazanabilmesi için Türkiye’de en az 3 yıl ikamet etmeleri ve millî güvenlik bakımından engel teşkil edecek hallerinin bulunmaması üzerine Cumhurbaşkanı kararı gerekir.',
+      '5901 m.13, 14, 29'
+    ),
+    qKarma(
+      5,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 66. maddesi ile 70. maddesi (kamu hizmetlerine girme hakkı) birlikte değerlendirildiğinde aşağıdakilerden hangisi doğrudur?',
+      [
+        'Her Türk, kamu hizmetlerine girme hakkına sahiptir; hizmete alınmada görevin gerektirdiği niteliklerden başka hiçbir ayırım gözetilemez.',
+        'Türk vatandaşlığına sonradan geçen hiç kimse Türkiye’de herhangi bir kamu kurumunda çalışamaz.',
+        'Mavi Kart sahibi kişiler memurluğa ilişkin tüm kadrolara asli ve sürekli devlet memuru olarak atanabilirler.',
+        'Kamu hizmetine girmede yalnızca doğum yeri esasına göre vatandaş olanlara öncelik tanınması Anayasanın 10. maddesine uygundur.',
+        'Yabancı uyrukluların Türkiye’de devlet üniversitelerinde sözleşmeli öğretim elemanı olarak dahi çalıştırılması Anayasa m.70 tarafından yasaklanmıştır.',
+      ],
+      0,
+      '2709 m.70/1-2 uyarınca her Türk kamu hizmetlerine girme hakkına sahiptir ve hizmete alınmada görevin gerektirdiği niteliklerden başka hiçbir ayırım gözetilemez. 5901 m.28 gereğince Mavi Kartlılar asli ve sürekli kamu hizmeti kadrolarına atanamazlar.',
+      '2709 m.10, 66, 70 · 5901 m.28 · 657 m.48'
+    ),
+    qKarma(
+      5,
+      18,
+      'İleri',
+      '5901 sayılı Kanunun 21. maddesinde düzenlenen "seçme hakkı ile Türk vatandaşlığının kazanılması" ve m.34’te düzenlenen "seçme hakkı ile kaybı" hükümleri birlikte incelendiğinde aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Ana veya babalarına bağlı olarak Türk vatandaşlığını kaybeden çocuklar, ergin olmalarından itibaren 3 yıl içinde seçme hakkını kullanmak suretiyle Türk vatandaşlığını kazanabilirler.',
+        'Ana ya da babadan dolayı soy bağıyla doğumla Türk vatandaşı olup aynı zamanda yabancı bir devlet vatandaşlığını da kazanmış olan ergin olmayan kişiler belirli hâllerde ergin olduktan itibaren 3 yıl içinde Türk vatandaşlığından ayrılma (seçme) hakkını kullanabilir.',
+        'Seçme hakkı ile Türk vatandaşlığının kazanılması, başvurudan önceki 5 yıllık kesintisiz ikamet şartına bağlanmıştır.',
+        'Seçme hakkıyla vatandaşlığın kazanılması veya kaybı ilgilinin yazılı beyanıyla İçişleri Bakanlığınca sonuçlandırılır.',
+        'Seçme hakkıyla kazanma durumunda karar tarihinden itibaren sonuç doğar.',
+      ],
+      2,
+      '5901 m.21 uyarınca ana/babaya bağlı olarak iradesi dışında vatandaşlığını kaybeden çocuklar ergin olmalarından itibaren 3 yıl içinde seçme hakkını kullanarak vatandaşlığı kazanabilirler; bu yolda 5 yıl ikamet şartı aranmaz.',
+      '5901 m.21, 22, 34'
+    ),
+    qKarma(
+      5,
+      19,
+      'Orta',
+      '5901 sayılı Kanunun 18. maddesinde kurulan "Vatandaşlık Başvuru İnceleme Komisyonu" illerde kimin başkanlığında veya hangi idari birimde oluşturulur?',
+      [
+        'İl valisinin veya görevlendireceği vali yardımcısının başkanlığında ilgili il müdürlükleri ve kolluk temsilcilerinden',
+        'İlçe belediye başkanının başkanlığında belediye encümeninden',
+        'Bölge idare mahkemesi başkanının başkanlığında üç hâkimden',
+        'Anayasa Mahkemesi Genel Sekreterinin başkanlığında raportörlerden',
+        'İl genel meclisinin seçtiği beş üyeden',
+      ],
+      0,
+      '5901 sayılı Kanun m.18 uyarınca Vatandaşlık Başvuru İnceleme Komisyonu illerde valinin veya görevlendireceği vali yardımcısının başkanlığında ilgili il birimleri ve kolluk temsilcilerinden oluşur.',
+      '5901 m.18 · 5442 m.9'
+    ),
+    qKarma(
+      5,
+      20,
+      'İleri',
+      '5901 sayılı Kanun ile 2709 sayılı Anayasanın 66 ve 76. maddeleri birlikte değerlendirildiğinde aşağıdaki statülerden hangisi milletvekili seçilme yeterliliği ve Türk vatandaşlığı bakımından doğrudur?',
+      [
+        '2709 sayılı Anayasada milletvekili seçilmek için doğuştan Türk vatandaşı olma şartı değil "Türk vatandaşı olmak" şartı öngörülmüştür; ancak başka bir devlet vatandaşlığına geçip çıkma izniyle Türk vatandaşlığını kaybeden kişi milletvekili seçilemez.',
+        'Sonradan Türk vatandaşlığını kazanan hiç kimse ömür boyu milletvekili adayı olamaz.',
+        'Çifte vatandaş olan Türk vatandaşlarının TBMM milletvekili seçilmesi 2709 sayılı Anayasada açıkça yasaklanmıştır.',
+        'Cumhurbaşkanı kararıyla vatandaşlıktan çıkarılan kişi, çıkarılma kararına karşı yargı yoluna başvuramaz ve milletvekili adayı olabilir.',
+        'Genel yolla vatandaşlık alanlar 10 yıl beklemeden belediye başkanlığı dahil hiçbir seçime katılamaz.',
+      ],
+      0,
+      '2709 m.76/1 "Onsekiz yaşını dolduran her Türk milletvekili seçilebilir" hükmünü içerir; milletvekili seçilmek için "doğuştan" vatandaşlık şartı yoktur. Ancak çıkma izniyle vatandaşlığını kaybeden Mavi Kartlılar Türk vatandaşı statüsünde olmadıkları için m.67 ve 5901 m.28 gereği seçilemezler.',
+      '2709 m.66, 67, 76 · 5901 m.28 · 2839 m.10'
+    ),
+  ],
+};
+
+export const KARMA_PACK_06: AnayasaTestPack = {
+  id: 'anayasa-karma-06',
+  testNumber: 6,
+  title: 'Karma Test 6 · Seçim İlkeleri, Siyasi Haklar ve Milletvekili Seçim Rejimi',
+  articleRange: '2709 m.67, 75–78 · 2839 · 298 · 7062',
+  focusSummary:
+    '7393 sayılı Kanun sonrası %7 ülke barajı ve ittifaklarda D’Hondt hesabı, seçim çevresi bölünmesi, seçme/seçilme yasakları, 1 yıl kuralı ve ara seçim zorunluluğu.',
+  durationMinutes: 25,
+  questions: [
+    qKarma(
+      6,
+      1,
+      'İleri',
+      '2709 sayılı Anayasanın 67. maddesi ile 2839 sayılı Milletvekili Seçimi Kanunu (7393 sayılı Kanun değişiklikleri dahil) birlikte değerlendirildiğinde milletvekili genel seçimlerinde uygulanan ülke barajı ve ittifak sistemine ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Ülke genelinde geçerli oyların %7’sini aşamayan siyasi partiler milletvekili çıkaramaz; ittifak yapılması hâlinde ittifakın toplam oyu %7’yi geçerse ittifak içindeki her parti barajı aşmış sayılır, ancak milletvekili dağılımında ittifakın toplam oyu değil her partinin kendi aldığı oy esas alınarak D’Hondt hesabı yapılır.',
+        '7393 sayılı Kanun sonrasında dahi ülke seçim barajı %10 olarak uygulanmaya devam etmektedir.',
+        'İttifak yapan partilerin barajı aşabilmesi için her bir ittifak ortağının tek başına %7 oyu geçmesi zorunludur.',
+        'İttifak toplam oyuyla kazanılan artık oylar her zaman ittifakın en büyük partisine eklenir.',
+        'Bağımsız adayların milletvekili seçilebilmeleri için ülke genelinde en az %3 oy almaları gerekir.',
+      ],
+      0,
+      '2022 tarihli 7393 sayılı Kanun ile 2839 m.33 ve m.34’te ülke barajı %10’dan %7’ye düşürülmüş ve ittifak toplam oyunun baraj aşımında dikkate alınmasına devam edilmekle birlikte milletvekili dağılımında (D’Hondt) her partinin kendi oyu esas alınmıştır. Bağımsız adaylar baraja tabi değildir.',
+      '2709 m.67 · 2839 m.33, 34 (7393 sy. Kanun)'
+    ),
+    qKarma(
+      6,
+      2,
+      'İleri',
+      '2839 sayılı Milletvekili Seçimi Kanununun 4. ve 5. maddeleri uyarınca illerin çıkaracağı milletvekili sayısı ve seçim çevrelerinin bölünmesine ilişkin aşağıdaki kurallardan hangisi yanlıştır?',
+      [
+        'TBMM üye tamsayısı 600 olup, her il en az bir milletvekili çıkarır.',
+        'Çıkaracağı milletvekili sayısı 18’e kadar olan iller bir seçim çevresi sayılır.',
+        'Çıkaracağı milletvekili sayısı 19’dan 35’e kadar olan iller iki seçim çevresine bölünür.',
+        'Çıkaracağı milletvekili sayısı 36 ve daha fazla olan iller üç seçim çevresine bölünür.',
+        'Seçim çevrelerinin belirlenmesinde nüfus sonuçlarının açıklanmasından itibaren en geç 12 ay içinde YSK yerine TBMM Başkanlığı karar verir.',
+      ],
+      4,
+      '2839 m.4–5 uyarınca genel nüfus sayımı sonuçlarının açıklanmasından itibaren en geç 6 ay içinde illerin çıkaracağı milletvekili sayısı ile seçim çevreleri Yüksek Seçim Kurulu (YSK) tarafından belirlenip Resmî Gazetede yayımlanır.',
+      '2709 m.75 · 2839 m.4, 5'
+    ),
+    qKarma(
+      6,
+      3,
+      'İleri',
+      '2709 sayılı Anayasanın 67. maddesi ile 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun birlikte incelendiğinde, aşağıdaki kişilerden hangisi milletvekili genel seçimlerinde oy kullanabilir?',
+      [
+        'Kasıtlı suçtan dolayı kesinleşmiş hapis cezası nedeniyle ceza infaz kurumunda bulunan hükümlü',
+        'Taksirli suçtan dolayı 2 yıl hapis cezasına mahkûm olup ceza infaz kurumunda bulunan hükümlü',
+        'Askerî okulda öğrenim gören askerî öğrenci',
+        'Silah altında bulunan er',
+        'Kısıtlı olduğuna dair kesinleşmiş sulh hukuk mahkemesi kararı bulunan kişi',
+      ],
+      1,
+      '2709 m.67/5 uyarınca silah altında bulunan er ve erbaşlar ile askerî öğrenciler ve taksirli suçlardan hüküm giyenler hariç ceza infaz kurumlarında bulunan hükümlüler oy kullanamazlar. Dolayısıyla taksirli suçtan hüküm giyen hükümlüler (ve tutuklular) ceza infaz kurumunda da olsalar oy kullanabilirler.',
+      '2709 m.67/5 · 298 m.7, 8'
+    ),
+    qKarma(
+      6,
+      4,
+      'İleri',
+      '2709 sayılı Anayasanın 67. maddesinin son fıkrasına 2001 yılında eklenen hüküm ve 2839/298 sayılı Kanunlar birlikte değerlendirildiğinde seçim kanunlarında yapılan değişikliklerin yürürlüğe uygulanmasına ilişkin aşağıdakilerden hangisi doğrudur?',
+      [
+        'Seçim kanunu değişiklikleri Anayasa Mahkemesince acil karar alınması halinde yayımından 30 gün sonraki seçimde uygulanır.',
+        'Bir yıl içinde uygulanmama kuralı yalnızca mahalli idare seçimlerini kapsar; milletvekili seçimlerinde uygulanmaz.',
+        'Seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacak seçimlerde uygulanmaz.',
+        'Cumhurbaşkanlığı seçimlerinde seçim kanunu değişiklikleri yayımlandığı gün yapılacak seçimde dahi hemen uygulanır.',
+        'Seçim kanunlarının yürürlüğe girmesinden sonraki 6 ay geçince bütün seçimlerde uygulanması anayasal zorunluluktur.',
+      ],
+      2,
+      '2709 m.67/son: "Seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacak seçimlerde uygulanmaz."',
+      '2709 m.67/son'
+    ),
+    qKarma(
+      6,
+      5,
+      'İleri',
+      '2709 sayılı Anayasanın 76. maddesi ile 2839 sayılı Kanunun 10 ve 11. maddeleri birlikte incelendiğinde, aşağıdaki kişilerden hangisi milletvekili seçilme yeterliliğine sahip değildir?',
+      [
+        'Taksirli suçtan 2 yıl hapis cezası almış, ilkokul mezunu, 19 yaşında Türk vatandaşı',
+        'Kasıtlı bir suçtan 1 yıl 3 ay hapis cezasına mahkûm olmuş yükseköğrenim mezunu kişi',
+        'Kamu hizmetinden yasaklı olmayan ve askerlikle ilişiği bulunmayan 18 yaşında kadın vatandaş',
+        'Yüz kızartıcı suçlardan mahkûmiyeti bulunmayan ve kısıtlı olmayan emekli kaymakam',
+        'İlkokul mezunu olup seçilme yaşı olan 18 yaşını doldurmuş ve kısıtlı olmayan yurttaş',
+      ],
+      1,
+      '2709 m.76/2’ye göre taksirli suçlar hariç toplam bir yıl veya daha fazla hapis ile ağır hapis cezasına hüküm giymiş olanlar milletvekili seçilemezler. Kasıtlı suçtan 1 yıl 3 ay hapis cezası seçilme engelidir.',
+      '2709 m.76 · 2839 m.10, 11'
+    ),
+    qKarma(
+      6,
+      6,
+      'İleri',
+      '2709 sayılı Anayasanın 78. maddesi ile 2839 sayılı Kanunun 7. maddesi uyarınca "ara seçim" yapılmasının anayasal kurallarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Her seçim döneminde ara seçim bir defa yapılır; genel seçimden 30 ay geçmedikçe ara seçime gidilemez.',
+        'Boşalan üyeliklerin sayısı, üye tamsayısının %5’ini (30 milletvekilliği) bulduğu hâllerde, ara seçimlerin 3 ay içinde yapılmasına karar verilir.',
+        'Genel seçimlere bir yıl kala ara seçim yapılamaz.',
+        'Bir ilin veya seçim çevresinin TBMM’de üyesinin kalmaması hâlinde, boşalmayı takip eden 90 günden sonraki ilk Pazar günü ara seçim yapılır ve bu hâlde 30 ay veya 1 yıl kısıtlamaları uygulanmaz.',
+        'Bir seçim çevresinin TBMM’de hiç üyesinin kalmaması durumunda dahi genel seçime 10 ay kalmışsa ara seçim yapılamaz.',
+      ],
+      4,
+      '2709 m.78/son uyarınca bir ilin veya seçim çevresinin TBMM’de üyesinin kalmaması hâlinde, boşalmayı takip eden 90 günden sonraki ilk Pazar günü ara seçim yapılır ve bu durumda 3. fıkradaki ("30 ay geçmedikçe" ve "genel seçime 1 yıl kala yapılamaz") süre sınırları uygulanmaz!',
+      '2709 m.78 · 2839 m.7'
+    ),
+    qKarma(
+      6,
+      7,
+      'İleri',
+      '2709 sayılı Anayasanın 77. maddesi ve 2839 sayılı Kanun kapsamında seçimlerin yenilenmesi ve geriye bırakılmasına ilişkin olarak aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'Ekonomik kriz veya doğal afet sebebiyle TBMM seçimlerin 2 yıl geriye bırakılmasına salt çoğunlukla karar verebilir.',
+        'Cumhurbaşkanı seçimleri yenileme kararı aldığında yalnızca TBMM seçimleri yenilenir; Cumhurbaşkanlığı görevi süresinin sonuna kadar devam eder.',
+        'TBMM kendi seçimlerinin yenilenmesine üye tamsayısının salt çoğunluğu (301) ile karar verir.',
+        'TBMM seçimleri 5 yılda bir Cumhurbaşkanı seçimi ile birlikte aynı günde yapılır; ancak yalnızca savaş sebebiyle yeni seçimlerin yapılmasına imkân görülmezse TBMM, seçimlerin bir yıl geriye bırakılmasına karar verebilir.',
+        'Seçimlerin geriye bırakılması hâli ortadan kalkmadıkça bir yıllık sürenin ardından Cumhurbaşkanı kararnamesiyle sınırsız erteleme yapılabilir.',
+      ],
+      3,
+      '2709 m.77, m.78 ve m.116 uyarınca TBMM ve CB seçimleri 5 yılda bir aynı günde yapılır. Savaş sebebiyle seçimlerin yapılmasına imkân görülmezse TBMM (CBK ile değil!) seçimlerin 1 yıl geriye bırakılmasına karar verebilir.',
+      '2709 m.77, 78, 116 · 2839 m.6, 8'
+    ),
+    qKarma(
+      6,
+      8,
+      'İleri',
+      '2839 sayılı Kanun m.18 ile 2709 sayılı Anayasa m.76 birlikte değerlendirildiğinde aday olmak için görevinden çekilmesi gereken kamu görevlilerine ilişkin olarak aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Hâkimler ve savcılar, yüksek yargı organları mensupları, yükseköğretim kurumlarındaki öğretim elemanları ve Yükseköğretim Kurulu üyeleri aday olabilmek için seçimlerden önce kanunun öngördüğü sürede görevlerinden ayrılmalıdır.',
+        'Devlet memurları ile diğer kamu görevlileri ve Silahlı Kuvvetler mensupları milletvekili adayı olabilmek için görevlerinden çekilmedikçe aday olamazlar.',
+        'Hâkimler ve savcılar ile subay ve astsubaylar, aday olup seçilemedikleri takdirde görevlerine geri dönebilirler.',
+        'Genel ve ara seçimlerin başlangıcından bir ay önce (seçimin yenilenmesi hâlinde kararın ilanından itibaren 7 gün içinde) ilgili görevlilerin çekilme isteğinde bulunmaları gerekir.',
+        'İşçi niteliği taşımayan diğer kamu görevlileri de adaylık için çekilme yükümlülüğüne tabidir.',
+      ],
+      2,
+      '2839 sayılı Kanun m.18 ve 298 sayılı Kanun Ek m.7 uyarınca yüksek mahkeme üyeleri, hâkimler, savcılar ve bu meslekten sayılanlar ile subay ve astsubaylar seçilemeseler dahi mesleklerine geri dönemezler!',
+      '2709 m.76 · 2839 m.18 · 298 Ek m.7'
+    ),
+    qKarma(
+      6,
+      9,
+      'Orta',
+      '2709 sayılı Anayasanın 67. maddesinde sıralanan seçim ilkeleri ile ilgili olarak aşağıdaki eşleştirmelerden hangisi yanlıştır?',
+      [
+        'Genel oy — Servet, vergi, öğrenim veya cinsiyet farkı gözetilmeksizin tüm vatandaşların oy hakkına sahip olması',
+        'Eşit oy — Her seçmenin yalnız bir oy hakkına sahip olması',
+        'Gizli oy — Seçmenin oyunu hiç kimsenin görmeyeceği kapalı yerde serbest iradesiyle kullanması',
+        'Açık sayım ve döküm — Oyların sandık kurulu önünde ilgililerin ve müşahitlerin huzurunda açık biçimde sayılıp tutanağa bağlanması',
+        'Tek dereceli seçim — Seçmenlerin doğrudan temsilcileri seçmesi yerine önce ikinci seçmenleri belirlemesi',
+      ],
+      4,
+      'Tek dereceli seçim ilkesi, seçmenlerin arada hiçbir ikinci seçmen olmaksızın temsilcilerini doğrudan kendilerinin seçmesi anlamına gelir; şıktaki tanım iki dereceli seçimi ifade etmektedir.',
+      '2709 m.67/2 · 298 m.2'
+    ),
+    qKarma(
+      6,
+      10,
+      'İleri',
+      '2709 sayılı Anayasanın 67. maddesi, 298 sayılı Kanun ve 2839 sayılı Kanun kapsamında yurt dışında bulunan Türk vatandaşlarının oy kullanma haklarıyla ilgili aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Yurt dışında bulunan Türk vatandaşlarının oy hakkını kullanabilmeleri amacıyla kanunla uygulanabilir tedbirler alınır.',
+        'Yurt dışı seçmen kütüğüne kayıtlı seçmenler dış temsilciliklerde kurulan sandıklarda ve gümrük kapılarında oy kullanabilirler.',
+        'Yurt dışında verilen oyların sayımı, gümrük kapılarındaki oylarla birlikte Ankara’da Yurt Dışı İlçe Seçim Kurulu denetiminde gerçekleştirilir.',
+        'Yurt dışında kullanılan oylar, milletvekili genel seçimlerinde partilerin ülke genelindeki toplam oylarına eklenmez; yalnızca bağımsız adayların hesabına dahil edilir.',
+        'Yurt dışında yaşayan seçmenler Cumhurbaşkanı seçimi ve halkoylamalarında da oy kullanabilirler.',
+      ],
+      3,
+      '298 sayılı Kanun m.94/A ve m.94/E uyarınca yurt dışı seçmen kütüğüne kayıtlı seçmenlerin kullandığı oylar siyasi partilerin ülke genelindeki ve illerdeki oy oranlarına eklenir; yurt dışı seçmenler bağımsız adaylara oy veremezler.',
+      '2709 m.67/2 · 298 m.94/A–94/E · 2839 m.34'
+    ),
+    qKarma(
+      6,
+      11,
+      'İleri',
+      '7393 sayılı Kanun ile 298 sayılı Kanunda yapılan değişiklikler de gözetildiğinde ilçe seçim kurulu ve il seçim kurulu başkanlarının belirlenme usulüne ilişkin aşağıdaki ifadelerden hangisi doğrudur?',
+      [
+        'İl ve ilçe seçim kurulu başkanlıkları, kıdem esası yerine kural olarak birinci sınıfa ayrılmış hâkimler arasından ad çekme yoluyla belirlenir.',
+        'İlçe seçim kurulu başkanlığını mutlaka o ilçenin kaymakamı yürütür.',
+        'İl seçim kurulu üyelerinin tamamı siyasi parti il başkanlarından seçilir.',
+        'İlçe seçim kurulu kararlarına karşı doğrudan Anayasa Mahkemesine itiraz edilir.',
+        'Seçim kurullarının oluşumu Cumhurbaşkanınca çıkarılan bir yönetmelikle seçimden bir gün önce belirlenir.',
+      ],
+      0,
+      '2022 tarihli 7393 sayılı Kanun ile 298 sayılı Kanunun 15 ve 18. maddelerinde il seçim kurulu ve ilçe seçim kurulu başkanlarının en kıdemli hâkim yerine birinci sınıfa ayrılmış hâkimler arasından ad çekme yoluyla belirlenmesi usulü getirilmiştir.',
+      '2709 m.79 · 298 m.15, 18 (7393 sy. Kanun)'
+    ),
+    qKarma(
+      6,
+      12,
+      'İleri',
+      '2839 sayılı Milletvekili Seçimi Kanunu uyarınca bir seçim çevresinde 6 milletvekilliği için yarışan A, B ve C partilerinin aldığı oylar sırasıyla 180.000, 100.000 ve 55.000’dir (tüm partilerin %7 ülke barajını aştığı ve ittifak olmadığı varsayılmaktadır). D’Hondt sistemine göre bu üç partinin çıkaracağı milletvekili sayıları sırasıyla nedir?',
+      [
+        'A: 4, B: 2, C: 0',
+        'A: 3, B: 2, C: 1',
+        'A: 3, B: 3, C: 0',
+        'A: 4, B: 1, C: 1',
+        'A: 2, B: 2, C: 2',
+      ],
+      1,
+      'D’Hondt bölenleri: A: 180.000 (1.), 90.000 (3.), 60.000 (4.); B: 100.000 (2.), 50.000 (6.); C: 55.000 (5.). Böylece A: 3, B: 2, C: 1 milletvekili çıkarır.',
+      '2839 m.34'
+    ),
+    qKarma(
+      6,
+      13,
+      'İleri',
+      '2839 sayılı Milletvekili Seçimi Kanunu m.20 ve 298 sayılı Kanun kapsamında milletvekili aday listelerinin verilmesi ve incelenmesine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Siyasi partiler, aday listelerini belirlenen süre içinde Yüksek Seçim Kuruluna verirler.',
+        'Bağımsız adaylık için başvurular ilgili il seçim kuruluna yapılır.',
+        'Bağımsız milletvekili adaylığı için yükseköğrenim mezunu olma şartı aranır.',
+        'YSK tarafından kesin listeler ilan edildikten sonra adaylıktan istifa veya ölüm halleri dışında listenin değiştirilmesi mümkün değildir.',
+        'Siyasi parti aday listelerinde yer alıp kesinleşmeden önce istifa nedeniyle boşalan yerlerin tamamlanması kanuni prosedüre tabidir.',
+      ],
+      2,
+      '2709 m.76 ve 2839 m.10 uyarınca milletvekili seçilebilmek için (parti adayı veya bağımsız aday ayrımı olmaksızın) en az "ilkokul mezunu" olmak yeterlidir; yükseköğrenim şartı Cumhurbaşkanı adayları (m.101) içindir.',
+      '2709 m.76, 101 · 2839 m.10, 20, 21'
+    ),
+    qKarma(
+      6,
+      14,
+      'İleri',
+      '2709 sayılı Anayasanın 79. maddesi ve 7062 sayılı Yüksek Seçim Kurulunun Teşkilat ve Görevleri Hakkında Kanun kapsamında YSK’nın görev ve yetkileriyle ilgili aşağıdakilerden hangisi yanlıştır?',
+      [
+        'Seçimlerin başlamasından bitimine kadar seçimin düzen içinde yönetimi ve dürüstlüğü ile ilgili bütün işlemleri yapma ve yaptırma yetkisi YSK’ya aittir.',
+        'Seçim süresince ve seçimden sonra seçim konularıyla ilgili bütün yolsuzlukları, şikâyet ve itirazları inceleme ve kesin karara bağlama yetkisi YSK’nındır.',
+        'TBMM üyelerinin seçim tutanaklarını ve Cumhurbaşkanı seçim tutanağını kabul etme görevi YSK’ya aittir.',
+        'YSK kararları aleyhine idari yargı yoluna gidilemese de temel hakların ihlali iddiasıyla Anayasa Mahkemesine bireysel başvuru yapılabilir.',
+        'Seçim kurullarının ve YSK’nın idari personeline ilişkin atama ve teşkilat esasları 7062 sayılı Kanunla düzenlenmiştir.',
+      ],
+      3,
+      '2709 m.79/2 son cümle ve 7062 sayılı Kanun uyarınca YSK kararları aleyhine başka bir mercie başvurulamaz ve AYM’ye bireysel başvuru yapılamaz.',
+      '2709 m.79 · 7062 m.6'
+    ),
+    qKarma(
+      6,
+      15,
+      'İleri',
+      '298 sayılı Seçimlerin Temel Hükümleri Hakkında Kanun kapsamında "seçim propagandası ve yasaklar" ile ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?',
+      [
+        'Propaganda serbestliği oy verme gününden önceki günün saat 18.00’inde sona erer.',
+        'Seçim propaganda süresi içinde açık ve kapalı yerlerde toplantılar düzenlenebilir ve kanuni sınırlar içinde yayın yapılabilir.',
+        '2018 yılında yapılan 700 sayılı KHK ve 7140 sayılı Kanun değişikliklerinden sonra dahi 298 sayılı Kanunun 64–66. maddelerindeki eski Başbakan ve bakanlara dair yasak metinleri hiçbir değişiklik yapılmaksızın aynı şekilde korunmuştur.',
+        'Yüksek Seçim Kurulu, seçim takvimi süresince propaganda esaslarını belirleme yetkisine sahiptir.',
+        'Oy verme günü saat 06.00’dan saat 24.00’e kadar alkollü içki satışı ve umumi yerlerde içilmesi yasaktır.',
+      ],
+      2,
+      '298 sayılı Kanunun 62–66. maddelerinde 2018 yılında 700 sayılı KHK ve 7140 sayılı Kanun ile önemli uyum değişiklikleri yapılmış; Başbakan ibareleri ve m.64–66’daki belirli hükümler yürürlükten kaldırılmıştır. Propaganda bitim saati (önceki gün 18.00) ve alkol yasağı (06.00–24.00) ise yürürlüktedir.',
+      '2709 m.67, 79 · 298 m.49, 62–66, 79'
+    ),
+    qKarma(
+      6,
+      16,
+      'Orta',
+      '2839 sayılı Kanun uyarınca milletvekili seçimlerinin normal dönem seçimine gidilmesi hâlinde, seçim günü ile ilgili yasal düzenleme aşağıdakilerden hangisidir?',
+      [
+        'Seçimler beş yılda bir, önceki milletvekili ve Cumhurbaşkanı seçiminin yapıldığı tarihten itibaren beş yılın dolmasından önceki son Pazar günü oy verilir.',
+        'Seçimler dört yılda bir Haziran ayının ilk Pazar günü yapılır.',
+        'Oy verme işlemi her zaman Cumartesi ve Pazar günleri olmak üzere iki gün sürer.',
+        'Seçim yenilenmesine TBMM karar verirse yeni seçim kararın alındığı günden itibaren 15. gün yapılır.',
+        'Cumhurbaşkanı seçim yenileme kararı verdiğinde 90 gün sonraki ilk Çarşamba günü oy verilir.',
+      ],
+      0,
+      '2839 sayılı Kanun m.6 uyarınca milletvekili genel seçimleri beş yılda bir Cumhurbaşkanı seçimi ile birlikte, bir önceki seçimin yapıldığı tarihten itibaren beş yılın dolmasından önceki son Pazar günü yapılır.',
+      '2709 m.77, 116 · 2839 m.6, 8'
+    ),
+    qKarma(
+      6,
+      17,
+      'İleri',
+      '2709 sayılı Anayasanın 76. maddesi ve 5352 sayılı Adli Sicil Kanunu birlikte değerlendirildiğinde, m.76/2’de "affa uğramış olsalar bile" kaydıyla milletvekili seçilmesine engel sayılan katalog suçlardan (örneğin zimmet, rüşvet, terör) birinden kesinleşmiş mahkûmiyeti bulunan bir kişi hakkında 5352 sayılı Kanuna göre "yasaklanmış hakların geri verilmesi" kararı alınsa dahi seçilme yeterliliği bakımından YSK uygulaması nedir?',
+      [
+        'Yalnızca ilçe seçim kurulu kararıyla adaylığı kesinleşir.',
+        'Anayasanın 76/2 maddesinde "affa uğramış olsalar bile" kaydıyla sayılan katalog suçlardan mahkûm olanlar bakımından yasaklanmış hakların geri verilmesi kararı dahi milletvekili seçilme engelini ortadan kaldırmaz.',
+        'Yasaklanmış hakların geri verilmesi kararı Anayasa m.76’daki bütün suçları otomatik olarak siler.',
+        '5352 sayılı Kanuna göre memnu hakların iadesi kararını Yüksek Seçim Kurulu verir.',
+        'Kasıtlı suçtan ceza alan kişi cezasını infaz ettiği gün otomatik olarak seçilme yeterliliğini geri kazanır.',
+      ],
+      1,
+      '2709 m.76/2’de zimmet, ihtilas, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas, kaçakçılık, resmi ihale/alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma ve terör suçları "affa uğramış olsalar bile" engel sayılmıştır; YSK’nın yerleşik içtihadına göre bu katalog suçlarda memnu hakların iadesi seçilme engelini kaldırmaz.',
+      '2709 m.76/2 · 2839 m.11 · 5352 m.13/A'
+    ),
+    qKarma(
+      6,
+      18,
+      'İleri',
+      '2709 sayılı Anayasanın 67. maddesi, 2839 sayılı Kanun m.33–34 kapsamında bir il seçim çevresinde "bağımsız aday" olarak seçime katılan bir adayın milletvekili seçilebilmesi için gereken koşul aşağıdakilerden hangisidir?',
+      [
+        'Ülke genelindeki toplam oyların en az %7’sini alması şarttır.',
+        'Aday olduğu ildeki kayıtlı seçmenlerin en az %50’sinin oyunu alması gerekir.',
+        'YSK’ya 100.000 seçmen imzası sunması zorunludur.',
+        'Aday olduğu il seçim çevresindeki toplam oyların %7 ülke barajına tabi olmaksızın, D’Hondt tablosunda o seçim çevresinden çıkarılacak milletvekili sıralamasına girmesi yeterlidir.',
+        'En az bir siyasi parti grubunun yazılı onayını almalıdır.',
+      ],
+      3,
+      '2839 sayılı Kanun m.33 uyarınca %7 ülke barajı yalnız siyasi partiler (ve ittifaklar) için geçerlidir; bağımsız adaylar ülke barajına tabi değildir.',
+      '2839 m.33, 34'
+    ),
+    qKarma(
+      6,
+      19,
+      'İleri',
+      'Aşağıdaki hallerden hangisinde 2709 sayılı Anayasa ve 2839 sayılı Kanun uyarınca TBMM’de ortaya çıkan üyelik boşalması "ara seçim" yapılmasını 90 günden sonraki ilk Pazar günü zorunlu kılar?',
+      [
+        'Seçim döneminin 4. yılında iki büyükşehirden toplam 12 milletvekilliğinin boşalması',
+        'Yalnızca 1 seçim çevresi olan bir ilin çıkarmış olduğu 2 milletvekilliğinin tamamının boşalarak o ilin TBMM’de hiç üyesinin kalmaması',
+        'Genel seçimden 18 ay sonra TBMM üye tamsayısının %3’ü oranında (18 milletvekilliği) boşalma olması',
+        'Genel seçimlere 6 ay kala toplam 35 milletvekilliğinin boşalması',
+        'Cumhurbaşkanı yardımcılığına atanan 1 milletvekilinin koltuğunun boşalması',
+      ],
+      1,
+      '2709 m.78/son uyarınca bir ilin veya seçim çevresinin TBMM’de üyesinin kalmaması hâlinde, boşalmayı takip eden 90 günden sonraki ilk Pazar günü ara seçim yapılır ve bu durumda genel seçime 1 yıl kala yapılamama veya 30 ay geçme şartları uygulanmaz.',
+      '2709 m.78 · 2839 m.7'
+    ),
+    qKarma(
+      6,
+      20,
+      'İleri',
+      'Bir ilçede yürütülen milletvekili genel seçimi sırasında sandık kurulu başkanı, oy kullanma kabinine cep telefonu ile giren bir seçmenin oy pusulasının fotoğrafını çektiğini tespit etmiştir. 298 sayılı Kanun ve 2709 m.67 uyarınca sandık ve ilçe seçim kurulu düzeyindeki hukuki yaklaşım nasıl olmalıdır?',
+      [
+        'Gizli oy ilkesini ve 298 sayılı Kanundaki görüntü kaydedici cihaz yasağını ihlal eden bu durum tutanağa bağlanır; 298 sayılı Kanunun ilgili idari/adli yaptırım ve suç duyurusu hükümleri uygulanır.',
+        'Gizli oy sadece devlet memurları için geçerli olduğundan seçmene müdahale edilmez.',
+        'Fotoğraf çeken seçmenin nüfus cüzdanı sandık kurulunca imha edilerek oy kullanma hakkı ömür boyu kaldırılır.',
+        'Sandık kurulu o ildeki tüm seçimleri iptal ettiğini hemen ilan eder.',
+        'İlçe seçim kurulu başkanı, seçmen hakkında doğrudan 2 yıl hapis cezası kararı verip infaz eder.',
+      ],
+      0,
+      '2709 m.67’deki gizli oy ilkesi uyarınca 298 m.92 oy verme yerine cep telefonu, fotoğraf veya film makinesi gibi cihazlarla girilmesini yasaklamıştır; ihlal tutanağa geçirilip 298 sayılı Kanun çerçevesinde adli/idari süreç işletilir.',
+      '2709 m.67 · 298 m.92, 93, 154'
+    ),
+  ],
+};
